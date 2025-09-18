@@ -1,0 +1,19 @@
+spring:
+  application:
+    server:
+      port: 8085
+  thymeleaf:
+    cache: false
+    suffix: .html
+    prefix: classpath:/templates/
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/qsdb
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/qsdb
+    username: postgres
+    password:
+    pool:
+      initial-size: 5
+      max-size: 10

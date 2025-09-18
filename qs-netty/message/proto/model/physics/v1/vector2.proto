@@ -1,0 +1,8 @@
+
+package proto.model.physics.v1;
+
+message Vector2
+{
+    required float x = 1;
+    required float y = 2;
+}

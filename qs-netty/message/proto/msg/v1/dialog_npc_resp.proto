@@ -1,0 +1,9 @@
+// 对话NPC数据的响应
+
+package proto.msg.v1;
+
+import "model/dialog/v1/dialog_npc.proto";
+
+message DialogNPCResp {
+    required proto.model.dialog.v1.DialogNPC npc = 1;
+}

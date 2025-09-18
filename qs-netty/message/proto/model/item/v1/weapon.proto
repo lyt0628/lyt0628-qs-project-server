@@ -1,0 +1,15 @@
+package proto.model.item.v1;
+
+import "model/item/v1/weapon_implement_type.proto";
+import "model/item/v1/weapon_type.proto";
+
+
+message Weapon {
+    optional string class_id =1;
+    // TODO 像是描述什么的文本数据 现在先传原始文本，后面换成id引用
+    optional string description = 10;
+    optional string image = 20;
+    optional string prefab = 30;
+    optional proto.model.item.v1.WeaponType type = 40; // 武器的类型 
+    optional proto.model.item.v1.WeaponImplementType implement_type = 50; // 武器的实现类型
+}

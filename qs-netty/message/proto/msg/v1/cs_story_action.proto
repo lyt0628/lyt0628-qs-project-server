@@ -1,0 +1,9 @@
+package proto.msg.v1;
+
+import "model/story/v1/story_action.proto";
+
+message CS_StoryAction {
+    optional proto.model.story.v1.StoryAction action = 1;
+    optional string id = 2; // 目标层次的id
+    optional string context_id = 3; // 目标层次的聚合根id，比如操作故事点时候， 故事点所属于的事件id
+}

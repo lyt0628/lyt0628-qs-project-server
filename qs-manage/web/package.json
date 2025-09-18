@@ -1,0 +1,17 @@
+{
+  "name": "qs-manage-web",
+  "version": "1.0.0",
+  "description": "webapp to manage qs resources",
+  "main": "main.js",
+  "repository": "github.com/lyt0628/qs-project/qs-manage/web",
+  "author": "lyt0628",
+  "license": "BSD",
+  "private": true,
+  "devDependencies": {
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "vue": "^3.5.16"
+  }
+}

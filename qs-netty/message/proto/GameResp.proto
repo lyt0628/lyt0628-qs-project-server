@@ -1,0 +1,102 @@
+
+package proto;
+
+import "model/item/v1/weapon.proto";
+import "model/item/v1/weapon_instance.proto";
+import "model/ui/item/v1/ui_item.proto";
+import "model/ui/item/v1/ui_prop.proto";
+import "model/ui/item/v1/ui_weapon.proto";
+
+import "msg/v1/chapter_events_resp.proto";
+import "msg/v1/combater_status_sync.proto";
+import "msg/v1/despawn_sync.proto";
+import "msg/v1/dialog_resp.proto";
+import "msg/v1/event_story_points_resp.proto";
+import "msg/v1/generic_character_command_resp.proto";
+import "msg/v1/generic_character_resp.proto";
+import "msg/v1/generic_character_view_action_sync.proto";
+import "msg/v1/interactable_npc_resp.proto";
+import "msg/v1/load_world_progress_resp.proto";
+import "msg/v1/login_resp.proto";
+import "msg/v1/move_sync.proto";
+import "msg/v1/sc_combater_sync.proto";
+import "msg/v1/sc_generic_character_action.proto";
+import "msg/v1/sc_generic_character_view_action.proto";
+import "msg/v1/sc_spawn_event.proto";
+import "msg/v1/spawn_sync.proto";
+import "msg/v1/cs_performance_resp.proto";
+import "msg/v1/cs_game_story_resp.proto";
+import "msg/v1/cs_act_resp.proto";
+import "msg/v1/cs_chapter_resp.proto";
+import "msg/v1/cs_event_resp.proto";
+import "msg/v1/sc_transform_sync.proto";
+
+
+enum RespType {
+    RESP_TYPE_UNSPECIFIED = 0;
+    RESP_TYPE_REQ = 1; // 从服务器到客户端的请求
+    RESP_TYPE_RESP = 2; // 请求响应模型, 用于 1-1 的消息， 如果用于 1-0 的消息，TODO SetNoResponse(true)
+    RESP_TYPE_STREAM = 3; // 服务器推流，用于 n-n 的消息， 用于非触发式的长时间实体级别通信，比如移动同步之类的
+}
+
+
+message GameResp {
+    message RespHeader {
+        optional string path = 1; // api标识, 用于请求响应模型或通知模型标识一个 api
+        optional string tag = 2; // 消息id，用于唯一确定一个消息或者是一个流
+        optional int64 timestamp = 3; // 消息的Unix 时间戳
+        optional RespType type = 4; // 响应消息的工作模式
+        optional bool end_of_stream = 5; // 是否停止发送流消息，消息内部自已存在简单的生命周期，避免业务逻辑四处通知全局状态
+    }
+    optional RespHeader header = 2;
+    optional string reference = 10;
+    // 100-4999 主要的外部的数据
+    oneof payload {
+        
+        proto.msg.v1.SpawnSync spawn = 16; // 出生同步
+        proto.msg.v1.MoveSync move = 17; // 移动同步
+        proto.msg.v1.DespawnSync despawn = 30; // 消失同步
+        
+        /// 100-999 用于最频繁的消息
+        proto.msg.v1.SC_SpawnEvent sc_spawn_event = 100;
+
+        /// 1000-1999 用于 数据请求响应
+        proto.model.item.v1.WeaponInstance weapon_instance = 1000; // 武器实例
+        proto.model.item.v1.Weapon weapon = 1010; // 武器
+        proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020; // 表演数据
+        proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030;
+        proto.msg.v1.CS_ActResp cs_act_resp = 1040;
+        proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050;
+        proto.msg.v1.CS_EventResp cs_event_resp = 1060;
+
+
+
+        /// 2000-2999 用于 行动同步
+        proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000; // 通用角色动作同步
+        proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010;
+        
+        
+        /// 3000-3999 用于 数值同步
+        proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000;
+        proto.msg.v1.SC_TransformSync sc_transform_sync = 3010;
+
+
+        // 4000-4999 用于行动请求的确认
+        proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50;
+        proto.msg.v1.ChapterEventsResp chapter_events_resp = 51;
+        proto.msg.v1.CombaterStatusSync combater_status_sync = 52; // 战斗者状态同步
+        proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020;
+        proto.msg.v1.DialogResp dialog_resp = 50030; // 通用角色动作结果
+        proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040; // 可交互 NPC 响应
+        proto.msg.v1.GenericCharacterResp generic_character_resp = 50050; // 通用角色响应
+        proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060; // 通用角色动作同步
+        // 对于正常流中只会出现常数次的消息全部放到 1000+ tag 中.
+        proto.msg.v1.LoginResp login_resp = 100010;
+        proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020; // 世界加载进度响应
+
+        // 10000-19999 正常流中只会出现一次的事件
+    }
+    // 5000-5999 静态的 列表类型数据,单个的数据还是放 payload
+    repeated proto.model.ui.item.v1.UiItem ui_items = 5010;
+    repeated proto.model.ui.item.v1.UiProp ui_props = 5020;
+}

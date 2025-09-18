@@ -1,0 +1,9 @@
+
+package proto.model.item.v1;
+
+
+enum UseWeaponSkillStage {
+    USE_WEAPON_SKILL_STAGE_UNSPECIFIED = 0; // 未知阶段
+    USE_WEAPON_SKILL_STAGE_TRIGGER = 1; // 开始使用武器技能
+    USE_WEAPON_SKILL_STAGE_COMMIT = 2; // 提交检测结果
+}

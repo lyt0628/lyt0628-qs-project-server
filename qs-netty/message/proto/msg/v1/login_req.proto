@@ -1,0 +1,8 @@
+
+package proto.msg.v1;
+
+message LoginReq
+{
+    required string phone = 1;
+    required string password = 2;
+}

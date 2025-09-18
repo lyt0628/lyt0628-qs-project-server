@@ -1,0 +1,21 @@
+package proto.model.interact.v1;
+
+enum InteractType {
+    INTERACT_TYPE_UNSPECIFIED = 0; // 未知交互类型
+    INTERACT_TYPE_DIALOG = 1; // NPC交互
+    INTERACT_TYPE_EVENT = 2; // 物品交互
+}
+
+message Interaction {
+    optional InteractType type = 1; // 交互类型
+    optional bool repeat = 2;
+    optional int32 repeat_limit = 3;
+    optional bool persist = 4;
+    // 对于简单的 引用形式的交互，指向被引用的资源id
+    optional string reference = 5;
+    optional string id = 10; // 交互id
+}
+
+message InteractableNpc {
+    repeated Interaction interactions = 5;
+}

@@ -1,0 +1,9 @@
+package proto.model.character.v1;
+
+import "model/physics/v1/vector2.proto";
+
+// 移动指令
+message MoveCommand {
+    optional proto.model.physics.v1.Vector2 move_dir = 10; // 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+    optional bool run = 20; // 是否奔跑
+}

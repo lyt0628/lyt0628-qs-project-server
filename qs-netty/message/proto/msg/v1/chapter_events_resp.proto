@@ -1,0 +1,12 @@
+// 请求归于于某一章节事件的配置
+// option java_package = "icu.lyt0628.message";
+// option csharp_namespace = "QS.IO.Message";
+
+package proto.msg.v1;
+
+import "model/story/v1/event.proto";
+
+
+message ChapterEventsResp{
+    repeated proto.model.story.v1.Event events = 1;
+}

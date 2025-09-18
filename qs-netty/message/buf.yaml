@@ -1,0 +1,13 @@
+# 逐步的过渡过去更好。 我没有自信能
+# 度过这次破块性消息更新
+
+# For details on buf.yaml configuration, visit https://buf.build/docs/configuration/v2/buf-yaml
+version: v2
+modules:
+  - path: proto
+lint:
+  use:
+    - STANDARD
+breaking:
+  use:
+    - FILE

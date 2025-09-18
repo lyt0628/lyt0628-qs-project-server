@@ -1,0 +1,6 @@
+package proto.model.character.v1;
+
+// 现在使用 TCP，所以包小一点没关系，如果用UDP就的考虑合并包了
+message GenericCharacterViewSetDeadAction {
+    optional bool is_dead = 1;
+}

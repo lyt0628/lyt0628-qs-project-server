@@ -1,0 +1,5 @@
+package proto.model.item.v1;
+
+enum WeaponType {
+    WEAPON_TYPE_UNSPECIFIED = 0; // 未指定武器类型
+}

@@ -1,0 +1,8 @@
+package proto.model.character.v1;
+
+message GenericCharacter {
+    // 角色持有的武器的实例id
+    optional string weapon_id = 10;
+    optional bool is_combater = 20;
+    optional bool is_agent = 30;
+}

@@ -1,0 +1,57 @@
+
+package proto;
+
+import "msg/v1/chapter_events_req.proto";
+import "msg/v1/cs_generic_character_action.proto";
+import "msg/v1/cs_generic_character_view_action.proto";
+import "msg/v1/cs_player_equipment_action.proto";
+import "msg/v1/cs_story_action.proto";
+import "msg/v1/dialog_req.proto";
+import "msg/v1/event_story_points_req.proto";
+import "msg/v1/login_req.proto";
+import "msg/v1/move_req.proto";
+import "msg/v1/performance_req.proto";
+import "msg/v1/spawn_confirm_req.proto";
+
+enum ReqType {
+  REQ_TYPE_UNSPECIFIED = 0;
+  REQ_TYPE_REQ = 1; // 请求响应模型
+  REQ_TYPE_RESP = 2;
+  REQ_TYPE_STREAM = 3; // 客户端推流模型 双向流呢？我们不考虑这个，流默认是双向的，至于对方响应不响应，纯粹看业务约定了
+}
+// 要支持 UDP 的Netty得另外开端口，那主体结构不如与 TCP 的直接分离.因为得在不同进程了，应该要分布式处理
+// 那就应该设计成微服务，总之，我现在不需要考虑它.这个消息只考虑 TCP 的方式处理
+
+message GameReq{
+  message ReqHeader {
+    optional string path = 1; // 物化消息路径. TODO: 后面切换成双层分包 bytes. 唯一定义消息的话，好像就没必要双重分包了
+    optional string tag = 2; // 消息的唯一标识
+    optional int64 timestamp = 3; // 消息的Unix 事件戳
+    optional ReqType type = 4; // 请求消息的工作模式
+    optional bool end_of_stream = 5;
+  }
+  optional ReqHeader header = 2; // 请求头部
+  optional string reference = 10; // 对于简单的 引用形式的请求，指向被引用的资源id
+  repeated string references = 20; // 对于同类引用形式的array 请求
+  oneof payload {
+    proto.msg.v1.MoveReq move = 50; // 玩家移动指令通知
+
+
+    /// 1000-1200
+    proto.msg.v1.CS_PlayerEquipmentAction cs_player_equipment_action = 1000; // 玩家装备行动请求
+    proto.msg.v1.CS_GenericCharacterViewAction cs_generic_character_view_action = 1010; // 通用角色动作请求
+    proto.msg.v1.CS_GenericCharacterAction cs_generic_character_action = 1020; // GenericCharacter行动请求
+    proto.msg.v1.CS_StoryAction cs_story_action = 1030; // 故事发展动作请求
+
+    // 当玩家不动时等大部分时候无需更新的消息放到 500+
+    // TODO, 简单的引用ACK直接使用reference
+    proto.msg.v1.SpawnConfirmReq spawn_confirm_req = 50010; // 客户端Spawn成功
+
+    proto.msg.v1.EventStoryPointsReq event_story_points_req = 50030;
+    proto.msg.v1.PerformanceReq performance_req = 50040;
+    proto.msg.v1.ChapterEventsReq chapter_events_req = 50050;
+    proto.msg.v1.DialogReq dialog_req = 50060;
+    proto.msg.v1.LoginReq certificate = 100010; // 玩家登录请求
+    
+  }
+}

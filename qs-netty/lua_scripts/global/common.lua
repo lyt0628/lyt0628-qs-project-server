@@ -1,0 +1,10 @@
+-- 一些常数枚举
+
+CODE_SUCCESS = 1
+CODE_FAILURE = 0
+CODE_TRUE = 1
+CODE_FALSE = 0
+
+
+
+

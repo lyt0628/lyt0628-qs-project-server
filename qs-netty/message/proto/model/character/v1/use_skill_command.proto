@@ -1,0 +1,9 @@
+package proto.model.character.v1;
+
+import "model/item/v1/use_weapon_skill_stage.proto";
+
+message UseSkillCommand {
+
+    optional proto.model.item.v1.UseWeaponSkillStage use_weapon_skill_stage = 10; // 使用武器技能阶段
+    repeated string target_id = 20; //使用对象的实体id
+}

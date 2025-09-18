@@ -1,0 +1,9 @@
+// 玩家仓库的完整数据，当然只有引用
+
+package proto.model.player.v1;
+
+message PlayerInventory {
+    repeated string weapons = 1; // 玩家持有的武器，实例id
+    map<string, int32> props = 5; // 玩家持有的道具， 种类id=>持有个数
+    
+}

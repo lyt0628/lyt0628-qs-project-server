@@ -1,0 +1,19 @@
+package proto.model.player.v1;
+
+enum PlayerEquipmentAction {
+    PLAYER_EQUIPMENT_ACTION_UNSPECIFIED = 0;
+    // 装备 左手武器
+    PLAYER_EQUIPMENT_ACTION_EQUIP_LEFT = 1;
+    // 装备 右手武器
+    PLAYER_EQUIPMENT_ACTION_EQUIP_RIGHT = 2;
+    // 设置左手武器槽位
+    PLAYER_EQUIPMENT_ACTION_SET_LEFT_WEAPON = 3;
+    // 设置右手武器槽位
+    PLAYER_EQUIPMENT_ACTION_SET_RIGHT_WEAPON = 4; 
+    // 使用槽位上的道具
+    PLAYER_EQUIPMENT_ACTION_USE_PROP = 5;
+    // 设置道具槽位
+    PLAYER_EQUIPMENT_ACTION_SET_PROP = 6;
+    // 卸装 右手武器
+    PLAYER_EQUIPMENT_ACTION_UNEQUIP_RIGHT_WEAPON = 10;
+}

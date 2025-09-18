@@ -1,0 +1,7 @@
+package proto.model.character.v1;
+
+enum GenericCharacterAction {
+    GENERIC_CHARACTER_ACTION_UNSPECIFICAED = 0;
+    GENERIC_CHARACTER_ACTION_LIGHT_ATTACK = 1;
+
+}

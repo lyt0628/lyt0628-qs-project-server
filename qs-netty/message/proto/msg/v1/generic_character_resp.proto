@@ -1,0 +1,9 @@
+package proto.msg.v1;
+
+import "model/character/v1/generic_character.proto";
+import "model/combat/v1/combater.proto";
+
+message GenericCharacterResp {
+    optional proto.model.character.v1.GenericCharacter character = 1;
+    optional proto.model.combat.v1.Combater combater = 2; 
+}

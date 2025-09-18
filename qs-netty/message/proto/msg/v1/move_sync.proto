@@ -1,0 +1,11 @@
+package proto.msg.v1;
+
+import "model/physics/v1/quaternion.proto";
+import "model/physics/v1/vector3.proto";
+
+message MoveSync {
+    optional proto.model.physics.v1.Vector3 position = 1; // 角色位置
+    optional proto.model.physics.v1.Quaternion rotation = 2; // 角色朝向
+    optional proto.model.physics.v1.Vector3 velocity = 3; // 角色速度
+
+}

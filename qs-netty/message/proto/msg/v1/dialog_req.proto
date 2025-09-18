@@ -1,0 +1,7 @@
+// 对话数据的请求
+
+package proto.msg.v1;
+
+message DialogReq{
+    required string dialog_id = 1;
+}

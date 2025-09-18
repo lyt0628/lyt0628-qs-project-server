@@ -1,0 +1,17 @@
+// 数值级别的同步用 sync 表示，行动级别的同步用 action 表示
+// 数值级别类似于位置，血量，除了大部分是改变时候同步，但有客户端独立的预测，所以需要定时同步
+
+
+package proto.msg.v1;
+
+message SC_CombaterSync {
+    optional string entityId = 1;
+    optional float health = 10;
+    optional float mana = 11;
+    optional float attack_power = 12;
+    optional float magic_power = 13;
+    optional float defence = 14;
+    optional float magic_defence = 15;
+    optional float max_health = 50;
+    optional float max_mana = 51;
+}   

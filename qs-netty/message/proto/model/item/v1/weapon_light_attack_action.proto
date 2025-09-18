@@ -1,0 +1,13 @@
+
+package proto.model.item.v1;
+
+import "model/item/v1/use_weapon_skill_stage.proto";
+
+// 实体标识物化在路径中
+/// 为什么不让客户端也使用请求响应模型，服务器向客户端请求，客户端在去定向到处理器
+/// 这样好像更好处理，无需每个实体来维护消息
+/// 请求是实体做没错，但是接受处理是System的简单逻辑，因为无需等待返回消息
+message WeaponLightAttackAction {
+    optional proto.model.item.v1.UseWeaponSkillStage stage = 1; // 使用武器技能阶段
+
+}

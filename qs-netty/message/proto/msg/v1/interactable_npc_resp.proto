@@ -1,0 +1,8 @@
+package proto.msg.v1;
+
+import "model/interact/v1/interactable_npc.proto";
+
+message InteractableNpcResp {
+    // 可交互的 NPC 列表
+    optional proto.model.interact.v1.InteractableNpc interactable_npc = 1;
+}

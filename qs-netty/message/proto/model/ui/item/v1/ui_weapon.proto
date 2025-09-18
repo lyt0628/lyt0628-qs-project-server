@@ -1,0 +1,10 @@
+package proto.model.ui.item.v1;
+
+
+message UiWeapon {
+    optional string name = 1; // 物品名称
+    optional string description = 10; // 物品描述
+    optional string image = 20;  // 物品图片路径
+    optional float hp_buff = 50; // 血量加成
+    optional float attack_buff = 100; // 攻击力加成
+}

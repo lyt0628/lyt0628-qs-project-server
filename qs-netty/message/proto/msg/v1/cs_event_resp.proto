@@ -1,0 +1,7 @@
+package proto.msg.v1;
+
+import "model/story/v1/story_point.proto";
+
+message CS_EventResp {
+    repeated proto.model.story.v1.StoryPoint story_points = 1;
+}

@@ -1,0 +1,5 @@
+package proto.msg.v1;
+
+message CS_GameStoryResp {
+    repeated string act_ids = 1;
+}

@@ -1,0 +1,8 @@
+package proto.msg.v1;
+
+import "model/v1/performance.proto";
+
+// 根据约定，可能是一根或多个的表演树
+message CS_PerformanceResp {
+    repeated proto.model.v1.Performance performances = 1;
+}

@@ -1,0 +1,9 @@
+// 对话NPC数据的请求
+
+// 顶层的消息结构是平铺的
+
+package proto.msg.v1; 
+
+message DialogNPCReq {
+    required string npc_id = 1;
+}

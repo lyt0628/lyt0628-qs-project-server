@@ -1,0 +1,95 @@
+package proto.model.v1;
+
+
+// TODO 主体明确的消息放在一个 proto 文件中，减少包层级
+import "model/physics/v1/vector3.proto";
+import "model/physics/v1/quaternion.proto";
+
+message Performance {
+    optional string id = 1; // 表演id
+    optional PerformanceType performance_type = 2; // 表演类型
+    optional string parent_id = 5; // 父节点id
+    optional PerformancePosition performance_position = 6; // 表演定位方式
+    optional float offset = 7; // 相对于定位点的事件偏移
+    optional bool fill_parent = 8; // 是否生命周期和父节点一致
+    optional bool wrap_content = 9;
+    oneof data {
+        DialogPerformanceData dialog_data = 10;
+        MountPointInstantiationPerformanceData mount_instantiation_data = 20;
+        TimelinePerformanceData timeline_data = 30;
+        CinemachinePerformanceData cinemachine_perf_data = 40;
+        TextPerformanceData text_perf_data = 50;
+        EntityAnimationClipPerformanceData entity_animation_clip_perf_data = 60;
+    }
+}
+
+// 下面这些消息只有 Performance 会使用到，因此直接放到这个层级中
+
+enum PerformanceType {
+    PERFORMANCE_TYPE_DIALOG = 10;
+    PERFORMANCE_TYPE_INSTANTIATION = 20;
+    PERFORMANCE_TYPE_TIMELINE = 30;
+    PERFORMANCE_TYPE_CINEMACHINE = 40;
+    PERFORMANCE_TYPE_TEXT = 50;
+    PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP = 60;
+}   
+
+
+enum PerformancePosition {
+    PERFORMANCE_POSITION_START = 0;
+    PERFORMANCE_POSITION_END = 1;
+}
+
+// TODO Dialog 层级的 Dialog表演 层级合并
+message DialogPerformanceData {
+    optional string dialog_id = 1;
+}
+
+message TextPerformanceData {
+    optional string text = 1;
+}
+
+message MountPointInstantiationPerformanceData {
+    optional string prefab = 1; // 生成预制体的路径
+    optional string mount_point = 2; // 挂载点的id， 同时也是挂载点的资源路径，如果为空，就直接生成在大世界中
+    optional proto.model.physics.v1.Vector3 position = 3;
+    optional proto.model.physics.v1.Quaternion rotation = 4;
+    optional bool auto_destroy = 5;
+    optional float destroy_delay = 6;
+    optional bool instantiate_in_world = 7; 
+    optional bool init_enable = 8;
+}
+
+message TimelinePerformanceData {
+    optional string timeline_asset = 1; // Timeline 配置资源id
+    repeated EntityBinding entity_bindings = 10;
+    repeated ContextBinding context_bindings = 20;
+}
+
+
+message CinemachinePerformanceData {
+    optional string virtual_camera = 1;
+    optional float duration = 2;
+    // 位置和旋转先使用 资源和资源变体看看
+    repeated EntityBinding entity_bindings = 5;
+    repeated ContextBinding context_bindings = 6;
+    optional string follow = 10;
+    optional string look_at = 11;
+}   
+
+
+// Timeline GenericBinding 指向实体对象
+message EntityBinding {
+    optional string track_name = 1;
+    optional string entity_id = 2;
+}
+
+message ContextBinding {
+    optional string id = 1;
+}
+
+
+message EntityAnimationClipPerformanceData {
+    optional string entity_id = 1; // 进行表演的实体id
+    optional string performance = 2; // 表演配置so 的资源路径
+}

@@ -1,0 +1,41 @@
+package proto.model.story.v1;
+
+import "model/physics/v1/vector3.proto";
+import "model/v1/transform.proto";
+
+message StoryPoint {
+    optional string id = 1; // 故事点id
+    enum StoryPointType
+    {
+        STORY_POINT_TYPE_UNSPECIFIED = 0;
+        STORY_POINT_TYPE_PERFORMANCE = 1;
+        STORY_POINT_TYPE_UNTIL_DEFEAT = 2;
+        STORY_POINT_TYPE_UNTIL_INTERACTION = 3;
+        STORY_POINT_TYPE_UNTIL_POSITION = 4;
+    }
+    optional StoryPointType type = 2; // 故事点类型
+    repeated string adjacent_node_ids = 3; // 邻接表
+    map<string, proto.model.v1.Transform> init_transforms = 10;
+    map<string, proto.model.v1.Transform> final_transforms = 11;
+    repeated string control_entities = 12;
+    oneof data {
+         // 如果是表演类型的故事点，表示表演的id. 这两部分还是减小耦合比较好维护
+        string performance_id = 50;
+        UntilDefeatStoryPointData until_defeat_story_point_data = 60;
+        UntilInteractionStoryPointData until_interaction_story_point_data = 70;
+        UntilPositionStoryPointData until_position_story_point_data = 80;
+    }
+}
+
+message UntilDefeatStoryPointData {
+    repeated string target_ids = 1; // 需要被击败的目标id
+}
+
+message UntilInteractionStoryPointData {
+    repeated string interaction_ids = 1;
+}
+
+message UntilPositionStoryPointData {
+    optional proto.model.physics.v1.Vector3 position = 1;
+    optional float distance = 2;
+}

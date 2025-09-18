@@ -1,0 +1,19 @@
+version: v2
+clean: true
+managed:
+  enabled: true
+  override:
+    - file_option: java_package_prefix
+      value: icu.lyt0628.qs
+    - file_option: csharp_namespace_prefix
+      value: QS.IO
+      
+plugins:
+  - remote: buf.build/protocolbuffers/java
+    out: gen/java
+  - remote: buf.build/protocolbuffers/csharp
+    out: gen/csharp
+    opt:
+      - file_extension=.cs
+inputs:
+  - directory: proto

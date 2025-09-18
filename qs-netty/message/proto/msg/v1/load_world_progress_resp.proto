@@ -1,0 +1,19 @@
+
+package proto.msg.v1;
+
+enum LoadWorldState {
+    LOAD_WORLD_STATE_UNSPECIFIED = 0; // 未知状态
+    LOAD_WORLD_STATE_LOADING = 1; // 正在加载世界
+    LOAD_WORLD_STATE_LOADED = 2; // 世界加载完成
+    LOAD_WORLD_STATE_FAILED = 3; // 世界加载失败
+}
+
+message LoadWorldProgressResp {
+    // 进度条的百分比
+    optional float progress = 1;
+
+    // 进度条的描述信息
+    optional string description = 2;
+    
+    optional LoadWorldState state = 3; // 世界加载状态
+}

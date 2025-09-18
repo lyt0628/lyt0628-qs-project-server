@@ -1,0 +1,8 @@
+// 对话NPC配置
+
+package proto.model.dialog.v1;
+
+message DialogNPC {
+    required string id = 1; // 返回的值类型需不需要做 id 呢
+    repeated string display_name =2;   
+}
