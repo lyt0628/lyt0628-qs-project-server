@@ -45,9 +45,7 @@ public class ClientManagerImpl implements ClientManager {
         if(clientMap.containsKey(id)){
             return Optional.of(clientMap.get(id));
         }
-
         return Optional.empty();
     }
-
 
 }

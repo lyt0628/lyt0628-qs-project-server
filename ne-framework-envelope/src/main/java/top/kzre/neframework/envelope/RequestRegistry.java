@@ -15,6 +15,4 @@ public interface RequestRegistry {
      */
     <T, R> void registerStream(short messageType, Class<T> requestType, Class<R> responseType, IMessageMapper<T, R> mapper);
 
-    /** 根据请求类型获取注册项（内部使用） */
-    RequestEntry getRegistration(Class<?> requestType);
 }

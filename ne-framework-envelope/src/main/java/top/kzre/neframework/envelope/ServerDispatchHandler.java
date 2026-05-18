@@ -38,9 +38,17 @@ public class ServerDispatchHandler extends ChannelInboundHandlerAdapter {
 
         Session session = new Session(ctx, pendingManager);
         Channel channel = ctx.channel();
-        channel.attr(ChannelAttrKeys.SESSION_KEY).set(session);
-        channel.closeFuture().addListener(future -> session.notifyChannelClose());
+        channel.attr(ChannelAttrKeys.SESSION_KEY).setIfAbsent(session);
         ctx.fireChannelActive();
+    }
+
+    @Override
+    public void channelInactive(ChannelHandlerContext ctx) {
+        var session =ctx.channel().attr(ChannelAttrKeys.SESSION_KEY).getAndSet(null);
+        if (session != null) {
+            session.notifyChannelClose();
+        }
+        ctx.fireChannelInactive();
     }
 
     @Override

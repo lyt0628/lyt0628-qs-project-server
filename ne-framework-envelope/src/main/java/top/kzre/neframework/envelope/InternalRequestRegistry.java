@@ -1,5 +1,8 @@
 package top.kzre.neframework.envelope;
 
 public interface InternalRequestRegistry {
-    RequestEntry getRegistration(Class<?> clz);
+
+    boolean tryGetExecutor(Class<?> requestType, RequestExecutor[] holder);
+
+    boolean tryGetExecutor(int messageType, RequestExecutor[] holder);
 }

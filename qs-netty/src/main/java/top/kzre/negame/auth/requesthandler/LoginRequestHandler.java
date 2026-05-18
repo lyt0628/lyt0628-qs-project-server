@@ -99,6 +99,6 @@ public class LoginRequestHandler implements IServerRequestHandler<LoginRequest, 
     private void onSessionClose(ISession session){
         log.info("session closed.");
         Optional<Entity> opt = session.attr(SessionAttrKeys.CLIENT).get();
-        opt.ifPresent(clientManager::registerClient);
+        opt.ifPresent(clientManager::unregisterClient);
     }
 }
