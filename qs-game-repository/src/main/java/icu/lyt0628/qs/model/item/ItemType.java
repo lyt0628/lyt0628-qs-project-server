@@ -10,5 +10,17 @@ public enum ItemType {
      * 道具
      */
     PROP,
-    // 货币作为特殊的 物品类型，引用是靠约定好的 而不是定义为类
+    /**
+     * 防具
+     */
+    ARMOR,
+    /**
+     * 角色材料
+     */
+    CHARACTER_MATERIAL,
+    /**
+     * 装备材料
+     */
+    EQUIPMENT_MATERIAL,
+
 }

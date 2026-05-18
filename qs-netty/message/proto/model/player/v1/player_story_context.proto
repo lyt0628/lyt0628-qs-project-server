@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package proto.model.player.v1;
+
+// 玩家故事进度快照，用于客户端与服务端同步故事状态
+message PlayerStoryContext {
+    // 故事唯一标识符
+    string story_id = 1;
+
+    // 当前进行中的幕ID，若尚未开始任何幕则为空字符串
+    string current_act = 2;
+
+    // 当前幕是否已完成（true表示已完成但可能未进入下一幕）
+    bool act_completed = 3;
+
+    // 故事是否已完结
+    bool completed = 4;
+
+    // 活跃章节与其当前激活事件ID的映射
+    // 键：章节ID，值：该章节内当前进行中的事件ID
+    map<string, string> active_chapter_events = 5;
+
+    // 已完成章节的ID列表
+    repeated string completed_chapters = 6;
+}

@@ -19,7 +19,7 @@ public class CapsuleCollider extends Collider{
     private Vector3 center;
 
     @Override
-    public PrefabBehaviourType getType() {
-        return PrefabBehaviourType.CAPSULE_COLLIDER;
+    public BehaviourType getType() {
+        return BehaviourType.CAPSULE_COLLIDER;
     }
 }

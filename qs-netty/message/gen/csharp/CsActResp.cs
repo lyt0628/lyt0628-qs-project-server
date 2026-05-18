@@ -25,18 +25,19 @@ namespace QS.IO.Proto.Msg.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Chhtc2cvdjEvY3NfYWN0X3Jlc3AucHJvdG8SDHByb3RvLm1zZy52MRoTbW9k",
-            "ZWwvdjEvdXRpbC5wcm90byJPCgpDU19BY3RSZXNwEkEKDmNoYXB0ZXJfZ3Jh",
-            "cGhzGAIgAygLMhoucHJvdG8ubXNnLnYxLkNoYXB0ZXJHcmFwaFINY2hhcHRl",
-            "ckdyYXBocyJhCgxDaGFwdGVyR3JhcGgSDgoCaWQYASABKAlSAmlkEhIKBHJv",
-            "b3QYAiABKAlSBHJvb3QSLQoFZWRnZXMYAyADKAsyFy5wcm90by5tb2RlbC52",
-            "MS5TdHJQYWlyUgVlZGdlc0KFAQobaWN1Lmx5dDA2MjgucXMucHJvdG8ubXNn",
-            "LnYxQg5Dc0FjdFJlc3BQcm90b1ABogIDUE1YqgISUVMuSU8uUHJvdG8uTXNn",
-            "LlYxygIMUHJvdG9cTXNnXFYx4gIYUHJvdG9cTXNnXFYxXEdQQk1ldGFkYXRh",
-            "6gIOUHJvdG86Ok1zZzo6VjE="));
+            "ZWwvdjEvdXRpbC5wcm90byKCAQoKQ1NfQWN0UmVzcBJBCg5jaGFwdGVyX2dy",
+            "YXBocxgCIAMoCzIaLnByb3RvLm1zZy52MS5DaGFwdGVyR3JhcGhSDWNoYXB0",
+            "ZXJHcmFwaHMSGgoIY2hhcHRlcnMYAyADKAlSCGNoYXB0ZXJzEhUKBmlzX2Vu",
+            "ZBgEIAEoCFIFaXNFbmQiYQoMQ2hhcHRlckdyYXBoEg4KAmlkGAEgASgJUgJp",
+            "ZBISCgRyb290GAIgASgJUgRyb290Ei0KBWVkZ2VzGAMgAygLMhcucHJvdG8u",
+            "bW9kZWwudjEuU3RyUGFpclIFZWRnZXNChQEKG2ljdS5seXQwNjI4LnFzLnBy",
+            "b3RvLm1zZy52MUIOQ3NBY3RSZXNwUHJvdG9QAaICA1BNWKoCElFTLklPLlBy",
+            "b3RvLk1zZy5WMcoCDFByb3RvXE1zZ1xWMeICGFByb3RvXE1zZ1xWMVxHUEJN",
+            "ZXRhZGF0YeoCDlByb3RvOjpNc2c6OlYx"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.V1.UtilReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Msg.V1.CS_ActResp), global::QS.IO.Proto.Msg.V1.CS_ActResp.Parser, new[]{ "ChapterGraphs" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Msg.V1.CS_ActResp), global::QS.IO.Proto.Msg.V1.CS_ActResp.Parser, new[]{ "ChapterGraphs", "Chapters", "IsEnd" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Msg.V1.ChapterGraph), global::QS.IO.Proto.Msg.V1.ChapterGraph.Parser, new[]{ "Id", "Root", "Edges" }, null, null, null, null)
           }));
     }
@@ -55,6 +56,7 @@ namespace QS.IO.Proto.Msg.V1 {
   {
     private static readonly pb::MessageParser<CS_ActResp> _parser = new pb::MessageParser<CS_ActResp>(() => new CS_ActResp());
     private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pb::MessageParser<CS_ActResp> Parser { get { return _parser; } }
@@ -82,7 +84,10 @@ namespace QS.IO.Proto.Msg.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public CS_ActResp(CS_ActResp other) : this() {
+      _hasBits0 = other._hasBits0;
       chapterGraphs_ = other.chapterGraphs_.Clone();
+      chapters_ = other.chapters_.Clone();
+      isEnd_ = other.isEnd_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -103,6 +108,44 @@ namespace QS.IO.Proto.Msg.V1 {
       get { return chapterGraphs_; }
     }
 
+    /// <summary>Field number for the "chapters" field.</summary>
+    public const int ChaptersFieldNumber = 3;
+    private static readonly pb::FieldCodec<string> _repeated_chapters_codec
+        = pb::FieldCodec.ForString(26);
+    private readonly pbc::RepeatedField<string> chapters_ = new pbc::RepeatedField<string>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Chapters {
+      get { return chapters_; }
+    }
+
+    /// <summary>Field number for the "is_end" field.</summary>
+    public const int IsEndFieldNumber = 4;
+    private readonly static bool IsEndDefaultValue = false;
+
+    private bool isEnd_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool IsEnd {
+      get { if ((_hasBits0 & 1) != 0) { return isEnd_; } else { return IsEndDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        isEnd_ = value;
+      }
+    }
+    /// <summary>Gets whether the "is_end" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasIsEnd {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "is_end" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearIsEnd() {
+      _hasBits0 &= ~1;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -119,6 +162,8 @@ namespace QS.IO.Proto.Msg.V1 {
         return true;
       }
       if(!chapterGraphs_.Equals(other.chapterGraphs_)) return false;
+      if(!chapters_.Equals(other.chapters_)) return false;
+      if (IsEnd != other.IsEnd) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -127,6 +172,8 @@ namespace QS.IO.Proto.Msg.V1 {
     public override int GetHashCode() {
       int hash = 1;
       hash ^= chapterGraphs_.GetHashCode();
+      hash ^= chapters_.GetHashCode();
+      if (HasIsEnd) hash ^= IsEnd.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -146,6 +193,11 @@ namespace QS.IO.Proto.Msg.V1 {
       output.WriteRawMessage(this);
     #else
       chapterGraphs_.WriteTo(output, _repeated_chapterGraphs_codec);
+      chapters_.WriteTo(output, _repeated_chapters_codec);
+      if (HasIsEnd) {
+        output.WriteRawTag(32);
+        output.WriteBool(IsEnd);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -157,6 +209,11 @@ namespace QS.IO.Proto.Msg.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
       chapterGraphs_.WriteTo(ref output, _repeated_chapterGraphs_codec);
+      chapters_.WriteTo(ref output, _repeated_chapters_codec);
+      if (HasIsEnd) {
+        output.WriteRawTag(32);
+        output.WriteBool(IsEnd);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -168,6 +225,10 @@ namespace QS.IO.Proto.Msg.V1 {
     public int CalculateSize() {
       int size = 0;
       size += chapterGraphs_.CalculateSize(_repeated_chapterGraphs_codec);
+      size += chapters_.CalculateSize(_repeated_chapters_codec);
+      if (HasIsEnd) {
+        size += 1 + 1;
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -181,6 +242,10 @@ namespace QS.IO.Proto.Msg.V1 {
         return;
       }
       chapterGraphs_.Add(other.chapterGraphs_);
+      chapters_.Add(other.chapters_);
+      if (other.HasIsEnd) {
+        IsEnd = other.IsEnd;
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -204,6 +269,14 @@ namespace QS.IO.Proto.Msg.V1 {
             chapterGraphs_.AddEntriesFrom(input, _repeated_chapterGraphs_codec);
             break;
           }
+          case 26: {
+            chapters_.AddEntriesFrom(input, _repeated_chapters_codec);
+            break;
+          }
+          case 32: {
+            IsEnd = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -225,6 +298,14 @@ namespace QS.IO.Proto.Msg.V1 {
             break;
           case 18: {
             chapterGraphs_.AddEntriesFrom(ref input, _repeated_chapterGraphs_codec);
+            break;
+          }
+          case 26: {
+            chapters_.AddEntriesFrom(ref input, _repeated_chapters_codec);
+            break;
+          }
+          case 32: {
+            IsEnd = input.ReadBool();
             break;
           }
         }

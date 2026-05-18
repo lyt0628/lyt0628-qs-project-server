@@ -1,0 +1,44 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>icu.lyt0628</groupId>
+        <artifactId>qs-project</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+    <groupId>top.kzre</groupId>
+    <artifactId>ne-game-abstraction</artifactId>
+    <name>Archetype - game-abstraction</name>
+    <url>http://maven.apache.org</url>
+    <dependencies>
+        <dependency>
+            <groupId>icu.lyt0628</groupId>
+            <artifactId>ne-framework-common</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <groupId>icu.lyt0628</groupId>
+            <artifactId>ne-framework-physics-api</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>compile</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>icu.lyt0628</groupId>
+            <artifactId>ne-framework-core</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+
+        <dependency>
+            <groupId>io.projectreactor</groupId>
+            <artifactId>reactor-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>icu.lyt0628</groupId>
+            <artifactId>ne-game-core</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+    </dependencies>
+
+
+</project>

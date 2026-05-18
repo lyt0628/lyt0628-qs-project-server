@@ -4,4 +4,5 @@ enum ItemType {
     ITEM_TYPE_UNSPECIFIED = 0;
     ITEM_TYPE_WEAPON = 1;
     ITEM_TYPE_PROP = 2;
+    ITEM_TYPE_ARMOR = 3;
 }

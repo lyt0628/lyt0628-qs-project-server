@@ -1,0 +1,11 @@
+package proto.model.combat.v1;
+
+message CombatDataSnapshot {
+    optional float health = 1;
+    optional float mana =2;
+    optional float attack_power = 3;
+    optional float magic_power = 4;
+    optional float defence = 5;
+    optional float magic_defence = 6;
+    optional float critical_rate = 7;
+}

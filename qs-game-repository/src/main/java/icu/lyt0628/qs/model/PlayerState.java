@@ -1,8 +1,6 @@
 package icu.lyt0628.qs.model;
 
-import icu.lyt0628.qs.model.math.Quaternion;
 import icu.lyt0628.qs.model.math.Transform;
-import icu.lyt0628.qs.model.math.Vector3;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import org.springframework.data.annotation.Id;

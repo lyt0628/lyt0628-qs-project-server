@@ -25,16 +25,25 @@ namespace QS.IO.Proto.Model.Item.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "CiNtb2RlbC9pdGVtL3YxL3dlYXBvbl9pbnN0YW5jZS5wcm90bxITcHJvdG8u",
-            "bW9kZWwuaXRlbS52MSI7Cg5XZWFwb25JbnN0YW5jZRIOCgJpZBgBIAEoCVIC",
-            "aWQSGQoIY2xhc3NfaWQYAiABKAlSB2NsYXNzSWRCrgEKImljdS5seXQwNjI4",
-            "LnFzLnByb3RvLm1vZGVsLml0ZW0udjFCE1dlYXBvbkluc3RhbmNlUHJvdG9Q",
-            "AaICA1BNSaoCGVFTLklPLlByb3RvLk1vZGVsLkl0ZW0uVjHKAhNQcm90b1xN",
-            "b2RlbFxJdGVtXFYx4gIfUHJvdG9cTW9kZWxcSXRlbVxWMVxHUEJNZXRhZGF0",
-            "YeoCFlByb3RvOjpNb2RlbDo6SXRlbTo6VjE="));
+            "bW9kZWwuaXRlbS52MSLDAwoOV2VhcG9uSW5zdGFuY2USEwoCaWQYASABKAlI",
+            "AFICaWSIAQESHgoIY2xhc3NfaWQYAiABKAlIAVIHY2xhc3NJZIgBARIZCgVs",
+            "ZXZlbBgDIAEoBUgCUgVsZXZlbIgBARIVCgNleHAYBCABKAVIA1IDZXhwiAEB",
+            "EiYKDGF0dGFja19wb3dlchgFIAEoAkgEUgthdHRhY2tQb3dlcogBARIqCg5h",
+            "dHRhY2tfcGVyY2VudBgGIAEoAkgFUg1hdHRhY2tQZXJjZW50iAEBEiQKC21h",
+            "Z2ljX3Bvd2VyGAcgASgCSAZSCm1hZ2ljUG93ZXKIAQESKAoNbWFnaWNfcGVy",
+            "Y2VudBgIIAEoAkgHUgxtYWdpY1BlcmNlbnSIAQESKAoNY3JpdGljYWxfcmF0",
+            "ZRgJIAEoAkgIUgxjcml0aWNhbFJhdGWIAQFCBQoDX2lkQgsKCV9jbGFzc19p",
+            "ZEIICgZfbGV2ZWxCBgoEX2V4cEIPCg1fYXR0YWNrX3Bvd2VyQhEKD19hdHRh",
+            "Y2tfcGVyY2VudEIOCgxfbWFnaWNfcG93ZXJCEAoOX21hZ2ljX3BlcmNlbnRC",
+            "EAoOX2NyaXRpY2FsX3JhdGVCrgEKImljdS5seXQwNjI4LnFzLnByb3RvLm1v",
+            "ZGVsLml0ZW0udjFCE1dlYXBvbkluc3RhbmNlUHJvdG9QAaICA1BNSaoCGVFT",
+            "LklPLlByb3RvLk1vZGVsLkl0ZW0uVjHKAhNQcm90b1xNb2RlbFxJdGVtXFYx",
+            "4gIfUHJvdG9cTW9kZWxcSXRlbVxWMVxHUEJNZXRhZGF0YeoCFlByb3RvOjpN",
+            "b2RlbDo6SXRlbTo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Item.V1.WeaponInstance), global::QS.IO.Proto.Model.Item.V1.WeaponInstance.Parser, new[]{ "Id", "ClassId" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Item.V1.WeaponInstance), global::QS.IO.Proto.Model.Item.V1.WeaponInstance.Parser, new[]{ "Id", "ClassId", "Level", "Exp", "AttackPower", "AttackPercent", "MagicPower", "MagicPercent", "CriticalRate" }, new[]{ "Id", "ClassId", "Level", "Exp", "AttackPower", "AttackPercent", "MagicPower", "MagicPercent", "CriticalRate" }, null, null, null)
           }));
     }
     #endregion
@@ -49,6 +58,7 @@ namespace QS.IO.Proto.Model.Item.V1 {
   {
     private static readonly pb::MessageParser<WeaponInstance> _parser = new pb::MessageParser<WeaponInstance>(() => new WeaponInstance());
     private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pb::MessageParser<WeaponInstance> Parser { get { return _parser; } }
@@ -76,8 +86,16 @@ namespace QS.IO.Proto.Model.Item.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public WeaponInstance(WeaponInstance other) : this() {
+      _hasBits0 = other._hasBits0;
       id_ = other.id_;
       classId_ = other.classId_;
+      level_ = other.level_;
+      exp_ = other.exp_;
+      attackPower_ = other.attackPower_;
+      attackPercent_ = other.attackPercent_;
+      magicPower_ = other.magicPower_;
+      magicPercent_ = other.magicPercent_;
+      criticalRate_ = other.criticalRate_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -93,7 +111,7 @@ namespace QS.IO.Proto.Model.Item.V1 {
 
     private string id_;
     /// <summary>
-    /// 武器实例的唯一标识符
+    /// 武器实例唯一标识
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -122,7 +140,7 @@ namespace QS.IO.Proto.Model.Item.V1 {
 
     private string classId_;
     /// <summary>
-    /// TODO 其他数据
+    /// 武器种类ID（用于关联静态配置表）
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -145,6 +163,216 @@ namespace QS.IO.Proto.Model.Item.V1 {
       classId_ = null;
     }
 
+    /// <summary>Field number for the "level" field.</summary>
+    public const int LevelFieldNumber = 3;
+    private readonly static int LevelDefaultValue = 0;
+
+    private int level_;
+    /// <summary>
+    /// 当前等级
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int Level {
+      get { if ((_hasBits0 & 1) != 0) { return level_; } else { return LevelDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        level_ = value;
+      }
+    }
+    /// <summary>Gets whether the "level" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasLevel {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "level" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearLevel() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "exp" field.</summary>
+    public const int ExpFieldNumber = 4;
+    private readonly static int ExpDefaultValue = 0;
+
+    private int exp_;
+    /// <summary>
+    /// 当前经验值
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int Exp {
+      get { if ((_hasBits0 & 2) != 0) { return exp_; } else { return ExpDefaultValue; } }
+      set {
+        _hasBits0 |= 2;
+        exp_ = value;
+      }
+    }
+    /// <summary>Gets whether the "exp" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasExp {
+      get { return (_hasBits0 & 2) != 0; }
+    }
+    /// <summary>Clears the value of the "exp" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearExp() {
+      _hasBits0 &= ~2;
+    }
+
+    /// <summary>Field number for the "attack_power" field.</summary>
+    public const int AttackPowerFieldNumber = 5;
+    private readonly static float AttackPowerDefaultValue = 0F;
+
+    private float attackPower_;
+    /// <summary>
+    /// 基础攻击力
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float AttackPower {
+      get { if ((_hasBits0 & 4) != 0) { return attackPower_; } else { return AttackPowerDefaultValue; } }
+      set {
+        _hasBits0 |= 4;
+        attackPower_ = value;
+      }
+    }
+    /// <summary>Gets whether the "attack_power" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasAttackPower {
+      get { return (_hasBits0 & 4) != 0; }
+    }
+    /// <summary>Clears the value of the "attack_power" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearAttackPower() {
+      _hasBits0 &= ~4;
+    }
+
+    /// <summary>Field number for the "attack_percent" field.</summary>
+    public const int AttackPercentFieldNumber = 6;
+    private readonly static float AttackPercentDefaultValue = 0F;
+
+    private float attackPercent_;
+    /// <summary>
+    /// 攻击力百分比加成
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float AttackPercent {
+      get { if ((_hasBits0 & 8) != 0) { return attackPercent_; } else { return AttackPercentDefaultValue; } }
+      set {
+        _hasBits0 |= 8;
+        attackPercent_ = value;
+      }
+    }
+    /// <summary>Gets whether the "attack_percent" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasAttackPercent {
+      get { return (_hasBits0 & 8) != 0; }
+    }
+    /// <summary>Clears the value of the "attack_percent" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearAttackPercent() {
+      _hasBits0 &= ~8;
+    }
+
+    /// <summary>Field number for the "magic_power" field.</summary>
+    public const int MagicPowerFieldNumber = 7;
+    private readonly static float MagicPowerDefaultValue = 0F;
+
+    private float magicPower_;
+    /// <summary>
+    /// 基础魔法攻击力
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float MagicPower {
+      get { if ((_hasBits0 & 16) != 0) { return magicPower_; } else { return MagicPowerDefaultValue; } }
+      set {
+        _hasBits0 |= 16;
+        magicPower_ = value;
+      }
+    }
+    /// <summary>Gets whether the "magic_power" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasMagicPower {
+      get { return (_hasBits0 & 16) != 0; }
+    }
+    /// <summary>Clears the value of the "magic_power" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMagicPower() {
+      _hasBits0 &= ~16;
+    }
+
+    /// <summary>Field number for the "magic_percent" field.</summary>
+    public const int MagicPercentFieldNumber = 8;
+    private readonly static float MagicPercentDefaultValue = 0F;
+
+    private float magicPercent_;
+    /// <summary>
+    /// 魔法攻击力百分比加成
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float MagicPercent {
+      get { if ((_hasBits0 & 32) != 0) { return magicPercent_; } else { return MagicPercentDefaultValue; } }
+      set {
+        _hasBits0 |= 32;
+        magicPercent_ = value;
+      }
+    }
+    /// <summary>Gets whether the "magic_percent" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasMagicPercent {
+      get { return (_hasBits0 & 32) != 0; }
+    }
+    /// <summary>Clears the value of the "magic_percent" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMagicPercent() {
+      _hasBits0 &= ~32;
+    }
+
+    /// <summary>Field number for the "critical_rate" field.</summary>
+    public const int CriticalRateFieldNumber = 9;
+    private readonly static float CriticalRateDefaultValue = 0F;
+
+    private float criticalRate_;
+    /// <summary>
+    /// 暴击率加成
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public float CriticalRate {
+      get { if ((_hasBits0 & 64) != 0) { return criticalRate_; } else { return CriticalRateDefaultValue; } }
+      set {
+        _hasBits0 |= 64;
+        criticalRate_ = value;
+      }
+    }
+    /// <summary>Gets whether the "critical_rate" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasCriticalRate {
+      get { return (_hasBits0 & 64) != 0; }
+    }
+    /// <summary>Clears the value of the "critical_rate" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearCriticalRate() {
+      _hasBits0 &= ~64;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -162,6 +390,13 @@ namespace QS.IO.Proto.Model.Item.V1 {
       }
       if (Id != other.Id) return false;
       if (ClassId != other.ClassId) return false;
+      if (Level != other.Level) return false;
+      if (Exp != other.Exp) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(AttackPower, other.AttackPower)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(AttackPercent, other.AttackPercent)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(MagicPower, other.MagicPower)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(MagicPercent, other.MagicPercent)) return false;
+      if (!pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(CriticalRate, other.CriticalRate)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -171,6 +406,13 @@ namespace QS.IO.Proto.Model.Item.V1 {
       int hash = 1;
       if (HasId) hash ^= Id.GetHashCode();
       if (HasClassId) hash ^= ClassId.GetHashCode();
+      if (HasLevel) hash ^= Level.GetHashCode();
+      if (HasExp) hash ^= Exp.GetHashCode();
+      if (HasAttackPower) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(AttackPower);
+      if (HasAttackPercent) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(AttackPercent);
+      if (HasMagicPower) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(MagicPower);
+      if (HasMagicPercent) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(MagicPercent);
+      if (HasCriticalRate) hash ^= pbc::ProtobufEqualityComparers.BitwiseSingleEqualityComparer.GetHashCode(CriticalRate);
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -197,6 +439,34 @@ namespace QS.IO.Proto.Model.Item.V1 {
         output.WriteRawTag(18);
         output.WriteString(ClassId);
       }
+      if (HasLevel) {
+        output.WriteRawTag(24);
+        output.WriteInt32(Level);
+      }
+      if (HasExp) {
+        output.WriteRawTag(32);
+        output.WriteInt32(Exp);
+      }
+      if (HasAttackPower) {
+        output.WriteRawTag(45);
+        output.WriteFloat(AttackPower);
+      }
+      if (HasAttackPercent) {
+        output.WriteRawTag(53);
+        output.WriteFloat(AttackPercent);
+      }
+      if (HasMagicPower) {
+        output.WriteRawTag(61);
+        output.WriteFloat(MagicPower);
+      }
+      if (HasMagicPercent) {
+        output.WriteRawTag(69);
+        output.WriteFloat(MagicPercent);
+      }
+      if (HasCriticalRate) {
+        output.WriteRawTag(77);
+        output.WriteFloat(CriticalRate);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -215,6 +485,34 @@ namespace QS.IO.Proto.Model.Item.V1 {
         output.WriteRawTag(18);
         output.WriteString(ClassId);
       }
+      if (HasLevel) {
+        output.WriteRawTag(24);
+        output.WriteInt32(Level);
+      }
+      if (HasExp) {
+        output.WriteRawTag(32);
+        output.WriteInt32(Exp);
+      }
+      if (HasAttackPower) {
+        output.WriteRawTag(45);
+        output.WriteFloat(AttackPower);
+      }
+      if (HasAttackPercent) {
+        output.WriteRawTag(53);
+        output.WriteFloat(AttackPercent);
+      }
+      if (HasMagicPower) {
+        output.WriteRawTag(61);
+        output.WriteFloat(MagicPower);
+      }
+      if (HasMagicPercent) {
+        output.WriteRawTag(69);
+        output.WriteFloat(MagicPercent);
+      }
+      if (HasCriticalRate) {
+        output.WriteRawTag(77);
+        output.WriteFloat(CriticalRate);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -230,6 +528,27 @@ namespace QS.IO.Proto.Model.Item.V1 {
       }
       if (HasClassId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ClassId);
+      }
+      if (HasLevel) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(Level);
+      }
+      if (HasExp) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(Exp);
+      }
+      if (HasAttackPower) {
+        size += 1 + 4;
+      }
+      if (HasAttackPercent) {
+        size += 1 + 4;
+      }
+      if (HasMagicPower) {
+        size += 1 + 4;
+      }
+      if (HasMagicPercent) {
+        size += 1 + 4;
+      }
+      if (HasCriticalRate) {
+        size += 1 + 4;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -248,6 +567,27 @@ namespace QS.IO.Proto.Model.Item.V1 {
       }
       if (other.HasClassId) {
         ClassId = other.ClassId;
+      }
+      if (other.HasLevel) {
+        Level = other.Level;
+      }
+      if (other.HasExp) {
+        Exp = other.Exp;
+      }
+      if (other.HasAttackPower) {
+        AttackPower = other.AttackPower;
+      }
+      if (other.HasAttackPercent) {
+        AttackPercent = other.AttackPercent;
+      }
+      if (other.HasMagicPower) {
+        MagicPower = other.MagicPower;
+      }
+      if (other.HasMagicPercent) {
+        MagicPercent = other.MagicPercent;
+      }
+      if (other.HasCriticalRate) {
+        CriticalRate = other.CriticalRate;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -276,6 +616,34 @@ namespace QS.IO.Proto.Model.Item.V1 {
             ClassId = input.ReadString();
             break;
           }
+          case 24: {
+            Level = input.ReadInt32();
+            break;
+          }
+          case 32: {
+            Exp = input.ReadInt32();
+            break;
+          }
+          case 45: {
+            AttackPower = input.ReadFloat();
+            break;
+          }
+          case 53: {
+            AttackPercent = input.ReadFloat();
+            break;
+          }
+          case 61: {
+            MagicPower = input.ReadFloat();
+            break;
+          }
+          case 69: {
+            MagicPercent = input.ReadFloat();
+            break;
+          }
+          case 77: {
+            CriticalRate = input.ReadFloat();
+            break;
+          }
         }
       }
     #endif
@@ -301,6 +669,34 @@ namespace QS.IO.Proto.Model.Item.V1 {
           }
           case 18: {
             ClassId = input.ReadString();
+            break;
+          }
+          case 24: {
+            Level = input.ReadInt32();
+            break;
+          }
+          case 32: {
+            Exp = input.ReadInt32();
+            break;
+          }
+          case 45: {
+            AttackPower = input.ReadFloat();
+            break;
+          }
+          case 53: {
+            AttackPercent = input.ReadFloat();
+            break;
+          }
+          case 61: {
+            MagicPower = input.ReadFloat();
+            break;
+          }
+          case 69: {
+            MagicPercent = input.ReadFloat();
+            break;
+          }
+          case 77: {
+            CriticalRate = input.ReadFloat();
             break;
           }
         }

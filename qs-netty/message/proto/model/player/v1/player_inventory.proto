@@ -2,8 +2,8 @@
 
 package proto.model.player.v1;
 
+import "model/player/v1/player_inventory_item.proto";
+
 message PlayerInventory {
-    repeated string weapons = 1; // 玩家持有的武器，实例id
-    map<string, int32> props = 5; // 玩家持有的道具， 种类id=>持有个数
-    
+    repeated proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1; // 玩家仓库数据
 }

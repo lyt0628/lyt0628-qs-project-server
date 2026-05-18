@@ -1,6 +1,7 @@
 package icu.lyt0628.qs.jfbx;
 
 import java.io.IOException;
+import java.io.InputStream;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.nio.file.Files;
@@ -23,8 +24,21 @@ public class FBXLoader {
     // 加载FBX文件的主方法
     public static FBXFile loadFBXFile(String filePath) throws IOException, FBXFormatException {
         Path path = Paths.get(filePath);
+        return loadFBXFile(path);
+    }
+
+    private static FBXFile loadFBXFile(Path path) throws IOException, FBXFormatException {
         byte[] fileData = Files.readAllBytes(path);
 
+        return loadFBXFile(fileData);
+    }
+
+    public static FBXFile loadFBXFile(InputStream is) throws IOException, FBXFormatException {
+        byte[] bytes = is.readAllBytes();
+        return loadFBXFile(bytes);
+    }
+
+    private static FBXFile loadFBXFile(byte[] fileData) throws FBXFormatException, IOException {
         ByteBuffer buffer = ByteBuffer.wrap(fileData).order(ByteOrder.LITTLE_ENDIAN);
 
         // 验证文件头
@@ -37,7 +51,7 @@ public class FBXLoader {
         long version = readUInt(buffer);
 
         // 创建根节点并读取所有子节点
-        FBXNode rootNode = new FBXNode(path.getFileName().toString(), null);
+        FBXNode rootNode = new FBXNode("Root", null);
         FBXNode childNode;
 
         while ((childNode = readNodeRecord(buffer, null)) != null) {

@@ -6,10 +6,10 @@ import lombok.NoArgsConstructor;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-import java.util.ArrayList;
 import java.util.HashMap;
-import java.util.List;
+import java.util.HashSet;
 import java.util.Map;
+import java.util.Set;
 
 /**
  * 玩家故事进度快照,
@@ -39,8 +39,20 @@ public class PlayerStoryContext {
      */
     private String currentAct;
     /**
-     * 章节=>章节活动事件的id
+     * 章节=>章节活动事件的id.
+     * 不用记录事件是否已经完成，我们设计都是按照章节为原子的。
      */
-    private Map<String, String> activeChapters = new HashMap<>();
-
+    private Map<String, String> activeChapterEvents = new HashMap<>();
+    /**
+     * 当前故事是否已经完成
+     */
+    boolean completed;
+    /**
+     * 当前幕是否已经完成
+     */
+    private boolean actCompleted;
+    /**
+     * 已经完成的章节
+     */
+    private Set<String> completedChapters = new HashSet<>();
 }

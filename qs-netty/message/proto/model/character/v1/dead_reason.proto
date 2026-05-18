@@ -1,0 +1,13 @@
+// model/v1/dead_reason.proto
+syntax = "proto3";
+
+package proto.model.character.v1;
+
+option java_multiple_files = true;
+
+// 死亡原因（通用领域模型）
+enum DeadReason {
+    DEAD_REASON_UNSPECIFIED = 0;   // 未指定
+    DEAD_REASON_KILLED = 1;        // 被击杀
+    DEAD_REASON_FALL = 2;          // 跌落致死
+}

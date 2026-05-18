@@ -1,0 +1,6 @@
+package proto.model.item.v1;
+
+enum ArmorType{
+    ARMOR_TYPE_UNSPECIFIED = 0;
+    ARMOR_TYPE_HELMET = 1;
+}

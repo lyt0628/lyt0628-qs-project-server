@@ -24,9 +24,9 @@ namespace QS.IO.Proto.Model.V1 {
     static TransformReflection() {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
-            "Chhtb2RlbC92MS90cmFuc2Zvcm0ucHJvdG8SDnByb3RvLm1vZGVsLnYxGh5t",
-            "b2RlbC9waHlzaWNzL3YxL3ZlY3RvcjMucHJvdG8aIW1vZGVsL3BoeXNpY3Mv",
-            "djEvcXVhdGVybmlvbi5wcm90byKIAQoJVHJhbnNmb3JtEjsKCHBvc2l0aW9u",
+            "Chhtb2RlbC92MS90cmFuc2Zvcm0ucHJvdG8SDnByb3RvLm1vZGVsLnYxGiFt",
+            "b2RlbC9waHlzaWNzL3YxL3F1YXRlcm5pb24ucHJvdG8aHm1vZGVsL3BoeXNp",
+            "Y3MvdjEvdmVjdG9yMy5wcm90byKIAQoJVHJhbnNmb3JtEjsKCHBvc2l0aW9u",
             "GAEgASgLMh8ucHJvdG8ubW9kZWwucGh5c2ljcy52MS5WZWN0b3IzUghwb3Np",
             "dGlvbhI+Cghyb3RhdGlvbhgCIAEoCzIiLnByb3RvLm1vZGVsLnBoeXNpY3Mu",
             "djEuUXVhdGVybmlvblIIcm90YXRpb25CjwEKHWljdS5seXQwNjI4LnFzLnBy",
@@ -34,7 +34,7 @@ namespace QS.IO.Proto.Model.V1 {
             "UHJvdG8uTW9kZWwuVjHKAg5Qcm90b1xNb2RlbFxWMeICGlByb3RvXE1vZGVs",
             "XFYxXEdQQk1ldGFkYXRh6gIQUHJvdG86Ok1vZGVsOjpWMQ=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Physics.V1.Vector3Reflection.Descriptor, global::QS.IO.Proto.Model.Physics.V1.QuaternionReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Physics.V1.QuaternionReflection.Descriptor, global::QS.IO.Proto.Model.Physics.V1.Vector3Reflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.V1.Transform), global::QS.IO.Proto.Model.V1.Transform.Parser, new[]{ "Position", "Rotation" }, null, null, null, null)
           }));

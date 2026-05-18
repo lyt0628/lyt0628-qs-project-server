@@ -17,3 +17,4 @@ plugins:
       - file_extension=.cs
 inputs:
   - directory: proto
+

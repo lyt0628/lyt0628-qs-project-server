@@ -1,6 +1,6 @@
 package icu.lyt0628.qs.api.dto;
 
-import icu.lyt0628.qs.model.UiItem;
+import icu.lyt0628.qs.core.model.ItemStack;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -12,5 +12,5 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 public class PlayerInventoryRespDto {
-    private List<UiItem> items = new ArrayList<>();
+    private List<ItemStack> items = new ArrayList<>();
 }

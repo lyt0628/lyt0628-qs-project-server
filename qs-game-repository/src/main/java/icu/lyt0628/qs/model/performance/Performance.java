@@ -2,7 +2,6 @@ package icu.lyt0628.qs.model.performance;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
-import lombok.NoArgsConstructor;
 import org.apache.logging.log4j.util.Strings;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.annotation.Transient;

@@ -1,0 +1,20 @@
+package icu.lyt0628.qs.model.prefab;
+
+/**
+ * 可供序列化的组件
+ */
+public enum BehaviourType {
+    CAPSULE_COLLIDER,
+    BOX_COLLIDER,
+    SPHERE_COLLIDER,
+    MESH_COLLIDER,
+    TRANSFORM,
+    MOVE_SYNCHRONIZER,
+    KINEMATIC_CHARACTER_CONTROLLER,
+    COMBATER,
+    GENERIC_CHARACTER,
+    GENERIC_AGENT,
+    PICKABLE_ITEM,
+    MESH_HOLDER,
+    TERRAIN,
+}

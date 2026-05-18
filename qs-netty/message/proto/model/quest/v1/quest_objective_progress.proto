@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+package proto.model.quest.v1;
+
+
+// 单个任务目标的进度快照
+message QuestObjectiveProgress {
+    string objective_id = 1;
+    int32 current_count = 2;
+}

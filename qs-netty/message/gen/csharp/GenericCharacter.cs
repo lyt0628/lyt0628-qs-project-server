@@ -25,18 +25,20 @@ namespace QS.IO.Proto.Model.Character.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Ciptb2RlbC9jaGFyYWN0ZXIvdjEvZ2VuZXJpY19jaGFyYWN0ZXIucHJvdG8S",
-            "GHByb3RvLm1vZGVsLmNoYXJhY3Rlci52MSJrChBHZW5lcmljQ2hhcmFjdGVy",
-            "EhsKCXdlYXBvbl9pZBgKIAEoCVIId2VhcG9uSWQSHwoLaXNfY29tYmF0ZXIY",
-            "FCABKAhSCmlzQ29tYmF0ZXISGQoIaXNfYWdlbnQYHiABKAhSB2lzQWdlbnRC",
-            "yQEKJ2ljdS5seXQwNjI4LnFzLnByb3RvLm1vZGVsLmNoYXJhY3Rlci52MUIV",
-            "R2VuZXJpY0NoYXJhY3RlclByb3RvUAGiAgNQTUOqAh5RUy5JTy5Qcm90by5N",
-            "b2RlbC5DaGFyYWN0ZXIuVjHKAhhQcm90b1xNb2RlbFxDaGFyYWN0ZXJcVjHi",
-            "AiRQcm90b1xNb2RlbFxDaGFyYWN0ZXJcVjFcR1BCTWV0YWRhdGHqAhtQcm90",
-            "bzo6TW9kZWw6OkNoYXJhY3Rlcjo6VjE="));
+            "GHByb3RvLm1vZGVsLmNoYXJhY3Rlci52MSK8AQoQR2VuZXJpY0NoYXJhY3Rl",
+            "chIhCgxjaGFyYWN0ZXJfaWQYASABKAlSC2NoYXJhY3RlcklkEhQKBWxldmVs",
+            "GAIgASgFUgVsZXZlbBIWCgZzY3JpcHQYAyABKAlSBnNjcmlwdBIbCgl3ZWFw",
+            "b25faWQYCiABKAlSCHdlYXBvbklkEh8KC2lzX2NvbWJhdGVyGBQgASgIUgpp",
+            "c0NvbWJhdGVyEhkKCGlzX2FnZW50GB4gASgIUgdpc0FnZW50QskBCidpY3Uu",
+            "bHl0MDYyOC5xcy5wcm90by5tb2RlbC5jaGFyYWN0ZXIudjFCFUdlbmVyaWND",
+            "aGFyYWN0ZXJQcm90b1ABogIDUE1DqgIeUVMuSU8uUHJvdG8uTW9kZWwuQ2hh",
+            "cmFjdGVyLlYxygIYUHJvdG9cTW9kZWxcQ2hhcmFjdGVyXFYx4gIkUHJvdG9c",
+            "TW9kZWxcQ2hhcmFjdGVyXFYxXEdQQk1ldGFkYXRh6gIbUHJvdG86Ok1vZGVs",
+            "OjpDaGFyYWN0ZXI6OlYx"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Character.V1.GenericCharacter), global::QS.IO.Proto.Model.Character.V1.GenericCharacter.Parser, new[]{ "WeaponId", "IsCombater", "IsAgent" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Character.V1.GenericCharacter), global::QS.IO.Proto.Model.Character.V1.GenericCharacter.Parser, new[]{ "CharacterId", "Level", "Script", "WeaponId", "IsCombater", "IsAgent" }, null, null, null, null)
           }));
     }
     #endregion
@@ -80,6 +82,9 @@ namespace QS.IO.Proto.Model.Character.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public GenericCharacter(GenericCharacter other) : this() {
       _hasBits0 = other._hasBits0;
+      characterId_ = other.characterId_;
+      level_ = other.level_;
+      script_ = other.script_;
       weaponId_ = other.weaponId_;
       isCombater_ = other.isCombater_;
       isAgent_ = other.isAgent_;
@@ -92,14 +97,93 @@ namespace QS.IO.Proto.Model.Character.V1 {
       return new GenericCharacter(this);
     }
 
+    /// <summary>Field number for the "character_id" field.</summary>
+    public const int CharacterIdFieldNumber = 1;
+    private readonly static string CharacterIdDefaultValue = "";
+
+    private string characterId_;
+    /// <summary>
+    /// 角色持有的武器的实例id
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string CharacterId {
+      get { return characterId_ ?? CharacterIdDefaultValue; }
+      set {
+        characterId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "character_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasCharacterId {
+      get { return characterId_ != null; }
+    }
+    /// <summary>Clears the value of the "character_id" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearCharacterId() {
+      characterId_ = null;
+    }
+
+    /// <summary>Field number for the "level" field.</summary>
+    public const int LevelFieldNumber = 2;
+    private readonly static int LevelDefaultValue = 0;
+
+    private int level_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int Level {
+      get { if ((_hasBits0 & 1) != 0) { return level_; } else { return LevelDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        level_ = value;
+      }
+    }
+    /// <summary>Gets whether the "level" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasLevel {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "level" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearLevel() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "script" field.</summary>
+    public const int ScriptFieldNumber = 3;
+    private readonly static string ScriptDefaultValue = "";
+
+    private string script_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Script {
+      get { return script_ ?? ScriptDefaultValue; }
+      set {
+        script_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "script" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasScript {
+      get { return script_ != null; }
+    }
+    /// <summary>Clears the value of the "script" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearScript() {
+      script_ = null;
+    }
+
     /// <summary>Field number for the "weapon_id" field.</summary>
     public const int WeaponIdFieldNumber = 10;
     private readonly static string WeaponIdDefaultValue = "";
 
     private string weaponId_;
-    /// <summary>
-    /// 角色持有的武器的实例id
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string WeaponId {
@@ -129,9 +213,9 @@ namespace QS.IO.Proto.Model.Character.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool IsCombater {
-      get { if ((_hasBits0 & 1) != 0) { return isCombater_; } else { return IsCombaterDefaultValue; } }
+      get { if ((_hasBits0 & 2) != 0) { return isCombater_; } else { return IsCombaterDefaultValue; } }
       set {
-        _hasBits0 |= 1;
+        _hasBits0 |= 2;
         isCombater_ = value;
       }
     }
@@ -139,13 +223,13 @@ namespace QS.IO.Proto.Model.Character.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasIsCombater {
-      get { return (_hasBits0 & 1) != 0; }
+      get { return (_hasBits0 & 2) != 0; }
     }
     /// <summary>Clears the value of the "is_combater" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearIsCombater() {
-      _hasBits0 &= ~1;
+      _hasBits0 &= ~2;
     }
 
     /// <summary>Field number for the "is_agent" field.</summary>
@@ -156,9 +240,9 @@ namespace QS.IO.Proto.Model.Character.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool IsAgent {
-      get { if ((_hasBits0 & 2) != 0) { return isAgent_; } else { return IsAgentDefaultValue; } }
+      get { if ((_hasBits0 & 4) != 0) { return isAgent_; } else { return IsAgentDefaultValue; } }
       set {
-        _hasBits0 |= 2;
+        _hasBits0 |= 4;
         isAgent_ = value;
       }
     }
@@ -166,13 +250,13 @@ namespace QS.IO.Proto.Model.Character.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public bool HasIsAgent {
-      get { return (_hasBits0 & 2) != 0; }
+      get { return (_hasBits0 & 4) != 0; }
     }
     /// <summary>Clears the value of the "is_agent" field</summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearIsAgent() {
-      _hasBits0 &= ~2;
+      _hasBits0 &= ~4;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -190,6 +274,9 @@ namespace QS.IO.Proto.Model.Character.V1 {
       if (ReferenceEquals(other, this)) {
         return true;
       }
+      if (CharacterId != other.CharacterId) return false;
+      if (Level != other.Level) return false;
+      if (Script != other.Script) return false;
       if (WeaponId != other.WeaponId) return false;
       if (IsCombater != other.IsCombater) return false;
       if (IsAgent != other.IsAgent) return false;
@@ -200,6 +287,9 @@ namespace QS.IO.Proto.Model.Character.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
+      if (HasCharacterId) hash ^= CharacterId.GetHashCode();
+      if (HasLevel) hash ^= Level.GetHashCode();
+      if (HasScript) hash ^= Script.GetHashCode();
       if (HasWeaponId) hash ^= WeaponId.GetHashCode();
       if (HasIsCombater) hash ^= IsCombater.GetHashCode();
       if (HasIsAgent) hash ^= IsAgent.GetHashCode();
@@ -221,6 +311,18 @@ namespace QS.IO.Proto.Model.Character.V1 {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
+      if (HasCharacterId) {
+        output.WriteRawTag(10);
+        output.WriteString(CharacterId);
+      }
+      if (HasLevel) {
+        output.WriteRawTag(16);
+        output.WriteInt32(Level);
+      }
+      if (HasScript) {
+        output.WriteRawTag(26);
+        output.WriteString(Script);
+      }
       if (HasWeaponId) {
         output.WriteRawTag(82);
         output.WriteString(WeaponId);
@@ -243,6 +345,18 @@ namespace QS.IO.Proto.Model.Character.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasCharacterId) {
+        output.WriteRawTag(10);
+        output.WriteString(CharacterId);
+      }
+      if (HasLevel) {
+        output.WriteRawTag(16);
+        output.WriteInt32(Level);
+      }
+      if (HasScript) {
+        output.WriteRawTag(26);
+        output.WriteString(Script);
+      }
       if (HasWeaponId) {
         output.WriteRawTag(82);
         output.WriteString(WeaponId);
@@ -265,6 +379,15 @@ namespace QS.IO.Proto.Model.Character.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
+      if (HasCharacterId) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(CharacterId);
+      }
+      if (HasLevel) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(Level);
+      }
+      if (HasScript) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Script);
+      }
       if (HasWeaponId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(WeaponId);
       }
@@ -285,6 +408,15 @@ namespace QS.IO.Proto.Model.Character.V1 {
     public void MergeFrom(GenericCharacter other) {
       if (other == null) {
         return;
+      }
+      if (other.HasCharacterId) {
+        CharacterId = other.CharacterId;
+      }
+      if (other.HasLevel) {
+        Level = other.Level;
+      }
+      if (other.HasScript) {
+        Script = other.Script;
       }
       if (other.HasWeaponId) {
         WeaponId = other.WeaponId;
@@ -314,6 +446,18 @@ namespace QS.IO.Proto.Model.Character.V1 {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
+          case 10: {
+            CharacterId = input.ReadString();
+            break;
+          }
+          case 16: {
+            Level = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            Script = input.ReadString();
+            break;
+          }
           case 82: {
             WeaponId = input.ReadString();
             break;
@@ -345,6 +489,18 @@ namespace QS.IO.Proto.Model.Character.V1 {
           default:
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
+          case 10: {
+            CharacterId = input.ReadString();
+            break;
+          }
+          case 16: {
+            Level = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            Script = input.ReadString();
+            break;
+          }
           case 82: {
             WeaponId = input.ReadString();
             break;

@@ -15,7 +15,7 @@ public class Terrain extends BehaviourModel{
     private float terrainHeight;
     private int meshResolution;
     @Override
-    public PrefabBehaviourType getType() {
-        return PrefabBehaviourType.TERRAIN;
+    public BehaviourType getType() {
+        return BehaviourType.TERRAIN;
     }
 }

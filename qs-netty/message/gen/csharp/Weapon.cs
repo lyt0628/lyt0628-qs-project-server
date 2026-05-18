@@ -26,21 +26,21 @@ namespace QS.IO.Proto.Model.Item.V1 {
           string.Concat(
             "Chptb2RlbC9pdGVtL3YxL3dlYXBvbi5wcm90bxITcHJvdG8ubW9kZWwuaXRl",
             "bS52MRopbW9kZWwvaXRlbS92MS93ZWFwb25faW1wbGVtZW50X3R5cGUucHJv",
-            "dG8aH21vZGVsL2l0ZW0vdjEvd2VhcG9uX3R5cGUucHJvdG8i+QEKBldlYXBv",
+            "dG8aH21vZGVsL2l0ZW0vdjEvd2VhcG9uX3R5cGUucHJvdG8ikQIKBldlYXBv",
             "bhIZCghjbGFzc19pZBgBIAEoCVIHY2xhc3NJZBIgCgtkZXNjcmlwdGlvbhgK",
             "IAEoCVILZGVzY3JpcHRpb24SFAoFaW1hZ2UYFCABKAlSBWltYWdlEhYKBnBy",
             "ZWZhYhgeIAEoCVIGcHJlZmFiEjMKBHR5cGUYKCABKA4yHy5wcm90by5tb2Rl",
             "bC5pdGVtLnYxLldlYXBvblR5cGVSBHR5cGUSTwoOaW1wbGVtZW50X3R5cGUY",
             "MiABKA4yKC5wcm90by5tb2RlbC5pdGVtLnYxLldlYXBvbkltcGxlbWVudFR5",
-            "cGVSDWltcGxlbWVudFR5cGVCpgEKImljdS5seXQwNjI4LnFzLnByb3RvLm1v",
-            "ZGVsLml0ZW0udjFCC1dlYXBvblByb3RvUAGiAgNQTUmqAhlRUy5JTy5Qcm90",
-            "by5Nb2RlbC5JdGVtLlYxygITUHJvdG9cTW9kZWxcSXRlbVxWMeICH1Byb3Rv",
-            "XE1vZGVsXEl0ZW1cVjFcR1BCTWV0YWRhdGHqAhZQcm90bzo6TW9kZWw6Okl0",
-            "ZW06OlYx"));
+            "cGVSDWltcGxlbWVudFR5cGUSFgoGbW9kdWxlGDwgASgJUgZtb2R1bGVCpgEK",
+            "ImljdS5seXQwNjI4LnFzLnByb3RvLm1vZGVsLml0ZW0udjFCC1dlYXBvblBy",
+            "b3RvUAGiAgNQTUmqAhlRUy5JTy5Qcm90by5Nb2RlbC5JdGVtLlYxygITUHJv",
+            "dG9cTW9kZWxcSXRlbVxWMeICH1Byb3RvXE1vZGVsXEl0ZW1cVjFcR1BCTWV0",
+            "YWRhdGHqAhZQcm90bzo6TW9kZWw6Okl0ZW06OlYx"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Item.V1.WeaponImplementTypeReflection.Descriptor, global::QS.IO.Proto.Model.Item.V1.WeaponTypeReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Item.V1.Weapon), global::QS.IO.Proto.Model.Item.V1.Weapon.Parser, new[]{ "ClassId", "Description", "Image", "Prefab", "Type", "ImplementType" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Item.V1.Weapon), global::QS.IO.Proto.Model.Item.V1.Weapon.Parser, new[]{ "ClassId", "Description", "Image", "Prefab", "Type", "ImplementType", "Module" }, null, null, null, null)
           }));
     }
     #endregion
@@ -90,6 +90,7 @@ namespace QS.IO.Proto.Model.Item.V1 {
       prefab_ = other.prefab_;
       type_ = other.type_;
       implementType_ = other.implementType_;
+      module_ = other.module_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -266,6 +267,35 @@ namespace QS.IO.Proto.Model.Item.V1 {
       _hasBits0 &= ~2;
     }
 
+    /// <summary>Field number for the "module" field.</summary>
+    public const int ModuleFieldNumber = 60;
+    private readonly static string ModuleDefaultValue = "";
+
+    private string module_;
+    /// <summary>
+    /// 用于实现武器逻辑的行为模组
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Module {
+      get { return module_ ?? ModuleDefaultValue; }
+      set {
+        module_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "module" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasModule {
+      get { return module_ != null; }
+    }
+    /// <summary>Clears the value of the "module" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearModule() {
+      module_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -287,6 +317,7 @@ namespace QS.IO.Proto.Model.Item.V1 {
       if (Prefab != other.Prefab) return false;
       if (Type != other.Type) return false;
       if (ImplementType != other.ImplementType) return false;
+      if (Module != other.Module) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -300,6 +331,7 @@ namespace QS.IO.Proto.Model.Item.V1 {
       if (HasPrefab) hash ^= Prefab.GetHashCode();
       if (HasType) hash ^= Type.GetHashCode();
       if (HasImplementType) hash ^= ImplementType.GetHashCode();
+      if (HasModule) hash ^= Module.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -342,6 +374,10 @@ namespace QS.IO.Proto.Model.Item.V1 {
         output.WriteRawTag(144, 3);
         output.WriteEnum((int) ImplementType);
       }
+      if (HasModule) {
+        output.WriteRawTag(226, 3);
+        output.WriteString(Module);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -376,6 +412,10 @@ namespace QS.IO.Proto.Model.Item.V1 {
         output.WriteRawTag(144, 3);
         output.WriteEnum((int) ImplementType);
       }
+      if (HasModule) {
+        output.WriteRawTag(226, 3);
+        output.WriteString(Module);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -403,6 +443,9 @@ namespace QS.IO.Proto.Model.Item.V1 {
       }
       if (HasImplementType) {
         size += 2 + pb::CodedOutputStream.ComputeEnumSize((int) ImplementType);
+      }
+      if (HasModule) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(Module);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -433,6 +476,9 @@ namespace QS.IO.Proto.Model.Item.V1 {
       }
       if (other.HasImplementType) {
         ImplementType = other.ImplementType;
+      }
+      if (other.HasModule) {
+        Module = other.Module;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -477,6 +523,10 @@ namespace QS.IO.Proto.Model.Item.V1 {
             ImplementType = (global::QS.IO.Proto.Model.Item.V1.WeaponImplementType) input.ReadEnum();
             break;
           }
+          case 482: {
+            Module = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -518,6 +568,10 @@ namespace QS.IO.Proto.Model.Item.V1 {
           }
           case 400: {
             ImplementType = (global::QS.IO.Proto.Model.Item.V1.WeaponImplementType) input.ReadEnum();
+            break;
+          }
+          case 482: {
+            Module = input.ReadString();
             break;
           }
         }

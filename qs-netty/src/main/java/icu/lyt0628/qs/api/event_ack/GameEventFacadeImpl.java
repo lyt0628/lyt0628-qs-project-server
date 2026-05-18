@@ -13,6 +13,7 @@ import java.time.Instant;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
+@Deprecated
 @Slf4j
 public class GameEventFacadeImpl
     implements GameEventFacade{
@@ -26,7 +27,7 @@ public class GameEventFacadeImpl
 
 
     @Override
-    public <T, R> Mono<R> request(Mono<GameEvent<T, R>> reqMono) {
+    public <T, R> Mono<R> send(Mono<GameEvent<T, R>> reqMono) {
         return reqMono.flatMap(req->{
             var convertor = req.getConvertor();
             T data = req.getData();

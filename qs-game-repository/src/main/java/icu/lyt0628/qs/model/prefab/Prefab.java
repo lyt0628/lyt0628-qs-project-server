@@ -17,14 +17,6 @@ import java.util.List;
 @EqualsAndHashCode // id 也是需要被关注的数据
 //@EqualsAndHashCode(exclude = "id")
 public class Prefab {
-    /**
-     * 预制体的 id.
-     * 对于归属于玩家的数据，需要动态修改的这些，
-     * 关注点分离更重要，因为考虑的时候周期长
-     * 但是对于世界怪物，Boss 之类的设计完后就不必修改了
-     * 预制体集合关注点显得更合适
-     *
-     */
     @Id
     private String id;
 

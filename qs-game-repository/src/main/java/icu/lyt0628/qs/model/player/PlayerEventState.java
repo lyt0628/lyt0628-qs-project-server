@@ -1,6 +1,5 @@
 package icu.lyt0628.qs.model.player;
 
-import icu.lyt0628.qs.model.util.Pair;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -43,5 +42,5 @@ public class PlayerEventState {
     /**
      * 故事点的历史，储存为一组边
      */
-    private List<Pair<String, String>> history = new ArrayList<>();
+    private List<String> history = new ArrayList<>();
 }

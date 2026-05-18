@@ -24,89 +24,124 @@ namespace QS.IO.Proto {
     static GameRespReflection() {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
-            "Cg5HYW1lUmVzcC5wcm90bxIFcHJvdG8aGm1vZGVsL2l0ZW0vdjEvd2VhcG9u",
-            "LnByb3RvGiNtb2RlbC9pdGVtL3YxL3dlYXBvbl9pbnN0YW5jZS5wcm90bxoe",
-            "bW9kZWwvdWkvaXRlbS92MS91aV9pdGVtLnByb3RvGh5tb2RlbC91aS9pdGVt",
-            "L3YxL3VpX3Byb3AucHJvdG8aIG1vZGVsL3VpL2l0ZW0vdjEvdWlfd2VhcG9u",
-            "LnByb3RvGiBtc2cvdjEvY2hhcHRlcl9ldmVudHNfcmVzcC5wcm90bxohbXNn",
-            "L3YxL2NvbWJhdGVyX3N0YXR1c19zeW5jLnByb3RvGhltc2cvdjEvZGVzcGF3",
-            "bl9zeW5jLnByb3RvGhhtc2cvdjEvZGlhbG9nX3Jlc3AucHJvdG8aJG1zZy92",
-            "MS9ldmVudF9zdG9yeV9wb2ludHNfcmVzcC5wcm90bxorbXNnL3YxL2dlbmVy",
-            "aWNfY2hhcmFjdGVyX2NvbW1hbmRfcmVzcC5wcm90bxojbXNnL3YxL2dlbmVy",
-            "aWNfY2hhcmFjdGVyX3Jlc3AucHJvdG8aL21zZy92MS9nZW5lcmljX2NoYXJh",
-            "Y3Rlcl92aWV3X2FjdGlvbl9zeW5jLnByb3RvGiJtc2cvdjEvaW50ZXJhY3Rh",
-            "YmxlX25wY19yZXNwLnByb3RvGiVtc2cvdjEvbG9hZF93b3JsZF9wcm9ncmVz",
-            "c19yZXNwLnByb3RvGhdtc2cvdjEvbG9naW5fcmVzcC5wcm90bxoWbXNnL3Yx",
-            "L21vdmVfc3luYy5wcm90bxodbXNnL3YxL3NjX2NvbWJhdGVyX3N5bmMucHJv",
-            "dG8aKG1zZy92MS9zY19nZW5lcmljX2NoYXJhY3Rlcl9hY3Rpb24ucHJvdG8a",
-            "LW1zZy92MS9zY19nZW5lcmljX2NoYXJhY3Rlcl92aWV3X2FjdGlvbi5wcm90",
-            "bxobbXNnL3YxL3NjX3NwYXduX2V2ZW50LnByb3RvGhdtc2cvdjEvc3Bhd25f",
-            "c3luYy5wcm90bxogbXNnL3YxL2NzX3BlcmZvcm1hbmNlX3Jlc3AucHJvdG8a",
-            "H21zZy92MS9jc19nYW1lX3N0b3J5X3Jlc3AucHJvdG8aGG1zZy92MS9jc19h",
-            "Y3RfcmVzcC5wcm90bxocbXNnL3YxL2NzX2NoYXB0ZXJfcmVzcC5wcm90bxoa",
-            "bXNnL3YxL2NzX2V2ZW50X3Jlc3AucHJvdG8aHm1zZy92MS9zY190cmFuc2Zv",
-            "cm1fc3luYy5wcm90byLdEgoIR2FtZVJlc3ASMgoGaGVhZGVyGAIgASgLMhou",
-            "cHJvdG8uR2FtZVJlc3AuUmVzcEhlYWRlclIGaGVhZGVyEhwKCXJlZmVyZW5j",
-            "ZRgKIAEoCVIJcmVmZXJlbmNlEi8KBXNwYXduGBAgASgLMhcucHJvdG8ubXNn",
-            "LnYxLlNwYXduU3luY0gAUgVzcGF3bhIsCgRtb3ZlGBEgASgLMhYucHJvdG8u",
-            "bXNnLnYxLk1vdmVTeW5jSABSBG1vdmUSNQoHZGVzcGF3bhgeIAEoCzIZLnBy",
-            "b3RvLm1zZy52MS5EZXNwYXduU3luY0gAUgdkZXNwYXduEkMKDnNjX3NwYXdu",
-            "X2V2ZW50GGQgASgLMhsucHJvdG8ubXNnLnYxLlNDX1NwYXduRXZlbnRIAFIM",
-            "c2NTcGF3bkV2ZW50Ek8KD3dlYXBvbl9pbnN0YW5jZRjoByABKAsyIy5wcm90",
-            "by5tb2RlbC5pdGVtLnYxLldlYXBvbkluc3RhbmNlSABSDndlYXBvbkluc3Rh",
-            "bmNlEjYKBndlYXBvbhjyByABKAsyGy5wcm90by5tb2RlbC5pdGVtLnYxLldl",
-            "YXBvbkgAUgZ3ZWFwb24SUwoTY3NfcGVyZm9ybWFuY2VfcmVzcBj8ByABKAsy",
-            "IC5wcm90by5tc2cudjEuQ1NfUGVyZm9ybWFuY2VSZXNwSABSEWNzUGVyZm9y",
-            "bWFuY2VSZXNwEk4KEmNzX2dhbWVfc3RvcnlfcmVzcBiGCCABKAsyHi5wcm90",
-            "by5tc2cudjEuQ1NfR2FtZVN0b3J5UmVzcEgAUg9jc0dhbWVTdG9yeVJlc3AS",
-            "OwoLY3NfYWN0X3Jlc3AYkAggASgLMhgucHJvdG8ubXNnLnYxLkNTX0FjdFJl",
-            "c3BIAFIJY3NBY3RSZXNwEkcKD2NzX2NoYXB0ZXJfcmVzcBiaCCABKAsyHC5w",
-            "cm90by5tc2cudjEuQ1NfQ2hhcHRlclJlc3BIAFINY3NDaGFwdGVyUmVzcBJB",
-            "Cg1jc19ldmVudF9yZXNwGKQIIAEoCzIaLnByb3RvLm1zZy52MS5DU19FdmVu",
-            "dFJlc3BIAFILY3NFdmVudFJlc3ASdgogc2NfZ2VuZXJpY19jaGFyYWN0ZXJf",
-            "dmlld19hY3Rpb24Y0A8gASgLMisucHJvdG8ubXNnLnYxLlNDX0dlbmVyaWND",
-            "aGFyYWN0ZXJWaWV3QWN0aW9uSABSHHNjR2VuZXJpY0NoYXJhY3RlclZpZXdB",
-            "Y3Rpb24SaQobc2NfZ2VuZXJpY19jaGFyYWN0ZXJfYWN0aW9uGNoPIAEoCzIn",
-            "LnByb3RvLm1zZy52MS5TQ19HZW5lcmljQ2hhcmFjdGVyQWN0aW9uSABSGHNj",
-            "R2VuZXJpY0NoYXJhY3RlckFjdGlvbhJKChBzY19jb21iYXRlcl9zeW5jGLgX",
-            "IAEoCzIdLnByb3RvLm1zZy52MS5TQ19Db21iYXRlclN5bmNIAFIOc2NDb21i",
-            "YXRlclN5bmMSTQoRc2NfdHJhbnNmb3JtX3N5bmMYwhcgASgLMh4ucHJvdG8u",
-            "bXNnLnYxLlNDX1RyYW5zZm9ybVN5bmNIAFIPc2NUcmFuc2Zvcm1TeW5jElsK",
-            "F2V2ZW50X3N0b3J5X3BvaW50c19yZXNwGDIgASgLMiIucHJvdG8ubXNnLnYx",
-            "LkV2ZW50U3RvcnlQb2ludHNSZXNwSABSFGV2ZW50U3RvcnlQb2ludHNSZXNw",
-            "ElEKE2NoYXB0ZXJfZXZlbnRzX3Jlc3AYMyABKAsyHy5wcm90by5tc2cudjEu",
-            "Q2hhcHRlckV2ZW50c1Jlc3BIAFIRY2hhcHRlckV2ZW50c1Jlc3ASVAoUY29t",
-            "YmF0ZXJfc3RhdHVzX3N5bmMYNCABKAsyIC5wcm90by5tc2cudjEuQ29tYmF0",
-            "ZXJTdGF0dXNTeW5jSABSEmNvbWJhdGVyU3RhdHVzU3luYxJ2Ch9nZW5lcmlj",
-            "X2NoYXJhY3Rlcl9hY3Rpb25fcmVzdWx0GOSGAyABKAsyKy5wcm90by5tc2cu",
-            "djEuR2VuZXJpY0NoYXJhY3RlckNvbW1hbmRSZXN1bHRIAFIcZ2VuZXJpY0No",
-            "YXJhY3RlckFjdGlvblJlc3VsdBI9CgtkaWFsb2dfcmVzcBjuhgMgASgLMhgu",
-            "cHJvdG8ubXNnLnYxLkRpYWxvZ1Jlc3BIAFIKZGlhbG9nUmVzcBJZChVpbnRl",
-            "cmFjdGFibGVfbnBjX3Jlc3AY+IYDIAEoCzIhLnByb3RvLm1zZy52MS5JbnRl",
-            "cmFjdGFibGVOcGNSZXNwSABSE2ludGVyYWN0YWJsZU5wY1Jlc3ASXAoWZ2Vu",
-            "ZXJpY19jaGFyYWN0ZXJfcmVzcBiChwMgASgLMiIucHJvdG8ubXNnLnYxLkdl",
-            "bmVyaWNDaGFyYWN0ZXJSZXNwSABSFGdlbmVyaWNDaGFyYWN0ZXJSZXNwEnwK",
-            "ImdlbmVyaWNfY2hhcmFjdGVyX3ZpZXdfYWN0aW9uX3N5bmMYjIcDIAEoCzIs",
-            "LnByb3RvLm1zZy52MS5HZW5lcmljQ2hhcmFjdGVyVmlld0FjdGlvblN5bmNI",
-            "AFIeZ2VuZXJpY0NoYXJhY3RlclZpZXdBY3Rpb25TeW5jEjoKCmxvZ2luX3Jl",
-            "c3AYqo0GIAEoCzIXLnByb3RvLm1zZy52MS5Mb2dpblJlc3BIAFIJbG9naW5S",
-            "ZXNwEmAKGGxvYWRfd29ybGRfcHJvZ3Jlc3NfcmVzcBi0jQYgASgLMiMucHJv",
-            "dG8ubXNnLnYxLkxvYWRXb3JsZFByb2dyZXNzUmVzcEgAUhVsb2FkV29ybGRQ",
-            "cm9ncmVzc1Jlc3ASOgoIdWlfaXRlbXMYkicgAygLMh4ucHJvdG8ubW9kZWwu",
-            "dWkuaXRlbS52MS5VaUl0ZW1SB3VpSXRlbXMSOgoIdWlfcHJvcHMYnCcgAygL",
-            "Mh4ucHJvdG8ubW9kZWwudWkuaXRlbS52MS5VaVByb3BSB3VpUHJvcHMamQEK",
-            "ClJlc3BIZWFkZXISEgoEcGF0aBgBIAEoCVIEcGF0aBIQCgN0YWcYAiABKAlS",
-            "A3RhZxIcCgl0aW1lc3RhbXAYAyABKANSCXRpbWVzdGFtcBIjCgR0eXBlGAQg",
-            "ASgOMg8ucHJvdG8uUmVzcFR5cGVSBHR5cGUSIgoNZW5kX29mX3N0cmVhbRgF",
-            "IAEoCFILZW5kT2ZTdHJlYW1CCQoHcGF5bG9hZCpiCghSZXNwVHlwZRIZChVS",
-            "RVNQX1RZUEVfVU5TUEVDSUZJRUQQABIRCg1SRVNQX1RZUEVfUkVREAESEgoO",
-            "UkVTUF9UWVBFX1JFU1AQAhIUChBSRVNQX1RZUEVfU1RSRUFNEANCXwoUaWN1",
-            "Lmx5dDA2MjgucXMucHJvdG9CDUdhbWVSZXNwUHJvdG9QAaICA1BYWKoCC1FT",
-            "LklPLlByb3RvygIFUHJvdG/iAhFQcm90b1xHUEJNZXRhZGF0YeoCBVByb3Rv"));
+            "Cg5HYW1lUmVzcC5wcm90bxIFcHJvdG8aK21vZGVsL2NoYXJhY3Rlci92MS9h",
+            "Z2VudF9jaGFyYWN0ZXJfdjEucHJvdG8aKm1vZGVsL2NvbWJhdC92MS9jb21i",
+            "YXRfZGF0YV9zbmFwc2hvdC5wcm90bxojbW9kZWwvY29tYmF0L3YxL2RhbWFn",
+            "ZV9yZXN1bHQucHJvdG8aIm1vZGVsL2l0ZW0vdjEvYXJtb3JfaW5zdGFuY2Uu",
+            "cHJvdG8aGG1vZGVsL2l0ZW0vdjEvcHJvcC5wcm90bxoabW9kZWwvaXRlbS92",
+            "MS93ZWFwb24ucHJvdG8aI21vZGVsL2l0ZW0vdjEvd2VhcG9uX2luc3RhbmNl",
+            "LnByb3RvGiZtb2RlbC9wbGF5ZXIvdjEvcGxheWVyX2NoYXJhY3Rlci5wcm90",
+            "bxombW9kZWwvcGxheWVyL3YxL3BsYXllcl9pbnZlbnRvcnkucHJvdG8aLW1v",
+            "ZGVsL3BsYXllci92MS9wbGF5ZXJfcXVlc3Rfc3RhdGVfbGlzdC5wcm90bxoq",
+            "bW9kZWwvcGxheWVyL3YxL3BsYXllcl9zdG9yeV9jb250ZXh0LnByb3RvGh9t",
+            "b2RlbC9xdWVzdC92MS9xdWVzdF9saXN0LnByb3RvGh1tb2RlbC9xdWVzdC92",
+            "MS9xdWVzdF92MS5wcm90bxoebW9kZWwvdWkvaXRlbS92MS91aV9pdGVtLnBy",
+            "b3RvGh5tb2RlbC91aS9pdGVtL3YxL3VpX3Byb3AucHJvdG8aIG1vZGVsL3Vp",
+            "L2l0ZW0vdjEvdWlfd2VhcG9uLnByb3RvGiBtc2cvdjEvY2hhcHRlcl9ldmVu",
+            "dHNfcmVzcC5wcm90bxohbXNnL3YxL2NvbWJhdGVyX3N0YXR1c19zeW5jLnBy",
+            "b3RvGhhtc2cvdjEvY3NfYWN0X3Jlc3AucHJvdG8aHG1zZy92MS9jc19jaGFw",
+            "dGVyX3Jlc3AucHJvdG8aGm1zZy92MS9jc19ldmVudF9yZXNwLnByb3RvGh9t",
+            "c2cvdjEvY3NfZ2FtZV9zdG9yeV9yZXNwLnByb3RvGiBtc2cvdjEvY3NfcGVy",
+            "Zm9ybWFuY2VfcmVzcC5wcm90bxodbXNnL3YxL2NzX3BpY2thYmxlX2l0ZW0u",
+            "cHJvdG8aGW1zZy92MS9kZXNwYXduX3N5bmMucHJvdG8aGG1zZy92MS9kaWFs",
+            "b2dfcmVzcC5wcm90bxoVbXNnL3YxL2VudmVsb3BlLnByb3RvGiRtc2cvdjEv",
+            "ZXZlbnRfc3RvcnlfcG9pbnRzX3Jlc3AucHJvdG8aK21zZy92MS9nZW5lcmlj",
+            "X2NoYXJhY3Rlcl9jb21tYW5kX3Jlc3AucHJvdG8aI21zZy92MS9nZW5lcmlj",
+            "X2NoYXJhY3Rlcl9yZXNwLnByb3RvGi9tc2cvdjEvZ2VuZXJpY19jaGFyYWN0",
+            "ZXJfdmlld19hY3Rpb25fc3luYy5wcm90bxoibXNnL3YxL2ludGVyYWN0YWJs",
+            "ZV9ucGNfcmVzcC5wcm90bxolbXNnL3YxL2xvYWRfd29ybGRfcHJvZ3Jlc3Nf",
+            "cmVzcC5wcm90bxoXbXNnL3YxL2xvZ2luX3Jlc3AucHJvdG8aFm1zZy92MS9t",
+            "b3ZlX3N5bmMucHJvdG8aHW1zZy92MS9zY19jb21iYXRlcl9zeW5jLnByb3Rv",
+            "Gihtc2cvdjEvc2NfZ2VuZXJpY19jaGFyYWN0ZXJfYWN0aW9uLnByb3RvGi1t",
+            "c2cvdjEvc2NfZ2VuZXJpY19jaGFyYWN0ZXJfdmlld19hY3Rpb24ucHJvdG8a",
+            "Km1zZy92MS9zY19wbGF5ZXJfcXVlc3RfYWN0aW9uX3Jlc3VsdC5wcm90bxob",
+            "bXNnL3YxL3NjX3NwYXduX2V2ZW50LnByb3RvGh5tc2cvdjEvc2NfdHJhbnNm",
+            "b3JtX3N5bmMucHJvdG8aF21zZy92MS9zcGF3bl9zeW5jLnByb3RvItQaCghH",
+            "YW1lUmVzcBIyCgZoZWFkZXIYAiABKAsyGi5wcm90by5HYW1lUmVzcC5SZXNw",
+            "SGVhZGVyUgZoZWFkZXISHAoJcmVmZXJlbmNlGAogASgJUglyZWZlcmVuY2US",
+            "LwoFc3Bhd24YECABKAsyFy5wcm90by5tc2cudjEuU3Bhd25TeW5jSABSBXNw",
+            "YXduEiwKBG1vdmUYESABKAsyFi5wcm90by5tc2cudjEuTW92ZVN5bmNIAFIE",
+            "bW92ZRI1CgdkZXNwYXduGB4gASgLMhkucHJvdG8ubXNnLnYxLkRlc3Bhd25T",
+            "eW5jSABSB2Rlc3Bhd24SQwoOc2Nfc3Bhd25fZXZlbnQYZSABKAsyGy5wcm90",
+            "by5tc2cudjEuU0NfU3Bhd25FdmVudEgAUgxzY1NwYXduRXZlbnQSTwoPd2Vh",
+            "cG9uX2luc3RhbmNlGOgHIAEoCzIjLnByb3RvLm1vZGVsLml0ZW0udjEuV2Vh",
+            "cG9uSW5zdGFuY2VIAFIOd2VhcG9uSW5zdGFuY2USNgoGd2VhcG9uGPIHIAEo",
+            "CzIbLnByb3RvLm1vZGVsLml0ZW0udjEuV2VhcG9uSABSBndlYXBvbhJTChNj",
+            "c19wZXJmb3JtYW5jZV9yZXNwGPwHIAEoCzIgLnByb3RvLm1zZy52MS5DU19Q",
+            "ZXJmb3JtYW5jZVJlc3BIAFIRY3NQZXJmb3JtYW5jZVJlc3ASTgoSY3NfZ2Ft",
+            "ZV9zdG9yeV9yZXNwGIYIIAEoCzIeLnByb3RvLm1zZy52MS5DU19HYW1lU3Rv",
+            "cnlSZXNwSABSD2NzR2FtZVN0b3J5UmVzcBI7Cgtjc19hY3RfcmVzcBiQCCAB",
+            "KAsyGC5wcm90by5tc2cudjEuQ1NfQWN0UmVzcEgAUgljc0FjdFJlc3ASRwoP",
+            "Y3NfY2hhcHRlcl9yZXNwGJoIIAEoCzIcLnByb3RvLm1zZy52MS5DU19DaGFw",
+            "dGVyUmVzcEgAUg1jc0NoYXB0ZXJSZXNwEkEKDWNzX2V2ZW50X3Jlc3AYpAgg",
+            "ASgLMhoucHJvdG8ubXNnLnYxLkNTX0V2ZW50UmVzcEgAUgtjc0V2ZW50UmVz",
+            "cBIwCgRwcm9wGK4IIAEoCzIZLnByb3RvLm1vZGVsLml0ZW0udjEuUHJvcEgA",
+            "UgRwcm9wEkoKEGNzX3BpY2thYmxlX2l0ZW0YuAggASgLMh0ucHJvdG8ubXNn",
+            "LnYxLkNTX1BpY2thYmxlSXRlbUgAUg5jc1BpY2thYmxlSXRlbRJBCgpxdWVz",
+            "dF9saXN0GLkIIAEoCzIfLnByb3RvLm1vZGVsLnF1ZXN0LnYxLlF1ZXN0TGlz",
+            "dEgAUglxdWVzdExpc3QSZQoXcGxheWVyX3F1ZXN0X3N0YXRlX2xpc3QYuggg",
+            "ASgLMisucHJvdG8ubW9kZWwucGxheWVyLnYxLlBsYXllclF1ZXN0U3RhdGVM",
+            "aXN0SABSFHBsYXllclF1ZXN0U3RhdGVMaXN0El4KFHBsYXllcl9zdG9yeV9j",
+            "b250ZXh0GLsIIAEoCzIpLnByb3RvLm1vZGVsLnBsYXllci52MS5QbGF5ZXJT",
+            "dG9yeUNvbnRleHRIAFIScGxheWVyU3RvcnlDb250ZXh0EjQKBXF1ZXN0GLwI",
+            "IAEoCzIbLnByb3RvLm1vZGVsLnF1ZXN0LnYxLlF1ZXN0SABSBXF1ZXN0El4K",
+            "FGNvbWJhdF9kYXRhX3NuYXBzaG90GL0IIAEoCzIpLnByb3RvLm1vZGVsLmNv",
+            "bWJhdC52MS5Db21iYXREYXRhU25hcHNob3RIAFISY29tYmF0RGF0YVNuYXBz",
+            "aG90ElQKEHBsYXllcl9jaGFyYWN0ZXIYvgggASgLMiYucHJvdG8ubW9kZWwu",
+            "cGxheWVyLnYxLlBsYXllckNoYXJhY3RlckgAUg9wbGF5ZXJDaGFyYWN0ZXIS",
+            "VAoPYWdlbnRfY2hhcmFjdGVyGL8IIAEoCzIoLnByb3RvLm1vZGVsLmNoYXJh",
+            "Y3Rlci52MS5BZ2VudENoYXJhY3RlckgAUg5hZ2VudENoYXJhY3RlchJMCg5h",
+            "cm1vcl9pbnN0YW5jZRjACCABKAsyIi5wcm90by5tb2RlbC5pdGVtLnYxLkFy",
+            "bW9ySW5zdGFuY2VIAFINYXJtb3JJbnN0YW5jZRJLCg1kYW1hZ2VfcmVzdWx0",
+            "GMEIIAEoCzIjLnByb3RvLm1vZGVsLmNvbWJhdC52MS5EYW1hZ2VSZXN1bHRI",
+            "AFIMZGFtYWdlUmVzdWx0EnYKIHNjX2dlbmVyaWNfY2hhcmFjdGVyX3ZpZXdf",
+            "YWN0aW9uGNAPIAEoCzIrLnByb3RvLm1zZy52MS5TQ19HZW5lcmljQ2hhcmFj",
+            "dGVyVmlld0FjdGlvbkgAUhxzY0dlbmVyaWNDaGFyYWN0ZXJWaWV3QWN0aW9u",
+            "EmkKG3NjX2dlbmVyaWNfY2hhcmFjdGVyX2FjdGlvbhjaDyABKAsyJy5wcm90",
+            "by5tc2cudjEuU0NfR2VuZXJpY0NoYXJhY3RlckFjdGlvbkgAUhhzY0dlbmVy",
+            "aWNDaGFyYWN0ZXJBY3Rpb24SbAodc2NfcGxheWVyX3F1ZXN0X2FjdGlvbl9y",
+            "ZXN1bHQY2w8gASgLMicucHJvdG8ubXNnLnYxLlNjUGxheWVyUXVlc3RBY3Rp",
+            "b25SZXN1bHRIAFIZc2NQbGF5ZXJRdWVzdEFjdGlvblJlc3VsdBJKChBzY19j",
+            "b21iYXRlcl9zeW5jGLgXIAEoCzIdLnByb3RvLm1zZy52MS5TQ19Db21iYXRl",
+            "clN5bmNIAFIOc2NDb21iYXRlclN5bmMSTQoRc2NfdHJhbnNmb3JtX3N5bmMY",
+            "whcgASgLMh4ucHJvdG8ubXNnLnYxLlNDX1RyYW5zZm9ybVN5bmNIAFIPc2NU",
+            "cmFuc2Zvcm1TeW5jElQKEHBsYXllcl9pbnZlbnRvcnkYoB8gASgLMiYucHJv",
+            "dG8ubW9kZWwucGxheWVyLnYxLlBsYXllckludmVudG9yeUgAUg9wbGF5ZXJJ",
+            "bnZlbnRvcnkSWwoXZXZlbnRfc3RvcnlfcG9pbnRzX3Jlc3AYMiABKAsyIi5w",
+            "cm90by5tc2cudjEuRXZlbnRTdG9yeVBvaW50c1Jlc3BIAFIUZXZlbnRTdG9y",
+            "eVBvaW50c1Jlc3ASUQoTY2hhcHRlcl9ldmVudHNfcmVzcBgzIAEoCzIfLnBy",
+            "b3RvLm1zZy52MS5DaGFwdGVyRXZlbnRzUmVzcEgAUhFjaGFwdGVyRXZlbnRz",
+            "UmVzcBJUChRjb21iYXRlcl9zdGF0dXNfc3luYxg0IAEoCzIgLnByb3RvLm1z",
+            "Zy52MS5Db21iYXRlclN0YXR1c1N5bmNIAFISY29tYmF0ZXJTdGF0dXNTeW5j",
+            "EnYKH2dlbmVyaWNfY2hhcmFjdGVyX2FjdGlvbl9yZXN1bHQY5IYDIAEoCzIr",
+            "LnByb3RvLm1zZy52MS5HZW5lcmljQ2hhcmFjdGVyQ29tbWFuZFJlc3VsdEgA",
+            "UhxnZW5lcmljQ2hhcmFjdGVyQWN0aW9uUmVzdWx0Ej0KC2RpYWxvZ19yZXNw",
+            "GO6GAyABKAsyGC5wcm90by5tc2cudjEuRGlhbG9nUmVzcEgAUgpkaWFsb2dS",
+            "ZXNwElkKFWludGVyYWN0YWJsZV9ucGNfcmVzcBj4hgMgASgLMiEucHJvdG8u",
+            "bXNnLnYxLkludGVyYWN0YWJsZU5wY1Jlc3BIAFITaW50ZXJhY3RhYmxlTnBj",
+            "UmVzcBJcChZnZW5lcmljX2NoYXJhY3Rlcl9yZXNwGIKHAyABKAsyIi5wcm90",
+            "by5tc2cudjEuR2VuZXJpY0NoYXJhY3RlclJlc3BIAFIUZ2VuZXJpY0NoYXJh",
+            "Y3RlclJlc3ASfAoiZ2VuZXJpY19jaGFyYWN0ZXJfdmlld19hY3Rpb25fc3lu",
+            "YxiMhwMgASgLMiwucHJvdG8ubXNnLnYxLkdlbmVyaWNDaGFyYWN0ZXJWaWV3",
+            "QWN0aW9uU3luY0gAUh5nZW5lcmljQ2hhcmFjdGVyVmlld0FjdGlvblN5bmMS",
+            "OgoKbG9naW5fcmVzcBiqjQYgASgLMhcucHJvdG8ubXNnLnYxLkxvZ2luUmVz",
+            "cEgAUglsb2dpblJlc3ASYAoYbG9hZF93b3JsZF9wcm9ncmVzc19yZXNwGLSN",
+            "BiABKAsyIy5wcm90by5tc2cudjEuTG9hZFdvcmxkUHJvZ3Jlc3NSZXNwSABS",
+            "FWxvYWRXb3JsZFByb2dyZXNzUmVzcBI3CghlbnZlbG9wZRhkIAEoCzIWLnBy",
+            "b3RvLm1zZy52MS5FbnZlbG9wZUgBUghlbnZlbG9wZYgBARqZAQoKUmVzcEhl",
+            "YWRlchISCgRwYXRoGAEgASgJUgRwYXRoEhAKA3RhZxgCIAEoCVIDdGFnEhwK",
+            "CXRpbWVzdGFtcBgDIAEoA1IJdGltZXN0YW1wEiMKBHR5cGUYBCABKA4yDy5w",
+            "cm90by5SZXNwVHlwZVIEdHlwZRIiCg1lbmRfb2Zfc3RyZWFtGAUgASgIUgtl",
+            "bmRPZlN0cmVhbUIJCgdwYXlsb2FkQgsKCV9lbnZlbG9wZSpiCghSZXNwVHlw",
+            "ZRIZChVSRVNQX1RZUEVfVU5TUEVDSUZJRUQQABIRCg1SRVNQX1RZUEVfUkVR",
+            "EAESEgoOUkVTUF9UWVBFX1JFU1AQAhIUChBSRVNQX1RZUEVfU1RSRUFNEANC",
+            "XwoUaWN1Lmx5dDA2MjgucXMucHJvdG9CDUdhbWVSZXNwUHJvdG9QAaICA1BY",
+            "WKoCC1FTLklPLlByb3RvygIFUHJvdG/iAhFQcm90b1xHUEJNZXRhZGF0YeoC",
+            "BVByb3RvYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Item.V1.WeaponReflection.Descriptor, global::QS.IO.Proto.Model.Item.V1.WeaponInstanceReflection.Descriptor, global::QS.IO.Proto.Model.Ui.Item.V1.UiItemReflection.Descriptor, global::QS.IO.Proto.Model.Ui.Item.V1.UiPropReflection.Descriptor, global::QS.IO.Proto.Model.Ui.Item.V1.UiWeaponReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ChapterEventsRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CombaterStatusSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.DespawnSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.DialogRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.EventStoryPointsRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.GenericCharacterCommandRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.GenericCharacterRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.GenericCharacterViewActionSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.InteractableNpcRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.LoadWorldProgressRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.LoginRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.MoveSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScCombaterSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScGenericCharacterActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScGenericCharacterViewActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScSpawnEventReflection.Descriptor, global::QS.IO.Proto.Msg.V1.SpawnSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsPerformanceRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsGameStoryRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsActRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsChapterRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsEventRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScTransformSyncReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Character.V1.AgentCharacterV1Reflection.Descriptor, global::QS.IO.Proto.Model.Combat.V1.CombatDataSnapshotReflection.Descriptor, global::QS.IO.Proto.Model.Combat.V1.DamageResultReflection.Descriptor, global::QS.IO.Proto.Model.Item.V1.ArmorInstanceReflection.Descriptor, global::QS.IO.Proto.Model.Item.V1.PropReflection.Descriptor, global::QS.IO.Proto.Model.Item.V1.WeaponReflection.Descriptor, global::QS.IO.Proto.Model.Item.V1.WeaponInstanceReflection.Descriptor, global::QS.IO.Proto.Model.Player.V1.PlayerCharacterReflection.Descriptor, global::QS.IO.Proto.Model.Player.V1.PlayerInventoryReflection.Descriptor, global::QS.IO.Proto.Model.Player.V1.PlayerQuestStateListReflection.Descriptor, global::QS.IO.Proto.Model.Player.V1.PlayerStoryContextReflection.Descriptor, global::QS.IO.Proto.Model.Quest.V1.QuestListReflection.Descriptor, global::QS.IO.Proto.Model.Quest.V1.QuestV1Reflection.Descriptor, global::QS.IO.Proto.Model.Ui.Item.V1.UiItemReflection.Descriptor, global::QS.IO.Proto.Model.Ui.Item.V1.UiPropReflection.Descriptor, global::QS.IO.Proto.Model.Ui.Item.V1.UiWeaponReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ChapterEventsRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CombaterStatusSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsActRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsChapterRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsEventRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsGameStoryRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsPerformanceRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsPickableItemReflection.Descriptor, global::QS.IO.Proto.Msg.V1.DespawnSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.DialogRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.EnvelopeReflection.Descriptor, global::QS.IO.Proto.Msg.V1.EventStoryPointsRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.GenericCharacterCommandRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.GenericCharacterRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.GenericCharacterViewActionSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.InteractableNpcRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.LoadWorldProgressRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.LoginRespReflection.Descriptor, global::QS.IO.Proto.Msg.V1.MoveSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScCombaterSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScGenericCharacterActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScGenericCharacterViewActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScPlayerQuestActionResultReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScSpawnEventReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ScTransformSyncReflection.Descriptor, global::QS.IO.Proto.Msg.V1.SpawnSyncReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::QS.IO.Proto.RespType), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.GameResp), global::QS.IO.Proto.GameResp.Parser, new[]{ "Header", "Reference", "Spawn", "Move", "Despawn", "ScSpawnEvent", "WeaponInstance", "Weapon", "CsPerformanceResp", "CsGameStoryResp", "CsActResp", "CsChapterResp", "CsEventResp", "ScGenericCharacterViewAction", "ScGenericCharacterAction", "ScCombaterSync", "ScTransformSync", "EventStoryPointsResp", "ChapterEventsResp", "CombaterStatusSync", "GenericCharacterActionResult", "DialogResp", "InteractableNpcResp", "GenericCharacterResp", "GenericCharacterViewActionSync", "LoginResp", "LoadWorldProgressResp", "UiItems", "UiProps" }, new[]{ "Payload" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.GameResp.Types.RespHeader), global::QS.IO.Proto.GameResp.Types.RespHeader.Parser, new[]{ "Path", "Tag", "Timestamp", "Type", "EndOfStream" }, null, null, null, null)})
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.GameResp), global::QS.IO.Proto.GameResp.Parser, new[]{ "Header", "Reference", "Spawn", "Move", "Despawn", "ScSpawnEvent", "WeaponInstance", "Weapon", "CsPerformanceResp", "CsGameStoryResp", "CsActResp", "CsChapterResp", "CsEventResp", "Prop", "CsPickableItem", "QuestList", "PlayerQuestStateList", "PlayerStoryContext", "Quest", "CombatDataSnapshot", "PlayerCharacter", "AgentCharacter", "ArmorInstance", "DamageResult", "ScGenericCharacterViewAction", "ScGenericCharacterAction", "ScPlayerQuestActionResult", "ScCombaterSync", "ScTransformSync", "PlayerInventory", "EventStoryPointsResp", "ChapterEventsResp", "CombaterStatusSync", "GenericCharacterActionResult", "DialogResp", "InteractableNpcResp", "GenericCharacterResp", "GenericCharacterViewActionSync", "LoginResp", "LoadWorldProgressResp", "Envelope" }, new[]{ "Payload", "Envelope" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.GameResp.Types.RespHeader), global::QS.IO.Proto.GameResp.Types.RespHeader.Parser, new[]{ "Path", "Tag", "Timestamp", "Type", "EndOfStream" }, null, null, null, null)})
           }));
     }
     #endregion
@@ -115,17 +150,8 @@ namespace QS.IO.Proto {
   #region Enums
   public enum RespType {
     [pbr::OriginalName("RESP_TYPE_UNSPECIFIED")] Unspecified = 0,
-    /// <summary>
-    /// 从服务器到客户端的请求
-    /// </summary>
     [pbr::OriginalName("RESP_TYPE_REQ")] Req = 1,
-    /// <summary>
-    /// 请求响应模型, 用于 1-1 的消息， 如果用于 1-0 的消息，TODO SetNoResponse(true)
-    /// </summary>
     [pbr::OriginalName("RESP_TYPE_RESP")] Resp = 2,
-    /// <summary>
-    /// 服务器推流，用于 n-n 的消息， 用于非触发式的长时间实体级别通信，比如移动同步之类的
-    /// </summary>
     [pbr::OriginalName("RESP_TYPE_STREAM")] Stream = 3,
   }
 
@@ -169,8 +195,7 @@ namespace QS.IO.Proto {
     public GameResp(GameResp other) : this() {
       header_ = other.header_ != null ? other.header_.Clone() : null;
       reference_ = other.reference_;
-      uiItems_ = other.uiItems_.Clone();
-      uiProps_ = other.uiProps_.Clone();
+      envelope_ = other.envelope_ != null ? other.envelope_.Clone() : null;
       switch (other.PayloadCase) {
         case PayloadOneofCase.Spawn:
           Spawn = other.Spawn.Clone();
@@ -205,17 +230,56 @@ namespace QS.IO.Proto {
         case PayloadOneofCase.CsEventResp:
           CsEventResp = other.CsEventResp.Clone();
           break;
+        case PayloadOneofCase.Prop:
+          Prop = other.Prop.Clone();
+          break;
+        case PayloadOneofCase.CsPickableItem:
+          CsPickableItem = other.CsPickableItem.Clone();
+          break;
+        case PayloadOneofCase.QuestList:
+          QuestList = other.QuestList.Clone();
+          break;
+        case PayloadOneofCase.PlayerQuestStateList:
+          PlayerQuestStateList = other.PlayerQuestStateList.Clone();
+          break;
+        case PayloadOneofCase.PlayerStoryContext:
+          PlayerStoryContext = other.PlayerStoryContext.Clone();
+          break;
+        case PayloadOneofCase.Quest:
+          Quest = other.Quest.Clone();
+          break;
+        case PayloadOneofCase.CombatDataSnapshot:
+          CombatDataSnapshot = other.CombatDataSnapshot.Clone();
+          break;
+        case PayloadOneofCase.PlayerCharacter:
+          PlayerCharacter = other.PlayerCharacter.Clone();
+          break;
+        case PayloadOneofCase.AgentCharacter:
+          AgentCharacter = other.AgentCharacter.Clone();
+          break;
+        case PayloadOneofCase.ArmorInstance:
+          ArmorInstance = other.ArmorInstance.Clone();
+          break;
+        case PayloadOneofCase.DamageResult:
+          DamageResult = other.DamageResult.Clone();
+          break;
         case PayloadOneofCase.ScGenericCharacterViewAction:
           ScGenericCharacterViewAction = other.ScGenericCharacterViewAction.Clone();
           break;
         case PayloadOneofCase.ScGenericCharacterAction:
           ScGenericCharacterAction = other.ScGenericCharacterAction.Clone();
           break;
+        case PayloadOneofCase.ScPlayerQuestActionResult:
+          ScPlayerQuestActionResult = other.ScPlayerQuestActionResult.Clone();
+          break;
         case PayloadOneofCase.ScCombaterSync:
           ScCombaterSync = other.ScCombaterSync.Clone();
           break;
         case PayloadOneofCase.ScTransformSync:
           ScTransformSync = other.ScTransformSync.Clone();
+          break;
+        case PayloadOneofCase.PlayerInventory:
+          PlayerInventory = other.PlayerInventory.Clone();
           break;
         case PayloadOneofCase.EventStoryPointsResp:
           EventStoryPointsResp = other.EventStoryPointsResp.Clone();
@@ -272,35 +336,18 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "reference" field.</summary>
     public const int ReferenceFieldNumber = 10;
-    private readonly static string ReferenceDefaultValue = "";
-
-    private string reference_;
+    private string reference_ = "";
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public string Reference {
-      get { return reference_ ?? ReferenceDefaultValue; }
+      get { return reference_; }
       set {
         reference_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
     }
-    /// <summary>Gets whether the "reference" field is set</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public bool HasReference {
-      get { return reference_ != null; }
-    }
-    /// <summary>Clears the value of the "reference" field</summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public void ClearReference() {
-      reference_ = null;
-    }
 
     /// <summary>Field number for the "spawn" field.</summary>
     public const int SpawnFieldNumber = 16;
-    /// <summary>
-    /// 出生同步
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.SpawnSync Spawn {
@@ -313,9 +360,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "move" field.</summary>
     public const int MoveFieldNumber = 17;
-    /// <summary>
-    /// 移动同步
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.MoveSync Move {
@@ -328,9 +372,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "despawn" field.</summary>
     public const int DespawnFieldNumber = 30;
-    /// <summary>
-    /// 消失同步
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.DespawnSync Despawn {
@@ -342,10 +383,7 @@ namespace QS.IO.Proto {
     }
 
     /// <summary>Field number for the "sc_spawn_event" field.</summary>
-    public const int ScSpawnEventFieldNumber = 100;
-    /// <summary>
-    ///&#x2F; 100-999 用于最频繁的消息
-    /// </summary>
+    public const int ScSpawnEventFieldNumber = 101;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.SC_SpawnEvent ScSpawnEvent {
@@ -358,9 +396,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "weapon_instance" field.</summary>
     public const int WeaponInstanceFieldNumber = 1000;
-    /// <summary>
-    ///&#x2F; 1000-1999 用于 数据请求响应
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Model.Item.V1.WeaponInstance WeaponInstance {
@@ -373,9 +408,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "weapon" field.</summary>
     public const int WeaponFieldNumber = 1010;
-    /// <summary>
-    /// 武器
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Model.Item.V1.Weapon Weapon {
@@ -388,9 +420,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "cs_performance_resp" field.</summary>
     public const int CsPerformanceRespFieldNumber = 1020;
-    /// <summary>
-    /// 表演数据
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.CS_PerformanceResp CsPerformanceResp {
@@ -449,11 +478,140 @@ namespace QS.IO.Proto {
       }
     }
 
+    /// <summary>Field number for the "prop" field.</summary>
+    public const int PropFieldNumber = 1070;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Item.V1.Prop Prop {
+      get { return payloadCase_ == PayloadOneofCase.Prop ? (global::QS.IO.Proto.Model.Item.V1.Prop) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.Prop;
+      }
+    }
+
+    /// <summary>Field number for the "cs_pickable_item" field.</summary>
+    public const int CsPickableItemFieldNumber = 1080;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Msg.V1.CS_PickableItem CsPickableItem {
+      get { return payloadCase_ == PayloadOneofCase.CsPickableItem ? (global::QS.IO.Proto.Msg.V1.CS_PickableItem) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.CsPickableItem;
+      }
+    }
+
+    /// <summary>Field number for the "quest_list" field.</summary>
+    public const int QuestListFieldNumber = 1081;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Quest.V1.QuestList QuestList {
+      get { return payloadCase_ == PayloadOneofCase.QuestList ? (global::QS.IO.Proto.Model.Quest.V1.QuestList) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.QuestList;
+      }
+    }
+
+    /// <summary>Field number for the "player_quest_state_list" field.</summary>
+    public const int PlayerQuestStateListFieldNumber = 1082;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Player.V1.PlayerQuestStateList PlayerQuestStateList {
+      get { return payloadCase_ == PayloadOneofCase.PlayerQuestStateList ? (global::QS.IO.Proto.Model.Player.V1.PlayerQuestStateList) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.PlayerQuestStateList;
+      }
+    }
+
+    /// <summary>Field number for the "player_story_context" field.</summary>
+    public const int PlayerStoryContextFieldNumber = 1083;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Player.V1.PlayerStoryContext PlayerStoryContext {
+      get { return payloadCase_ == PayloadOneofCase.PlayerStoryContext ? (global::QS.IO.Proto.Model.Player.V1.PlayerStoryContext) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.PlayerStoryContext;
+      }
+    }
+
+    /// <summary>Field number for the "quest" field.</summary>
+    public const int QuestFieldNumber = 1084;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Quest.V1.Quest Quest {
+      get { return payloadCase_ == PayloadOneofCase.Quest ? (global::QS.IO.Proto.Model.Quest.V1.Quest) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.Quest;
+      }
+    }
+
+    /// <summary>Field number for the "combat_data_snapshot" field.</summary>
+    public const int CombatDataSnapshotFieldNumber = 1085;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Combat.V1.CombatDataSnapshot CombatDataSnapshot {
+      get { return payloadCase_ == PayloadOneofCase.CombatDataSnapshot ? (global::QS.IO.Proto.Model.Combat.V1.CombatDataSnapshot) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.CombatDataSnapshot;
+      }
+    }
+
+    /// <summary>Field number for the "player_character" field.</summary>
+    public const int PlayerCharacterFieldNumber = 1086;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Player.V1.PlayerCharacter PlayerCharacter {
+      get { return payloadCase_ == PayloadOneofCase.PlayerCharacter ? (global::QS.IO.Proto.Model.Player.V1.PlayerCharacter) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.PlayerCharacter;
+      }
+    }
+
+    /// <summary>Field number for the "agent_character" field.</summary>
+    public const int AgentCharacterFieldNumber = 1087;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Character.V1.AgentCharacter AgentCharacter {
+      get { return payloadCase_ == PayloadOneofCase.AgentCharacter ? (global::QS.IO.Proto.Model.Character.V1.AgentCharacter) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.AgentCharacter;
+      }
+    }
+
+    /// <summary>Field number for the "armor_instance" field.</summary>
+    public const int ArmorInstanceFieldNumber = 1088;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Item.V1.ArmorInstance ArmorInstance {
+      get { return payloadCase_ == PayloadOneofCase.ArmorInstance ? (global::QS.IO.Proto.Model.Item.V1.ArmorInstance) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.ArmorInstance;
+      }
+    }
+
+    /// <summary>Field number for the "damage_result" field.</summary>
+    public const int DamageResultFieldNumber = 1089;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Combat.V1.DamageResult DamageResult {
+      get { return payloadCase_ == PayloadOneofCase.DamageResult ? (global::QS.IO.Proto.Model.Combat.V1.DamageResult) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.DamageResult;
+      }
+    }
+
     /// <summary>Field number for the "sc_generic_character_view_action" field.</summary>
     public const int ScGenericCharacterViewActionFieldNumber = 2000;
-    /// <summary>
-    ///&#x2F; 2000-2999 用于 行动同步
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.SC_GenericCharacterViewAction ScGenericCharacterViewAction {
@@ -476,11 +634,20 @@ namespace QS.IO.Proto {
       }
     }
 
+    /// <summary>Field number for the "sc_player_quest_action_result" field.</summary>
+    public const int ScPlayerQuestActionResultFieldNumber = 2011;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Msg.V1.ScPlayerQuestActionResult ScPlayerQuestActionResult {
+      get { return payloadCase_ == PayloadOneofCase.ScPlayerQuestActionResult ? (global::QS.IO.Proto.Msg.V1.ScPlayerQuestActionResult) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.ScPlayerQuestActionResult;
+      }
+    }
+
     /// <summary>Field number for the "sc_combater_sync" field.</summary>
     public const int ScCombaterSyncFieldNumber = 3000;
-    /// <summary>
-    ///&#x2F; 3000-3999 用于 数值同步
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.SC_CombaterSync ScCombaterSync {
@@ -503,11 +670,20 @@ namespace QS.IO.Proto {
       }
     }
 
+    /// <summary>Field number for the "player_inventory" field.</summary>
+    public const int PlayerInventoryFieldNumber = 4000;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Player.V1.PlayerInventory PlayerInventory {
+      get { return payloadCase_ == PayloadOneofCase.PlayerInventory ? (global::QS.IO.Proto.Model.Player.V1.PlayerInventory) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.PlayerInventory;
+      }
+    }
+
     /// <summary>Field number for the "event_story_points_resp" field.</summary>
     public const int EventStoryPointsRespFieldNumber = 50;
-    /// <summary>
-    /// 4000-4999 用于行动请求的确认
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.EventStoryPointsResp EventStoryPointsResp {
@@ -532,9 +708,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "combater_status_sync" field.</summary>
     public const int CombaterStatusSyncFieldNumber = 52;
-    /// <summary>
-    /// 战斗者状态同步
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.CombaterStatusSync CombaterStatusSync {
@@ -559,9 +732,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "dialog_resp" field.</summary>
     public const int DialogRespFieldNumber = 50030;
-    /// <summary>
-    /// 通用角色动作结果
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.DialogResp DialogResp {
@@ -574,9 +744,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "interactable_npc_resp" field.</summary>
     public const int InteractableNpcRespFieldNumber = 50040;
-    /// <summary>
-    /// 可交互 NPC 响应
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.InteractableNpcResp InteractableNpcResp {
@@ -589,9 +756,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "generic_character_resp" field.</summary>
     public const int GenericCharacterRespFieldNumber = 50050;
-    /// <summary>
-    /// 通用角色响应
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.GenericCharacterResp GenericCharacterResp {
@@ -604,9 +768,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "generic_character_view_action_sync" field.</summary>
     public const int GenericCharacterViewActionSyncFieldNumber = 50060;
-    /// <summary>
-    /// 通用角色动作同步
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.GenericCharacterViewActionSync GenericCharacterViewActionSync {
@@ -619,9 +780,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "login_resp" field.</summary>
     public const int LoginRespFieldNumber = 100010;
-    /// <summary>
-    /// 对于正常流中只会出现常数次的消息全部放到 1000+ tag 中.
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.LoginResp LoginResp {
@@ -634,9 +792,6 @@ namespace QS.IO.Proto {
 
     /// <summary>Field number for the "load_world_progress_resp" field.</summary>
     public const int LoadWorldProgressRespFieldNumber = 100020;
-    /// <summary>
-    /// 世界加载进度响应
-    /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public global::QS.IO.Proto.Msg.V1.LoadWorldProgressResp LoadWorldProgressResp {
@@ -647,29 +802,16 @@ namespace QS.IO.Proto {
       }
     }
 
-    /// <summary>Field number for the "ui_items" field.</summary>
-    public const int UiItemsFieldNumber = 5010;
-    private static readonly pb::FieldCodec<global::QS.IO.Proto.Model.Ui.Item.V1.UiItem> _repeated_uiItems_codec
-        = pb::FieldCodec.ForMessage(40082, global::QS.IO.Proto.Model.Ui.Item.V1.UiItem.Parser);
-    private readonly pbc::RepeatedField<global::QS.IO.Proto.Model.Ui.Item.V1.UiItem> uiItems_ = new pbc::RepeatedField<global::QS.IO.Proto.Model.Ui.Item.V1.UiItem>();
-    /// <summary>
-    /// 5000-5999 静态的 列表类型数据,单个的数据还是放 payload
-    /// </summary>
+    /// <summary>Field number for the "envelope" field.</summary>
+    public const int EnvelopeFieldNumber = 100;
+    private global::QS.IO.Proto.Msg.V1.Envelope envelope_;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pbc::RepeatedField<global::QS.IO.Proto.Model.Ui.Item.V1.UiItem> UiItems {
-      get { return uiItems_; }
-    }
-
-    /// <summary>Field number for the "ui_props" field.</summary>
-    public const int UiPropsFieldNumber = 5020;
-    private static readonly pb::FieldCodec<global::QS.IO.Proto.Model.Ui.Item.V1.UiProp> _repeated_uiProps_codec
-        = pb::FieldCodec.ForMessage(40162, global::QS.IO.Proto.Model.Ui.Item.V1.UiProp.Parser);
-    private readonly pbc::RepeatedField<global::QS.IO.Proto.Model.Ui.Item.V1.UiProp> uiProps_ = new pbc::RepeatedField<global::QS.IO.Proto.Model.Ui.Item.V1.UiProp>();
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pbc::RepeatedField<global::QS.IO.Proto.Model.Ui.Item.V1.UiProp> UiProps {
-      get { return uiProps_; }
+    public global::QS.IO.Proto.Msg.V1.Envelope Envelope {
+      get { return envelope_; }
+      set {
+        envelope_ = value;
+      }
     }
 
     private object payload_;
@@ -679,7 +821,7 @@ namespace QS.IO.Proto {
       Spawn = 16,
       Move = 17,
       Despawn = 30,
-      ScSpawnEvent = 100,
+      ScSpawnEvent = 101,
       WeaponInstance = 1000,
       Weapon = 1010,
       CsPerformanceResp = 1020,
@@ -687,10 +829,23 @@ namespace QS.IO.Proto {
       CsActResp = 1040,
       CsChapterResp = 1050,
       CsEventResp = 1060,
+      Prop = 1070,
+      CsPickableItem = 1080,
+      QuestList = 1081,
+      PlayerQuestStateList = 1082,
+      PlayerStoryContext = 1083,
+      Quest = 1084,
+      CombatDataSnapshot = 1085,
+      PlayerCharacter = 1086,
+      AgentCharacter = 1087,
+      ArmorInstance = 1088,
+      DamageResult = 1089,
       ScGenericCharacterViewAction = 2000,
       ScGenericCharacterAction = 2010,
+      ScPlayerQuestActionResult = 2011,
       ScCombaterSync = 3000,
       ScTransformSync = 3010,
+      PlayerInventory = 4000,
       EventStoryPointsResp = 50,
       ChapterEventsResp = 51,
       CombaterStatusSync = 52,
@@ -744,10 +899,23 @@ namespace QS.IO.Proto {
       if (!object.Equals(CsActResp, other.CsActResp)) return false;
       if (!object.Equals(CsChapterResp, other.CsChapterResp)) return false;
       if (!object.Equals(CsEventResp, other.CsEventResp)) return false;
+      if (!object.Equals(Prop, other.Prop)) return false;
+      if (!object.Equals(CsPickableItem, other.CsPickableItem)) return false;
+      if (!object.Equals(QuestList, other.QuestList)) return false;
+      if (!object.Equals(PlayerQuestStateList, other.PlayerQuestStateList)) return false;
+      if (!object.Equals(PlayerStoryContext, other.PlayerStoryContext)) return false;
+      if (!object.Equals(Quest, other.Quest)) return false;
+      if (!object.Equals(CombatDataSnapshot, other.CombatDataSnapshot)) return false;
+      if (!object.Equals(PlayerCharacter, other.PlayerCharacter)) return false;
+      if (!object.Equals(AgentCharacter, other.AgentCharacter)) return false;
+      if (!object.Equals(ArmorInstance, other.ArmorInstance)) return false;
+      if (!object.Equals(DamageResult, other.DamageResult)) return false;
       if (!object.Equals(ScGenericCharacterViewAction, other.ScGenericCharacterViewAction)) return false;
       if (!object.Equals(ScGenericCharacterAction, other.ScGenericCharacterAction)) return false;
+      if (!object.Equals(ScPlayerQuestActionResult, other.ScPlayerQuestActionResult)) return false;
       if (!object.Equals(ScCombaterSync, other.ScCombaterSync)) return false;
       if (!object.Equals(ScTransformSync, other.ScTransformSync)) return false;
+      if (!object.Equals(PlayerInventory, other.PlayerInventory)) return false;
       if (!object.Equals(EventStoryPointsResp, other.EventStoryPointsResp)) return false;
       if (!object.Equals(ChapterEventsResp, other.ChapterEventsResp)) return false;
       if (!object.Equals(CombaterStatusSync, other.CombaterStatusSync)) return false;
@@ -758,8 +926,7 @@ namespace QS.IO.Proto {
       if (!object.Equals(GenericCharacterViewActionSync, other.GenericCharacterViewActionSync)) return false;
       if (!object.Equals(LoginResp, other.LoginResp)) return false;
       if (!object.Equals(LoadWorldProgressResp, other.LoadWorldProgressResp)) return false;
-      if(!uiItems_.Equals(other.uiItems_)) return false;
-      if(!uiProps_.Equals(other.uiProps_)) return false;
+      if (!object.Equals(Envelope, other.Envelope)) return false;
       if (PayloadCase != other.PayloadCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -769,7 +936,7 @@ namespace QS.IO.Proto {
     public override int GetHashCode() {
       int hash = 1;
       if (header_ != null) hash ^= Header.GetHashCode();
-      if (HasReference) hash ^= Reference.GetHashCode();
+      if (Reference.Length != 0) hash ^= Reference.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.Spawn) hash ^= Spawn.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.Move) hash ^= Move.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.Despawn) hash ^= Despawn.GetHashCode();
@@ -781,10 +948,23 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.CsActResp) hash ^= CsActResp.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.CsChapterResp) hash ^= CsChapterResp.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.CsEventResp) hash ^= CsEventResp.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.Prop) hash ^= Prop.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.CsPickableItem) hash ^= CsPickableItem.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.QuestList) hash ^= QuestList.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.PlayerQuestStateList) hash ^= PlayerQuestStateList.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.PlayerStoryContext) hash ^= PlayerStoryContext.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.Quest) hash ^= Quest.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.CombatDataSnapshot) hash ^= CombatDataSnapshot.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.PlayerCharacter) hash ^= PlayerCharacter.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.AgentCharacter) hash ^= AgentCharacter.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.ArmorInstance) hash ^= ArmorInstance.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.DamageResult) hash ^= DamageResult.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.ScGenericCharacterViewAction) hash ^= ScGenericCharacterViewAction.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.ScGenericCharacterAction) hash ^= ScGenericCharacterAction.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.ScPlayerQuestActionResult) hash ^= ScPlayerQuestActionResult.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.ScCombaterSync) hash ^= ScCombaterSync.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.ScTransformSync) hash ^= ScTransformSync.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.PlayerInventory) hash ^= PlayerInventory.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.EventStoryPointsResp) hash ^= EventStoryPointsResp.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.ChapterEventsResp) hash ^= ChapterEventsResp.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.CombaterStatusSync) hash ^= CombaterStatusSync.GetHashCode();
@@ -795,8 +975,7 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.GenericCharacterViewActionSync) hash ^= GenericCharacterViewActionSync.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.LoginResp) hash ^= LoginResp.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.LoadWorldProgressResp) hash ^= LoadWorldProgressResp.GetHashCode();
-      hash ^= uiItems_.GetHashCode();
-      hash ^= uiProps_.GetHashCode();
+      if (envelope_ != null) hash ^= Envelope.GetHashCode();
       hash ^= (int) payloadCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -820,7 +999,7 @@ namespace QS.IO.Proto {
         output.WriteRawTag(18);
         output.WriteMessage(Header);
       }
-      if (HasReference) {
+      if (Reference.Length != 0) {
         output.WriteRawTag(82);
         output.WriteString(Reference);
       }
@@ -848,8 +1027,12 @@ namespace QS.IO.Proto {
         output.WriteRawTag(162, 3);
         output.WriteMessage(CombaterStatusSync);
       }
-      if (payloadCase_ == PayloadOneofCase.ScSpawnEvent) {
+      if (envelope_ != null) {
         output.WriteRawTag(162, 6);
+        output.WriteMessage(Envelope);
+      }
+      if (payloadCase_ == PayloadOneofCase.ScSpawnEvent) {
+        output.WriteRawTag(170, 6);
         output.WriteMessage(ScSpawnEvent);
       }
       if (payloadCase_ == PayloadOneofCase.WeaponInstance) {
@@ -880,6 +1063,50 @@ namespace QS.IO.Proto {
         output.WriteRawTag(162, 66);
         output.WriteMessage(CsEventResp);
       }
+      if (payloadCase_ == PayloadOneofCase.Prop) {
+        output.WriteRawTag(242, 66);
+        output.WriteMessage(Prop);
+      }
+      if (payloadCase_ == PayloadOneofCase.CsPickableItem) {
+        output.WriteRawTag(194, 67);
+        output.WriteMessage(CsPickableItem);
+      }
+      if (payloadCase_ == PayloadOneofCase.QuestList) {
+        output.WriteRawTag(202, 67);
+        output.WriteMessage(QuestList);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerQuestStateList) {
+        output.WriteRawTag(210, 67);
+        output.WriteMessage(PlayerQuestStateList);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerStoryContext) {
+        output.WriteRawTag(218, 67);
+        output.WriteMessage(PlayerStoryContext);
+      }
+      if (payloadCase_ == PayloadOneofCase.Quest) {
+        output.WriteRawTag(226, 67);
+        output.WriteMessage(Quest);
+      }
+      if (payloadCase_ == PayloadOneofCase.CombatDataSnapshot) {
+        output.WriteRawTag(234, 67);
+        output.WriteMessage(CombatDataSnapshot);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerCharacter) {
+        output.WriteRawTag(242, 67);
+        output.WriteMessage(PlayerCharacter);
+      }
+      if (payloadCase_ == PayloadOneofCase.AgentCharacter) {
+        output.WriteRawTag(250, 67);
+        output.WriteMessage(AgentCharacter);
+      }
+      if (payloadCase_ == PayloadOneofCase.ArmorInstance) {
+        output.WriteRawTag(130, 68);
+        output.WriteMessage(ArmorInstance);
+      }
+      if (payloadCase_ == PayloadOneofCase.DamageResult) {
+        output.WriteRawTag(138, 68);
+        output.WriteMessage(DamageResult);
+      }
       if (payloadCase_ == PayloadOneofCase.ScGenericCharacterViewAction) {
         output.WriteRawTag(130, 125);
         output.WriteMessage(ScGenericCharacterViewAction);
@@ -887,6 +1114,10 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.ScGenericCharacterAction) {
         output.WriteRawTag(210, 125);
         output.WriteMessage(ScGenericCharacterAction);
+      }
+      if (payloadCase_ == PayloadOneofCase.ScPlayerQuestActionResult) {
+        output.WriteRawTag(218, 125);
+        output.WriteMessage(ScPlayerQuestActionResult);
       }
       if (payloadCase_ == PayloadOneofCase.ScCombaterSync) {
         output.WriteRawTag(194, 187, 1);
@@ -896,8 +1127,10 @@ namespace QS.IO.Proto {
         output.WriteRawTag(146, 188, 1);
         output.WriteMessage(ScTransformSync);
       }
-      uiItems_.WriteTo(output, _repeated_uiItems_codec);
-      uiProps_.WriteTo(output, _repeated_uiProps_codec);
+      if (payloadCase_ == PayloadOneofCase.PlayerInventory) {
+        output.WriteRawTag(130, 250, 1);
+        output.WriteMessage(PlayerInventory);
+      }
       if (payloadCase_ == PayloadOneofCase.GenericCharacterActionResult) {
         output.WriteRawTag(162, 182, 24);
         output.WriteMessage(GenericCharacterActionResult);
@@ -940,7 +1173,7 @@ namespace QS.IO.Proto {
         output.WriteRawTag(18);
         output.WriteMessage(Header);
       }
-      if (HasReference) {
+      if (Reference.Length != 0) {
         output.WriteRawTag(82);
         output.WriteString(Reference);
       }
@@ -968,8 +1201,12 @@ namespace QS.IO.Proto {
         output.WriteRawTag(162, 3);
         output.WriteMessage(CombaterStatusSync);
       }
-      if (payloadCase_ == PayloadOneofCase.ScSpawnEvent) {
+      if (envelope_ != null) {
         output.WriteRawTag(162, 6);
+        output.WriteMessage(Envelope);
+      }
+      if (payloadCase_ == PayloadOneofCase.ScSpawnEvent) {
+        output.WriteRawTag(170, 6);
         output.WriteMessage(ScSpawnEvent);
       }
       if (payloadCase_ == PayloadOneofCase.WeaponInstance) {
@@ -1000,6 +1237,50 @@ namespace QS.IO.Proto {
         output.WriteRawTag(162, 66);
         output.WriteMessage(CsEventResp);
       }
+      if (payloadCase_ == PayloadOneofCase.Prop) {
+        output.WriteRawTag(242, 66);
+        output.WriteMessage(Prop);
+      }
+      if (payloadCase_ == PayloadOneofCase.CsPickableItem) {
+        output.WriteRawTag(194, 67);
+        output.WriteMessage(CsPickableItem);
+      }
+      if (payloadCase_ == PayloadOneofCase.QuestList) {
+        output.WriteRawTag(202, 67);
+        output.WriteMessage(QuestList);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerQuestStateList) {
+        output.WriteRawTag(210, 67);
+        output.WriteMessage(PlayerQuestStateList);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerStoryContext) {
+        output.WriteRawTag(218, 67);
+        output.WriteMessage(PlayerStoryContext);
+      }
+      if (payloadCase_ == PayloadOneofCase.Quest) {
+        output.WriteRawTag(226, 67);
+        output.WriteMessage(Quest);
+      }
+      if (payloadCase_ == PayloadOneofCase.CombatDataSnapshot) {
+        output.WriteRawTag(234, 67);
+        output.WriteMessage(CombatDataSnapshot);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerCharacter) {
+        output.WriteRawTag(242, 67);
+        output.WriteMessage(PlayerCharacter);
+      }
+      if (payloadCase_ == PayloadOneofCase.AgentCharacter) {
+        output.WriteRawTag(250, 67);
+        output.WriteMessage(AgentCharacter);
+      }
+      if (payloadCase_ == PayloadOneofCase.ArmorInstance) {
+        output.WriteRawTag(130, 68);
+        output.WriteMessage(ArmorInstance);
+      }
+      if (payloadCase_ == PayloadOneofCase.DamageResult) {
+        output.WriteRawTag(138, 68);
+        output.WriteMessage(DamageResult);
+      }
       if (payloadCase_ == PayloadOneofCase.ScGenericCharacterViewAction) {
         output.WriteRawTag(130, 125);
         output.WriteMessage(ScGenericCharacterViewAction);
@@ -1007,6 +1288,10 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.ScGenericCharacterAction) {
         output.WriteRawTag(210, 125);
         output.WriteMessage(ScGenericCharacterAction);
+      }
+      if (payloadCase_ == PayloadOneofCase.ScPlayerQuestActionResult) {
+        output.WriteRawTag(218, 125);
+        output.WriteMessage(ScPlayerQuestActionResult);
       }
       if (payloadCase_ == PayloadOneofCase.ScCombaterSync) {
         output.WriteRawTag(194, 187, 1);
@@ -1016,8 +1301,10 @@ namespace QS.IO.Proto {
         output.WriteRawTag(146, 188, 1);
         output.WriteMessage(ScTransformSync);
       }
-      uiItems_.WriteTo(ref output, _repeated_uiItems_codec);
-      uiProps_.WriteTo(ref output, _repeated_uiProps_codec);
+      if (payloadCase_ == PayloadOneofCase.PlayerInventory) {
+        output.WriteRawTag(130, 250, 1);
+        output.WriteMessage(PlayerInventory);
+      }
       if (payloadCase_ == PayloadOneofCase.GenericCharacterActionResult) {
         output.WriteRawTag(162, 182, 24);
         output.WriteMessage(GenericCharacterActionResult);
@@ -1059,7 +1346,7 @@ namespace QS.IO.Proto {
       if (header_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(Header);
       }
-      if (HasReference) {
+      if (Reference.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Reference);
       }
       if (payloadCase_ == PayloadOneofCase.Spawn) {
@@ -1095,17 +1382,56 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.CsEventResp) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(CsEventResp);
       }
+      if (payloadCase_ == PayloadOneofCase.Prop) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Prop);
+      }
+      if (payloadCase_ == PayloadOneofCase.CsPickableItem) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(CsPickableItem);
+      }
+      if (payloadCase_ == PayloadOneofCase.QuestList) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(QuestList);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerQuestStateList) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(PlayerQuestStateList);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerStoryContext) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(PlayerStoryContext);
+      }
+      if (payloadCase_ == PayloadOneofCase.Quest) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Quest);
+      }
+      if (payloadCase_ == PayloadOneofCase.CombatDataSnapshot) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(CombatDataSnapshot);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerCharacter) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(PlayerCharacter);
+      }
+      if (payloadCase_ == PayloadOneofCase.AgentCharacter) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(AgentCharacter);
+      }
+      if (payloadCase_ == PayloadOneofCase.ArmorInstance) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(ArmorInstance);
+      }
+      if (payloadCase_ == PayloadOneofCase.DamageResult) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(DamageResult);
+      }
       if (payloadCase_ == PayloadOneofCase.ScGenericCharacterViewAction) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(ScGenericCharacterViewAction);
       }
       if (payloadCase_ == PayloadOneofCase.ScGenericCharacterAction) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(ScGenericCharacterAction);
       }
+      if (payloadCase_ == PayloadOneofCase.ScPlayerQuestActionResult) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(ScPlayerQuestActionResult);
+      }
       if (payloadCase_ == PayloadOneofCase.ScCombaterSync) {
         size += 3 + pb::CodedOutputStream.ComputeMessageSize(ScCombaterSync);
       }
       if (payloadCase_ == PayloadOneofCase.ScTransformSync) {
         size += 3 + pb::CodedOutputStream.ComputeMessageSize(ScTransformSync);
+      }
+      if (payloadCase_ == PayloadOneofCase.PlayerInventory) {
+        size += 3 + pb::CodedOutputStream.ComputeMessageSize(PlayerInventory);
       }
       if (payloadCase_ == PayloadOneofCase.EventStoryPointsResp) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(EventStoryPointsResp);
@@ -1137,8 +1463,9 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.LoadWorldProgressResp) {
         size += 3 + pb::CodedOutputStream.ComputeMessageSize(LoadWorldProgressResp);
       }
-      size += uiItems_.CalculateSize(_repeated_uiItems_codec);
-      size += uiProps_.CalculateSize(_repeated_uiProps_codec);
+      if (envelope_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Envelope);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -1157,11 +1484,15 @@ namespace QS.IO.Proto {
         }
         Header.MergeFrom(other.Header);
       }
-      if (other.HasReference) {
+      if (other.Reference.Length != 0) {
         Reference = other.Reference;
       }
-      uiItems_.Add(other.uiItems_);
-      uiProps_.Add(other.uiProps_);
+      if (other.envelope_ != null) {
+        if (envelope_ == null) {
+          Envelope = new global::QS.IO.Proto.Msg.V1.Envelope();
+        }
+        Envelope.MergeFrom(other.Envelope);
+      }
       switch (other.PayloadCase) {
         case PayloadOneofCase.Spawn:
           if (Spawn == null) {
@@ -1229,6 +1560,72 @@ namespace QS.IO.Proto {
           }
           CsEventResp.MergeFrom(other.CsEventResp);
           break;
+        case PayloadOneofCase.Prop:
+          if (Prop == null) {
+            Prop = new global::QS.IO.Proto.Model.Item.V1.Prop();
+          }
+          Prop.MergeFrom(other.Prop);
+          break;
+        case PayloadOneofCase.CsPickableItem:
+          if (CsPickableItem == null) {
+            CsPickableItem = new global::QS.IO.Proto.Msg.V1.CS_PickableItem();
+          }
+          CsPickableItem.MergeFrom(other.CsPickableItem);
+          break;
+        case PayloadOneofCase.QuestList:
+          if (QuestList == null) {
+            QuestList = new global::QS.IO.Proto.Model.Quest.V1.QuestList();
+          }
+          QuestList.MergeFrom(other.QuestList);
+          break;
+        case PayloadOneofCase.PlayerQuestStateList:
+          if (PlayerQuestStateList == null) {
+            PlayerQuestStateList = new global::QS.IO.Proto.Model.Player.V1.PlayerQuestStateList();
+          }
+          PlayerQuestStateList.MergeFrom(other.PlayerQuestStateList);
+          break;
+        case PayloadOneofCase.PlayerStoryContext:
+          if (PlayerStoryContext == null) {
+            PlayerStoryContext = new global::QS.IO.Proto.Model.Player.V1.PlayerStoryContext();
+          }
+          PlayerStoryContext.MergeFrom(other.PlayerStoryContext);
+          break;
+        case PayloadOneofCase.Quest:
+          if (Quest == null) {
+            Quest = new global::QS.IO.Proto.Model.Quest.V1.Quest();
+          }
+          Quest.MergeFrom(other.Quest);
+          break;
+        case PayloadOneofCase.CombatDataSnapshot:
+          if (CombatDataSnapshot == null) {
+            CombatDataSnapshot = new global::QS.IO.Proto.Model.Combat.V1.CombatDataSnapshot();
+          }
+          CombatDataSnapshot.MergeFrom(other.CombatDataSnapshot);
+          break;
+        case PayloadOneofCase.PlayerCharacter:
+          if (PlayerCharacter == null) {
+            PlayerCharacter = new global::QS.IO.Proto.Model.Player.V1.PlayerCharacter();
+          }
+          PlayerCharacter.MergeFrom(other.PlayerCharacter);
+          break;
+        case PayloadOneofCase.AgentCharacter:
+          if (AgentCharacter == null) {
+            AgentCharacter = new global::QS.IO.Proto.Model.Character.V1.AgentCharacter();
+          }
+          AgentCharacter.MergeFrom(other.AgentCharacter);
+          break;
+        case PayloadOneofCase.ArmorInstance:
+          if (ArmorInstance == null) {
+            ArmorInstance = new global::QS.IO.Proto.Model.Item.V1.ArmorInstance();
+          }
+          ArmorInstance.MergeFrom(other.ArmorInstance);
+          break;
+        case PayloadOneofCase.DamageResult:
+          if (DamageResult == null) {
+            DamageResult = new global::QS.IO.Proto.Model.Combat.V1.DamageResult();
+          }
+          DamageResult.MergeFrom(other.DamageResult);
+          break;
         case PayloadOneofCase.ScGenericCharacterViewAction:
           if (ScGenericCharacterViewAction == null) {
             ScGenericCharacterViewAction = new global::QS.IO.Proto.Msg.V1.SC_GenericCharacterViewAction();
@@ -1241,6 +1638,12 @@ namespace QS.IO.Proto {
           }
           ScGenericCharacterAction.MergeFrom(other.ScGenericCharacterAction);
           break;
+        case PayloadOneofCase.ScPlayerQuestActionResult:
+          if (ScPlayerQuestActionResult == null) {
+            ScPlayerQuestActionResult = new global::QS.IO.Proto.Msg.V1.ScPlayerQuestActionResult();
+          }
+          ScPlayerQuestActionResult.MergeFrom(other.ScPlayerQuestActionResult);
+          break;
         case PayloadOneofCase.ScCombaterSync:
           if (ScCombaterSync == null) {
             ScCombaterSync = new global::QS.IO.Proto.Msg.V1.SC_CombaterSync();
@@ -1252,6 +1655,12 @@ namespace QS.IO.Proto {
             ScTransformSync = new global::QS.IO.Proto.Msg.V1.SC_TransformSync();
           }
           ScTransformSync.MergeFrom(other.ScTransformSync);
+          break;
+        case PayloadOneofCase.PlayerInventory:
+          if (PlayerInventory == null) {
+            PlayerInventory = new global::QS.IO.Proto.Model.Player.V1.PlayerInventory();
+          }
+          PlayerInventory.MergeFrom(other.PlayerInventory);
           break;
         case PayloadOneofCase.EventStoryPointsResp:
           if (EventStoryPointsResp == null) {
@@ -1400,6 +1809,13 @@ namespace QS.IO.Proto {
             break;
           }
           case 802: {
+            if (envelope_ == null) {
+              Envelope = new global::QS.IO.Proto.Msg.V1.Envelope();
+            }
+            input.ReadMessage(Envelope);
+            break;
+          }
+          case 810: {
             global::QS.IO.Proto.Msg.V1.SC_SpawnEvent subBuilder = new global::QS.IO.Proto.Msg.V1.SC_SpawnEvent();
             if (payloadCase_ == PayloadOneofCase.ScSpawnEvent) {
               subBuilder.MergeFrom(ScSpawnEvent);
@@ -1471,6 +1887,105 @@ namespace QS.IO.Proto {
             CsEventResp = subBuilder;
             break;
           }
+          case 8562: {
+            global::QS.IO.Proto.Model.Item.V1.Prop subBuilder = new global::QS.IO.Proto.Model.Item.V1.Prop();
+            if (payloadCase_ == PayloadOneofCase.Prop) {
+              subBuilder.MergeFrom(Prop);
+            }
+            input.ReadMessage(subBuilder);
+            Prop = subBuilder;
+            break;
+          }
+          case 8642: {
+            global::QS.IO.Proto.Msg.V1.CS_PickableItem subBuilder = new global::QS.IO.Proto.Msg.V1.CS_PickableItem();
+            if (payloadCase_ == PayloadOneofCase.CsPickableItem) {
+              subBuilder.MergeFrom(CsPickableItem);
+            }
+            input.ReadMessage(subBuilder);
+            CsPickableItem = subBuilder;
+            break;
+          }
+          case 8650: {
+            global::QS.IO.Proto.Model.Quest.V1.QuestList subBuilder = new global::QS.IO.Proto.Model.Quest.V1.QuestList();
+            if (payloadCase_ == PayloadOneofCase.QuestList) {
+              subBuilder.MergeFrom(QuestList);
+            }
+            input.ReadMessage(subBuilder);
+            QuestList = subBuilder;
+            break;
+          }
+          case 8658: {
+            global::QS.IO.Proto.Model.Player.V1.PlayerQuestStateList subBuilder = new global::QS.IO.Proto.Model.Player.V1.PlayerQuestStateList();
+            if (payloadCase_ == PayloadOneofCase.PlayerQuestStateList) {
+              subBuilder.MergeFrom(PlayerQuestStateList);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerQuestStateList = subBuilder;
+            break;
+          }
+          case 8666: {
+            global::QS.IO.Proto.Model.Player.V1.PlayerStoryContext subBuilder = new global::QS.IO.Proto.Model.Player.V1.PlayerStoryContext();
+            if (payloadCase_ == PayloadOneofCase.PlayerStoryContext) {
+              subBuilder.MergeFrom(PlayerStoryContext);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerStoryContext = subBuilder;
+            break;
+          }
+          case 8674: {
+            global::QS.IO.Proto.Model.Quest.V1.Quest subBuilder = new global::QS.IO.Proto.Model.Quest.V1.Quest();
+            if (payloadCase_ == PayloadOneofCase.Quest) {
+              subBuilder.MergeFrom(Quest);
+            }
+            input.ReadMessage(subBuilder);
+            Quest = subBuilder;
+            break;
+          }
+          case 8682: {
+            global::QS.IO.Proto.Model.Combat.V1.CombatDataSnapshot subBuilder = new global::QS.IO.Proto.Model.Combat.V1.CombatDataSnapshot();
+            if (payloadCase_ == PayloadOneofCase.CombatDataSnapshot) {
+              subBuilder.MergeFrom(CombatDataSnapshot);
+            }
+            input.ReadMessage(subBuilder);
+            CombatDataSnapshot = subBuilder;
+            break;
+          }
+          case 8690: {
+            global::QS.IO.Proto.Model.Player.V1.PlayerCharacter subBuilder = new global::QS.IO.Proto.Model.Player.V1.PlayerCharacter();
+            if (payloadCase_ == PayloadOneofCase.PlayerCharacter) {
+              subBuilder.MergeFrom(PlayerCharacter);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerCharacter = subBuilder;
+            break;
+          }
+          case 8698: {
+            global::QS.IO.Proto.Model.Character.V1.AgentCharacter subBuilder = new global::QS.IO.Proto.Model.Character.V1.AgentCharacter();
+            if (payloadCase_ == PayloadOneofCase.AgentCharacter) {
+              subBuilder.MergeFrom(AgentCharacter);
+            }
+            input.ReadMessage(subBuilder);
+            AgentCharacter = subBuilder;
+            break;
+          }
+          case 8706: {
+            global::QS.IO.Proto.Model.Item.V1.ArmorInstance subBuilder = new global::QS.IO.Proto.Model.Item.V1.ArmorInstance();
+            if (payloadCase_ == PayloadOneofCase.ArmorInstance) {
+              subBuilder.MergeFrom(ArmorInstance);
+            }
+            input.ReadMessage(subBuilder);
+            ArmorInstance = subBuilder;
+            break;
+          }
+          case 8714: {
+            global::QS.IO.Proto.Model.Combat.V1.DamageResult subBuilder = new global::QS.IO.Proto.Model.Combat.V1.DamageResult();
+            if (payloadCase_ == PayloadOneofCase.DamageResult) {
+              subBuilder.MergeFrom(DamageResult);
+            }
+            input.ReadMessage(subBuilder);
+            DamageResult = subBuilder;
+            break;
+          }
           case 16002: {
             global::QS.IO.Proto.Msg.V1.SC_GenericCharacterViewAction subBuilder = new global::QS.IO.Proto.Msg.V1.SC_GenericCharacterViewAction();
             if (payloadCase_ == PayloadOneofCase.ScGenericCharacterViewAction) {
@@ -1487,6 +2002,15 @@ namespace QS.IO.Proto {
             }
             input.ReadMessage(subBuilder);
             ScGenericCharacterAction = subBuilder;
+            break;
+          }
+          case 16090: {
+            global::QS.IO.Proto.Msg.V1.ScPlayerQuestActionResult subBuilder = new global::QS.IO.Proto.Msg.V1.ScPlayerQuestActionResult();
+            if (payloadCase_ == PayloadOneofCase.ScPlayerQuestActionResult) {
+              subBuilder.MergeFrom(ScPlayerQuestActionResult);
+            }
+            input.ReadMessage(subBuilder);
+            ScPlayerQuestActionResult = subBuilder;
             break;
           }
           case 24002: {
@@ -1507,12 +2031,13 @@ namespace QS.IO.Proto {
             ScTransformSync = subBuilder;
             break;
           }
-          case 40082: {
-            uiItems_.AddEntriesFrom(input, _repeated_uiItems_codec);
-            break;
-          }
-          case 40162: {
-            uiProps_.AddEntriesFrom(input, _repeated_uiProps_codec);
+          case 32002: {
+            global::QS.IO.Proto.Model.Player.V1.PlayerInventory subBuilder = new global::QS.IO.Proto.Model.Player.V1.PlayerInventory();
+            if (payloadCase_ == PayloadOneofCase.PlayerInventory) {
+              subBuilder.MergeFrom(PlayerInventory);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerInventory = subBuilder;
             break;
           }
           case 400162: {
@@ -1663,6 +2188,13 @@ namespace QS.IO.Proto {
             break;
           }
           case 802: {
+            if (envelope_ == null) {
+              Envelope = new global::QS.IO.Proto.Msg.V1.Envelope();
+            }
+            input.ReadMessage(Envelope);
+            break;
+          }
+          case 810: {
             global::QS.IO.Proto.Msg.V1.SC_SpawnEvent subBuilder = new global::QS.IO.Proto.Msg.V1.SC_SpawnEvent();
             if (payloadCase_ == PayloadOneofCase.ScSpawnEvent) {
               subBuilder.MergeFrom(ScSpawnEvent);
@@ -1734,6 +2266,105 @@ namespace QS.IO.Proto {
             CsEventResp = subBuilder;
             break;
           }
+          case 8562: {
+            global::QS.IO.Proto.Model.Item.V1.Prop subBuilder = new global::QS.IO.Proto.Model.Item.V1.Prop();
+            if (payloadCase_ == PayloadOneofCase.Prop) {
+              subBuilder.MergeFrom(Prop);
+            }
+            input.ReadMessage(subBuilder);
+            Prop = subBuilder;
+            break;
+          }
+          case 8642: {
+            global::QS.IO.Proto.Msg.V1.CS_PickableItem subBuilder = new global::QS.IO.Proto.Msg.V1.CS_PickableItem();
+            if (payloadCase_ == PayloadOneofCase.CsPickableItem) {
+              subBuilder.MergeFrom(CsPickableItem);
+            }
+            input.ReadMessage(subBuilder);
+            CsPickableItem = subBuilder;
+            break;
+          }
+          case 8650: {
+            global::QS.IO.Proto.Model.Quest.V1.QuestList subBuilder = new global::QS.IO.Proto.Model.Quest.V1.QuestList();
+            if (payloadCase_ == PayloadOneofCase.QuestList) {
+              subBuilder.MergeFrom(QuestList);
+            }
+            input.ReadMessage(subBuilder);
+            QuestList = subBuilder;
+            break;
+          }
+          case 8658: {
+            global::QS.IO.Proto.Model.Player.V1.PlayerQuestStateList subBuilder = new global::QS.IO.Proto.Model.Player.V1.PlayerQuestStateList();
+            if (payloadCase_ == PayloadOneofCase.PlayerQuestStateList) {
+              subBuilder.MergeFrom(PlayerQuestStateList);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerQuestStateList = subBuilder;
+            break;
+          }
+          case 8666: {
+            global::QS.IO.Proto.Model.Player.V1.PlayerStoryContext subBuilder = new global::QS.IO.Proto.Model.Player.V1.PlayerStoryContext();
+            if (payloadCase_ == PayloadOneofCase.PlayerStoryContext) {
+              subBuilder.MergeFrom(PlayerStoryContext);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerStoryContext = subBuilder;
+            break;
+          }
+          case 8674: {
+            global::QS.IO.Proto.Model.Quest.V1.Quest subBuilder = new global::QS.IO.Proto.Model.Quest.V1.Quest();
+            if (payloadCase_ == PayloadOneofCase.Quest) {
+              subBuilder.MergeFrom(Quest);
+            }
+            input.ReadMessage(subBuilder);
+            Quest = subBuilder;
+            break;
+          }
+          case 8682: {
+            global::QS.IO.Proto.Model.Combat.V1.CombatDataSnapshot subBuilder = new global::QS.IO.Proto.Model.Combat.V1.CombatDataSnapshot();
+            if (payloadCase_ == PayloadOneofCase.CombatDataSnapshot) {
+              subBuilder.MergeFrom(CombatDataSnapshot);
+            }
+            input.ReadMessage(subBuilder);
+            CombatDataSnapshot = subBuilder;
+            break;
+          }
+          case 8690: {
+            global::QS.IO.Proto.Model.Player.V1.PlayerCharacter subBuilder = new global::QS.IO.Proto.Model.Player.V1.PlayerCharacter();
+            if (payloadCase_ == PayloadOneofCase.PlayerCharacter) {
+              subBuilder.MergeFrom(PlayerCharacter);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerCharacter = subBuilder;
+            break;
+          }
+          case 8698: {
+            global::QS.IO.Proto.Model.Character.V1.AgentCharacter subBuilder = new global::QS.IO.Proto.Model.Character.V1.AgentCharacter();
+            if (payloadCase_ == PayloadOneofCase.AgentCharacter) {
+              subBuilder.MergeFrom(AgentCharacter);
+            }
+            input.ReadMessage(subBuilder);
+            AgentCharacter = subBuilder;
+            break;
+          }
+          case 8706: {
+            global::QS.IO.Proto.Model.Item.V1.ArmorInstance subBuilder = new global::QS.IO.Proto.Model.Item.V1.ArmorInstance();
+            if (payloadCase_ == PayloadOneofCase.ArmorInstance) {
+              subBuilder.MergeFrom(ArmorInstance);
+            }
+            input.ReadMessage(subBuilder);
+            ArmorInstance = subBuilder;
+            break;
+          }
+          case 8714: {
+            global::QS.IO.Proto.Model.Combat.V1.DamageResult subBuilder = new global::QS.IO.Proto.Model.Combat.V1.DamageResult();
+            if (payloadCase_ == PayloadOneofCase.DamageResult) {
+              subBuilder.MergeFrom(DamageResult);
+            }
+            input.ReadMessage(subBuilder);
+            DamageResult = subBuilder;
+            break;
+          }
           case 16002: {
             global::QS.IO.Proto.Msg.V1.SC_GenericCharacterViewAction subBuilder = new global::QS.IO.Proto.Msg.V1.SC_GenericCharacterViewAction();
             if (payloadCase_ == PayloadOneofCase.ScGenericCharacterViewAction) {
@@ -1750,6 +2381,15 @@ namespace QS.IO.Proto {
             }
             input.ReadMessage(subBuilder);
             ScGenericCharacterAction = subBuilder;
+            break;
+          }
+          case 16090: {
+            global::QS.IO.Proto.Msg.V1.ScPlayerQuestActionResult subBuilder = new global::QS.IO.Proto.Msg.V1.ScPlayerQuestActionResult();
+            if (payloadCase_ == PayloadOneofCase.ScPlayerQuestActionResult) {
+              subBuilder.MergeFrom(ScPlayerQuestActionResult);
+            }
+            input.ReadMessage(subBuilder);
+            ScPlayerQuestActionResult = subBuilder;
             break;
           }
           case 24002: {
@@ -1770,12 +2410,13 @@ namespace QS.IO.Proto {
             ScTransformSync = subBuilder;
             break;
           }
-          case 40082: {
-            uiItems_.AddEntriesFrom(ref input, _repeated_uiItems_codec);
-            break;
-          }
-          case 40162: {
-            uiProps_.AddEntriesFrom(ref input, _repeated_uiProps_codec);
+          case 32002: {
+            global::QS.IO.Proto.Model.Player.V1.PlayerInventory subBuilder = new global::QS.IO.Proto.Model.Player.V1.PlayerInventory();
+            if (payloadCase_ == PayloadOneofCase.PlayerInventory) {
+              subBuilder.MergeFrom(PlayerInventory);
+            }
+            input.ReadMessage(subBuilder);
+            PlayerInventory = subBuilder;
             break;
           }
           case 400162: {
@@ -1859,7 +2500,6 @@ namespace QS.IO.Proto {
       {
         private static readonly pb::MessageParser<RespHeader> _parser = new pb::MessageParser<RespHeader>(() => new RespHeader());
         private pb::UnknownFieldSet _unknownFields;
-        private int _hasBits0;
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pb::MessageParser<RespHeader> Parser { get { return _parser; } }
@@ -1887,7 +2527,6 @@ namespace QS.IO.Proto {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public RespHeader(RespHeader other) : this() {
-          _hasBits0 = other._hasBits0;
           path_ = other.path_;
           tag_ = other.tag_;
           timestamp_ = other.timestamp_;
@@ -1904,150 +2543,62 @@ namespace QS.IO.Proto {
 
         /// <summary>Field number for the "path" field.</summary>
         public const int PathFieldNumber = 1;
-        private readonly static string PathDefaultValue = "";
-
-        private string path_;
-        /// <summary>
-        /// api标识, 用于请求响应模型或通知模型标识一个 api
-        /// </summary>
+        private string path_ = "";
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public string Path {
-          get { return path_ ?? PathDefaultValue; }
+          get { return path_; }
           set {
             path_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
           }
         }
-        /// <summary>Gets whether the "path" field is set</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public bool HasPath {
-          get { return path_ != null; }
-        }
-        /// <summary>Clears the value of the "path" field</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public void ClearPath() {
-          path_ = null;
-        }
 
         /// <summary>Field number for the "tag" field.</summary>
         public const int TagFieldNumber = 2;
-        private readonly static string TagDefaultValue = "";
-
-        private string tag_;
-        /// <summary>
-        /// 消息id，用于唯一确定一个消息或者是一个流
-        /// </summary>
+        private string tag_ = "";
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public string Tag {
-          get { return tag_ ?? TagDefaultValue; }
+          get { return tag_; }
           set {
             tag_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
           }
         }
-        /// <summary>Gets whether the "tag" field is set</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public bool HasTag {
-          get { return tag_ != null; }
-        }
-        /// <summary>Clears the value of the "tag" field</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public void ClearTag() {
-          tag_ = null;
-        }
 
         /// <summary>Field number for the "timestamp" field.</summary>
         public const int TimestampFieldNumber = 3;
-        private readonly static long TimestampDefaultValue = 0L;
-
         private long timestamp_;
-        /// <summary>
-        /// 消息的Unix 时间戳
-        /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public long Timestamp {
-          get { if ((_hasBits0 & 1) != 0) { return timestamp_; } else { return TimestampDefaultValue; } }
+          get { return timestamp_; }
           set {
-            _hasBits0 |= 1;
             timestamp_ = value;
           }
-        }
-        /// <summary>Gets whether the "timestamp" field is set</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public bool HasTimestamp {
-          get { return (_hasBits0 & 1) != 0; }
-        }
-        /// <summary>Clears the value of the "timestamp" field</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public void ClearTimestamp() {
-          _hasBits0 &= ~1;
         }
 
         /// <summary>Field number for the "type" field.</summary>
         public const int TypeFieldNumber = 4;
-        private readonly static global::QS.IO.Proto.RespType TypeDefaultValue = global::QS.IO.Proto.RespType.Unspecified;
-
-        private global::QS.IO.Proto.RespType type_;
-        /// <summary>
-        /// 响应消息的工作模式
-        /// </summary>
+        private global::QS.IO.Proto.RespType type_ = global::QS.IO.Proto.RespType.Unspecified;
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public global::QS.IO.Proto.RespType Type {
-          get { if ((_hasBits0 & 2) != 0) { return type_; } else { return TypeDefaultValue; } }
+          get { return type_; }
           set {
-            _hasBits0 |= 2;
             type_ = value;
           }
-        }
-        /// <summary>Gets whether the "type" field is set</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public bool HasType {
-          get { return (_hasBits0 & 2) != 0; }
-        }
-        /// <summary>Clears the value of the "type" field</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public void ClearType() {
-          _hasBits0 &= ~2;
         }
 
         /// <summary>Field number for the "end_of_stream" field.</summary>
         public const int EndOfStreamFieldNumber = 5;
-        private readonly static bool EndOfStreamDefaultValue = false;
-
         private bool endOfStream_;
-        /// <summary>
-        /// 是否停止发送流消息，消息内部自已存在简单的生命周期，避免业务逻辑四处通知全局状态
-        /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public bool EndOfStream {
-          get { if ((_hasBits0 & 4) != 0) { return endOfStream_; } else { return EndOfStreamDefaultValue; } }
+          get { return endOfStream_; }
           set {
-            _hasBits0 |= 4;
             endOfStream_ = value;
           }
-        }
-        /// <summary>Gets whether the "end_of_stream" field is set</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public bool HasEndOfStream {
-          get { return (_hasBits0 & 4) != 0; }
-        }
-        /// <summary>Clears the value of the "end_of_stream" field</summary>
-        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-        public void ClearEndOfStream() {
-          _hasBits0 &= ~4;
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -2077,11 +2628,11 @@ namespace QS.IO.Proto {
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override int GetHashCode() {
           int hash = 1;
-          if (HasPath) hash ^= Path.GetHashCode();
-          if (HasTag) hash ^= Tag.GetHashCode();
-          if (HasTimestamp) hash ^= Timestamp.GetHashCode();
-          if (HasType) hash ^= Type.GetHashCode();
-          if (HasEndOfStream) hash ^= EndOfStream.GetHashCode();
+          if (Path.Length != 0) hash ^= Path.GetHashCode();
+          if (Tag.Length != 0) hash ^= Tag.GetHashCode();
+          if (Timestamp != 0L) hash ^= Timestamp.GetHashCode();
+          if (Type != global::QS.IO.Proto.RespType.Unspecified) hash ^= Type.GetHashCode();
+          if (EndOfStream != false) hash ^= EndOfStream.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -2100,23 +2651,23 @@ namespace QS.IO.Proto {
         #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
           output.WriteRawMessage(this);
         #else
-          if (HasPath) {
+          if (Path.Length != 0) {
             output.WriteRawTag(10);
             output.WriteString(Path);
           }
-          if (HasTag) {
+          if (Tag.Length != 0) {
             output.WriteRawTag(18);
             output.WriteString(Tag);
           }
-          if (HasTimestamp) {
+          if (Timestamp != 0L) {
             output.WriteRawTag(24);
             output.WriteInt64(Timestamp);
           }
-          if (HasType) {
+          if (Type != global::QS.IO.Proto.RespType.Unspecified) {
             output.WriteRawTag(32);
             output.WriteEnum((int) Type);
           }
-          if (HasEndOfStream) {
+          if (EndOfStream != false) {
             output.WriteRawTag(40);
             output.WriteBool(EndOfStream);
           }
@@ -2130,23 +2681,23 @@ namespace QS.IO.Proto {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-          if (HasPath) {
+          if (Path.Length != 0) {
             output.WriteRawTag(10);
             output.WriteString(Path);
           }
-          if (HasTag) {
+          if (Tag.Length != 0) {
             output.WriteRawTag(18);
             output.WriteString(Tag);
           }
-          if (HasTimestamp) {
+          if (Timestamp != 0L) {
             output.WriteRawTag(24);
             output.WriteInt64(Timestamp);
           }
-          if (HasType) {
+          if (Type != global::QS.IO.Proto.RespType.Unspecified) {
             output.WriteRawTag(32);
             output.WriteEnum((int) Type);
           }
-          if (HasEndOfStream) {
+          if (EndOfStream != false) {
             output.WriteRawTag(40);
             output.WriteBool(EndOfStream);
           }
@@ -2160,19 +2711,19 @@ namespace QS.IO.Proto {
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public int CalculateSize() {
           int size = 0;
-          if (HasPath) {
+          if (Path.Length != 0) {
             size += 1 + pb::CodedOutputStream.ComputeStringSize(Path);
           }
-          if (HasTag) {
+          if (Tag.Length != 0) {
             size += 1 + pb::CodedOutputStream.ComputeStringSize(Tag);
           }
-          if (HasTimestamp) {
+          if (Timestamp != 0L) {
             size += 1 + pb::CodedOutputStream.ComputeInt64Size(Timestamp);
           }
-          if (HasType) {
+          if (Type != global::QS.IO.Proto.RespType.Unspecified) {
             size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Type);
           }
-          if (HasEndOfStream) {
+          if (EndOfStream != false) {
             size += 1 + 1;
           }
           if (_unknownFields != null) {
@@ -2187,19 +2738,19 @@ namespace QS.IO.Proto {
           if (other == null) {
             return;
           }
-          if (other.HasPath) {
+          if (other.Path.Length != 0) {
             Path = other.Path;
           }
-          if (other.HasTag) {
+          if (other.Tag.Length != 0) {
             Tag = other.Tag;
           }
-          if (other.HasTimestamp) {
+          if (other.Timestamp != 0L) {
             Timestamp = other.Timestamp;
           }
-          if (other.HasType) {
+          if (other.Type != global::QS.IO.Proto.RespType.Unspecified) {
             Type = other.Type;
           }
-          if (other.HasEndOfStream) {
+          if (other.EndOfStream != false) {
             EndOfStream = other.EndOfStream;
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);

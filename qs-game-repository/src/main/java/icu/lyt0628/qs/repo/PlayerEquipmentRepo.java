@@ -5,5 +5,5 @@ import org.springframework.data.mongodb.repository.ReactiveMongoRepository;
 import reactor.core.publisher.Mono;
 
 public interface PlayerEquipmentRepo extends ReactiveMongoRepository<PlayerEquipment, String> {
-
+    Mono<PlayerEquipment> findByPlayerId(String playerId);
 }

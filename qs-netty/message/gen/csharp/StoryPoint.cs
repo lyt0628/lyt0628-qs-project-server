@@ -26,7 +26,7 @@ namespace QS.IO.Proto.Model.Story.V1 {
           string.Concat(
             "CiBtb2RlbC9zdG9yeS92MS9zdG9yeV9wb2ludC5wcm90bxIUcHJvdG8ubW9k",
             "ZWwuc3RvcnkudjEaHm1vZGVsL3BoeXNpY3MvdjEvdmVjdG9yMy5wcm90bxoY",
-            "bW9kZWwvdjEvdHJhbnNmb3JtLnByb3RvIqMJCgpTdG9yeVBvaW50Eg4KAmlk",
+            "bW9kZWwvdjEvdHJhbnNmb3JtLnByb3RvIscJCgpTdG9yeVBvaW50Eg4KAmlk",
             "GAEgASgJUgJpZBJDCgR0eXBlGAIgASgOMi8ucHJvdG8ubW9kZWwuc3Rvcnku",
             "djEuU3RvcnlQb2ludC5TdG9yeVBvaW50VHlwZVIEdHlwZRIqChFhZGphY2Vu",
             "dF9ub2RlX2lkcxgDIAMoCVIPYWRqYWNlbnROb2RlSWRzEl0KD2luaXRfdHJh",
@@ -35,38 +35,39 @@ namespace QS.IO.Proto.Model.Story.V1 {
             "YWxfdHJhbnNmb3JtcxgLIAMoCzI1LnByb3RvLm1vZGVsLnN0b3J5LnYxLlN0",
             "b3J5UG9pbnQuRmluYWxUcmFuc2Zvcm1zRW50cnlSD2ZpbmFsVHJhbnNmb3Jt",
             "cxIpChBjb250cm9sX2VudGl0aWVzGAwgAygJUg9jb250cm9sRW50aXRpZXMS",
-            "JwoOcGVyZm9ybWFuY2VfaWQYMiABKAlIAFINcGVyZm9ybWFuY2VJZBJzCh11",
-            "bnRpbF9kZWZlYXRfc3RvcnlfcG9pbnRfZGF0YRg8IAEoCzIvLnByb3RvLm1v",
-            "ZGVsLnN0b3J5LnYxLlVudGlsRGVmZWF0U3RvcnlQb2ludERhdGFIAFIZdW50",
-            "aWxEZWZlYXRTdG9yeVBvaW50RGF0YRKCAQoidW50aWxfaW50ZXJhY3Rpb25f",
-            "c3RvcnlfcG9pbnRfZGF0YRhGIAEoCzI0LnByb3RvLm1vZGVsLnN0b3J5LnYx",
-            "LlVudGlsSW50ZXJhY3Rpb25TdG9yeVBvaW50RGF0YUgAUh51bnRpbEludGVy",
-            "YWN0aW9uU3RvcnlQb2ludERhdGESeQofdW50aWxfcG9zaXRpb25fc3Rvcnlf",
-            "cG9pbnRfZGF0YRhQIAEoCzIxLnByb3RvLm1vZGVsLnN0b3J5LnYxLlVudGls",
-            "UG9zaXRpb25TdG9yeVBvaW50RGF0YUgAUht1bnRpbFBvc2l0aW9uU3RvcnlQ",
-            "b2ludERhdGEaXAoTSW5pdFRyYW5zZm9ybXNFbnRyeRIQCgNrZXkYASABKAlS",
-            "A2tleRIvCgV2YWx1ZRgCIAEoCzIZLnByb3RvLm1vZGVsLnYxLlRyYW5zZm9y",
-            "bVIFdmFsdWU6AjgBGl0KFEZpbmFsVHJhbnNmb3Jtc0VudHJ5EhAKA2tleRgB",
-            "IAEoCVIDa2V5Ei8KBXZhbHVlGAIgASgLMhkucHJvdG8ubW9kZWwudjEuVHJh",
-            "bnNmb3JtUgV2YWx1ZToCOAEixAEKDlN0b3J5UG9pbnRUeXBlEiAKHFNUT1JZ",
-            "X1BPSU5UX1RZUEVfVU5TUEVDSUZJRUQQABIgChxTVE9SWV9QT0lOVF9UWVBF",
-            "X1BFUkZPUk1BTkNFEAESIQodU1RPUllfUE9JTlRfVFlQRV9VTlRJTF9ERUZF",
-            "QVQQAhImCiJTVE9SWV9QT0lOVF9UWVBFX1VOVElMX0lOVEVSQUNUSU9OEAMS",
-            "IwofU1RPUllfUE9JTlRfVFlQRV9VTlRJTF9QT1NJVElPThAEQgYKBGRhdGEi",
-            "OgoZVW50aWxEZWZlYXRTdG9yeVBvaW50RGF0YRIdCgp0YXJnZXRfaWRzGAEg",
-            "AygJUgl0YXJnZXRJZHMiSQoeVW50aWxJbnRlcmFjdGlvblN0b3J5UG9pbnRE",
-            "YXRhEicKD2ludGVyYWN0aW9uX2lkcxgBIAMoCVIOaW50ZXJhY3Rpb25JZHMi",
-            "dgobVW50aWxQb3NpdGlvblN0b3J5UG9pbnREYXRhEjsKCHBvc2l0aW9uGAEg",
-            "ASgLMh8ucHJvdG8ubW9kZWwucGh5c2ljcy52MS5WZWN0b3IzUghwb3NpdGlv",
-            "bhIaCghkaXN0YW5jZRgCIAEoAlIIZGlzdGFuY2VCrwEKI2ljdS5seXQwNjI4",
-            "LnFzLnByb3RvLm1vZGVsLnN0b3J5LnYxQg9TdG9yeVBvaW50UHJvdG9QAaIC",
-            "A1BNU6oCGlFTLklPLlByb3RvLk1vZGVsLlN0b3J5LlYxygIUUHJvdG9cTW9k",
-            "ZWxcU3RvcnlcVjHiAiBQcm90b1xNb2RlbFxTdG9yeVxWMVxHUEJNZXRhZGF0",
-            "YeoCF1Byb3RvOjpNb2RlbDo6U3Rvcnk6OlYx"));
+            "JwoOcGVyZm9ybWFuY2VfaWQYMiABKAlIAFINcGVyZm9ybWFuY2VJZBIiCgxw",
+            "ZXJmX3RyZWVfaWQYMyABKAlIAFIKcGVyZlRyZWVJZBJzCh11bnRpbF9kZWZl",
+            "YXRfc3RvcnlfcG9pbnRfZGF0YRg8IAEoCzIvLnByb3RvLm1vZGVsLnN0b3J5",
+            "LnYxLlVudGlsRGVmZWF0U3RvcnlQb2ludERhdGFIAFIZdW50aWxEZWZlYXRT",
+            "dG9yeVBvaW50RGF0YRKCAQoidW50aWxfaW50ZXJhY3Rpb25fc3RvcnlfcG9p",
+            "bnRfZGF0YRhGIAEoCzI0LnByb3RvLm1vZGVsLnN0b3J5LnYxLlVudGlsSW50",
+            "ZXJhY3Rpb25TdG9yeVBvaW50RGF0YUgAUh51bnRpbEludGVyYWN0aW9uU3Rv",
+            "cnlQb2ludERhdGESeQofdW50aWxfcG9zaXRpb25fc3RvcnlfcG9pbnRfZGF0",
+            "YRhQIAEoCzIxLnByb3RvLm1vZGVsLnN0b3J5LnYxLlVudGlsUG9zaXRpb25T",
+            "dG9yeVBvaW50RGF0YUgAUht1bnRpbFBvc2l0aW9uU3RvcnlQb2ludERhdGEa",
+            "XAoTSW5pdFRyYW5zZm9ybXNFbnRyeRIQCgNrZXkYASABKAlSA2tleRIvCgV2",
+            "YWx1ZRgCIAEoCzIZLnByb3RvLm1vZGVsLnYxLlRyYW5zZm9ybVIFdmFsdWU6",
+            "AjgBGl0KFEZpbmFsVHJhbnNmb3Jtc0VudHJ5EhAKA2tleRgBIAEoCVIDa2V5",
+            "Ei8KBXZhbHVlGAIgASgLMhkucHJvdG8ubW9kZWwudjEuVHJhbnNmb3JtUgV2",
+            "YWx1ZToCOAEixAEKDlN0b3J5UG9pbnRUeXBlEiAKHFNUT1JZX1BPSU5UX1RZ",
+            "UEVfVU5TUEVDSUZJRUQQABIgChxTVE9SWV9QT0lOVF9UWVBFX1BFUkZPUk1B",
+            "TkNFEAESIQodU1RPUllfUE9JTlRfVFlQRV9VTlRJTF9ERUZFQVQQAhImCiJT",
+            "VE9SWV9QT0lOVF9UWVBFX1VOVElMX0lOVEVSQUNUSU9OEAMSIwofU1RPUllf",
+            "UE9JTlRfVFlQRV9VTlRJTF9QT1NJVElPThAEQgYKBGRhdGEiOgoZVW50aWxE",
+            "ZWZlYXRTdG9yeVBvaW50RGF0YRIdCgp0YXJnZXRfaWRzGAEgAygJUgl0YXJn",
+            "ZXRJZHMiSQoeVW50aWxJbnRlcmFjdGlvblN0b3J5UG9pbnREYXRhEicKD2lu",
+            "dGVyYWN0aW9uX2lkcxgBIAMoCVIOaW50ZXJhY3Rpb25JZHMidgobVW50aWxQ",
+            "b3NpdGlvblN0b3J5UG9pbnREYXRhEjsKCHBvc2l0aW9uGAEgASgLMh8ucHJv",
+            "dG8ubW9kZWwucGh5c2ljcy52MS5WZWN0b3IzUghwb3NpdGlvbhIaCghkaXN0",
+            "YW5jZRgCIAEoAlIIZGlzdGFuY2VCrwEKI2ljdS5seXQwNjI4LnFzLnByb3Rv",
+            "Lm1vZGVsLnN0b3J5LnYxQg9TdG9yeVBvaW50UHJvdG9QAaICA1BNU6oCGlFT",
+            "LklPLlByb3RvLk1vZGVsLlN0b3J5LlYxygIUUHJvdG9cTW9kZWxcU3Rvcnlc",
+            "VjHiAiBQcm90b1xNb2RlbFxTdG9yeVxWMVxHUEJNZXRhZGF0YeoCF1Byb3Rv",
+            "OjpNb2RlbDo6U3Rvcnk6OlYx"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Physics.V1.Vector3Reflection.Descriptor, global::QS.IO.Proto.Model.V1.TransformReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Story.V1.StoryPoint), global::QS.IO.Proto.Model.Story.V1.StoryPoint.Parser, new[]{ "Id", "Type", "AdjacentNodeIds", "InitTransforms", "FinalTransforms", "ControlEntities", "PerformanceId", "UntilDefeatStoryPointData", "UntilInteractionStoryPointData", "UntilPositionStoryPointData" }, new[]{ "Data" }, new[]{ typeof(global::QS.IO.Proto.Model.Story.V1.StoryPoint.Types.StoryPointType) }, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Story.V1.StoryPoint), global::QS.IO.Proto.Model.Story.V1.StoryPoint.Parser, new[]{ "Id", "Type", "AdjacentNodeIds", "InitTransforms", "FinalTransforms", "ControlEntities", "PerformanceId", "PerfTreeId", "UntilDefeatStoryPointData", "UntilInteractionStoryPointData", "UntilPositionStoryPointData" }, new[]{ "Data" }, new[]{ typeof(global::QS.IO.Proto.Model.Story.V1.StoryPoint.Types.StoryPointType) }, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Story.V1.UntilDefeatStoryPointData), global::QS.IO.Proto.Model.Story.V1.UntilDefeatStoryPointData.Parser, new[]{ "TargetIds" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Story.V1.UntilInteractionStoryPointData), global::QS.IO.Proto.Model.Story.V1.UntilInteractionStoryPointData.Parser, new[]{ "InteractionIds" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Story.V1.UntilPositionStoryPointData), global::QS.IO.Proto.Model.Story.V1.UntilPositionStoryPointData.Parser, new[]{ "Position", "Distance" }, null, null, null, null)
@@ -122,6 +123,9 @@ namespace QS.IO.Proto.Model.Story.V1 {
       switch (other.DataCase) {
         case DataOneofCase.PerformanceId:
           PerformanceId = other.PerformanceId;
+          break;
+        case DataOneofCase.PerfTreeId:
+          PerfTreeId = other.PerfTreeId;
           break;
         case DataOneofCase.UntilDefeatStoryPointData:
           UntilDefeatStoryPointData = other.UntilDefeatStoryPointData.Clone();
@@ -278,6 +282,35 @@ namespace QS.IO.Proto.Model.Story.V1 {
       }
     }
 
+    /// <summary>Field number for the "perf_tree_id" field.</summary>
+    public const int PerfTreeIdFieldNumber = 51;
+    /// <summary>
+    /// 表演树的id
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PerfTreeId {
+      get { return HasPerfTreeId ? (string) data_ : ""; }
+      set {
+        data_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        dataCase_ = DataOneofCase.PerfTreeId;
+      }
+    }
+    /// <summary>Gets whether the "perf_tree_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasPerfTreeId {
+      get { return dataCase_ == DataOneofCase.PerfTreeId; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "perf_tree_id" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearPerfTreeId() {
+      if (HasPerfTreeId) {
+        ClearData();
+      }
+    }
+
     /// <summary>Field number for the "until_defeat_story_point_data" field.</summary>
     public const int UntilDefeatStoryPointDataFieldNumber = 60;
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -319,6 +352,7 @@ namespace QS.IO.Proto.Model.Story.V1 {
     public enum DataOneofCase {
       None = 0,
       PerformanceId = 50,
+      PerfTreeId = 51,
       UntilDefeatStoryPointData = 60,
       UntilInteractionStoryPointData = 70,
       UntilPositionStoryPointData = 80,
@@ -359,6 +393,7 @@ namespace QS.IO.Proto.Model.Story.V1 {
       if (!FinalTransforms.Equals(other.FinalTransforms)) return false;
       if(!controlEntities_.Equals(other.controlEntities_)) return false;
       if (PerformanceId != other.PerformanceId) return false;
+      if (PerfTreeId != other.PerfTreeId) return false;
       if (!object.Equals(UntilDefeatStoryPointData, other.UntilDefeatStoryPointData)) return false;
       if (!object.Equals(UntilInteractionStoryPointData, other.UntilInteractionStoryPointData)) return false;
       if (!object.Equals(UntilPositionStoryPointData, other.UntilPositionStoryPointData)) return false;
@@ -377,6 +412,7 @@ namespace QS.IO.Proto.Model.Story.V1 {
       hash ^= FinalTransforms.GetHashCode();
       hash ^= controlEntities_.GetHashCode();
       if (HasPerformanceId) hash ^= PerformanceId.GetHashCode();
+      if (HasPerfTreeId) hash ^= PerfTreeId.GetHashCode();
       if (dataCase_ == DataOneofCase.UntilDefeatStoryPointData) hash ^= UntilDefeatStoryPointData.GetHashCode();
       if (dataCase_ == DataOneofCase.UntilInteractionStoryPointData) hash ^= UntilInteractionStoryPointData.GetHashCode();
       if (dataCase_ == DataOneofCase.UntilPositionStoryPointData) hash ^= UntilPositionStoryPointData.GetHashCode();
@@ -414,6 +450,10 @@ namespace QS.IO.Proto.Model.Story.V1 {
       if (HasPerformanceId) {
         output.WriteRawTag(146, 3);
         output.WriteString(PerformanceId);
+      }
+      if (HasPerfTreeId) {
+        output.WriteRawTag(154, 3);
+        output.WriteString(PerfTreeId);
       }
       if (dataCase_ == DataOneofCase.UntilDefeatStoryPointData) {
         output.WriteRawTag(226, 3);
@@ -453,6 +493,10 @@ namespace QS.IO.Proto.Model.Story.V1 {
         output.WriteRawTag(146, 3);
         output.WriteString(PerformanceId);
       }
+      if (HasPerfTreeId) {
+        output.WriteRawTag(154, 3);
+        output.WriteString(PerfTreeId);
+      }
       if (dataCase_ == DataOneofCase.UntilDefeatStoryPointData) {
         output.WriteRawTag(226, 3);
         output.WriteMessage(UntilDefeatStoryPointData);
@@ -488,6 +532,9 @@ namespace QS.IO.Proto.Model.Story.V1 {
       if (HasPerformanceId) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(PerformanceId);
       }
+      if (HasPerfTreeId) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(PerfTreeId);
+      }
       if (dataCase_ == DataOneofCase.UntilDefeatStoryPointData) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(UntilDefeatStoryPointData);
       }
@@ -522,6 +569,9 @@ namespace QS.IO.Proto.Model.Story.V1 {
       switch (other.DataCase) {
         case DataOneofCase.PerformanceId:
           PerformanceId = other.PerformanceId;
+          break;
+        case DataOneofCase.PerfTreeId:
+          PerfTreeId = other.PerfTreeId;
           break;
         case DataOneofCase.UntilDefeatStoryPointData:
           if (UntilDefeatStoryPointData == null) {
@@ -588,6 +638,10 @@ namespace QS.IO.Proto.Model.Story.V1 {
           }
           case 402: {
             PerformanceId = input.ReadString();
+            break;
+          }
+          case 410: {
+            PerfTreeId = input.ReadString();
             break;
           }
           case 482: {
@@ -662,6 +716,10 @@ namespace QS.IO.Proto.Model.Story.V1 {
           }
           case 402: {
             PerformanceId = input.ReadString();
+            break;
+          }
+          case 410: {
+            PerfTreeId = input.ReadString();
             break;
           }
           case 482: {

@@ -21,10 +21,15 @@ import java.util.List;
 public class Event extends PersistStoryLayer{
     @Id
     private String id;
+
     /**
      * 起始故事点的 Id.
      */
-    private String rootPointId;
+    private String startPointId;
+    /**
+     * 是否是章节的结束事件。
+     */
+    private boolean isEnd;
     /**
      * 邻接事件
      */

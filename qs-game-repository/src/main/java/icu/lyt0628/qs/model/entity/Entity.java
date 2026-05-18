@@ -28,8 +28,9 @@ import org.springframework.data.annotation.Id;
 @EqualsAndHashCode
 public class Entity {
     /**
-     * 实体记录id，代表一份实体的配置
-     * 同一实体的不同配置中，除了 type 和 prefab 以外的数据都是可变的
+     * 实体记录id，代表一份实体的配置 entityRid
+     * 同一实体的不同配置中，除了 type 和 prefab 以外的数据都是可变的。
+     * 如果该实体是玩家角色， id就为玩家的 uid
      */
     @Id
     private String id;

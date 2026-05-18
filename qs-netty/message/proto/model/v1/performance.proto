@@ -1,9 +1,10 @@
 package proto.model.v1;
 
+import "model/physics/v1/quaternion.proto";
+import "model/physics/v1/vector3.proto";
+
 
 // TODO 主体明确的消息放在一个 proto 文件中，减少包层级
-import "model/physics/v1/vector3.proto";
-import "model/physics/v1/quaternion.proto";
 
 message Performance {
     optional string id = 1; // 表演id

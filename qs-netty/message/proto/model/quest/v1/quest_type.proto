@@ -1,0 +1,8 @@
+package proto.model.quest.v1;
+
+
+enum QuestType {
+    MAIN = 0;
+    SIDE = 1;
+    DAILY = 2;
+}

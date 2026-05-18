@@ -1,0 +1,7 @@
+package proto.model.character.v1;
+
+
+message LevelCharacterKey {
+    optional string character_id = 1;
+    optional int32 level = 2;
+}

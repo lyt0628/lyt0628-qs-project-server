@@ -8,7 +8,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
  * repository模块
  * 定义 了 数据模型 和 repository api
  */
-//@SpringBootApplication
+@SpringBootApplication
 public class GameRepositoryModuleApp
 {
     public static void main( String[] args )

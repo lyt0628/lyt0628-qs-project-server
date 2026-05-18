@@ -25,5 +25,6 @@ public class StoryLayer {
     // 故事点级别定义了完成条件，进入条件则要在各个故事层级都有配置，进入条件比较死板
     // MongoDB 是没办法自己引用自己的，所以我们 要么自定义转换器，要么直接先序列化成json再存进来
 
-
+    // 储存外部数据
+    private Object data;
 }

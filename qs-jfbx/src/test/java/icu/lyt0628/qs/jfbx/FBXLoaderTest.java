@@ -3,7 +3,10 @@ package icu.lyt0628.qs.jfbx;
 import org.junit.jupiter.api.Test;
 
 import java.io.IOException;
-import java.util.*;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 
 class FBXLoaderTest {
 

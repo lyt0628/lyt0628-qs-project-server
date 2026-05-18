@@ -1,16 +1,19 @@
 package icu.lyt0628.qs.api.events;
 
+import icu.lyt0628.negame.core.combat.CombatData;
 import icu.lyt0628.qs.api.dto.CombaterSyncAckDto;
 import icu.lyt0628.qs.api.dto.CombaterSyncEventDto;
 import icu.lyt0628.qs.api.event_ack.GameEvent;
 import icu.lyt0628.qs.api.event_ack.GameEventMessageConvertor;
 import icu.lyt0628.qs.constant.MessagePaths;
-import icu.lyt0628.qs.domain.combat.Combater;
 import icu.lyt0628.qs.proto.GameReq;
 import icu.lyt0628.qs.proto.GameResp;
 import icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync;
 import lombok.Getter;
 
+/**
+ * 角色战斗数据同步事件
+ */
 @Getter
 public class CombaterSyncEvent implements GameEvent<CombaterSyncEventDto, CombaterSyncAckDto> {
 
@@ -22,17 +25,17 @@ public class CombaterSyncEvent implements GameEvent<CombaterSyncEventDto, Combat
         this.data = data;
     }
 
-    public static CombaterSyncEvent create(String entityId, Combater combater){
+    public static CombaterSyncEvent create(String entityId, CombatData combatData){
         CombaterSyncEventDto data = new CombaterSyncEventDto();
         data.setEntityId(entityId);
-        data.setHealth(combater.health());
-        data.setMana(combater.mana());
-        data.setAttackPower(combater.attackPower());
-        data.setMagicPower(combater.magicPower());
-        data.setDefence(combater.defence());
-        data.setMagicDefence(combater.magicDefence());
-        data.setMaxHealth(combater.maxHealth());
-        data.setMaxMana(combater.maxMana());
+        data.setHealth(combatData.health());
+        data.setMana(combatData.mana());
+        data.setAttackPower(combatData.attackPower());
+        data.setMagicPower(combatData.magicPower());
+        data.setDefence(combatData.defence());
+        data.setMagicDefence(combatData.magicDefence());
+        data.setMaxHealth(combatData.maxHealth());
+        data.setMaxMana(combatData.maxMana());
 
         return new CombaterSyncEvent(data);
     }

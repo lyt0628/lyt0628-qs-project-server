@@ -10,5 +10,6 @@ message UiItem {
     optional string image = 20; // 物品图片路径
     optional proto.model.item.v1.ItemType type = 30; // 物品类型
     optional int32 count = 40; // 物品数量
-    optional string id = 50; // 物品 实例或者类别id
+    optional string id = 50; // 物品id，如果不是实例物体就等于classid
+    optional string classId = 60; // 物品类型id
 }

@@ -1,0 +1,7 @@
+package proto.model.player.v1;
+
+
+message PlayerCharacter {
+    optional int32 level = 1;
+    optional int32 exp = 2;
+}

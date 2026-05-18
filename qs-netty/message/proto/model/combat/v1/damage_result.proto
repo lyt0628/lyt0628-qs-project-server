@@ -1,0 +1,41 @@
+syntax = "proto3";
+
+package proto.model.combat.v1;
+
+// 伤害/治疗结算结果
+message DamageResult {
+    string target_id = 1;              // 受击者实体 ID
+    float value = 2;                   // 伤害数值（正数为伤害，负数为治疗）
+    DamageType type = 3;               // 伤害类型
+    DamageResultStatus status = 4;     // 结算状态
+    bool is_critical = 5;              // 是否暴击
+    string source_id = 6;              // 伤害来源实体 ID（可选）
+
+
+    // ==== 受击表现 ====
+    float hit_dir_x = 7;      // 受击方向 X（世界空间）
+    float hit_dir_y = 8;      // 受击方向 Y（世界空间）
+    float hit_speed = 9;      // 冲击速度
+    float hit_impact_time = 10; // 冲击时间
+    float hit_stop_time = 11;  // 硬直时间
+    bool interrupt = 12;       // 是否中断当前动作
+
+}
+
+// 伤害/治疗类型
+enum DamageType {
+    DAMAGE_TYPE_NORMAL = 0;
+    DAMAGE_TYPE_CRITICAL = 1;
+    DAMAGE_TYPE_HEAL = 2;
+    DAMAGE_TYPE_POISON = 3;
+    DAMAGE_TYPE_TRUE_DAMAGE = 4;
+}
+
+// 伤害结算状态
+enum DamageResultStatus {
+    DAMAGE_RESULT_NONE = 0;       // 正常命中
+    DAMAGE_RESULT_BLOCKED = 1;    // 格挡
+    DAMAGE_RESULT_DODGED = 2;     // 闪避
+    DAMAGE_RESULT_IMMUNE = 3;     // 免疫
+    DAMAGE_RESULT_ABSORB = 4;     // 吸收
+}

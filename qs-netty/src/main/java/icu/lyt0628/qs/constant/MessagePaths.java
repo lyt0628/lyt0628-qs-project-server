@@ -18,6 +18,8 @@ public class MessagePaths {
     public final static String PERFORMANCE = "msg.performance";
     public final static String LOAD_WORLD_PROGRESS = "LOAD_WORLD_PROGRESS";
 
+    public final static String TEST = "TEST";
+    public final static String CS_PLAYER_INVENTORY_ACTION = "CS_PLAYER_INVENTORY_ACTION";
     public final static String MESSAGE_SPAWN = "MESSAGE_SPAWN";
     public final static String MESSAGE_DESPAWN = "MESSAGE_DESPAWN";
     public final static String MESSAGE_PLAYER_STORY_PROGRESS = "MESSAGE_PLAYER_STORY_PROGRESS";
@@ -43,6 +45,15 @@ public class MessagePaths {
     public final static String CS_PLAYER_STORY_CONTEXT = "CS_PLAYER_STORY_CONTEXT";
     public final static String CS_STORY_ACTION = "CS_STORY_ACTION";
     public final static String CS_PICKUP_ITEM = "CS_PICKUP_ITEM";
+    public final static String CS_PLAYER_INVENTORY = "CS_PLAYER_INVENTORY";
+    public final static String CS_PROP = "CS_PROP";
+    public final static String CS_PICKABLE_ITEM = "CS_PICKABLE_ITEM";
+    public final static String CS_RESET_WORLD = "CS_RESET_WORLD";
+    public final static String CS_QUEST_LIST ="CS_QUEST_LIST";
+    public final static String CS_PLAYER_QUEST_STATE_LIST = "CS_PLAYER_QUEST_STATE_LIST";
+    public final static String CS_QUEST = "CS_QUEST";
+    public final static String CS_LEVEL_COMBAT_DATA ="CS_LEVEL_COMBAT_DATA";
+    public final static String CS_AGENT_CHARACTER = "CS_AGENT_CHARACTER";
 
     public final static String SC_WEAPON_ACTION = "SC_WEAPON_ACTION";
     public final static String SC_GENERIC_CHARACTER_VIEW_ACTION = "SC_GENERIC_CHARACTER_VIEW_ACTION";
@@ -50,4 +61,10 @@ public class MessagePaths {
     public final static String SC_SPAWN_EVENT = "SC_SPAWN_EVENT";
     public final static String SC_DESPAWN_EVENT = "SC_DESPAWN_EVENT";
     public final static String SC_TRANSFORM_SYNC = "SC_TRANSFORM_SYNC";
+    public static final String CS_PLAYER_CHARACTER = "CS_PLAYER_CHARACTER";
+
+    public static final String CS_ARMOR_INSTANCE = "CS_ARMOR_INSTANCE";
+    public static final String SC_DAMAGE_RESULT = "SC_DAMAGE_RESULT";
+    public static final String CS_PLAYER_QUEST_ACTION = "CS_PLAYER_QUEST_ACTION";
+    public static final String SC_QUEST_STATE_SYNC = "SC_QUEST_STATE_SYNC";
 }

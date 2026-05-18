@@ -1,0 +1,7 @@
+package proto.model.player.v1;
+
+import "model/player/v1/player_quest_state.proto";
+
+message PlayerQuestStateList {
+    repeated PlayerQuestState states = 1;
+}

@@ -1,7 +1,7 @@
 package icu.lyt0628.service.world.terrain;
 
 import icu.lyt0628.physics.api.PhysicWorld;
-import icu.lyt0628.qs.core.world.GameWorld;
+import icu.lyt0628.qs.engine.GameWorld;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -25,19 +25,19 @@ namespace QS.IO.Proto.Model.Player.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "CiZtb2RlbC9wbGF5ZXIvdjEvcGxheWVyX2ludmVudG9yeS5wcm90bxIVcHJv",
-            "dG8ubW9kZWwucGxheWVyLnYxIq4BCg9QbGF5ZXJJbnZlbnRvcnkSGAoHd2Vh",
-            "cG9ucxgBIAMoCVIHd2VhcG9ucxJHCgVwcm9wcxgFIAMoCzIxLnByb3RvLm1v",
-            "ZGVsLnBsYXllci52MS5QbGF5ZXJJbnZlbnRvcnkuUHJvcHNFbnRyeVIFcHJv",
-            "cHMaOAoKUHJvcHNFbnRyeRIQCgNrZXkYASABKAlSA2tleRIUCgV2YWx1ZRgC",
-            "IAEoBVIFdmFsdWU6AjgBQrkBCiRpY3UubHl0MDYyOC5xcy5wcm90by5tb2Rl",
-            "bC5wbGF5ZXIudjFCFFBsYXllckludmVudG9yeVByb3RvUAGiAgNQTVCqAhtR",
-            "Uy5JTy5Qcm90by5Nb2RlbC5QbGF5ZXIuVjHKAhVQcm90b1xNb2RlbFxQbGF5",
-            "ZXJcVjHiAiFQcm90b1xNb2RlbFxQbGF5ZXJcVjFcR1BCTWV0YWRhdGHqAhhQ",
-            "cm90bzo6TW9kZWw6OlBsYXllcjo6VjE="));
+            "dG8ubW9kZWwucGxheWVyLnYxGittb2RlbC9wbGF5ZXIvdjEvcGxheWVyX2lu",
+            "dmVudG9yeV9pdGVtLnByb3RvInMKD1BsYXllckludmVudG9yeRJgChZwbGF5",
+            "ZXJfaW52ZW50b3J5X2l0ZW1zGAEgAygLMioucHJvdG8ubW9kZWwucGxheWVy",
+            "LnYxLlBsYXllckludmVudG9yeUl0ZW1SFHBsYXllckludmVudG9yeUl0ZW1z",
+            "QrkBCiRpY3UubHl0MDYyOC5xcy5wcm90by5tb2RlbC5wbGF5ZXIudjFCFFBs",
+            "YXllckludmVudG9yeVByb3RvUAGiAgNQTVCqAhtRUy5JTy5Qcm90by5Nb2Rl",
+            "bC5QbGF5ZXIuVjHKAhVQcm90b1xNb2RlbFxQbGF5ZXJcVjHiAiFQcm90b1xN",
+            "b2RlbFxQbGF5ZXJcVjFcR1BCTWV0YWRhdGHqAhhQcm90bzo6TW9kZWw6OlBs",
+            "YXllcjo6VjE="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { },
+          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Player.V1.PlayerInventoryItemReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Player.V1.PlayerInventory), global::QS.IO.Proto.Model.Player.V1.PlayerInventory.Parser, new[]{ "Weapons", "Props" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, })
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Player.V1.PlayerInventory), global::QS.IO.Proto.Model.Player.V1.PlayerInventory.Parser, new[]{ "PlayerInventoryItems" }, null, null, null, null)
           }));
     }
     #endregion
@@ -79,8 +79,7 @@ namespace QS.IO.Proto.Model.Player.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public PlayerInventory(PlayerInventory other) : this() {
-      weapons_ = other.weapons_.Clone();
-      props_ = other.props_.Clone();
+      playerInventoryItems_ = other.playerInventoryItems_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -90,32 +89,18 @@ namespace QS.IO.Proto.Model.Player.V1 {
       return new PlayerInventory(this);
     }
 
-    /// <summary>Field number for the "weapons" field.</summary>
-    public const int WeaponsFieldNumber = 1;
-    private static readonly pb::FieldCodec<string> _repeated_weapons_codec
-        = pb::FieldCodec.ForString(10);
-    private readonly pbc::RepeatedField<string> weapons_ = new pbc::RepeatedField<string>();
+    /// <summary>Field number for the "player_inventory_items" field.</summary>
+    public const int PlayerInventoryItemsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::QS.IO.Proto.Model.Player.V1.PlayerInventoryItem> _repeated_playerInventoryItems_codec
+        = pb::FieldCodec.ForMessage(10, global::QS.IO.Proto.Model.Player.V1.PlayerInventoryItem.Parser);
+    private readonly pbc::RepeatedField<global::QS.IO.Proto.Model.Player.V1.PlayerInventoryItem> playerInventoryItems_ = new pbc::RepeatedField<global::QS.IO.Proto.Model.Player.V1.PlayerInventoryItem>();
     /// <summary>
-    /// 玩家持有的武器，实例id
+    /// 玩家仓库数据
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pbc::RepeatedField<string> Weapons {
-      get { return weapons_; }
-    }
-
-    /// <summary>Field number for the "props" field.</summary>
-    public const int PropsFieldNumber = 5;
-    private static readonly pbc::MapField<string, int>.Codec _map_props_codec
-        = new pbc::MapField<string, int>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForInt32(16, 0), 42);
-    private readonly pbc::MapField<string, int> props_ = new pbc::MapField<string, int>();
-    /// <summary>
-    /// 玩家持有的道具， 种类id=>持有个数
-    /// </summary>
-    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
-    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
-    public pbc::MapField<string, int> Props {
-      get { return props_; }
+    public pbc::RepeatedField<global::QS.IO.Proto.Model.Player.V1.PlayerInventoryItem> PlayerInventoryItems {
+      get { return playerInventoryItems_; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -133,8 +118,7 @@ namespace QS.IO.Proto.Model.Player.V1 {
       if (ReferenceEquals(other, this)) {
         return true;
       }
-      if(!weapons_.Equals(other.weapons_)) return false;
-      if (!Props.Equals(other.Props)) return false;
+      if(!playerInventoryItems_.Equals(other.playerInventoryItems_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -142,8 +126,7 @@ namespace QS.IO.Proto.Model.Player.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override int GetHashCode() {
       int hash = 1;
-      hash ^= weapons_.GetHashCode();
-      hash ^= Props.GetHashCode();
+      hash ^= playerInventoryItems_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -162,8 +145,7 @@ namespace QS.IO.Proto.Model.Player.V1 {
     #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       output.WriteRawMessage(this);
     #else
-      weapons_.WriteTo(output, _repeated_weapons_codec);
-      props_.WriteTo(output, _map_props_codec);
+      playerInventoryItems_.WriteTo(output, _repeated_playerInventoryItems_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -174,8 +156,7 @@ namespace QS.IO.Proto.Model.Player.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
-      weapons_.WriteTo(ref output, _repeated_weapons_codec);
-      props_.WriteTo(ref output, _map_props_codec);
+      playerInventoryItems_.WriteTo(ref output, _repeated_playerInventoryItems_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -186,8 +167,7 @@ namespace QS.IO.Proto.Model.Player.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public int CalculateSize() {
       int size = 0;
-      size += weapons_.CalculateSize(_repeated_weapons_codec);
-      size += props_.CalculateSize(_map_props_codec);
+      size += playerInventoryItems_.CalculateSize(_repeated_playerInventoryItems_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -200,8 +180,7 @@ namespace QS.IO.Proto.Model.Player.V1 {
       if (other == null) {
         return;
       }
-      weapons_.Add(other.weapons_);
-      props_.MergeFrom(other.props_);
+      playerInventoryItems_.Add(other.playerInventoryItems_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -222,11 +201,7 @@ namespace QS.IO.Proto.Model.Player.V1 {
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
             break;
           case 10: {
-            weapons_.AddEntriesFrom(input, _repeated_weapons_codec);
-            break;
-          }
-          case 42: {
-            props_.AddEntriesFrom(input, _map_props_codec);
+            playerInventoryItems_.AddEntriesFrom(input, _repeated_playerInventoryItems_codec);
             break;
           }
         }
@@ -249,11 +224,7 @@ namespace QS.IO.Proto.Model.Player.V1 {
             _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
             break;
           case 10: {
-            weapons_.AddEntriesFrom(ref input, _repeated_weapons_codec);
-            break;
-          }
-          case 42: {
-            props_.AddEntriesFrom(ref input, _map_props_codec);
+            playerInventoryItems_.AddEntriesFrom(ref input, _repeated_playerInventoryItems_codec);
             break;
           }
         }

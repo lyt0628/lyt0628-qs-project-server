@@ -1,8 +1,8 @@
 
 package proto.msg.v1;
 
-import "model/physics/v1/vector3.proto";
 import "model/physics/v1/quaternion.proto";
+import "model/physics/v1/vector3.proto";
 
 message SC_SpawnEvent {
     optional string entity_id = 1;

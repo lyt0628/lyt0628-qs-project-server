@@ -7,7 +7,6 @@ spring:
   r2dbc:
     url: r2dbc:postgresql://localhost:5432/postgres
     username: postgres
-    password:
     pool:
       initial-size: 5
       max-size: 10
@@ -25,3 +24,10 @@ qs:
 
   jbullet:
     maxSubSteps: 5
+
+
+envelope:
+  server:
+    port: 9000
+    boss-threads: 1
+    worker-threads: 4

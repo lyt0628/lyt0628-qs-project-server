@@ -5,10 +5,11 @@ import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 /**
- * 战斗数值配置
+ * 全局战斗数据配置表
  */
 @Data
 @Document
+@Deprecated
 public class Combater {
     /**
      * 实体 id
@@ -40,4 +41,6 @@ public class Combater {
      * 魔法防御力
      */
     private float magicDefence;
+
+
 }

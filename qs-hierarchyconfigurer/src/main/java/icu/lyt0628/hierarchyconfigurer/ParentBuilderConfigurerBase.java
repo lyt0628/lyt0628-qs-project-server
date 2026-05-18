@@ -1,7 +1,6 @@
 package icu.lyt0628.hierarchyconfigurer;
 
 import java.util.ArrayList;
-import java.util.LinkedList;
 import java.util.List;
 
 /**

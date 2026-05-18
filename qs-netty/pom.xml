@@ -22,19 +22,39 @@
     <dependencies>
         <dependency>
             <groupId>icu.lyt0628</groupId>
+            <artifactId>envelope-spring-boot-starter</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+<!--        bcrypt 密码加密-->
+        <dependency>
+            <groupId>org.mindrot</groupId>
+            <artifactId>jbcrypt</artifactId>
+            <version>0.4</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-aop</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>icu.lyt0628</groupId>
+            <artifactId>ne-game-core</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+        <dependency>
+            <groupId>icu.lyt0628</groupId>
             <artifactId>qs-game-repository</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <dependency>
             <groupId>icu.lyt0628</groupId>
-            <artifactId>qs-physics-api</artifactId>
+            <artifactId>ne-framework-physics-api</artifactId>
             <version>${project.version}</version>
         </dependency>
 
         <dependency>
             <groupId>icu.lyt0628</groupId>
-            <artifactId>qs-physics-jbullet</artifactId>
+            <artifactId>ne-framework-physics-jbullet</artifactId>
             <version>${project.version}</version>
         </dependency>
 
@@ -57,6 +77,12 @@
         </dependency>
 
         <dependency>
+            <groupId>icu.lyt0628</groupId>
+            <artifactId>ne-framework-common</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+
+        <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-redis</artifactId>
         </dependency>
@@ -76,6 +102,7 @@
         <dependency>
             <groupId>org.springframework.statemachine</groupId>
             <artifactId>spring-statemachine-starter</artifactId>
+
         </dependency>
 
         <dependency>
@@ -84,11 +111,10 @@
         </dependency>
 
         <dependency>
-            <groupId>io.r2dbc</groupId>
-            <artifactId>r2dbc-postgresql</artifactId>
-            <version>${r2dbc-postgresql.version}</version>
+            <groupId>icu.lyt0628</groupId>
+            <artifactId>ne-framework-core</artifactId>
+            <version>1.0-SNAPSHOT</version>
         </dependency>
-
         <dependency>
             <groupId>io.r2dbc</groupId>
             <artifactId>r2dbc-pool</artifactId>
@@ -123,8 +149,20 @@
             <artifactId>r2dbc-postgresql</artifactId>
             <version>${r2dbc-postgresql.version}</version>
         </dependency>
+        <dependency>
+            <groupId>top.kzre</groupId>
+            <artifactId>ne-game-abstraction</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>icu.lyt0628</groupId>
+            <artifactId>ne-game-messages</artifactId>
+            <version>1.0-SNAPSHOT</version>
+            <scope>compile</scope>
+        </dependency>
 
-<!--        Obj 文件读取库，我们用它来读取 Obj 文件（用于模型的 网格读取，我们当前不在服务器处理动画细节），这种不稳定的依赖-->
+        <!--        Obj 文件读取库，我们用它来读取 Obj 文件（用于模型的 网格读取，我们当前不在服务器处理动画细节），这种不稳定的依赖-->
 <!--        模型数据也仅仅为了建立物理系统的Shape-->
 <!--        <dependency>-->
 <!--            <groupId>de.javagl</groupId>-->

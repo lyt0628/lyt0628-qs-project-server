@@ -1,11 +1,13 @@
 package icu.lyt0628.qs.api.dto;
 
 public enum PlayerEquipmentActionDto {
-    EQUIP_LEFt_WEAPON,
-    EQUIP_RIGHT_WEAPON,
+
+    EQUIP_WEAPON,
+    UNEQUIP_WEAPON,
     USE_PROP,
-    SET_LEFT_WEAPON,
-    SET_RIGHT_WEAPON,
-    SET_PROP,
-    UNEQUIP_RIGHT_WEAPON
+    SWITCH_WEAPON,
+
+    SET_WEAPON_SLOT,
+    SET_PROP_SLOT,
+    SET_ARMOR_SLOT,
 }

@@ -17,5 +17,5 @@ public final class WeaponDto {
     private String image;
     private String prefab;
     private Integer level;
-
+    private String module;
 }

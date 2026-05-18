@@ -25,19 +25,19 @@ namespace QS.IO.Proto.Model.Player.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Ci1tb2RlbC9wbGF5ZXIvdjEvcGxheWVyX2VxdWlwbWVudF9hY3Rpb24ucHJv",
-            "dG8SFXByb3RvLm1vZGVsLnBsYXllci52MSrqAgoVUGxheWVyRXF1aXBtZW50",
+            "dG8SFXByb3RvLm1vZGVsLnBsYXllci52MSrrAgoVUGxheWVyRXF1aXBtZW50",
             "QWN0aW9uEicKI1BMQVlFUl9FUVVJUE1FTlRfQUNUSU9OX1VOU1BFQ0lGSUVE",
-            "EAASJgoiUExBWUVSX0VRVUlQTUVOVF9BQ1RJT05fRVFVSVBfTEVGVBABEicK",
-            "I1BMQVlFUl9FUVVJUE1FTlRfQUNUSU9OX0VRVUlQX1JJR0hUEAISKwonUExB",
-            "WUVSX0VRVUlQTUVOVF9BQ1RJT05fU0VUX0xFRlRfV0VBUE9OEAMSLAooUExB",
-            "WUVSX0VRVUlQTUVOVF9BQ1RJT05fU0VUX1JJR0hUX1dFQVBPThAEEiQKIFBM",
-            "QVlFUl9FUVVJUE1FTlRfQUNUSU9OX1VTRV9QUk9QEAUSJAogUExBWUVSX0VR",
-            "VUlQTUVOVF9BQ1RJT05fU0VUX1BST1AQBhIwCixQTEFZRVJfRVFVSVBNRU5U",
-            "X0FDVElPTl9VTkVRVUlQX1JJR0hUX1dFQVBPThAKQr8BCiRpY3UubHl0MDYy",
-            "OC5xcy5wcm90by5tb2RlbC5wbGF5ZXIudjFCGlBsYXllckVxdWlwbWVudEFj",
-            "dGlvblByb3RvUAGiAgNQTVCqAhtRUy5JTy5Qcm90by5Nb2RlbC5QbGF5ZXIu",
-            "VjHKAhVQcm90b1xNb2RlbFxQbGF5ZXJcVjHiAiFQcm90b1xNb2RlbFxQbGF5",
-            "ZXJcVjFcR1BCTWV0YWRhdGHqAhhQcm90bzo6TW9kZWw6OlBsYXllcjo6VjE="));
+            "EAASKwonUExBWUVSX0VRVUlQTUVOVF9BQ1RJT05fU0VUX1dFQVBPTl9TTE9U",
+            "EAESKQolUExBWUVSX0VRVUlQTUVOVF9BQ1RJT05fU0VUX1BST1BfU0xPVBAC",
+            "EioKJlBMQVlFUl9FUVVJUE1FTlRfQUNUSU9OX1NFVF9BUk1PUl9TTE9UEAMS",
+            "KAokUExBWUVSX0VRVUlQTUVOVF9BQ1RJT05fRVFVSVBfV0VBUE9OEAQSKgom",
+            "UExBWUVSX0VRVUlQTUVOVF9BQ1RJT05fVU5FUVVJUF9XRUFQT04QBRIpCiVQ",
+            "TEFZRVJfRVFVSVBNRU5UX0FDVElPTl9TV0lUQ0hfV0VBUE9OEAYSJAogUExB",
+            "WUVSX0VRVUlQTUVOVF9BQ1RJT05fVVNFX1BST1AQB0K/AQokaWN1Lmx5dDA2",
+            "MjgucXMucHJvdG8ubW9kZWwucGxheWVyLnYxQhpQbGF5ZXJFcXVpcG1lbnRB",
+            "Y3Rpb25Qcm90b1ABogIDUE1QqgIbUVMuSU8uUHJvdG8uTW9kZWwuUGxheWVy",
+            "LlYxygIVUHJvdG9cTW9kZWxcUGxheWVyXFYx4gIhUHJvdG9cTW9kZWxcUGxh",
+            "eWVyXFYxXEdQQk1ldGFkYXRh6gIYUHJvdG86Ok1vZGVsOjpQbGF5ZXI6OlYx"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::QS.IO.Proto.Model.Player.V1.PlayerEquipmentAction), }, null, null));
@@ -49,33 +49,33 @@ namespace QS.IO.Proto.Model.Player.V1 {
   public enum PlayerEquipmentAction {
     [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_UNSPECIFIED")] Unspecified = 0,
     /// <summary>
-    /// 装备 左手武器
+    /// 设置武器槽位
     /// </summary>
-    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_EQUIP_LEFT")] EquipLeft = 1,
-    /// <summary>
-    /// 装备 右手武器
-    /// </summary>
-    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_EQUIP_RIGHT")] EquipRight = 2,
-    /// <summary>
-    /// 设置左手武器槽位
-    /// </summary>
-    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_SET_LEFT_WEAPON")] SetLeftWeapon = 3,
-    /// <summary>
-    /// 设置右手武器槽位
-    /// </summary>
-    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_SET_RIGHT_WEAPON")] SetRightWeapon = 4,
-    /// <summary>
-    /// 使用槽位上的道具
-    /// </summary>
-    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_USE_PROP")] UseProp = 5,
+    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT")] SetWeaponSlot = 1,
     /// <summary>
     /// 设置道具槽位
     /// </summary>
-    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_SET_PROP")] SetProp = 6,
+    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT")] SetPropSlot = 2,
     /// <summary>
-    /// 卸装 右手武器
+    /// 设置防具槽位
     /// </summary>
-    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_UNEQUIP_RIGHT_WEAPON")] UnequipRightWeapon = 10,
+    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT")] SetArmorSlot = 3,
+    /// <summary>
+    /// 装备武器
+    /// </summary>
+    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON")] EquipWeapon = 4,
+    /// <summary>
+    /// 卸装武器
+    /// </summary>
+    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON")] UnequipWeapon = 5,
+    /// <summary>
+    /// 武器切换
+    /// </summary>
+    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON")] SwitchWeapon = 6,
+    /// <summary>
+    /// 使用道具
+    /// </summary>
+    [pbr::OriginalName("PLAYER_EQUIPMENT_ACTION_USE_PROP")] UseProp = 7,
   }
 
   #endregion

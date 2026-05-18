@@ -33,13 +33,12 @@ public class Chapter extends PersistStoryLayer{
     @Id
     private String id;
 
-    private String rootEventId;
-
-    private List<String> adjacentIds = new ArrayList<>();
-
-    @Transient
-    private transient List<Chapter> adjacentChapters = new ArrayList<>();
-
+    /**
+     * 冗余存储
+     */
+    private String storyId;
+    private String actId;
+    private String startEventId;
     /**
      * 平铺的，属于该章节的所有事件
      */

@@ -1,0 +1,8 @@
+package proto.model.player.v1;
+
+
+enum PlayerInventoryAction{
+    PLAYER_INVENTORY_ACTION_UNSPECIFIED = 0;
+    PLAYER_INVENTORY_ACTION_DROP_ITEM = 1;
+    PLAYER_INVENTORY_ACTION_USE_PROP = 2;
+}

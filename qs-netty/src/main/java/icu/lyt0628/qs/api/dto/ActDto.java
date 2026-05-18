@@ -11,5 +11,6 @@ import java.util.List;
 @AllArgsConstructor
 @NoArgsConstructor
 public class ActDto {
-    private List<ChapterGraphDto> chapterGraphs = new ArrayList<>();
+    private List<String> chapterIds = new ArrayList<>();
+    private boolean isEnd;
 }

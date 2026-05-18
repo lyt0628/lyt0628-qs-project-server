@@ -3,77 +3,61 @@
 --- 在完成服务器动画后，如何把我们的伤害检测碰撞体挂载上去呢，
 --- 基本上都是基于 humanoid 骨骼放置的，为目标骨骼打上 tag ，是比较好的做法
 --- 一些在客户端已经实现的概念看来也需要在服务器实现一遍了 比如说挂载点。但是不必向客户端一样有完整的cine，服务器的动画只需要片段播放，不需要过渡。不需要编排
+local character_constants = require 'character_states_events'
+local SwordWeaponModule = require 'sword_weapon_module'
 
-
-local CHARACTER_STATE_LOCOMOTION = "STATE_LOCOMOTION"
 local KATANA_L1_FREEZE_TIME = 2
 
-local elapsed_time = 0
-local timer_up = false
+local M = SwordWeaponModule:new(sandbox)
 
-local function beginTimer()
-    timer_up = true
-end
+local State = {
+    UNSPECIFIED = 0,
+    L1 = 1,
+}
 
-local function clearTimer()
-    timer_up = false
-    elasped_time = 0
-end
-
-function action1()
---    重置玩家速度
-end
-
-function action2()
-
-end
-
+local state = State.UNSPECIFIED;
 
 --- katana 轻攻击技能
---- @return number 0 表示失败调用, 1 表示成功调用
-function action3()
+function M:action3()
     --log.info("Lua module update!!!", S_GetDeltaTime())
-    if self:isInControl() then
-
-    else
-        self:beginControl()
-        self:setMoveDirection(0, 0, 0)
-        beginTimer()
-        self:enable()
+    if not sandbox:isInControl() then
+        sandbox:beginControl()
+        sandbox:setMoveDirection(0, 0, 0)
+        sandbox:enable()
+        sandbox:resetTimer()
+        state = State.L1
     end
 
-    return CODE_SUCCESS
-end
-function action4()
-    return CODE_SUCCESS
 end
 
-function action5()
-    return CODE_SUCCESS
-end
+-- 伤害计算
+function M:action6()
+    log.info("LightAttack Committed!")
+    local targets = sandbox:getExtendedState():get("targets")
+    local attackerId = sandbox:getEntityId()
 
-function action6()
-    log.info("LightAttack Commited!!!!!!!!!")
+    -- 伤害函数：攻击力
+    local damageFunc = ne.combat.damageFuncs.attackPowerPercent(0.5)
 
-    local targets = self:getExtendedState():get("targets")
+    -- 构建攻击上下文（直接使用 AttackContext 构造器）
+    local ctx = ne.combat.AttackContext(damageFunc)
 
-    S_Attack(self:getEntityId(), targets)
-    --local targets = state:Get("targets")
-    -- 先简化成给自己伤害
-    -- 给目标伤害的逻辑， 把 数值参数 传递给 CombatSystem 计算伤害，由CombatSystem 负责通知伤害和死亡
-    return CODE_SUCCESS
+    -- 执行攻击
+    ne.combat.api.attack(attackerId, targets, ctx)
+
 end
 
 -- 像是受击反应，如何如何的，也是细节行为，应当在脚本中设置
-function onModuleUpdate()
-        if timer_up then
-            elapsed_time = elapsed_time + S_GetDeltaTime()
-
-            if elapsed_time > KATANA_L1_FREEZE_TIME then
-                elapsed_time = 0
-                self:endControl(CHARACTER_STATE_LOCOMOTION) -- 结束控制
-                clearTimer()
-                self:disable() -- 禁用 Update 生命周期
-            end
+function M:update()
+    SwordWeaponModule.update(self)
+    if state == State.L1 then
+        if sandbox:getElapsedTime() > KATANA_L1_FREEZE_TIME then
+            sandbox:endControl(character_constants.CHARACTER_STATE_LOCOMOTION)
+            sandbox:disable()
+            state = State.UNSPECIFIED
         end
+    end
+
 end
+
+return M

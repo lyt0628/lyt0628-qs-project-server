@@ -1,0 +1,15 @@
+
+package proto.model.player.v1;
+
+import "model/item/v1/armor_slot.proto";
+import "model/item/v1/item_type.proto";
+
+// 新增引入
+
+message PlayerInventoryItem {
+    optional string id = 1;
+    optional string classId = 2;
+    optional proto.model.item.v1.ItemType type = 3;
+    optional int32 amount = 4;
+    optional proto.model.item.v1.ArmorSlot armor_slot = 5;   // 防具槽位（仅当 type=ARMOR 时有效）
+}

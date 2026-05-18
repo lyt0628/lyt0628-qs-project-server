@@ -5,23 +5,22 @@ import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 /**
- * 表示一个Weapon的实际实例，当然，被用户持有后才有效，
+ * 储存了武器的实例级别数据
  */
 @Data
 @Document
 public class Weapon {
+
     @Id
     private String id;
-    /**
-     * 武器的种类id
-     */
     private String classId;
     /**
-     * 武器实例的强化等级
+     * 武器模型的强化等级， 这个是更加细节的东西了
      */
     private Integer level;
     /**
-     * 武器的实现方式
+     * 武器得到的经验值
      */
-    private WeaponImplementType implementType;
+    private int exp;
+
 }

@@ -18,13 +18,23 @@
     <modules>
         <module>qs-http</module>
         <module>qs-netty</module>
-        <module>qs-physics-api</module>
-        <module>qs-physics-jbullet</module>
+        <module>ne-framework-physics-api</module>
+        <module>ne-framework-physics-jbullet</module>
         <module>qs-image</module>
         <module>qs-hierarchyconfigurer</module>
-        <module>qs-manage</module>
         <module>qs-game-repository</module>
         <module>qs-jfbx</module>
+        <module>ne-game-abstraction</module>
+        <module>ne-framework-core</module>
+        <module>ne-framework-envelope</module>
+        <module>ne-framework-engine</module>
+        <module>ne-framework-resource</module>
+        <module>ne-framework-terrain</module>
+        <module>ne-framework-navigation</module>
+        <module>ne-game-core</module>
+        <module>envelope-spring-boot-starter</module>
+        <module>ne-game-messages</module>
+        <module>ne-framework-common</module>
     </modules>
 
     <properties>
@@ -35,7 +45,7 @@
         <java.version>21</java.version>
         <spring-boot.version>3.4.3</spring-boot.version>
         <netty.version>4.1.119.Final</netty.version>
-        <protobuf.version>4.32.1</protobuf.version>
+        <protobuf.version>4.34.1</protobuf.version>
 
         <joml.version>1.10.7</joml.version>
         <commons-lang.version>3.17.0</commons-lang.version>

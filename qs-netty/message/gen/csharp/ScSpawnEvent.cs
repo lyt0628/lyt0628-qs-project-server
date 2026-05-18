@@ -24,9 +24,9 @@ namespace QS.IO.Proto.Msg.V1 {
     static ScSpawnEventReflection() {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
-            "Chttc2cvdjEvc2Nfc3Bhd25fZXZlbnQucHJvdG8SDHByb3RvLm1zZy52MRoe",
-            "bW9kZWwvcGh5c2ljcy92MS92ZWN0b3IzLnByb3RvGiFtb2RlbC9waHlzaWNz",
-            "L3YxL3F1YXRlcm5pb24ucHJvdG8ikgIKDVNDX1NwYXduRXZlbnQSGwoJZW50",
+            "Chttc2cvdjEvc2Nfc3Bhd25fZXZlbnQucHJvdG8SDHByb3RvLm1zZy52MRoh",
+            "bW9kZWwvcGh5c2ljcy92MS9xdWF0ZXJuaW9uLnByb3RvGh5tb2RlbC9waHlz",
+            "aWNzL3YxL3ZlY3RvcjMucHJvdG8ikgIKDVNDX1NwYXduRXZlbnQSGwoJZW50",
             "aXR5X2lkGAEgASgJUghlbnRpdHlJZBIQCgN0YWcYAiABKAlSA3RhZxIWCgZw",
             "cmVmYWIYAyABKAlSBnByZWZhYhI7Cghwb3NpdGlvbhgEIAEoCzIfLnByb3Rv",
             "Lm1vZGVsLnBoeXNpY3MudjEuVmVjdG9yM1IIcG9zaXRpb24SPgoIcm90YXRp",
@@ -37,7 +37,7 @@ namespace QS.IO.Proto.Msg.V1 {
             "Uy5JTy5Qcm90by5Nc2cuVjHKAgxQcm90b1xNc2dcVjHiAhhQcm90b1xNc2dc",
             "VjFcR1BCTWV0YWRhdGHqAg5Qcm90bzo6TXNnOjpWMQ=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Physics.V1.Vector3Reflection.Descriptor, global::QS.IO.Proto.Model.Physics.V1.QuaternionReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Physics.V1.QuaternionReflection.Descriptor, global::QS.IO.Proto.Model.Physics.V1.Vector3Reflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Msg.V1.SC_SpawnEvent), global::QS.IO.Proto.Msg.V1.SC_SpawnEvent.Parser, new[]{ "EntityId", "Tag", "Prefab", "Position", "Rotation", "InitEnable", "EntiryRid" }, null, null, null, null)
           }));

@@ -1,0 +1,25 @@
+package icu.lyt0628.qs.core.service;
+
+import icu.lyt0628.qs.core.domain.item.Weapon;
+import icu.lyt0628.qs.engine.GameObject;
+import icu.lyt0628.qs.model.entity.GenericCharacter;
+import reactor.core.publisher.Mono;
+
+public interface GenericCharacterService {
+    
+    Mono<GenericCharacter> getGenericCharacterByEntityRid(String entityId);
+
+    /**
+     * 判断对象是否是 genericCharacter
+     * @param go
+     * @return
+     */
+    boolean isGenericCharacter(GameObject go);
+
+    /**
+     * 获取角色装备的武器
+     * @param go
+     * @return
+     */
+    Weapon getWeapon(GameObject go);
+}

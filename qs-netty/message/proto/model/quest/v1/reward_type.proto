@@ -1,0 +1,11 @@
+package proto.model.quest.v1;
+
+
+enum RewardType {
+    EXP = 0;
+    WEAPON = 1;
+    NEW_WEAPON = 2;
+    PROP = 3;
+    EQUIPMENT_MATERIAL = 4;
+    CHARACTER_MATERIAL = 5;
+}

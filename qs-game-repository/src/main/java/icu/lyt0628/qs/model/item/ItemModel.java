@@ -2,7 +2,6 @@ package icu.lyt0628.qs.model.item;
 
 import lombok.Data;
 import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
 
 
 @Data
@@ -14,7 +13,8 @@ public class ItemModel {
     @Id
     private String classId;
 
-    /**
+    // 下面是ui属性，移动到客户端配置
+    /*
      * TODO description 这种 View 的不稳定型数据 放三方机制查找，从核心存储中移出
      */
 //    private String description;

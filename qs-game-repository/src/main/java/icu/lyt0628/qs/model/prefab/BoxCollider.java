@@ -14,7 +14,7 @@ public class BoxCollider extends BehaviourModel{
     private Vector3 halfExtents;
 
     @Override
-    public PrefabBehaviourType getType() {
-        return PrefabBehaviourType.BOX_COLLIDER;
+    public BehaviourType getType() {
+        return BehaviourType.BOX_COLLIDER;
     }
 }

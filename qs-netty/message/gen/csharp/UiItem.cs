@@ -25,19 +25,20 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Ch5tb2RlbC91aS9pdGVtL3YxL3VpX2l0ZW0ucHJvdG8SFnByb3RvLm1vZGVs",
-            "LnVpLml0ZW0udjEaHW1vZGVsL2l0ZW0vdjEvaXRlbV90eXBlLnByb3RvIq0B",
+            "LnVpLml0ZW0udjEaHW1vZGVsL2l0ZW0vdjEvaXRlbV90eXBlLnByb3RvIscB",
             "CgZVaUl0ZW0SEgoEbmFtZRgBIAEoCVIEbmFtZRIgCgtkZXNjcmlwdGlvbhgK",
             "IAEoCVILZGVzY3JpcHRpb24SFAoFaW1hZ2UYFCABKAlSBWltYWdlEjEKBHR5",
             "cGUYHiABKA4yHS5wcm90by5tb2RlbC5pdGVtLnYxLkl0ZW1UeXBlUgR0eXBl",
-            "EhQKBWNvdW50GCggASgFUgVjb3VudBIOCgJpZBgyIAEoCVICaWRCtwEKJWlj",
-            "dS5seXQwNjI4LnFzLnByb3RvLm1vZGVsLnVpLml0ZW0udjFCC1VpSXRlbVBy",
-            "b3RvUAGiAgRQTVVJqgIcUVMuSU8uUHJvdG8uTW9kZWwuVWkuSXRlbS5WMcoC",
-            "FlByb3RvXE1vZGVsXFVpXEl0ZW1cVjHiAiJQcm90b1xNb2RlbFxVaVxJdGVt",
-            "XFYxXEdQQk1ldGFkYXRh6gIaUHJvdG86Ok1vZGVsOjpVaTo6SXRlbTo6VjE="));
+            "EhQKBWNvdW50GCggASgFUgVjb3VudBIOCgJpZBgyIAEoCVICaWQSGAoHY2xh",
+            "c3NJZBg8IAEoCVIHY2xhc3NJZEK3AQolaWN1Lmx5dDA2MjgucXMucHJvdG8u",
+            "bW9kZWwudWkuaXRlbS52MUILVWlJdGVtUHJvdG9QAaICBFBNVUmqAhxRUy5J",
+            "Ty5Qcm90by5Nb2RlbC5VaS5JdGVtLlYxygIWUHJvdG9cTW9kZWxcVWlcSXRl",
+            "bVxWMeICIlByb3RvXE1vZGVsXFVpXEl0ZW1cVjFcR1BCTWV0YWRhdGHqAhpQ",
+            "cm90bzo6TW9kZWw6OlVpOjpJdGVtOjpWMQ=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Item.V1.ItemTypeReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Ui.Item.V1.UiItem), global::QS.IO.Proto.Model.Ui.Item.V1.UiItem.Parser, new[]{ "Name", "Description", "Image", "Type", "Count", "Id" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Ui.Item.V1.UiItem), global::QS.IO.Proto.Model.Ui.Item.V1.UiItem.Parser, new[]{ "Name", "Description", "Image", "Type", "Count", "Id", "ClassId" }, null, null, null, null)
           }));
     }
     #endregion
@@ -90,6 +91,7 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
       type_ = other.type_;
       count_ = other.count_;
       id_ = other.id_;
+      classId_ = other.classId_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -252,7 +254,7 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
 
     private string id_;
     /// <summary>
-    /// 物品 实例或者类别id
+    /// 物品id，如果不是实例物体就等于classid
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -273,6 +275,35 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public void ClearId() {
       id_ = null;
+    }
+
+    /// <summary>Field number for the "classId" field.</summary>
+    public const int ClassIdFieldNumber = 60;
+    private readonly static string ClassIdDefaultValue = "";
+
+    private string classId_;
+    /// <summary>
+    /// 物品类型id
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ClassId {
+      get { return classId_ ?? ClassIdDefaultValue; }
+      set {
+        classId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "classId" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasClassId {
+      get { return classId_ != null; }
+    }
+    /// <summary>Clears the value of the "classId" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearClassId() {
+      classId_ = null;
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -296,6 +327,7 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
       if (Type != other.Type) return false;
       if (Count != other.Count) return false;
       if (Id != other.Id) return false;
+      if (ClassId != other.ClassId) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -309,6 +341,7 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
       if (HasType) hash ^= Type.GetHashCode();
       if (HasCount) hash ^= Count.GetHashCode();
       if (HasId) hash ^= Id.GetHashCode();
+      if (HasClassId) hash ^= ClassId.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -351,6 +384,10 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
         output.WriteRawTag(146, 3);
         output.WriteString(Id);
       }
+      if (HasClassId) {
+        output.WriteRawTag(226, 3);
+        output.WriteString(ClassId);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -385,6 +422,10 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
         output.WriteRawTag(146, 3);
         output.WriteString(Id);
       }
+      if (HasClassId) {
+        output.WriteRawTag(226, 3);
+        output.WriteString(ClassId);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -412,6 +453,9 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
       }
       if (HasId) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(Id);
+      }
+      if (HasClassId) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(ClassId);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -442,6 +486,9 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
       }
       if (other.HasId) {
         Id = other.Id;
+      }
+      if (other.HasClassId) {
+        ClassId = other.ClassId;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -486,6 +533,10 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
             Id = input.ReadString();
             break;
           }
+          case 482: {
+            ClassId = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -527,6 +578,10 @@ namespace QS.IO.Proto.Model.Ui.Item.V1 {
           }
           case 402: {
             Id = input.ReadString();
+            break;
+          }
+          case 482: {
+            ClassId = input.ReadString();
             break;
           }
         }

@@ -1,6 +1,8 @@
 package icu.lyt0628.qs.repo;
 
-import icu.lyt0628.qs.model.interact.InteractableNpc;
+
+
+import icu.lyt0628.qs.model.entity.InteractableNpc;
 import org.springframework.data.mongodb.repository.ReactiveMongoRepository;
 import reactor.core.publisher.Mono;
 

@@ -25,8 +25,8 @@ namespace QS.IO.Proto.Model.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Chptb2RlbC92MS9wZXJmb3JtYW5jZS5wcm90bxIOcHJvdG8ubW9kZWwudjEa",
-            "Hm1vZGVsL3BoeXNpY3MvdjEvdmVjdG9yMy5wcm90bxohbW9kZWwvcGh5c2lj",
-            "cy92MS9xdWF0ZXJuaW9uLnByb3RvIvsGCgtQZXJmb3JtYW5jZRIOCgJpZBgB",
+            "IW1vZGVsL3BoeXNpY3MvdjEvcXVhdGVybmlvbi5wcm90bxoebW9kZWwvcGh5",
+            "c2ljcy92MS92ZWN0b3IzLnByb3RvIvsGCgtQZXJmb3JtYW5jZRIOCgJpZBgB",
             "IAEoCVICaWQSSgoQcGVyZm9ybWFuY2VfdHlwZRgCIAEoDjIfLnByb3RvLm1v",
             "ZGVsLnYxLlBlcmZvcm1hbmNlVHlwZVIPcGVyZm9ybWFuY2VUeXBlEhsKCXBh",
             "cmVudF9pZBgFIAEoCVIIcGFyZW50SWQSVgoUcGVyZm9ybWFuY2VfcG9zaXRp",
@@ -85,7 +85,7 @@ namespace QS.IO.Proto.Model.V1 {
             "GlByb3RvXE1vZGVsXFYxXEdQQk1ldGFkYXRh6gIQUHJvdG86Ok1vZGVsOjpW",
             "MQ=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Physics.V1.Vector3Reflection.Descriptor, global::QS.IO.Proto.Model.Physics.V1.QuaternionReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Physics.V1.QuaternionReflection.Descriptor, global::QS.IO.Proto.Model.Physics.V1.Vector3Reflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::QS.IO.Proto.Model.V1.PerformanceType), typeof(global::QS.IO.Proto.Model.V1.PerformancePosition), }, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.V1.Performance), global::QS.IO.Proto.Model.V1.Performance.Parser, new[]{ "Id", "PerformanceType", "ParentId", "PerformancePosition", "Offset", "FillParent", "WrapContent", "DialogData", "MountInstantiationData", "TimelineData", "CinemachinePerfData", "TextPerfData", "EntityAnimationClipPerfData" }, new[]{ "Data" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.V1.DialogPerformanceData), global::QS.IO.Proto.Model.V1.DialogPerformanceData.Parser, new[]{ "DialogId" }, null, null, null, null),

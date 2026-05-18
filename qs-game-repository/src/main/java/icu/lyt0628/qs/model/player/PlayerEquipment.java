@@ -1,6 +1,9 @@
 package icu.lyt0628.qs.model.player;
 
-import lombok.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import lombok.ToString;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
@@ -19,18 +22,13 @@ import java.util.List;
 public class PlayerEquipment {
     @Id
     private String id;
-    /**
-     * 对于玩家玩家 1..1 的数据 直接用玩家id 作为记录id
-     */
+
     private String playerId;
+
     /**
-     * 左手武器槽
+     * 武器槽
      */
-    private List<String> leftWeapons = new ArrayList<>();
-    /**
-     * 右手武器槽
-     */
-    private List<String> rightWeapons = new ArrayList<>();
+    private List<String> weapons = new ArrayList<>();
     /**
      * 道具槽
      */

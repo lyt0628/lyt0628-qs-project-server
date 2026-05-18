@@ -15,10 +15,11 @@ import lombok.NoArgsConstructor;
 @Data
 public class PickableItem extends BehaviourModel{
     private String itemId;
+    private String itemClassId;
     private ItemType itemType;
 
     @Override
-    public PrefabBehaviourType getType() {
-        return PrefabBehaviourType.PICKABLE_ITEM;
+    public BehaviourType getType() {
+        return BehaviourType.PICKABLE_ITEM;
     }
 }

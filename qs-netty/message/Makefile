@@ -2,7 +2,7 @@ PROTO_SRCS:= *.proto model/dialog/*.proto
 JAVA_GEN=gen/java 
 CSHARP_GEN=gen/csharp
 JAVA_OUT:=../src/main/java
-CSHARP_OUT:="D:\learn-u3d\src\Assets\Modules\IO\Proto"
+CSHARP_OUT:="D:\learn-u3d\src\Assets\Modules\NE.Game.Messages\Generated"
 
 all: install 
 

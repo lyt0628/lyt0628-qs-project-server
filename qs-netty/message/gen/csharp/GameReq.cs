@@ -24,50 +24,61 @@ namespace QS.IO.Proto {
     static GameReqReflection() {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
-            "Cg1HYW1lUmVxLnByb3RvEgVwcm90bxofbXNnL3YxL2NoYXB0ZXJfZXZlbnRz",
-            "X3JlcS5wcm90bxoobXNnL3YxL2NzX2dlbmVyaWNfY2hhcmFjdGVyX2FjdGlv",
-            "bi5wcm90bxotbXNnL3YxL2NzX2dlbmVyaWNfY2hhcmFjdGVyX3ZpZXdfYWN0",
-            "aW9uLnByb3RvGidtc2cvdjEvY3NfcGxheWVyX2VxdWlwbWVudF9hY3Rpb24u",
-            "cHJvdG8aHG1zZy92MS9jc19zdG9yeV9hY3Rpb24ucHJvdG8aF21zZy92MS9k",
-            "aWFsb2dfcmVxLnByb3RvGiNtc2cvdjEvZXZlbnRfc3RvcnlfcG9pbnRzX3Jl",
-            "cS5wcm90bxoWbXNnL3YxL2xvZ2luX3JlcS5wcm90bxoVbXNnL3YxL21vdmVf",
-            "cmVxLnByb3RvGhxtc2cvdjEvcGVyZm9ybWFuY2VfcmVxLnByb3RvGh5tc2cv",
-            "djEvc3Bhd25fY29uZmlybV9yZXEucHJvdG8ioQkKB0dhbWVSZXESMAoGaGVh",
-            "ZGVyGAIgASgLMhgucHJvdG8uR2FtZVJlcS5SZXFIZWFkZXJSBmhlYWRlchIc",
-            "CglyZWZlcmVuY2UYCiABKAlSCXJlZmVyZW5jZRIeCgpyZWZlcmVuY2VzGBQg",
-            "AygJUgpyZWZlcmVuY2VzEisKBG1vdmUYMiABKAsyFS5wcm90by5tc2cudjEu",
-            "TW92ZVJlcUgAUgRtb3ZlEmYKGmNzX3BsYXllcl9lcXVpcG1lbnRfYWN0aW9u",
-            "GOgHIAEoCzImLnByb3RvLm1zZy52MS5DU19QbGF5ZXJFcXVpcG1lbnRBY3Rp",
-            "b25IAFIXY3NQbGF5ZXJFcXVpcG1lbnRBY3Rpb24SdgogY3NfZ2VuZXJpY19j",
-            "aGFyYWN0ZXJfdmlld19hY3Rpb24Y8gcgASgLMisucHJvdG8ubXNnLnYxLkNT",
-            "X0dlbmVyaWNDaGFyYWN0ZXJWaWV3QWN0aW9uSABSHGNzR2VuZXJpY0NoYXJh",
-            "Y3RlclZpZXdBY3Rpb24SaQobY3NfZ2VuZXJpY19jaGFyYWN0ZXJfYWN0aW9u",
-            "GPwHIAEoCzInLnByb3RvLm1zZy52MS5DU19HZW5lcmljQ2hhcmFjdGVyQWN0",
-            "aW9uSABSGGNzR2VuZXJpY0NoYXJhY3RlckFjdGlvbhJHCg9jc19zdG9yeV9h",
-            "Y3Rpb24YhgggASgLMhwucHJvdG8ubXNnLnYxLkNTX1N0b3J5QWN0aW9uSABS",
-            "DWNzU3RvcnlBY3Rpb24STQoRc3Bhd25fY29uZmlybV9yZXEY2oYDIAEoCzId",
-            "LnByb3RvLm1zZy52MS5TcGF3bkNvbmZpcm1SZXFIAFIPc3Bhd25Db25maXJt",
-            "UmVxEloKFmV2ZW50X3N0b3J5X3BvaW50c19yZXEY7oYDIAEoCzIhLnByb3Rv",
-            "Lm1zZy52MS5FdmVudFN0b3J5UG9pbnRzUmVxSABSE2V2ZW50U3RvcnlQb2lu",
-            "dHNSZXESSQoPcGVyZm9ybWFuY2VfcmVxGPiGAyABKAsyHC5wcm90by5tc2cu",
-            "djEuUGVyZm9ybWFuY2VSZXFIAFIOcGVyZm9ybWFuY2VSZXESUAoSY2hhcHRl",
-            "cl9ldmVudHNfcmVxGIKHAyABKAsyHi5wcm90by5tc2cudjEuQ2hhcHRlckV2",
-            "ZW50c1JlcUgAUhBjaGFwdGVyRXZlbnRzUmVxEjoKCmRpYWxvZ19yZXEYjIcD",
-            "IAEoCzIXLnByb3RvLm1zZy52MS5EaWFsb2dSZXFIAFIJZGlhbG9nUmVxEjwK",
-            "C2NlcnRpZmljYXRlGKqNBiABKAsyFi5wcm90by5tc2cudjEuTG9naW5SZXFI",
-            "AFILY2VydGlmaWNhdGUalwEKCVJlcUhlYWRlchISCgRwYXRoGAEgASgJUgRw",
-            "YXRoEhAKA3RhZxgCIAEoCVIDdGFnEhwKCXRpbWVzdGFtcBgDIAEoA1IJdGlt",
-            "ZXN0YW1wEiIKBHR5cGUYBCABKA4yDi5wcm90by5SZXFUeXBlUgR0eXBlEiIK",
-            "DWVuZF9vZl9zdHJlYW0YBSABKAhSC2VuZE9mU3RyZWFtQgkKB3BheWxvYWQq",
-            "XQoHUmVxVHlwZRIYChRSRVFfVFlQRV9VTlNQRUNJRklFRBAAEhAKDFJFUV9U",
-            "WVBFX1JFURABEhEKDVJFUV9UWVBFX1JFU1AQAhITCg9SRVFfVFlQRV9TVFJF",
-            "QU0QA0JeChRpY3UubHl0MDYyOC5xcy5wcm90b0IMR2FtZVJlcVByb3RvUAGi",
-            "AgNQWFiqAgtRUy5JTy5Qcm90b8oCBVByb3Rv4gIRUHJvdG9cR1BCTWV0YWRh",
-            "dGHqAgVQcm90bw=="));
+            "Cg1HYW1lUmVxLnByb3RvEgVwcm90bxosbW9kZWwvY2hhcmFjdGVyL3YxL2xl",
+            "dmVsX2NoYXJhY3Rlcl9rZXkucHJvdG8aH21zZy92MS9jaGFwdGVyX2V2ZW50",
+            "c19yZXEucHJvdG8aKG1zZy92MS9jc19nZW5lcmljX2NoYXJhY3Rlcl9hY3Rp",
+            "b24ucHJvdG8aLW1zZy92MS9jc19nZW5lcmljX2NoYXJhY3Rlcl92aWV3X2Fj",
+            "dGlvbi5wcm90bxonbXNnL3YxL2NzX3BsYXllcl9lcXVpcG1lbnRfYWN0aW9u",
+            "LnByb3RvGidtc2cvdjEvY3NfcGxheWVyX2ludmVudG9yeV9hY3Rpb24ucHJv",
+            "dG8aI21zZy92MS9jc19wbGF5ZXJfcXVlc3RfYWN0aW9uLnByb3RvGhxtc2cv",
+            "djEvY3Nfc3RvcnlfYWN0aW9uLnByb3RvGhdtc2cvdjEvZGlhbG9nX3JlcS5w",
+            "cm90bxoVbXNnL3YxL2VudmVsb3BlLnByb3RvGiNtc2cvdjEvZXZlbnRfc3Rv",
+            "cnlfcG9pbnRzX3JlcS5wcm90bxoWbXNnL3YxL2xvZ2luX3JlcS5wcm90bxoV",
+            "bXNnL3YxL21vdmVfcmVxLnByb3RvGhxtc2cvdjEvcGVyZm9ybWFuY2VfcmVx",
+            "LnByb3RvGh5tc2cvdjEvc3Bhd25fY29uZmlybV9yZXEucHJvdG8i+AsKB0dh",
+            "bWVSZXESMAoGaGVhZGVyGAIgASgLMhgucHJvdG8uR2FtZVJlcS5SZXFIZWFk",
+            "ZXJSBmhlYWRlchIcCglyZWZlcmVuY2UYCiABKAlSCXJlZmVyZW5jZRIeCgpy",
+            "ZWZlcmVuY2VzGBQgAygJUgpyZWZlcmVuY2VzEisKBG1vdmUYMiABKAsyFS5w",
+            "cm90by5tc2cudjEuTW92ZVJlcUgAUgRtb3ZlEmYKGmNzX3BsYXllcl9lcXVp",
+            "cG1lbnRfYWN0aW9uGOgHIAEoCzImLnByb3RvLm1zZy52MS5DU19QbGF5ZXJF",
+            "cXVpcG1lbnRBY3Rpb25IAFIXY3NQbGF5ZXJFcXVpcG1lbnRBY3Rpb24SZQoa",
+            "Y3NfcGxheWVyX2ludmVudG9yeV9hY3Rpb24Y6QcgASgLMiUucHJvdG8ubXNn",
+            "LnYxLkNzUGxheWVySW52ZW50b3J5QWN0aW9uSABSF2NzUGxheWVySW52ZW50",
+            "b3J5QWN0aW9uEnYKIGNzX2dlbmVyaWNfY2hhcmFjdGVyX3ZpZXdfYWN0aW9u",
+            "GPIHIAEoCzIrLnByb3RvLm1zZy52MS5DU19HZW5lcmljQ2hhcmFjdGVyVmll",
+            "d0FjdGlvbkgAUhxjc0dlbmVyaWNDaGFyYWN0ZXJWaWV3QWN0aW9uEmkKG2Nz",
+            "X2dlbmVyaWNfY2hhcmFjdGVyX2FjdGlvbhj8ByABKAsyJy5wcm90by5tc2cu",
+            "djEuQ1NfR2VuZXJpY0NoYXJhY3RlckFjdGlvbkgAUhhjc0dlbmVyaWNDaGFy",
+            "YWN0ZXJBY3Rpb24SRwoPY3Nfc3RvcnlfYWN0aW9uGIYIIAEoCzIcLnByb3Rv",
+            "Lm1zZy52MS5DU19TdG9yeUFjdGlvbkgAUg1jc1N0b3J5QWN0aW9uElkKFmNz",
+            "X3BsYXllcl9xdWVzdF9hY3Rpb24YhwggASgLMiEucHJvdG8ubXNnLnYxLkNz",
+            "UGxheWVyUXVlc3RBY3Rpb25IAFITY3NQbGF5ZXJRdWVzdEFjdGlvbhJNChFz",
+            "cGF3bl9jb25maXJtX3JlcRjahgMgASgLMh0ucHJvdG8ubXNnLnYxLlNwYXdu",
+            "Q29uZmlybVJlcUgAUg9zcGF3bkNvbmZpcm1SZXESWgoWZXZlbnRfc3Rvcnlf",
+            "cG9pbnRzX3JlcRjuhgMgASgLMiEucHJvdG8ubXNnLnYxLkV2ZW50U3RvcnlQ",
+            "b2ludHNSZXFIAFITZXZlbnRTdG9yeVBvaW50c1JlcRJJCg9wZXJmb3JtYW5j",
+            "ZV9yZXEY+IYDIAEoCzIcLnByb3RvLm1zZy52MS5QZXJmb3JtYW5jZVJlcUgA",
+            "Ug5wZXJmb3JtYW5jZVJlcRJQChJjaGFwdGVyX2V2ZW50c19yZXEYgocDIAEo",
+            "CzIeLnByb3RvLm1zZy52MS5DaGFwdGVyRXZlbnRzUmVxSABSEGNoYXB0ZXJF",
+            "dmVudHNSZXESOgoKZGlhbG9nX3JlcRiMhwMgASgLMhcucHJvdG8ubXNnLnYx",
+            "LkRpYWxvZ1JlcUgAUglkaWFsb2dSZXESXwoTbGV2ZWxfY2hhcmFjdGVyX2tl",
+            "eRiNhwMgASgLMisucHJvdG8ubW9kZWwuY2hhcmFjdGVyLnYxLkxldmVsQ2hh",
+            "cmFjdGVyS2V5SABSEWxldmVsQ2hhcmFjdGVyS2V5EjwKC2NlcnRpZmljYXRl",
+            "GKqNBiABKAsyFi5wcm90by5tc2cudjEuTG9naW5SZXFIAFILY2VydGlmaWNh",
+            "dGUSMgoIZW52ZWxvcGUYZCABKAsyFi5wcm90by5tc2cudjEuRW52ZWxvcGVS",
+            "CGVudmVsb3BlGpcBCglSZXFIZWFkZXISEgoEcGF0aBgBIAEoCVIEcGF0aBIQ",
+            "CgN0YWcYAiABKAlSA3RhZxIcCgl0aW1lc3RhbXAYAyABKANSCXRpbWVzdGFt",
+            "cBIiCgR0eXBlGAQgASgOMg4ucHJvdG8uUmVxVHlwZVIEdHlwZRIiCg1lbmRf",
+            "b2Zfc3RyZWFtGAUgASgIUgtlbmRPZlN0cmVhbUIJCgdwYXlsb2FkKl0KB1Jl",
+            "cVR5cGUSGAoUUkVRX1RZUEVfVU5TUEVDSUZJRUQQABIQCgxSRVFfVFlQRV9S",
+            "RVEQARIRCg1SRVFfVFlQRV9SRVNQEAISEwoPUkVRX1RZUEVfU1RSRUFNEANC",
+            "XgoUaWN1Lmx5dDA2MjgucXMucHJvdG9CDEdhbWVSZXFQcm90b1ABogIDUFhY",
+            "qgILUVMuSU8uUHJvdG/KAgVQcm90b+ICEVByb3RvXEdQQk1ldGFkYXRh6gIF",
+            "UHJvdG8="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::QS.IO.Proto.Msg.V1.ChapterEventsReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsGenericCharacterActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsGenericCharacterViewActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsPlayerEquipmentActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsStoryActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.DialogReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.EventStoryPointsReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.LoginReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.MoveReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.PerformanceReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.SpawnConfirmReqReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::QS.IO.Proto.Model.Character.V1.LevelCharacterKeyReflection.Descriptor, global::QS.IO.Proto.Msg.V1.ChapterEventsReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsGenericCharacterActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsGenericCharacterViewActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsPlayerEquipmentActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsPlayerInventoryActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsPlayerQuestActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.CsStoryActionReflection.Descriptor, global::QS.IO.Proto.Msg.V1.DialogReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.EnvelopeReflection.Descriptor, global::QS.IO.Proto.Msg.V1.EventStoryPointsReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.LoginReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.MoveReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.PerformanceReqReflection.Descriptor, global::QS.IO.Proto.Msg.V1.SpawnConfirmReqReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::QS.IO.Proto.ReqType), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.GameReq), global::QS.IO.Proto.GameReq.Parser, new[]{ "Header", "Reference", "References", "Move", "CsPlayerEquipmentAction", "CsGenericCharacterViewAction", "CsGenericCharacterAction", "CsStoryAction", "SpawnConfirmReq", "EventStoryPointsReq", "PerformanceReq", "ChapterEventsReq", "DialogReq", "Certificate" }, new[]{ "Payload" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.GameReq.Types.ReqHeader), global::QS.IO.Proto.GameReq.Types.ReqHeader.Parser, new[]{ "Path", "Tag", "Timestamp", "Type", "EndOfStream" }, null, null, null, null)})
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.GameReq), global::QS.IO.Proto.GameReq.Parser, new[]{ "Header", "Reference", "References", "Move", "CsPlayerEquipmentAction", "CsPlayerInventoryAction", "CsGenericCharacterViewAction", "CsGenericCharacterAction", "CsStoryAction", "CsPlayerQuestAction", "SpawnConfirmReq", "EventStoryPointsReq", "PerformanceReq", "ChapterEventsReq", "DialogReq", "LevelCharacterKey", "Certificate", "Envelope" }, new[]{ "Payload" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.GameReq.Types.ReqHeader), global::QS.IO.Proto.GameReq.Types.ReqHeader.Parser, new[]{ "Path", "Tag", "Timestamp", "Type", "EndOfStream" }, null, null, null, null)})
           }));
     }
     #endregion
@@ -128,12 +139,16 @@ namespace QS.IO.Proto {
       header_ = other.header_ != null ? other.header_.Clone() : null;
       reference_ = other.reference_;
       references_ = other.references_.Clone();
+      envelope_ = other.envelope_ != null ? other.envelope_.Clone() : null;
       switch (other.PayloadCase) {
         case PayloadOneofCase.Move:
           Move = other.Move.Clone();
           break;
         case PayloadOneofCase.CsPlayerEquipmentAction:
           CsPlayerEquipmentAction = other.CsPlayerEquipmentAction.Clone();
+          break;
+        case PayloadOneofCase.CsPlayerInventoryAction:
+          CsPlayerInventoryAction = other.CsPlayerInventoryAction.Clone();
           break;
         case PayloadOneofCase.CsGenericCharacterViewAction:
           CsGenericCharacterViewAction = other.CsGenericCharacterViewAction.Clone();
@@ -143,6 +158,9 @@ namespace QS.IO.Proto {
           break;
         case PayloadOneofCase.CsStoryAction:
           CsStoryAction = other.CsStoryAction.Clone();
+          break;
+        case PayloadOneofCase.CsPlayerQuestAction:
+          CsPlayerQuestAction = other.CsPlayerQuestAction.Clone();
           break;
         case PayloadOneofCase.SpawnConfirmReq:
           SpawnConfirmReq = other.SpawnConfirmReq.Clone();
@@ -158,6 +176,9 @@ namespace QS.IO.Proto {
           break;
         case PayloadOneofCase.DialogReq:
           DialogReq = other.DialogReq.Clone();
+          break;
+        case PayloadOneofCase.LevelCharacterKey:
+          LevelCharacterKey = other.LevelCharacterKey.Clone();
           break;
         case PayloadOneofCase.Certificate:
           Certificate = other.Certificate.Clone();
@@ -261,6 +282,18 @@ namespace QS.IO.Proto {
       }
     }
 
+    /// <summary>Field number for the "cs_player_inventory_action" field.</summary>
+    public const int CsPlayerInventoryActionFieldNumber = 1001;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Msg.V1.CsPlayerInventoryAction CsPlayerInventoryAction {
+      get { return payloadCase_ == PayloadOneofCase.CsPlayerInventoryAction ? (global::QS.IO.Proto.Msg.V1.CsPlayerInventoryAction) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.CsPlayerInventoryAction;
+      }
+    }
+
     /// <summary>Field number for the "cs_generic_character_view_action" field.</summary>
     public const int CsGenericCharacterViewActionFieldNumber = 1010;
     /// <summary>
@@ -303,6 +336,18 @@ namespace QS.IO.Proto {
       set {
         payload_ = value;
         payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.CsStoryAction;
+      }
+    }
+
+    /// <summary>Field number for the "cs_player_quest_action" field.</summary>
+    public const int CsPlayerQuestActionFieldNumber = 1031;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Msg.V1.CsPlayerQuestAction CsPlayerQuestAction {
+      get { return payloadCase_ == PayloadOneofCase.CsPlayerQuestAction ? (global::QS.IO.Proto.Msg.V1.CsPlayerQuestAction) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.CsPlayerQuestAction;
       }
     }
 
@@ -370,6 +415,18 @@ namespace QS.IO.Proto {
       }
     }
 
+    /// <summary>Field number for the "level_character_key" field.</summary>
+    public const int LevelCharacterKeyFieldNumber = 50061;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Model.Character.V1.LevelCharacterKey LevelCharacterKey {
+      get { return payloadCase_ == PayloadOneofCase.LevelCharacterKey ? (global::QS.IO.Proto.Model.Character.V1.LevelCharacterKey) payload_ : null; }
+      set {
+        payload_ = value;
+        payloadCase_ = value == null ? PayloadOneofCase.None : PayloadOneofCase.LevelCharacterKey;
+      }
+    }
+
     /// <summary>Field number for the "certificate" field.</summary>
     public const int CertificateFieldNumber = 100010;
     /// <summary>
@@ -385,20 +442,35 @@ namespace QS.IO.Proto {
       }
     }
 
+    /// <summary>Field number for the "envelope" field.</summary>
+    public const int EnvelopeFieldNumber = 100;
+    private global::QS.IO.Proto.Msg.V1.Envelope envelope_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::QS.IO.Proto.Msg.V1.Envelope Envelope {
+      get { return envelope_; }
+      set {
+        envelope_ = value;
+      }
+    }
+
     private object payload_;
     /// <summary>Enum of possible cases for the "payload" oneof.</summary>
     public enum PayloadOneofCase {
       None = 0,
       Move = 50,
       CsPlayerEquipmentAction = 1000,
+      CsPlayerInventoryAction = 1001,
       CsGenericCharacterViewAction = 1010,
       CsGenericCharacterAction = 1020,
       CsStoryAction = 1030,
+      CsPlayerQuestAction = 1031,
       SpawnConfirmReq = 50010,
       EventStoryPointsReq = 50030,
       PerformanceReq = 50040,
       ChapterEventsReq = 50050,
       DialogReq = 50060,
+      LevelCharacterKey = 50061,
       Certificate = 100010,
     }
     private PayloadOneofCase payloadCase_ = PayloadOneofCase.None;
@@ -435,15 +507,19 @@ namespace QS.IO.Proto {
       if(!references_.Equals(other.references_)) return false;
       if (!object.Equals(Move, other.Move)) return false;
       if (!object.Equals(CsPlayerEquipmentAction, other.CsPlayerEquipmentAction)) return false;
+      if (!object.Equals(CsPlayerInventoryAction, other.CsPlayerInventoryAction)) return false;
       if (!object.Equals(CsGenericCharacterViewAction, other.CsGenericCharacterViewAction)) return false;
       if (!object.Equals(CsGenericCharacterAction, other.CsGenericCharacterAction)) return false;
       if (!object.Equals(CsStoryAction, other.CsStoryAction)) return false;
+      if (!object.Equals(CsPlayerQuestAction, other.CsPlayerQuestAction)) return false;
       if (!object.Equals(SpawnConfirmReq, other.SpawnConfirmReq)) return false;
       if (!object.Equals(EventStoryPointsReq, other.EventStoryPointsReq)) return false;
       if (!object.Equals(PerformanceReq, other.PerformanceReq)) return false;
       if (!object.Equals(ChapterEventsReq, other.ChapterEventsReq)) return false;
       if (!object.Equals(DialogReq, other.DialogReq)) return false;
+      if (!object.Equals(LevelCharacterKey, other.LevelCharacterKey)) return false;
       if (!object.Equals(Certificate, other.Certificate)) return false;
+      if (!object.Equals(Envelope, other.Envelope)) return false;
       if (PayloadCase != other.PayloadCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -457,15 +533,19 @@ namespace QS.IO.Proto {
       hash ^= references_.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.Move) hash ^= Move.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.CsPlayerEquipmentAction) hash ^= CsPlayerEquipmentAction.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.CsPlayerInventoryAction) hash ^= CsPlayerInventoryAction.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.CsGenericCharacterViewAction) hash ^= CsGenericCharacterViewAction.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.CsGenericCharacterAction) hash ^= CsGenericCharacterAction.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.CsStoryAction) hash ^= CsStoryAction.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.CsPlayerQuestAction) hash ^= CsPlayerQuestAction.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.SpawnConfirmReq) hash ^= SpawnConfirmReq.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.EventStoryPointsReq) hash ^= EventStoryPointsReq.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.PerformanceReq) hash ^= PerformanceReq.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.ChapterEventsReq) hash ^= ChapterEventsReq.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.DialogReq) hash ^= DialogReq.GetHashCode();
+      if (payloadCase_ == PayloadOneofCase.LevelCharacterKey) hash ^= LevelCharacterKey.GetHashCode();
       if (payloadCase_ == PayloadOneofCase.Certificate) hash ^= Certificate.GetHashCode();
+      if (envelope_ != null) hash ^= Envelope.GetHashCode();
       hash ^= (int) payloadCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -498,9 +578,17 @@ namespace QS.IO.Proto {
         output.WriteRawTag(146, 3);
         output.WriteMessage(Move);
       }
+      if (envelope_ != null) {
+        output.WriteRawTag(162, 6);
+        output.WriteMessage(Envelope);
+      }
       if (payloadCase_ == PayloadOneofCase.CsPlayerEquipmentAction) {
         output.WriteRawTag(194, 62);
         output.WriteMessage(CsPlayerEquipmentAction);
+      }
+      if (payloadCase_ == PayloadOneofCase.CsPlayerInventoryAction) {
+        output.WriteRawTag(202, 62);
+        output.WriteMessage(CsPlayerInventoryAction);
       }
       if (payloadCase_ == PayloadOneofCase.CsGenericCharacterViewAction) {
         output.WriteRawTag(146, 63);
@@ -513,6 +601,10 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.CsStoryAction) {
         output.WriteRawTag(178, 64);
         output.WriteMessage(CsStoryAction);
+      }
+      if (payloadCase_ == PayloadOneofCase.CsPlayerQuestAction) {
+        output.WriteRawTag(186, 64);
+        output.WriteMessage(CsPlayerQuestAction);
       }
       if (payloadCase_ == PayloadOneofCase.SpawnConfirmReq) {
         output.WriteRawTag(210, 181, 24);
@@ -533,6 +625,10 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.DialogReq) {
         output.WriteRawTag(226, 184, 24);
         output.WriteMessage(DialogReq);
+      }
+      if (payloadCase_ == PayloadOneofCase.LevelCharacterKey) {
+        output.WriteRawTag(234, 184, 24);
+        output.WriteMessage(LevelCharacterKey);
       }
       if (payloadCase_ == PayloadOneofCase.Certificate) {
         output.WriteRawTag(210, 234, 48);
@@ -561,9 +657,17 @@ namespace QS.IO.Proto {
         output.WriteRawTag(146, 3);
         output.WriteMessage(Move);
       }
+      if (envelope_ != null) {
+        output.WriteRawTag(162, 6);
+        output.WriteMessage(Envelope);
+      }
       if (payloadCase_ == PayloadOneofCase.CsPlayerEquipmentAction) {
         output.WriteRawTag(194, 62);
         output.WriteMessage(CsPlayerEquipmentAction);
+      }
+      if (payloadCase_ == PayloadOneofCase.CsPlayerInventoryAction) {
+        output.WriteRawTag(202, 62);
+        output.WriteMessage(CsPlayerInventoryAction);
       }
       if (payloadCase_ == PayloadOneofCase.CsGenericCharacterViewAction) {
         output.WriteRawTag(146, 63);
@@ -576,6 +680,10 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.CsStoryAction) {
         output.WriteRawTag(178, 64);
         output.WriteMessage(CsStoryAction);
+      }
+      if (payloadCase_ == PayloadOneofCase.CsPlayerQuestAction) {
+        output.WriteRawTag(186, 64);
+        output.WriteMessage(CsPlayerQuestAction);
       }
       if (payloadCase_ == PayloadOneofCase.SpawnConfirmReq) {
         output.WriteRawTag(210, 181, 24);
@@ -596,6 +704,10 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.DialogReq) {
         output.WriteRawTag(226, 184, 24);
         output.WriteMessage(DialogReq);
+      }
+      if (payloadCase_ == PayloadOneofCase.LevelCharacterKey) {
+        output.WriteRawTag(234, 184, 24);
+        output.WriteMessage(LevelCharacterKey);
       }
       if (payloadCase_ == PayloadOneofCase.Certificate) {
         output.WriteRawTag(210, 234, 48);
@@ -624,6 +736,9 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.CsPlayerEquipmentAction) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(CsPlayerEquipmentAction);
       }
+      if (payloadCase_ == PayloadOneofCase.CsPlayerInventoryAction) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(CsPlayerInventoryAction);
+      }
       if (payloadCase_ == PayloadOneofCase.CsGenericCharacterViewAction) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(CsGenericCharacterViewAction);
       }
@@ -632,6 +747,9 @@ namespace QS.IO.Proto {
       }
       if (payloadCase_ == PayloadOneofCase.CsStoryAction) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(CsStoryAction);
+      }
+      if (payloadCase_ == PayloadOneofCase.CsPlayerQuestAction) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(CsPlayerQuestAction);
       }
       if (payloadCase_ == PayloadOneofCase.SpawnConfirmReq) {
         size += 3 + pb::CodedOutputStream.ComputeMessageSize(SpawnConfirmReq);
@@ -648,8 +766,14 @@ namespace QS.IO.Proto {
       if (payloadCase_ == PayloadOneofCase.DialogReq) {
         size += 3 + pb::CodedOutputStream.ComputeMessageSize(DialogReq);
       }
+      if (payloadCase_ == PayloadOneofCase.LevelCharacterKey) {
+        size += 3 + pb::CodedOutputStream.ComputeMessageSize(LevelCharacterKey);
+      }
       if (payloadCase_ == PayloadOneofCase.Certificate) {
         size += 3 + pb::CodedOutputStream.ComputeMessageSize(Certificate);
+      }
+      if (envelope_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(Envelope);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -673,6 +797,12 @@ namespace QS.IO.Proto {
         Reference = other.Reference;
       }
       references_.Add(other.references_);
+      if (other.envelope_ != null) {
+        if (envelope_ == null) {
+          Envelope = new global::QS.IO.Proto.Msg.V1.Envelope();
+        }
+        Envelope.MergeFrom(other.Envelope);
+      }
       switch (other.PayloadCase) {
         case PayloadOneofCase.Move:
           if (Move == null) {
@@ -685,6 +815,12 @@ namespace QS.IO.Proto {
             CsPlayerEquipmentAction = new global::QS.IO.Proto.Msg.V1.CS_PlayerEquipmentAction();
           }
           CsPlayerEquipmentAction.MergeFrom(other.CsPlayerEquipmentAction);
+          break;
+        case PayloadOneofCase.CsPlayerInventoryAction:
+          if (CsPlayerInventoryAction == null) {
+            CsPlayerInventoryAction = new global::QS.IO.Proto.Msg.V1.CsPlayerInventoryAction();
+          }
+          CsPlayerInventoryAction.MergeFrom(other.CsPlayerInventoryAction);
           break;
         case PayloadOneofCase.CsGenericCharacterViewAction:
           if (CsGenericCharacterViewAction == null) {
@@ -703,6 +839,12 @@ namespace QS.IO.Proto {
             CsStoryAction = new global::QS.IO.Proto.Msg.V1.CS_StoryAction();
           }
           CsStoryAction.MergeFrom(other.CsStoryAction);
+          break;
+        case PayloadOneofCase.CsPlayerQuestAction:
+          if (CsPlayerQuestAction == null) {
+            CsPlayerQuestAction = new global::QS.IO.Proto.Msg.V1.CsPlayerQuestAction();
+          }
+          CsPlayerQuestAction.MergeFrom(other.CsPlayerQuestAction);
           break;
         case PayloadOneofCase.SpawnConfirmReq:
           if (SpawnConfirmReq == null) {
@@ -733,6 +875,12 @@ namespace QS.IO.Proto {
             DialogReq = new global::QS.IO.Proto.Msg.V1.DialogReq();
           }
           DialogReq.MergeFrom(other.DialogReq);
+          break;
+        case PayloadOneofCase.LevelCharacterKey:
+          if (LevelCharacterKey == null) {
+            LevelCharacterKey = new global::QS.IO.Proto.Model.Character.V1.LevelCharacterKey();
+          }
+          LevelCharacterKey.MergeFrom(other.LevelCharacterKey);
           break;
         case PayloadOneofCase.Certificate:
           if (Certificate == null) {
@@ -785,6 +933,13 @@ namespace QS.IO.Proto {
             Move = subBuilder;
             break;
           }
+          case 802: {
+            if (envelope_ == null) {
+              Envelope = new global::QS.IO.Proto.Msg.V1.Envelope();
+            }
+            input.ReadMessage(Envelope);
+            break;
+          }
           case 8002: {
             global::QS.IO.Proto.Msg.V1.CS_PlayerEquipmentAction subBuilder = new global::QS.IO.Proto.Msg.V1.CS_PlayerEquipmentAction();
             if (payloadCase_ == PayloadOneofCase.CsPlayerEquipmentAction) {
@@ -792,6 +947,15 @@ namespace QS.IO.Proto {
             }
             input.ReadMessage(subBuilder);
             CsPlayerEquipmentAction = subBuilder;
+            break;
+          }
+          case 8010: {
+            global::QS.IO.Proto.Msg.V1.CsPlayerInventoryAction subBuilder = new global::QS.IO.Proto.Msg.V1.CsPlayerInventoryAction();
+            if (payloadCase_ == PayloadOneofCase.CsPlayerInventoryAction) {
+              subBuilder.MergeFrom(CsPlayerInventoryAction);
+            }
+            input.ReadMessage(subBuilder);
+            CsPlayerInventoryAction = subBuilder;
             break;
           }
           case 8082: {
@@ -819,6 +983,15 @@ namespace QS.IO.Proto {
             }
             input.ReadMessage(subBuilder);
             CsStoryAction = subBuilder;
+            break;
+          }
+          case 8250: {
+            global::QS.IO.Proto.Msg.V1.CsPlayerQuestAction subBuilder = new global::QS.IO.Proto.Msg.V1.CsPlayerQuestAction();
+            if (payloadCase_ == PayloadOneofCase.CsPlayerQuestAction) {
+              subBuilder.MergeFrom(CsPlayerQuestAction);
+            }
+            input.ReadMessage(subBuilder);
+            CsPlayerQuestAction = subBuilder;
             break;
           }
           case 400082: {
@@ -864,6 +1037,15 @@ namespace QS.IO.Proto {
             }
             input.ReadMessage(subBuilder);
             DialogReq = subBuilder;
+            break;
+          }
+          case 400490: {
+            global::QS.IO.Proto.Model.Character.V1.LevelCharacterKey subBuilder = new global::QS.IO.Proto.Model.Character.V1.LevelCharacterKey();
+            if (payloadCase_ == PayloadOneofCase.LevelCharacterKey) {
+              subBuilder.MergeFrom(LevelCharacterKey);
+            }
+            input.ReadMessage(subBuilder);
+            LevelCharacterKey = subBuilder;
             break;
           }
           case 800082: {
@@ -918,6 +1100,13 @@ namespace QS.IO.Proto {
             Move = subBuilder;
             break;
           }
+          case 802: {
+            if (envelope_ == null) {
+              Envelope = new global::QS.IO.Proto.Msg.V1.Envelope();
+            }
+            input.ReadMessage(Envelope);
+            break;
+          }
           case 8002: {
             global::QS.IO.Proto.Msg.V1.CS_PlayerEquipmentAction subBuilder = new global::QS.IO.Proto.Msg.V1.CS_PlayerEquipmentAction();
             if (payloadCase_ == PayloadOneofCase.CsPlayerEquipmentAction) {
@@ -925,6 +1114,15 @@ namespace QS.IO.Proto {
             }
             input.ReadMessage(subBuilder);
             CsPlayerEquipmentAction = subBuilder;
+            break;
+          }
+          case 8010: {
+            global::QS.IO.Proto.Msg.V1.CsPlayerInventoryAction subBuilder = new global::QS.IO.Proto.Msg.V1.CsPlayerInventoryAction();
+            if (payloadCase_ == PayloadOneofCase.CsPlayerInventoryAction) {
+              subBuilder.MergeFrom(CsPlayerInventoryAction);
+            }
+            input.ReadMessage(subBuilder);
+            CsPlayerInventoryAction = subBuilder;
             break;
           }
           case 8082: {
@@ -952,6 +1150,15 @@ namespace QS.IO.Proto {
             }
             input.ReadMessage(subBuilder);
             CsStoryAction = subBuilder;
+            break;
+          }
+          case 8250: {
+            global::QS.IO.Proto.Msg.V1.CsPlayerQuestAction subBuilder = new global::QS.IO.Proto.Msg.V1.CsPlayerQuestAction();
+            if (payloadCase_ == PayloadOneofCase.CsPlayerQuestAction) {
+              subBuilder.MergeFrom(CsPlayerQuestAction);
+            }
+            input.ReadMessage(subBuilder);
+            CsPlayerQuestAction = subBuilder;
             break;
           }
           case 400082: {
@@ -997,6 +1204,15 @@ namespace QS.IO.Proto {
             }
             input.ReadMessage(subBuilder);
             DialogReq = subBuilder;
+            break;
+          }
+          case 400490: {
+            global::QS.IO.Proto.Model.Character.V1.LevelCharacterKey subBuilder = new global::QS.IO.Proto.Model.Character.V1.LevelCharacterKey();
+            if (payloadCase_ == PayloadOneofCase.LevelCharacterKey) {
+              subBuilder.MergeFrom(LevelCharacterKey);
+            }
+            input.ReadMessage(subBuilder);
+            LevelCharacterKey = subBuilder;
             break;
           }
           case 800082: {

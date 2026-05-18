@@ -14,6 +14,7 @@ message Interaction {
     // 对于简单的 引用形式的交互，指向被引用的资源id
     optional string reference = 5;
     optional string id = 10; // 交互id
+    optional string next_id = 11;
 }
 
 message InteractableNpc {

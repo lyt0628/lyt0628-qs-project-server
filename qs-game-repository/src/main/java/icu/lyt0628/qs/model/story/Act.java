@@ -5,13 +5,7 @@ import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.NoArgsConstructor;
 import org.springframework.data.annotation.Id;
-import org.springframework.data.annotation.Transient;
 import org.springframework.data.mongodb.core.mapping.Document;
-
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
 
 
 /**
@@ -31,8 +25,16 @@ import java.util.Map;
 public class Act extends PersistStoryLayer{
     @Id
     private String id;
-    private Map<String, String> chapterMap = new HashMap<>();
+    /**
+     * 是否是故事的结束
+     */
+    private boolean isEnd;
 
-    @Transient
-    private transient List<Chapter> chapters = new ArrayList<>();
+
+
+    // 我们采用引用关联的标准方式
+//    private List<String> chapterIds = new ArrayList<>();
+//
+//    @Transient
+//    private transient List<Chapter> chapters = new ArrayList<>();
 }

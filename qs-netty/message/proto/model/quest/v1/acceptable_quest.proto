@@ -1,0 +1,11 @@
+package proto.model.quest.v1;
+
+import "model/quest/v1/acceptable_quest_implement_type.proto";
+import "model/quest/v1/quest_base.proto";
+
+
+message AcceptableQuest {
+    optional QuestBase base = 1;
+    optional AcceptableQuestImplementType implement_type = 2;
+    optional string ref_id = 3;
+}

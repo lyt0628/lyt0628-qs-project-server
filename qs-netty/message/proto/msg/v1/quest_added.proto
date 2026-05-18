@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package proto.msg.v1;
+
+message QuestAdded
+{
+    string quest_id = 1;
+
+}

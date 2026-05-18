@@ -17,7 +17,5 @@ public interface StreamSubscription {
     String getPath();
     Flux<GameResp> getRespFlux();
     Sinks.Many<GameReq> getReqSink();
-
-
 }
 

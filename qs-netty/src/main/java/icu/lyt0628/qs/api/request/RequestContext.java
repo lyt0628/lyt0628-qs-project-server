@@ -1,6 +1,7 @@
 package icu.lyt0628.qs.api.request;
 
-import icu.lyt0628.qs.common.ecs.Entity;
+
+import top.kzre.neframework.core.Entity;
 
 /**
  * 请求上下文

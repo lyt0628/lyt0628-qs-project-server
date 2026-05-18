@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package proto.model.player.v1;
+
+
+enum PlayerQuestAction {
+    // 未定义（默认值）
+    PLAYER_QUEST_ACTION_UNSPECIFIED = 0;
+    // 接取任务
+    PLAYER_QUEST_ACTION_ACCEPT = 1;
+    // 放弃任务
+    PLAYER_QUEST_ACTION_ABANDON = 2;
+    // 领取奖励
+    PLAYER_QUEST_ACTION_CLAIM_REWARD = 3;
+    // 追踪任务
+    PLAYER_QUEST_ACTION_TRACE = 4;
+    // 取消追踪
+    PLAYER_QUEST_ACTION_UNTRACE = 5;
+}

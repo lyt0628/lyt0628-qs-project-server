@@ -1,6 +1,9 @@
 package icu.lyt0628.qs.model.prefab;
 
-import lombok.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+import lombok.NoArgsConstructor;
 
 @EqualsAndHashCode(callSuper = true)
 @Data
@@ -33,7 +36,7 @@ public class Combater extends BehaviourModel{
     private float magicDefence;
 
     @Override
-    public PrefabBehaviourType getType() {
-        return PrefabBehaviourType.COMBATER;
+    public BehaviourType getType() {
+        return BehaviourType.COMBATER;
     }
 }

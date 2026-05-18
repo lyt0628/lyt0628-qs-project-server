@@ -25,12 +25,13 @@ namespace QS.IO.Proto.Model.Item.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Ch1tb2RlbC9pdGVtL3YxL2l0ZW1fdHlwZS5wcm90bxITcHJvdG8ubW9kZWwu",
-            "aXRlbS52MSpPCghJdGVtVHlwZRIZChVJVEVNX1RZUEVfVU5TUEVDSUZJRUQQ",
-            "ABIUChBJVEVNX1RZUEVfV0VBUE9OEAESEgoOSVRFTV9UWVBFX1BST1AQAkKo",
-            "AQoiaWN1Lmx5dDA2MjgucXMucHJvdG8ubW9kZWwuaXRlbS52MUINSXRlbVR5",
-            "cGVQcm90b1ABogIDUE1JqgIZUVMuSU8uUHJvdG8uTW9kZWwuSXRlbS5WMcoC",
-            "E1Byb3RvXE1vZGVsXEl0ZW1cVjHiAh9Qcm90b1xNb2RlbFxJdGVtXFYxXEdQ",
-            "Qk1ldGFkYXRh6gIWUHJvdG86Ok1vZGVsOjpJdGVtOjpWMQ=="));
+            "aXRlbS52MSpkCghJdGVtVHlwZRIZChVJVEVNX1RZUEVfVU5TUEVDSUZJRUQQ",
+            "ABIUChBJVEVNX1RZUEVfV0VBUE9OEAESEgoOSVRFTV9UWVBFX1BST1AQAhIT",
+            "Cg9JVEVNX1RZUEVfQVJNT1IQA0KoAQoiaWN1Lmx5dDA2MjgucXMucHJvdG8u",
+            "bW9kZWwuaXRlbS52MUINSXRlbVR5cGVQcm90b1ABogIDUE1JqgIZUVMuSU8u",
+            "UHJvdG8uTW9kZWwuSXRlbS5WMcoCE1Byb3RvXE1vZGVsXEl0ZW1cVjHiAh9Q",
+            "cm90b1xNb2RlbFxJdGVtXFYxXEdQQk1ldGFkYXRh6gIWUHJvdG86Ok1vZGVs",
+            "OjpJdGVtOjpWMQ=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::QS.IO.Proto.Model.Item.V1.ItemType), }, null, null));
@@ -43,6 +44,7 @@ namespace QS.IO.Proto.Model.Item.V1 {
     [pbr::OriginalName("ITEM_TYPE_UNSPECIFIED")] Unspecified = 0,
     [pbr::OriginalName("ITEM_TYPE_WEAPON")] Weapon = 1,
     [pbr::OriginalName("ITEM_TYPE_PROP")] Prop = 2,
+    [pbr::OriginalName("ITEM_TYPE_ARMOR")] Armor = 3,
   }
 
   #endregion

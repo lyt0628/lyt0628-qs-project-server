@@ -13,37 +13,5 @@ package icu.lyt0628.qs.model.item;
  *  * 现在只做人类+无职
  */
 public enum WeaponType {
-    KATANA,
-    /**
-     * 弓类武器， 大型武器
-     */
-    BOW,
-    /**
-     * 长枪类武器，大型武器
-     */
-    SPEAR,
-    /**
-     * 直剑类武器，中型武器
-     */
     SWORD,
-    /**
-     * 匕首类武器，小型武器
-     */
-    DAGGER,
-    /**
-     * 小型枪械类武器，小型武器
-     */
-    PISTOL,
-    /**
-     * 法杖，大型武器
-     */
-    STAFF,
-    /**
-     * 手杖，中型武器
-     */
-    STICK,
-    /**
-     * 狙击枪类武器，大型武器
-     */
-    SNIPER_RIFLE
 }

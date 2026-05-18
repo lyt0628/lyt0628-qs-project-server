@@ -1,12 +1,16 @@
 
 package proto;
 
+import "model/character/v1/level_character_key.proto";
 import "msg/v1/chapter_events_req.proto";
 import "msg/v1/cs_generic_character_action.proto";
 import "msg/v1/cs_generic_character_view_action.proto";
 import "msg/v1/cs_player_equipment_action.proto";
+import "msg/v1/cs_player_inventory_action.proto";
+import "msg/v1/cs_player_quest_action.proto";
 import "msg/v1/cs_story_action.proto";
 import "msg/v1/dialog_req.proto";
+import "msg/v1/envelope.proto";
 import "msg/v1/event_story_points_req.proto";
 import "msg/v1/login_req.proto";
 import "msg/v1/move_req.proto";
@@ -39,9 +43,11 @@ message GameReq{
 
     /// 1000-1200
     proto.msg.v1.CS_PlayerEquipmentAction cs_player_equipment_action = 1000; // 玩家装备行动请求
+    proto.msg.v1.CsPlayerInventoryAction cs_player_inventory_action = 1001;
     proto.msg.v1.CS_GenericCharacterViewAction cs_generic_character_view_action = 1010; // 通用角色动作请求
     proto.msg.v1.CS_GenericCharacterAction cs_generic_character_action = 1020; // GenericCharacter行动请求
     proto.msg.v1.CS_StoryAction cs_story_action = 1030; // 故事发展动作请求
+    proto.msg.v1.CsPlayerQuestAction cs_player_quest_action = 1031;
 
     // 当玩家不动时等大部分时候无需更新的消息放到 500+
     // TODO, 简单的引用ACK直接使用reference
@@ -51,7 +57,11 @@ message GameReq{
     proto.msg.v1.PerformanceReq performance_req = 50040;
     proto.msg.v1.ChapterEventsReq chapter_events_req = 50050;
     proto.msg.v1.DialogReq dialog_req = 50060;
+    proto.model.character.v1.LevelCharacterKey level_character_key = 50061;
+
     proto.msg.v1.LoginReq certificate = 100010; // 玩家登录请求
     
   }
+
+  optional proto.msg.v1.Envelope envelope = 100;
 }

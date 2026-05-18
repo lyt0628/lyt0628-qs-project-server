@@ -25,24 +25,25 @@ namespace QS.IO.Proto.Model.Interact.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Cihtb2RlbC9pbnRlcmFjdC92MS9pbnRlcmFjdGFibGVfbnBjLnByb3RvEhdw",
-            "cm90by5tb2RlbC5pbnRlcmFjdC52MSLLAQoLSW50ZXJhY3Rpb24SOQoEdHlw",
+            "cm90by5tb2RlbC5pbnRlcmFjdC52MSLkAQoLSW50ZXJhY3Rpb24SOQoEdHlw",
             "ZRgBIAEoDjIlLnByb3RvLm1vZGVsLmludGVyYWN0LnYxLkludGVyYWN0VHlw",
             "ZVIEdHlwZRIWCgZyZXBlYXQYAiABKAhSBnJlcGVhdBIhCgxyZXBlYXRfbGlt",
             "aXQYAyABKAVSC3JlcGVhdExpbWl0EhgKB3BlcnNpc3QYBCABKAhSB3BlcnNp",
             "c3QSHAoJcmVmZXJlbmNlGAUgASgJUglyZWZlcmVuY2USDgoCaWQYCiABKAlS",
-            "AmlkIlsKD0ludGVyYWN0YWJsZU5wYxJICgxpbnRlcmFjdGlvbnMYBSADKAsy",
-            "JC5wcm90by5tb2RlbC5pbnRlcmFjdC52MS5JbnRlcmFjdGlvblIMaW50ZXJh",
-            "Y3Rpb25zKmAKDEludGVyYWN0VHlwZRIdChlJTlRFUkFDVF9UWVBFX1VOU1BF",
-            "Q0lGSUVEEAASGAoUSU5URVJBQ1RfVFlQRV9ESUFMT0cQARIXChNJTlRFUkFD",
-            "VF9UWVBFX0VWRU5UEAJCwwEKJmljdS5seXQwNjI4LnFzLnByb3RvLm1vZGVs",
-            "LmludGVyYWN0LnYxQhRJbnRlcmFjdGFibGVOcGNQcm90b1ABogIDUE1JqgId",
-            "UVMuSU8uUHJvdG8uTW9kZWwuSW50ZXJhY3QuVjHKAhdQcm90b1xNb2RlbFxJ",
-            "bnRlcmFjdFxWMeICI1Byb3RvXE1vZGVsXEludGVyYWN0XFYxXEdQQk1ldGFk",
-            "YXRh6gIaUHJvdG86Ok1vZGVsOjpJbnRlcmFjdDo6VjE="));
+            "AmlkEhcKB25leHRfaWQYCyABKAlSBm5leHRJZCJbCg9JbnRlcmFjdGFibGVO",
+            "cGMSSAoMaW50ZXJhY3Rpb25zGAUgAygLMiQucHJvdG8ubW9kZWwuaW50ZXJh",
+            "Y3QudjEuSW50ZXJhY3Rpb25SDGludGVyYWN0aW9ucypgCgxJbnRlcmFjdFR5",
+            "cGUSHQoZSU5URVJBQ1RfVFlQRV9VTlNQRUNJRklFRBAAEhgKFElOVEVSQUNU",
+            "X1RZUEVfRElBTE9HEAESFwoTSU5URVJBQ1RfVFlQRV9FVkVOVBACQsMBCiZp",
+            "Y3UubHl0MDYyOC5xcy5wcm90by5tb2RlbC5pbnRlcmFjdC52MUIUSW50ZXJh",
+            "Y3RhYmxlTnBjUHJvdG9QAaICA1BNSaoCHVFTLklPLlByb3RvLk1vZGVsLklu",
+            "dGVyYWN0LlYxygIXUHJvdG9cTW9kZWxcSW50ZXJhY3RcVjHiAiNQcm90b1xN",
+            "b2RlbFxJbnRlcmFjdFxWMVxHUEJNZXRhZGF0YeoCGlByb3RvOjpNb2RlbDo6",
+            "SW50ZXJhY3Q6OlYx"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::QS.IO.Proto.Model.Interact.V1.InteractType), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Interact.V1.Interaction), global::QS.IO.Proto.Model.Interact.V1.Interaction.Parser, new[]{ "Type", "Repeat", "RepeatLimit", "Persist", "Reference", "Id" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Interact.V1.Interaction), global::QS.IO.Proto.Model.Interact.V1.Interaction.Parser, new[]{ "Type", "Repeat", "RepeatLimit", "Persist", "Reference", "Id", "NextId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::QS.IO.Proto.Model.Interact.V1.InteractableNpc), global::QS.IO.Proto.Model.Interact.V1.InteractableNpc.Parser, new[]{ "Interactions" }, null, null, null, null)
           }));
     }
@@ -111,6 +112,7 @@ namespace QS.IO.Proto.Model.Interact.V1 {
       persist_ = other.persist_;
       reference_ = other.reference_;
       id_ = other.id_;
+      nextId_ = other.nextId_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -289,6 +291,32 @@ namespace QS.IO.Proto.Model.Interact.V1 {
       id_ = null;
     }
 
+    /// <summary>Field number for the "next_id" field.</summary>
+    public const int NextIdFieldNumber = 11;
+    private readonly static string NextIdDefaultValue = "";
+
+    private string nextId_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextId {
+      get { return nextId_ ?? NextIdDefaultValue; }
+      set {
+        nextId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "next_id" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasNextId {
+      get { return nextId_ != null; }
+    }
+    /// <summary>Clears the value of the "next_id" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearNextId() {
+      nextId_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -310,6 +338,7 @@ namespace QS.IO.Proto.Model.Interact.V1 {
       if (Persist != other.Persist) return false;
       if (Reference != other.Reference) return false;
       if (Id != other.Id) return false;
+      if (NextId != other.NextId) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -323,6 +352,7 @@ namespace QS.IO.Proto.Model.Interact.V1 {
       if (HasPersist) hash ^= Persist.GetHashCode();
       if (HasReference) hash ^= Reference.GetHashCode();
       if (HasId) hash ^= Id.GetHashCode();
+      if (HasNextId) hash ^= NextId.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -365,6 +395,10 @@ namespace QS.IO.Proto.Model.Interact.V1 {
         output.WriteRawTag(82);
         output.WriteString(Id);
       }
+      if (HasNextId) {
+        output.WriteRawTag(90);
+        output.WriteString(NextId);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -399,6 +433,10 @@ namespace QS.IO.Proto.Model.Interact.V1 {
         output.WriteRawTag(82);
         output.WriteString(Id);
       }
+      if (HasNextId) {
+        output.WriteRawTag(90);
+        output.WriteString(NextId);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -426,6 +464,9 @@ namespace QS.IO.Proto.Model.Interact.V1 {
       }
       if (HasId) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Id);
+      }
+      if (HasNextId) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextId);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -456,6 +497,9 @@ namespace QS.IO.Proto.Model.Interact.V1 {
       }
       if (other.HasId) {
         Id = other.Id;
+      }
+      if (other.HasNextId) {
+        NextId = other.NextId;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -500,6 +544,10 @@ namespace QS.IO.Proto.Model.Interact.V1 {
             Id = input.ReadString();
             break;
           }
+          case 90: {
+            NextId = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -541,6 +589,10 @@ namespace QS.IO.Proto.Model.Interact.V1 {
           }
           case 82: {
             Id = input.ReadString();
+            break;
+          }
+          case 90: {
+            NextId = input.ReadString();
             break;
           }
         }

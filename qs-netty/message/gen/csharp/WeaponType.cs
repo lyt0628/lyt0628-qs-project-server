@@ -25,11 +25,12 @@ namespace QS.IO.Proto.Model.Item.V1 {
       byte[] descriptorData = global::System.Convert.FromBase64String(
           string.Concat(
             "Ch9tb2RlbC9pdGVtL3YxL3dlYXBvbl90eXBlLnByb3RvEhNwcm90by5tb2Rl",
-            "bC5pdGVtLnYxKikKCldlYXBvblR5cGUSGwoXV0VBUE9OX1RZUEVfVU5TUEVD",
-            "SUZJRUQQAEKqAQoiaWN1Lmx5dDA2MjgucXMucHJvdG8ubW9kZWwuaXRlbS52",
-            "MUIPV2VhcG9uVHlwZVByb3RvUAGiAgNQTUmqAhlRUy5JTy5Qcm90by5Nb2Rl",
-            "bC5JdGVtLlYxygITUHJvdG9cTW9kZWxcSXRlbVxWMeICH1Byb3RvXE1vZGVs",
-            "XEl0ZW1cVjFcR1BCTWV0YWRhdGHqAhZQcm90bzo6TW9kZWw6Okl0ZW06OlYx"));
+            "bC5pdGVtLnYxKkAKCldlYXBvblR5cGUSGwoXV0VBUE9OX1RZUEVfVU5TUEVD",
+            "SUZJRUQQABIVChFXRUFQT05fVFlQRV9TV09SRBABQqoBCiJpY3UubHl0MDYy",
+            "OC5xcy5wcm90by5tb2RlbC5pdGVtLnYxQg9XZWFwb25UeXBlUHJvdG9QAaIC",
+            "A1BNSaoCGVFTLklPLlByb3RvLk1vZGVsLkl0ZW0uVjHKAhNQcm90b1xNb2Rl",
+            "bFxJdGVtXFYx4gIfUHJvdG9cTW9kZWxcSXRlbVxWMVxHUEJNZXRhZGF0YeoC",
+            "FlByb3RvOjpNb2RlbDo6SXRlbTo6VjE="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::QS.IO.Proto.Model.Item.V1.WeaponType), }, null, null));
@@ -43,6 +44,10 @@ namespace QS.IO.Proto.Model.Item.V1 {
     /// 未指定武器类型
     /// </summary>
     [pbr::OriginalName("WEAPON_TYPE_UNSPECIFIED")] Unspecified = 0,
+    /// <summary>
+    /// 刀剑类型武器
+    /// </summary>
+    [pbr::OriginalName("WEAPON_TYPE_SWORD")] Sword = 1,
   }
 
   #endregion
