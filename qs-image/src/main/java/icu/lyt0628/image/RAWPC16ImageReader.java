@@ -26,7 +26,17 @@ public class RAWPC16ImageReader implements ImageReader {
     public Image read(String path) {
         throw new UnsupportedOperationException("必须指定图像宽高");
     }
-
+    @Override
+    public Image read(InputStream is, int width, int height) {
+        validateDimensions(width, height);
+        try {
+            byte[] allBytes = is.readAllBytes();
+            validateByteArray(allBytes, width, height);
+            return processBytes(allBytes, width, height);
+        } catch (IOException e) {
+            throw new ImageReadException("读取输入流失败", e);
+        }
+    }
     @Override
     public Image read(String path, int width, int height) {
         validateDimensions(width, height);

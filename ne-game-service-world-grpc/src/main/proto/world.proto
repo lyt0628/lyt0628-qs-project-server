@@ -1,0 +1,100 @@
+syntax = "proto3";
+
+package world;
+
+option java_multiple_files = true;
+option java_package = "top.kzre.negame.worldgrpc.proto";
+
+// 世界服务（场景服务）
+service WorldService {
+    // 创建一个新的游戏世界（通常为单人）
+    rpc CreateWorld (CreateWorldRequest) returns (CreateWorldResponse);
+    // 销毁世界
+    rpc DestroyWorld (DestroyWorldRequest) returns (DestroyWorldResponse);
+    // 玩家进入世界，返回世界事件流（实体生成、状态更新等）
+    rpc EnterWorld (EnterWorldRequest) returns (stream WorldEvent);
+    // 玩家离开世界
+    rpc LeaveWorld (LeaveWorldRequest) returns (LeaveWorldResponse);
+}
+
+message CreateWorldRequest {
+    string player_id = 1;       // 所属玩家ID
+    string token = 2;           // 身份验证令牌
+  // 后续可扩展世界类型、地图ID等
+}
+
+message CreateWorldResponse {
+    bool success = 1;
+    string world_id = 2;        // 世界唯一标识
+    string error = 3;
+}
+
+message DestroyWorldRequest {
+    string world_id = 1;
+    string token = 2;
+}
+
+message DestroyWorldResponse {
+    bool success = 1;
+    string error = 2;
+}
+
+message EnterWorldRequest {
+    string world_id = 1;
+    string player_id = 2;
+    string token = 3;
+    CombatData combat_data = 4; // 玩家战斗属性快照
+}
+
+// 世界事件流，由服务端推送给调用方（网关）
+message WorldEvent {
+    oneof event {
+        WorldEnterSuccess enter_success = 1;   // 进入世界成功
+        EntitySpawn entity_spawn = 2;          // 实体生成
+        EntityUpdate entity_update = 3;        // 实体状态更新
+        EntityDespawn entity_despawn = 4;      // 实体消失
+    // 可根据需要扩展更多事件（如聊天、战斗结果等）
+    }
+}
+
+message WorldEnterSuccess {
+    string message = 1;
+}
+
+message EntitySpawn {
+    string entity_id = 1;
+    // 后续可包含实体类型、初始位置、外观等
+}
+
+message EntityUpdate {
+    string entity_id = 1;
+    // 更新的属性列表（位置、生命值等）
+}
+
+message EntityDespawn {
+    string entity_id = 1;
+}
+
+message LeaveWorldRequest {
+    string world_id = 1;
+    string player_id = 2;
+    string token = 3;
+}
+
+message LeaveWorldResponse {
+    bool success = 1;
+    string error = 2;
+}
+
+// 战斗数据快照（与服务器内部 CombatData 对应）
+message CombatData {
+    float health = 1;
+    float mana = 2;
+    float attack_power = 3;
+    float magic_power = 4;
+    float defense = 5;
+    float magic_defense = 6;
+    float max_health = 7;
+    float max_mana = 8;
+    float critical_rate = 9;
+}

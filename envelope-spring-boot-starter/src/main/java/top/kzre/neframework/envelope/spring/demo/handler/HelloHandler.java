@@ -29,8 +29,8 @@ public class HelloHandler implements
     }
 
       @Override
-      public byte[] serializeOutMessage(HelloResponse request) {
-          return  request.message.getBytes(StandardCharsets.US_ASCII);
+      public byte[] serializeOutMessage(HelloResponse message) {
+          return  message.message.getBytes(StandardCharsets.US_ASCII);
       }
 
       @Override

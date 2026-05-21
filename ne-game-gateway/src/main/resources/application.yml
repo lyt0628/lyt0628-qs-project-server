@@ -1,0 +1,40 @@
+
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/qsdb
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/postgres
+    username: postgres
+    pool:
+      initial-size: 5
+      max-size: 10
+
+
+qs:
+  server:
+    port: 8081
+    luaScriptPath: D:\qs-server\qs-project\qs-netty\lua_scripts
+
+  physic:
+    gravity: -9.81
+    timeStep: 16 #16 毫秒执行一次， 60fps
+    maxSubSteps: 5
+
+  jbullet:
+    maxSubSteps: 5
+
+
+envelope:
+  server:
+    port: 9000
+    boss-threads: 1
+    worker-threads: 4
+
+
+grpc:
+  client:
+    auth-service:
+      address: 'static://localhost:9092'
+      negotiation-type: plaintext

@@ -8,7 +8,7 @@ package top.kzre.neframework.envelope;
  */
 public interface IMessageMapper<TReq, TResp> {
     /** 将请求对象序列化为字节数组 */
-    byte[] serializeOutMessage(TReq request);
+    byte[] serializeOutMessage(TReq message);
     /** 将字节数组反序列化为响应对象 */
     TResp deserializeInMessage(byte[] body);
 }

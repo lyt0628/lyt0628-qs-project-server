@@ -1,5 +1,6 @@
 package top.kzre.neframework.common.util;
 
+import java.nio.channels.Channel;
 import java.util.Optional;
 import java.util.concurrent.atomic.AtomicReference;
 
@@ -12,6 +13,7 @@ public class DefaultAttribute<T> implements Attribute<T> {
     public DefaultAttribute(AttributeKey<T> key) {
         this.key = key;
         this.value = new AtomicReference<>();
+
     }
 
     public DefaultAttribute(AttributeKey<T> key, T initialValue) {

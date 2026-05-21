@@ -35,13 +35,13 @@ public class RequestMessageBeanPostProcessor implements SmartInitializingSinglet
             String beanName = entry.getKey();
             Object bean = entry.getValue();
 
-            if (!(bean instanceof IMessageMapper)) {
+            if (!(bean instanceof IMessageMapper<?, ?> mapper)) {
                 log.warn("{} 标注了 @RequestMessage 但未实现 IMessageMapper，忽略", beanName);
                 continue;
             }
 
-            IMessageMapper<?, ?> mapper = (IMessageMapper<?, ?>) bean;
             RequestMessage annotation = AnnotationUtils.findAnnotation(bean.getClass(), RequestMessage.class);
+            assert annotation != null;
             short messageType = annotation.messageType();
             boolean stream = annotation.stream();
 

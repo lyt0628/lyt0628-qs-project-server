@@ -1,0 +1,14 @@
+grpc:
+  server:
+    port: 9094   # 世界服务 gRPC 端口
+
+qs:
+  physic:
+    gravity: 9.8
+    time-step: 50
+    max-sub-steps: 5
+
+# 如果地形高度图改为从 classpath 加载，可加上
+world:
+  terrain:
+    heightmap-path: classpath:terrain.raw   # 文件放入 resources 目录下

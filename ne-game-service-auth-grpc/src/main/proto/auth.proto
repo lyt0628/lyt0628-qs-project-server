@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package auth;
+
+option java_multiple_files = true;
+option java_package = "top.kzre.negame.authgrpc.proto";
+
+// 认证服务
+service AuthService {
+    rpc Authenticate (AuthenticateRequest) returns (AuthenticateResponse);
+}
+
+// 认证请求
+message AuthenticateRequest {
+    string uid = 1;
+    string password = 2;
+}
+
+// 认证响应
+message AuthenticateResponse {
+    bool success = 1;
+    string token = 2;
+    PlayerBaseInfo player = 3;
+}
+
+// 玩家基础信息（不包含战斗属性）
+message PlayerBaseInfo {
+    string player_id = 1;
+    string nickname = 2;
+    int32 level = 3;
+}
