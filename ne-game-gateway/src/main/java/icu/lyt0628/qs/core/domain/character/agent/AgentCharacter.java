@@ -1,12 +1,12 @@
 package icu.lyt0628.qs.core.domain.character.agent;
 
-import icu.lyt0628.physics.api.math.Vector2;
+import icu.lyt0628.physics.api.math.Vector2Interface;
 import icu.lyt0628.qs.core.domain.character.Character;
 import icu.lyt0628.qs.core.domain.character.GameCharacter;
 import icu.lyt0628.qs.core.domain.character.Leveling;
-import top.kzre.neframework.engine.ObjectBehaviourBase;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 @Component
 @Scope("prototype")
@@ -18,12 +18,12 @@ public class AgentCharacter extends ObjectBehaviourBase implements Character, Ga
     }
 
     @Override
-    public void hit(Vector2 direction, float speed, float impactTime, float stopTime) {
+    public void hit(Vector2Interface direction, float speed, float impactTime, float stopTime) {
 
     }
 
     @Override
-    public void setMoveDirection(Vector2 direction) {
+    public void setMoveDirection(Vector2Interface direction) {
 
     }
 

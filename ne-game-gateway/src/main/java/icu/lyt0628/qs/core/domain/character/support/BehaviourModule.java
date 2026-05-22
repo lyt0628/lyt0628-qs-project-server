@@ -1,15 +1,15 @@
 package icu.lyt0628.qs.core.domain.character.support;
 
-import icu.lyt0628.physics.api.math.Vector3Impl;
+import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.core.domain.GameEntity;
-import top.kzre.neframework.engine.GameObject;
-import top.kzre.neframework.engine.GameWorld;
-import top.kzre.neframework.engine.KinematicCharacterController;
-import top.kzre.neframework.engine.Transform;
 import lombok.Getter;
 import org.springframework.messaging.support.MessageBuilder;
 import org.springframework.statemachine.StateMachine;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.engine.GameObject;
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.engine.KinematicCharacterController;
+import top.kzre.neframework.engine.Transform;
 
 import java.util.Dictionary;
 import java.util.Hashtable;
@@ -205,7 +205,7 @@ public abstract class BehaviourModule implements BehaviourModuleSpec{
         if(characterController == null){
             return;
         }
-        characterController.setMoveDirection(new Vector3Impl(x, y, z));
+        characterController.setMoveDirection(new Vector3(x, y, z));
     }
 
 }

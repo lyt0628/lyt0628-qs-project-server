@@ -1,7 +1,6 @@
 package top.kzre.negame.abstraction.combat.event;
 
 import icu.lyt0628.negame.core.combat.AttackContext;
-import lombok.Value;
 
 import java.util.List;
 

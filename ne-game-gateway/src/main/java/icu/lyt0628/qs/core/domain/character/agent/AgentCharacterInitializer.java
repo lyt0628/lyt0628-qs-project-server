@@ -2,9 +2,9 @@ package icu.lyt0628.qs.core.domain.character.agent;
 
 import icu.lyt0628.qs.core.domain.character.CharacterInitializerBase;
 import icu.lyt0628.qs.core.domain.character.support.*;
-import top.kzre.neframework.engine.ObjectBehaviourBase;
 import org.springframework.context.ApplicationContext;
 import org.springframework.stereotype.Component;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 import java.util.List;
 

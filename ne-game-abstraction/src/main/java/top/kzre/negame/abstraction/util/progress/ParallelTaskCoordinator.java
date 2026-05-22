@@ -34,7 +34,6 @@ public final class ParallelTaskCoordinator implements TaskCoordinator {
 
     @Override
     public Flux<ProgressEvent> start() {
-        // 防止重入
         if (!executing.compareAndSet(false, true)) {
             return Flux.error(new IllegalStateException("Coordinator is already running"));
         }
@@ -45,71 +44,83 @@ public final class ParallelTaskCoordinator implements TaskCoordinator {
         }
 
         int totalComplex = tasks.stream().mapToInt(Task::complex).sum();
+        if (totalComplex <= 0) {
+            // 防御：如果所有任务的复杂度总和 <= 0，则直接按任务数量平均分配，但这里至少给一个正值避免除零
+            totalComplex = tasks.size(); // 每个任务复杂度视为1
+        }
         AtomicLong completedComplex = new AtomicLong(0);
         AtomicBoolean hasRequiredFailed = new AtomicBoolean(false);
-        int effectiveConcurrency = this.concurrency;
 
-        Flux<ProgressEvent> eventStream = Flux.fromIterable(tasks)
-                .flatMap(task -> executeSingleTaskParallel(task, totalComplex, completedComplex, hasRequiredFailed),
-                        effectiveConcurrency)
+        final int finalTotalComplex = totalComplex;
+        return Flux.fromIterable(tasks)
+                .flatMap(task -> executeSingleTask(task, finalTotalComplex, completedComplex, hasRequiredFailed),
+                        concurrency)
                 .takeUntil(event -> event.getType() == ProgressEvent.EventType.ERROR)
                 .concatWith(Flux.defer(() -> {
                     if (hasRequiredFailed.get()) {
                         return Flux.just(ProgressEvent.failed("并行执行因必需任务失败终止"));
                     }
                     return Flux.just(ProgressEvent.completed("全部并行任务完成"));
-                }));
-
-        // 无论正常结束、错误还是取消，都要释放运行标志
-        return eventStream
+                }))
                 .doFinally(signalType -> executing.set(false));
     }
 
-    private Flux<ProgressEvent> executeSingleTaskParallel(Task task, int totalComplex,
-                                                          AtomicLong completedComplex,
-                                                          AtomicBoolean hasRequiredFailed) {
+    private Flux<ProgressEvent> executeSingleTask(Task task, int totalComplex,
+                                                  AtomicLong completedComplex,
+                                                  AtomicBoolean hasRequiredFailed) {
+        // 防御：复杂度和进度值不能为负数
+        int taskComplex = Math.max(0, task.complex());
+        // totalComplex 已经在 start 中保证 >0，但以防万一
+        final int effectiveTotal = Math.max(1, totalComplex);
+
         return Flux.defer(() -> {
-            // 任务开始
             ProgressEvent startEvt = ProgressEvent.updated(task.taskId(), 0.0f, "开始: " + task.displayName());
 
-            // 任务内部进度 → 全局进度估算
+            // 内部进度流
             Flux<ProgressEvent> inner = task.task().get()
-                    .map(tp -> {
+                    .flatMap(tp -> {
+                        if (tp.failed()) {
+                            return Flux.error(new RetryableException(tp.message()));
+                        }
+                        // 钳位内部进度到 [0,1]
+                        float innerProgress = Math.max(0.0f, Math.min(1.0f, tp.progress()));
                         long completedBefore = completedComplex.get();
-                        float global = (completedBefore + tp.progress() * task.complex()) / totalComplex;
-                        return ProgressEvent.updated(task.taskId(), Math.min(global, 1.0f), tp.message());
+                        float global = (completedBefore + innerProgress * taskComplex) / effectiveTotal;
+                        global = Math.max(0.0f, Math.min(1.0f, global));
+                        return Flux.just(ProgressEvent.updated(task.taskId(), global, tp.message()));
                     });
 
-            // 执行并处理重试、超时、失败
-            Mono<Void> done = inner.then()
-                    .retryWhen(Retry.max(task.retry()).filter(throwable -> true))
-                    .timeout(Duration.ofMillis((long) (task.timeout() * 1000)))
+            // 任务执行（重试、超时）
+            Mono<Void> taskExecution = inner.then()
+                    .retryWhen(Retry.max(task.retry())
+                            .filter(throwable -> throwable instanceof RetryableException))
+                    .timeout(Duration.ofMillis((long) (task.timeout() * 1000)));
+
+            // 任务完成事件：基于当前已完成复杂度 + 本任务复杂度计算全局进度
+            Flux<ProgressEvent> resultFlux = taskExecution
+                    .then(Mono.fromCallable(() -> {
+                        long completed = completedComplex.get(); // 其他任务已完成的，不含本任务
+                        float global = (completed + taskComplex) / (float) effectiveTotal;
+                        global = Math.max(0.0f, Math.min(1.0f, global));
+                        return ProgressEvent.updated(task.taskId(), global, task.displayName() + " 完成");
+                    }))
+                    .doOnSuccess(v -> completedComplex.addAndGet(taskComplex))
                     .onErrorResume(err -> {
                         if (task.required()) {
                             hasRequiredFailed.set(true);
-                            // 返回空，后续通过 concatWith 添加 ERROR 事件
-                            return Mono.empty();
+                            return Mono.just(ProgressEvent.error("必需任务失败: " + task.taskId(), err));
                         } else {
-                            completedComplex.addAndGet(task.complex());
-                            return Flux.just(ProgressEvent.tracked(task.taskId(), task.displayName() + " 已跳过"))
-                                    .then();
+                            completedComplex.addAndGet(taskComplex);
+                            return Mono.just(ProgressEvent.tracked(task.taskId(), task.displayName() + " 已跳过"));
                         }
                     })
-                    .doOnSuccess(v -> completedComplex.addAndGet(task.complex()));
+                    .flux();
 
-            Flux<ProgressEvent> taskFlux = Flux.concat(
+            return Flux.concat(
                     Flux.just(startEvt),
                     inner,
-                    done.thenMany(Flux.empty())
+                    resultFlux
             );
-
-            // 如果该任务是必需任务且已失败，追加一个 ERROR 事件（takeUntil 会立即终止整个流）
-            if (hasRequiredFailed.get()) {
-                taskFlux = taskFlux.concatWith(
-                        Flux.just(ProgressEvent.error("必需任务失败: " + task.taskId(), null))
-                );
-            }
-            return taskFlux;
         });
     }
 }

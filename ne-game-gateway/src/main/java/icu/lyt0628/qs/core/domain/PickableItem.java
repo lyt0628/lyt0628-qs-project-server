@@ -1,11 +1,11 @@
 package icu.lyt0628.qs.core.domain;
 
-import top.kzre.neframework.engine.ObjectBehaviourBase;
 import icu.lyt0628.qs.model.item.ItemType;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 /**
  * 可拾取物品，本身只有简单的物品数据

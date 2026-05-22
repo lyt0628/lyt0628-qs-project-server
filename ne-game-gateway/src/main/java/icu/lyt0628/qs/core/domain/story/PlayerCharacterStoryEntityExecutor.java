@@ -1,7 +1,7 @@
 package icu.lyt0628.qs.core.domain.story;
 
-import top.kzre.neframework.engine.GameObject;
 import org.springframework.stereotype.Component;
+import top.kzre.neframework.engine.GameObject;
 
 @Component
 public class PlayerCharacterStoryEntityExecutor implements StoryEntityExecutor{

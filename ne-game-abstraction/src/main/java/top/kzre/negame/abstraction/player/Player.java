@@ -11,5 +11,4 @@ public interface Player {
      */
     Flux<Optional<String>> avatarEntityId();
     Optional<String> currentAvatarEntityId();
-
 }

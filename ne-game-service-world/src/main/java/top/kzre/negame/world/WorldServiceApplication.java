@@ -12,6 +12,7 @@ public class WorldServiceApplication
 {
     public static void main( String[] args )
     {
+
         SpringApplication.run(WorldServiceApplication.class);
     }
 }

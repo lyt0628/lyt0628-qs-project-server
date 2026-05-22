@@ -2,17 +2,47 @@ package top.kzre.negame.world.entity;
 
 import lombok.extern.slf4j.Slf4j;
 import top.kzre.neframework.engine.GameObject;
+import top.kzre.negame.world.ecs.ComponentKey;
+import top.kzre.negame.world.ecs.ComponentTypeRegistry;
+import top.kzre.negame.world.ecs.EcsComponent;
+import top.kzre.negame.world.ecs.EcsComponentManager;
+
 import java.util.*;
+import java.util.concurrent.ConcurrentHashMap;
 
+/**
+ * 统一的实体管理器，同时实现业务实体（Entity）管理和 ECS 组件管理。
+ * 业务实体和 ECS 组件共用相同的 entityId，确保实体生命周期统一。
+ * <p>
+ * ECS 查询基于 {@link ComponentKey} 和 {@link BitSet} 实现，类型安全且高效。
+ */
 @Slf4j
-public class EntityManagerImpl implements EntityManager {
+public class EntityManagerImpl implements EntityManager, EcsComponentManager {
 
-    // 核心索引：业务ID → 唯一的 GameObject
-    private final Map<String, GameObject> entityIdMap = new HashMap<>();
-    // 辅助索引：配置ID → GameObject 列表（支持多个实例）
-    private final Map<String, List<GameObject>> entityRidMap = new HashMap<>();
-    // 辅助索引：类型 → GameObject 列表
-    private final Map<String, List<GameObject>> entityTypeMap = new HashMap<>();
+    // ===================== 业务实体索引 =====================
+    private final Map<String, GameObject> entityIdMap = new ConcurrentHashMap<>();
+    private final Map<String, List<GameObject>> entityRidMap = new ConcurrentHashMap<>();
+    private final Map<String, List<GameObject>> entityTypeMap = new ConcurrentHashMap<>();
+
+    // ===================== ECS 索引 =====================
+    private final ComponentTypeRegistry registry;
+    // 实体内部索引：entityId -> 内部 id（在列表中的位置）
+    private final Map<String, Integer> entityIndexMap = new ConcurrentHashMap<>();
+    // 内部 id -> entityId
+    private final List<String> entityIdList = new ArrayList<>();
+    // 每个实体的组件位掩码（基于全局 BitSet）
+    private final List<BitSet> entityMasks = new ArrayList<>();
+
+    // 组件存储：组件类型 -> 位索引（在 componentListList 中的位置）
+    private final Map<Class<? extends EcsComponent>, Integer> componentTypeIndexMap = new ConcurrentHashMap<>();
+    // 每个组件类型的实例列表，按内部实体 id 对齐
+    private final List<List<EcsComponent>> componentListList = new ArrayList<>();
+
+    public EntityManagerImpl(ComponentTypeRegistry registry) {
+        this.registry = registry;
+    }
+
+    // ===================== EntityManager 实现 =====================
 
     @Override
     public void register(Entity entity) {
@@ -28,21 +58,20 @@ public class EntityManagerImpl implements EntityManager {
             return;
         }
 
-        // 检查是否已存在（避免意外覆盖）
         if (entityIdMap.containsKey(entityId)) {
-            log.error("EntityId [{}] already registered! Existing gameObject: {}, new: {}",
-                    entityId, entityIdMap.get(entityId).getId(), gameObject.getId());
+            log.warn("EntityId [{}] already registered, skipping duplicate registration", entityId);
             return;
         }
 
         String entityRid = entity.getEntityRid();
         String entityType = entity.getEntityType();
 
-        // 维护主索引
         entityIdMap.put(entityId, gameObject);
-        // 辅助索引：按需创建列表
         entityRidMap.computeIfAbsent(entityRid, k -> new ArrayList<>()).add(gameObject);
         entityTypeMap.computeIfAbsent(entityType, k -> new ArrayList<>()).add(gameObject);
+
+        // 同步 ECS 索引
+        syncEcsEntity(entityId);
     }
 
     @Override
@@ -52,10 +81,11 @@ public class EntityManagerImpl implements EntityManager {
 
         GameObject gameObject = entity.getGameObject();
         entityIdMap.remove(entityId);
-
-        // 从辅助索引中移除（安全删除，避免保留无效引用）
         safeRemoveFromList(entityRidMap, entity.getEntityRid(), gameObject);
         safeRemoveFromList(entityTypeMap, entity.getEntityType(), gameObject);
+
+        // 清理 ECS 索引
+        cleanupEcsEntity(entityId);
     }
 
     private void safeRemoveFromList(Map<String, List<GameObject>> map, String key, GameObject obj) {
@@ -63,7 +93,6 @@ public class EntityManagerImpl implements EntityManager {
             List<GameObject> list = map.get(key);
             if (list != null) {
                 list.remove(obj);
-                // 如果列表为空，移除键以节省内存
                 if (list.isEmpty()) {
                     map.remove(key);
                 }
@@ -78,14 +107,12 @@ public class EntityManagerImpl implements EntityManager {
 
     @Override
     public List<GameObject> findByEntityRid(String entityRid) {
-        List<GameObject> list = entityRidMap.get(entityRid);
-        return list == null ? Collections.emptyList() : new ArrayList<>(list);
+        return new ArrayList<>(entityRidMap.getOrDefault(entityRid, Collections.emptyList()));
     }
 
     @Override
     public List<GameObject> findByEntityType(String entityType) {
-        List<GameObject> list = entityTypeMap.get(entityType);
-        return list == null ? Collections.emptyList() : new ArrayList<>(list);
+        return new ArrayList<>(entityTypeMap.getOrDefault(entityType, Collections.emptyList()));
     }
 
     @Override
@@ -93,22 +120,146 @@ public class EntityManagerImpl implements EntityManager {
         return entityIdMap.containsKey(entityId);
     }
 
-    // ===== 扩展工具方法（非接口，但方便内部使用） =====
-
-    /** 获取所有已注册的业务实体ID列表 */
+    @Override
     public Set<String> allEntityIds() {
         return new HashSet<>(entityIdMap.keySet());
     }
 
-    /** 获取当前注册的实体总数 */
-    public int entityCount() {
-        return entityIdMap.size();
+    @Override
+    public List<GameObject> getAllGameObjects() {
+        return new ArrayList<>(entityIdMap.values());
     }
 
-    /** 清空所有索引（世界销毁时使用） */
-    public void clear() {
-        entityIdMap.clear();
-        entityRidMap.clear();
-        entityTypeMap.clear();
+    // ===================== EcsComponentManager 实现 =====================
+
+    @Override
+    public void addEcsComponent(String entityId, EcsComponent component) {
+        Integer id = entityIndexMap.get(entityId);
+        if (id == null) {
+            throw new IllegalArgumentException("Entity not found in ECS index: " + entityId);
+        }
+
+        Class<? extends EcsComponent> compClass = component.getClass();
+        ComponentKey<?> key = registry.getKey(compClass);
+        if (key == null) {
+            throw new IllegalStateException(
+                    "Component type not globally registered. Define a ComponentKey in EcsConfig: " + compClass.getName());
+        }
+
+        // 确保内部存储有该类型的位置
+        Integer typeIdx = componentTypeIndexMap.computeIfAbsent(compClass, cls -> {
+            int idx = componentListList.size();
+            componentListList.add(new ArrayList<>());
+            return idx;
+        });
+
+        BitSet entityMask = entityMasks.get(id);
+        if (entityMask.intersects(key.maskBits())) {
+            throw new IllegalStateException("Component already exists for entity: " + entityId);
+        }
+
+        // 更新掩码
+        entityMask.or(key.maskBits());
+
+        // 存储组件实例
+        List<EcsComponent> list = componentListList.get(typeIdx);
+        while (list.size() <= id) {
+            list.add(null);
+        }
+        list.set(id, component);
+    }
+
+    @Override
+    public void removeEcsComponent(String entityId, ComponentKey<?> key) {
+        Integer id = entityIndexMap.get(entityId);
+        if (id == null) return;
+
+        entityMasks.get(id).andNot(key.maskBits());
+
+        Integer typeIdx = componentTypeIndexMap.get(key.componentClass());
+        if (typeIdx != null) {
+            List<EcsComponent> list = componentListList.get(typeIdx);
+            if (id < list.size()) {
+                list.set(id, null);
+            }
+        }
+    }
+
+    @Override
+    public boolean hasEcsComponent(String entityId, ComponentKey<?> key) {
+        Integer id = entityIndexMap.get(entityId);
+        if (id == null) return false;
+        return entityMasks.get(id).intersects(key.maskBits());
+    }
+
+    @SuppressWarnings("unchecked")
+    @Override
+    public <T extends EcsComponent> Optional<T> getEcsComponent(String entityId, ComponentKey<T> key) {
+        Integer id = entityIndexMap.get(entityId);
+        if (id == null) return Optional.empty();
+
+        Integer typeIdx = componentTypeIndexMap.get(key.componentClass());
+        if (typeIdx == null) return Optional.empty();
+
+        List<EcsComponent> list = componentListList.get(typeIdx);
+        if (id < list.size()) {
+            return Optional.ofNullable((T) list.get(id));
+        }
+        return Optional.empty();
+    }
+
+    @Override
+    public List<String> queryEntities(ComponentKey<?>... keys) {
+        if (keys.length == 0) return Collections.emptyList();
+
+        // 构建需求掩码
+        BitSet required = new BitSet();
+        for (ComponentKey<?> key : keys) {
+            ComponentKey<?> registered = registry.getKey(key.componentClass());
+            if (registered == null) return Collections.emptyList();
+            required.or(registered.maskBits());
+        }
+
+        if (required.isEmpty()) return Collections.emptyList();
+
+        List<String> result = new ArrayList<>();
+        for (int i = 0; i < entityMasks.size(); i++) {
+            BitSet entityMask = entityMasks.get(i);
+            // 检查 entityMask 是否包含 required 的所有位
+            BitSet temp = (BitSet) entityMask.clone();
+            temp.and(required);
+            if (temp.equals(required)) {
+                result.add(entityIdList.get(i));
+            }
+        }
+        return result;
+    }
+
+    // ===================== ECS 索引同步 =====================
+
+    private void syncEcsEntity(String entityId) {
+        if (!entityIndexMap.containsKey(entityId)) {
+            int id = entityMasks.size();
+            entityMasks.add(new BitSet());
+            entityIndexMap.put(entityId, id);
+            entityIdList.add(entityId);
+            // 为所有已注册的组件类型扩展一行（置 null）
+            for (List<EcsComponent> list : componentListList) {
+                list.add(null);
+            }
+        }
+    }
+
+    private void cleanupEcsEntity(String entityId) {
+        Integer id = entityIndexMap.remove(entityId);
+        if (id == null) return;
+        // 清除掩码
+        entityMasks.get(id).clear();
+        // 清除所有组件实例
+        for (List<EcsComponent> list : componentListList) {
+            if (id < list.size()) {
+                list.set(id, null);
+            }
+        }
     }
 }

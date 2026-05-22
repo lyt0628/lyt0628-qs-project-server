@@ -5,8 +5,8 @@ import icu.lyt0628.physics.api.PhysicWorld;
 import icu.lyt0628.physics.api.TransformImpl;
 import icu.lyt0628.physics.api.collision.shape.BoxModelImpl;
 import icu.lyt0628.physics.api.collision.shape.CollisionShapeModel;
-import icu.lyt0628.physics.api.math.QuaternionImpl;
-import icu.lyt0628.physics.api.math.Vector3Impl;
+import icu.lyt0628.physics.api.math.Quaternion;
+import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.physics.api.rigid.RigidBodyDescImpl;
 import lombok.Getter;
 import lombok.Setter;
@@ -52,13 +52,13 @@ public class RigidBody extends ObjectBehaviourBase {
         if(go.containsComponent(MeshHolder.class)){
             shapeModel = go.requireComponent(MeshHolder.class).getMeshModel();
         }else {
-            shapeModel = new BoxModelImpl(new Vector3Impl(1f,0.1f,1f));
+            shapeModel = new BoxModelImpl(new Vector3(1f,0.1f,1f));
 //            go.addComponent(context.getBean(MeshHolder.class));
 //            shapeModel = go.getComponent(MeshHolder.class).getMesh();
         }
 
         RigidBodyDescImpl bodyDesc = new RigidBodyDescImpl(shapeModel,
-                new TransformImpl(Vector3Impl.zero, QuaternionImpl.identity, Vector3Impl.one),
+                new TransformImpl(Vector3.zero, Quaternion.identity, Vector3.one),
                 1, 0, 0, getGameObject(),
                 1, -1);
         // 将 创建 rigidbody 的任务交给 world，让world 可以代理做一些动作.

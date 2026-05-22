@@ -14,11 +14,12 @@ import java.util.Optional;
 public interface PlayerSession {
 
     Optional<Player> player();
+    Optional<String> token();
 
     /**
      * DDD login
      */
-    Mono<Void> login(Player player);
+    Mono<Void> login(Player player, String token);
     Mono<Void> logout();
     Mono<Void> logout(PlayerSessionEvent.LogoutReason reason);
     Flux<PlayerSessionEvent> sessionEvents();

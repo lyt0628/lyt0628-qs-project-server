@@ -1,6 +1,5 @@
 package icu.lyt0628.qs.model.agent;
 
-import icu.lyt0628.qs.model.combat.LevelCombatData;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;

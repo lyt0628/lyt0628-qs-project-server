@@ -1,9 +1,9 @@
 package icu.lyt0628.qs.core.system;
 
-import top.kzre.negame.world.spawn.SpawnService;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 import top.kzre.neframework.core.Entity;
+import top.kzre.negame.world.spawn.SpawnService;
 
 @Service
 public class WorldSystemImpl implements WorldSystem{

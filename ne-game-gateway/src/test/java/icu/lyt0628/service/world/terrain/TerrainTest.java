@@ -1,10 +1,10 @@
 package icu.lyt0628.service.world.terrain;
 
 import icu.lyt0628.image.*;
+import org.junit.jupiter.api.Test;
 import top.kzre.neframework.engine.HeightMapImpl;
 import top.kzre.neframework.engine.Terrain;
 import top.kzre.neframework.engine.TerrainDataImpl;
-import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 

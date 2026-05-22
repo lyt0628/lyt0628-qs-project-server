@@ -1,7 +1,6 @@
 package icu.lyt0628.qs.core.service.player;
 
 import icu.lyt0628.qs.api.event_ack.GameEventFacade;
-
 import icu.lyt0628.qs.core.domain.reward.RewardCollection;
 import icu.lyt0628.qs.core.domain.reward.RewardCollectionImpl;
 import icu.lyt0628.qs.core.domain.reward.RewardImpl;

@@ -3,7 +3,6 @@ package icu.lyt0628.qs.repo;
 import icu.lyt0628.qs.model.entity.AgentCharacter;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.test.autoconfigure.data.mongo.DataMongoTest;
 import org.springframework.boot.test.context.SpringBootTest;
 import reactor.core.publisher.Mono;
 import reactor.test.StepVerifier;

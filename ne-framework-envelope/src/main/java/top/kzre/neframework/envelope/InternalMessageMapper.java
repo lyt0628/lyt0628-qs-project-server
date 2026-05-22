@@ -1,7 +1,5 @@
 package top.kzre.neframework.envelope;
 
-import java.util.Objects;
-
 public interface InternalMessageMapper {
     /** 将请求对象序列化为字节数组 */
     byte[] serializeOutMessage(Object request);

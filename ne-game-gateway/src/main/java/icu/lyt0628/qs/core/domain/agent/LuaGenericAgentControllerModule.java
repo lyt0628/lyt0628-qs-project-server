@@ -1,6 +1,5 @@
 package icu.lyt0628.qs.core.domain.agent;
 
-import top.kzre.negame.world.component.LuaEnvHolder;
 import icu.lyt0628.qs.core.domain.item.WeaponFactoryFacade;
 import lombok.extern.slf4j.Slf4j;
 import org.luaj.vm2.LuaTable;
@@ -8,6 +7,7 @@ import org.luaj.vm2.LuaValue;
 import org.luaj.vm2.lib.jse.CoerceJavaToLua;
 import org.luaj.vm2.lib.jse.CoerceLuaToJava;
 import top.kzre.negame.abstraction.player.PlayerSession;
+import top.kzre.negame.world.component.LuaEnvHolder;
 
 import java.util.concurrent.CompletableFuture;
 

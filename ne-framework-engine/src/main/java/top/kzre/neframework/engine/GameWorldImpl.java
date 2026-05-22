@@ -2,7 +2,7 @@
 package top.kzre.neframework.engine;
 
 import icu.lyt0628.physics.api.PhysicWorld;
-import icu.lyt0628.physics.api.math.Vector3Impl;
+import icu.lyt0628.physics.api.math.Vector3;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.slf4j.Slf4j;
@@ -39,7 +39,7 @@ public final class GameWorldImpl implements GameWorld {
         this.gravity = gravity;
         this.gameObjects = new LinkedList<>();
 
-        world.setGravity(new Vector3Impl(0, gravity, 0));
+        world.setGravity(new Vector3(0, gravity, 0));
 
     }
     /**

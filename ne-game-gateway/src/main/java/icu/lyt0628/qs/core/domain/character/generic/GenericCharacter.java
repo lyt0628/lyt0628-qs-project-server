@@ -1,6 +1,6 @@
 package icu.lyt0628.qs.core.domain.character.generic;
 
-import icu.lyt0628.physics.api.math.Vector2;
+import icu.lyt0628.physics.api.math.Vector2Interface;
 import icu.lyt0628.qs.core.domain.character.Character;
 import icu.lyt0628.qs.core.domain.character.GameCharacter;
 import icu.lyt0628.qs.core.domain.character.Leveling;
@@ -30,7 +30,7 @@ public interface GenericCharacter extends Character, GameCharacter, Leveling {
     /**
      * @param direction 闪避方向和速度
      */
-    void dodge(Vector2 direction);
+    void dodge(Vector2Interface direction);
 
     void lightAttack();
 

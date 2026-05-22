@@ -2,15 +2,11 @@ package top.kzre.negame.world.component;
 
 import icu.lyt0628.negame.core.combat.AttackContext;
 import icu.lyt0628.negame.core.combat.DamageFunc;
-
-import top.kzre.negame.world.config.NEServerConfig;
 import icu.lyt0628.qs.constant.LuaGlobalNames;
 import icu.lyt0628.qs.core.ComponentBase;
-import top.kzre.negame.world.spawn.EntityManager;
 import icu.lyt0628.qs.core.domain.combat.AttackResult;
 import icu.lyt0628.qs.core.domain.combat.DamageFuncs;
 import icu.lyt0628.qs.core.domain.combat.SimpleAttackContext;
-import top.kzre.neframework.engine.GameWorld;
 import lombok.Getter;
 import lombok.extern.slf4j.Slf4j;
 import org.luaj.vm2.Globals;
@@ -26,9 +22,11 @@ import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
-
 import top.kzre.neframework.core.Entity;
+import top.kzre.neframework.engine.GameWorld;
 import top.kzre.negame.game.combat.service.CombatService;
+import top.kzre.negame.world.config.NEServerConfig;
+import top.kzre.negame.world.spawn.EntityManager;
 
 import java.io.File;
 import java.io.FileInputStream;

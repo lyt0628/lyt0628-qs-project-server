@@ -1,15 +1,12 @@
 package icu.lyt0628.qs;
 
 
-import icu.lyt0628.qs.core.resource.*;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.EnableAspectJAutoProxy;
 import org.springframework.scheduling.annotation.EnableScheduling;
-
 import top.kzre.neframework.envelope.spring.EnableEnvelopeServer;
 
 /**
@@ -41,19 +38,9 @@ public class GatewayApplication {
         //启动 Spring 容器
         var context = SpringApplication.run(GatewayApplication.class, args);
 
-        // 进行一些初始化工作
-        initContext(context);
 
-
-        // 启动 Netty 服务器
-//        var server = context.getBean(QSServer.class);
-//        server.run();
 
     }
 
-    public static void initContext(ApplicationContext context) {
-        ResourceManager.addResourceLocator(context.getBean(MongoDBResourceLocator.class));
-        ResourceManager.addResourceProvider(context.getBean(LocalFileSystemResourceProvider.class));
-        ResourceImporter.register(new FBXFileResourceImporter());
-    }
+
 }

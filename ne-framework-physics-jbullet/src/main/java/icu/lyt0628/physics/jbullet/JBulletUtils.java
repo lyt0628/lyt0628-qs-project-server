@@ -3,7 +3,10 @@ package icu.lyt0628.physics.jbullet;
 import com.bulletphysics.linearmath.QuaternionUtil;
 import com.bulletphysics.linearmath.Transform;
 import icu.lyt0628.physics.api.TransformImpl;
-import icu.lyt0628.physics.api.math.*;
+import icu.lyt0628.physics.api.math.Quaternion;
+import icu.lyt0628.physics.api.math.Vector2;
+import icu.lyt0628.physics.api.math.Vector2Interface;
+import icu.lyt0628.physics.api.math.Vector3;
 
 import javax.vecmath.Quat4f;
 import javax.vecmath.Vector2f;
@@ -45,22 +48,22 @@ public class JBulletUtils {
     }
     public static Vector3 convert(Vector3f v){
         if(v == null){
-            return  new Vector3Impl();
+            return  new Vector3();
         }
-        return new Vector3Impl(v.x, v.y, v.z);
+        return new Vector3(v.x, v.y, v.z);
     }
-    public static Vector2 convert(Vector2f v){
+    public static Vector2Interface convert(Vector2f v){
         if(v == null){
-            return new Vector2Impl();
+            return new Vector2();
         }
-        return new Vector2Impl(v.x, v.y);
+        return new Vector2(v.x, v.y);
     }
 
     public static Quaternion convert(Quat4f q){
         if(q == null){
-            return new QuaternionImpl();
+            return new Quaternion();
         }
-        return new QuaternionImpl(q.x, q.y, q.z, q.w);
+        return new Quaternion(q.x, q.y, q.z, q.w);
     }
     public static Vector3f convert(Vector3 v){
         if(v == null){
@@ -69,7 +72,7 @@ public class JBulletUtils {
         return new Vector3f(v.getX(), v.getY(), v.getZ());
     }
 
-    public static Vector2f convert(Vector2 v){
+    public static Vector2f convert(Vector2Interface v){
         if(v == null){
             return new Vector2f();
         }
@@ -88,7 +91,7 @@ public class JBulletUtils {
         }
         //
         return new TransformImpl(convert(t.origin), convert(t.getRotation(new Quat4f())),
-                Vector3Impl.one);
+                Vector3.one);
     }
 
     public static Transform convert(icu.lyt0628.physics.api.Transform t){

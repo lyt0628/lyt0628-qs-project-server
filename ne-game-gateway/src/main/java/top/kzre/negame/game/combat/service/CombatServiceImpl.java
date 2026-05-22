@@ -1,25 +1,24 @@
 package top.kzre.negame.game.combat.service;
 
 import icu.lyt0628.negame.core.combat.*;
-import icu.lyt0628.physics.api.math.Vector2Impl;
+import icu.lyt0628.physics.api.math.Vector2;
 import icu.lyt0628.qs.constant.Messages;
-import top.kzre.negame.world.component.MessagerHolder;
 import icu.lyt0628.qs.core.client.ecs.GameSystemManagerComponent;
-import top.kzre.negame.world.spawn.EntityManager;
 import icu.lyt0628.qs.core.domain.Living;
 import icu.lyt0628.qs.core.domain.character.generic.GenericCharacter;
 import icu.lyt0628.qs.core.domain.combat.AttackResult;
 import icu.lyt0628.qs.core.domain.combat.CombatEffectManagerComponent;
 import icu.lyt0628.qs.core.domain.service.combat.CombaterAccessor;
 import icu.lyt0628.qs.core.util.messager.DefaultMessager;
-import top.kzre.neframework.engine.GameObject;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.ApplicationContext;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 import top.kzre.neframework.core.Entity;
-
+import top.kzre.neframework.engine.GameObject;
+import top.kzre.negame.world.component.MessagerHolder;
+import top.kzre.negame.world.spawn.EntityManager;
 
 import java.util.*;
 
@@ -109,7 +108,7 @@ public class CombatServiceImpl implements CombatService {
 
                         if (defenderGo.containsComponent(GenericCharacter.class)) {
                             defenderGo.requireComponent(GenericCharacter.class)
-                                    .hit(Vector2Impl.zero, 1.0f, 0.25f, 0.5f);
+                                    .hit(Vector2.zero, 1.0f, 0.25f, 0.5f);
                         }
 
                         checkLivingObject(client, entityId, defenderEntityId, defenderCombater, defenderGo);

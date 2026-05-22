@@ -5,7 +5,6 @@ import icu.lyt0628.physics.api.TransformImpl;
 import icu.lyt0628.physics.api.collision.shape.MeshModel;
 import icu.lyt0628.physics.api.collision.shape.MeshModelImpl;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
 import icu.lyt0628.physics.api.rigid.RigidBody;
 import icu.lyt0628.physics.api.rigid.RigidBodyDesc;
 import icu.lyt0628.physics.api.rigid.RigidBodyDescImpl;
@@ -127,7 +126,7 @@ public class Terrain extends ObjectBehaviourBase {
                 float u = x / (float) (heightmapResolution - 1);
                 float posX = u * terrainWidth;
                 float posY = getHeightByHeightMapPos(z, x);
-                vertices[z * heightmapResolution + x] = new Vector3Impl(posX, posY, posZ);
+                vertices[z * heightmapResolution + x] = new Vector3(posX, posY, posZ);
             }
         }
         return vertices;

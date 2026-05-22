@@ -6,9 +6,8 @@ import icu.lyt0628.physics.api.TransformImpl;
 import icu.lyt0628.physics.api.collision.RaycastResult;
 import icu.lyt0628.physics.api.collision.SceneQuery;
 import icu.lyt0628.physics.api.collision.shape.CapsuleModelImpl;
-import icu.lyt0628.physics.api.math.QuaternionImpl;
+import icu.lyt0628.physics.api.math.Quaternion;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
 import icu.lyt0628.physics.api.rigid.RigidBody;
 import icu.lyt0628.physics.api.rigid.RigidBodyDescImpl;
 import lombok.Getter;
@@ -27,7 +26,7 @@ import java.util.Objects;
 
 public class KinematicCharacterController extends ObjectBehaviourBase {
     // 公共参数
-    public Vector3 upAxis = Vector3Impl.up;
+    public Vector3 upAxis = Vector3.up;
     private boolean touchingContact;
     private boolean useMoveDirection;
     private Vector3 moveDirection;
@@ -64,14 +63,14 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
 
 
     public KinematicCharacterController() {
-        upAxis = Vector3Impl.up;
-        moveDirection = Vector3Impl.zero;
+        upAxis = Vector3.up;
+        moveDirection = Vector3.zero;
         useMoveDirection = true;
         velocityTimeInterval = 0f;
         verticalSpeed = 0f;
         verticalDelta = 0f;
-        currentPosition = Vector3Impl.zero;
-        targetPosition = Vector3Impl.zero;
+        currentPosition = Vector3.zero;
+        targetPosition = Vector3.zero;
         currentStepOffset = 0f;
     }
 
@@ -121,6 +120,9 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
         targetPosition = currentPosition;
     }
 
+    /**
+     * TODO 取消自动更新，由外部驱动模拟。方便装饰
+     */
     @Override
     public void update() {
         if(rigidBody == null){
@@ -234,8 +236,8 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
 
 
         CapsuleModelImpl capsuleModel = new CapsuleModelImpl(radius + margin, height);
-        Transform transformFrom = new TransformImpl(start.add(upAxis.scale(0.5f * height + radius)), QuaternionImpl.identity, Vector3Impl.one);
-        Transform transformTo = new TransformImpl(end.add(upAxis.scale(0.5f * height + radius)), QuaternionImpl.identity, Vector3Impl.one);
+        Transform transformFrom = new TransformImpl(start.add(upAxis.scale(0.5f * height + radius)), Quaternion.identity, Vector3.one);
+        Transform transformTo = new TransformImpl(end.add(upAxis.scale(0.5f * height + radius)), Quaternion.identity, Vector3.one);
         RaycastResult[] raycastResults = scene.sweepTestAll(capsuleModel, transformFrom, transformTo);
 
         GameObject go = getGameObject();
@@ -262,7 +264,7 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
         }
     }
 
-    private void stepForwardAndStrafe(Vector3 movement,SceneQuery scene) {
+    private void stepForwardAndStrafe(Vector3 movement, SceneQuery scene) {
         targetPosition = currentPosition.add(movement);
 
         float fraction = 1.0f;

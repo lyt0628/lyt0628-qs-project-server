@@ -1,9 +1,8 @@
 package icu.lyt0628.physics.api;
 
+
 import icu.lyt0628.physics.api.math.Quaternion;
-import icu.lyt0628.physics.api.math.QuaternionImpl;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.With;
@@ -18,12 +17,12 @@ public class TransformImpl implements Transform{
     Vector3 scale;
 
     public TransformImpl(){
-        position = Vector3Impl.zero;
-        rotation = QuaternionImpl.identity;
+        position = Vector3.zero;
+        rotation = Quaternion.identity;
     }
 
     public TransformImpl(Vector3 v){
         position = v;
-        rotation = QuaternionImpl.identity;
+        rotation = Quaternion.identity;
     }
 }

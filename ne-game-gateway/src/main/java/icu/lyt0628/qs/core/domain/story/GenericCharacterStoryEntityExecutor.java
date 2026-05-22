@@ -2,10 +2,10 @@ package icu.lyt0628.qs.core.domain.story;
 
 import icu.lyt0628.qs.core.domain.character.generic.GenericCharacter;
 import icu.lyt0628.qs.core.domain.util.MoveSyncSender;
+import org.springframework.stereotype.Component;
 import top.kzre.neframework.engine.AbstractObjectBehaviour;
 import top.kzre.neframework.engine.GameObject;
 import top.kzre.neframework.engine.KinematicCharacterController;
-import org.springframework.stereotype.Component;
 
 import java.util.Optional;
 

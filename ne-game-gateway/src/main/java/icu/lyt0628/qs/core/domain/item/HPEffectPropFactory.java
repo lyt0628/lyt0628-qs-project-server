@@ -2,9 +2,9 @@ package icu.lyt0628.qs.core.domain.item;
 
 import icu.lyt0628.qs.core.domain.character.support.BehaviourModuleProvider;
 import icu.lyt0628.qs.core.domain.character.support.BehaviourModuleSpec;
-import top.kzre.neframework.engine.GameObject;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.engine.GameObject;
 import top.kzre.negame.game.combat.service.CombatService;
 
 @Component

@@ -1,15 +1,11 @@
 package icu.lyt0628.qs.core.domain.character.support;
 
 import icu.lyt0628.physics.api.math.Vector2;
-import icu.lyt0628.physics.api.math.Vector2Impl;
+import icu.lyt0628.physics.api.math.Vector2Interface;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
+import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.core.domain.character.CharacterCreationContext;
 import icu.lyt0628.qs.core.domain.character.CharacterInitializationContext;
-import top.kzre.neframework.engine.GameWorld;
-import top.kzre.neframework.engine.KinematicCharacterController;
-import top.kzre.neframework.engine.ObjectBehaviourBase;
-import top.kzre.neframework.engine.Transform;
 import icu.lyt0628.qs.util.Direction;
 import icu.lyt0628.qs.util.VectorUtils;
 import lombok.extern.slf4j.Slf4j;
@@ -24,6 +20,10 @@ import org.springframework.statemachine.state.State;
 import org.springframework.statemachine.transition.Transition;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.engine.KinematicCharacterController;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
+import top.kzre.neframework.engine.Transform;
 
 import java.util.Objects;
 
@@ -55,7 +55,7 @@ public class CharacterHitView extends ObjectBehaviourBase
     /**
      * 受击的冲击力方向
      */
-    public Vector2 impactDirection = Vector2Impl.zero;
+    public Vector2Interface impactDirection = Vector2.zero;
     /**
      * 受击的击退速度
      */
@@ -124,7 +124,7 @@ public class CharacterHitView extends ObjectBehaviourBase
                 log.info("impact direction={}", direction);
                 characterController.setMoveDirection(direction.scale(impactSpeed).scale(dt));
             }else {
-                characterController.setMoveDirection(Vector3Impl.zero);
+                characterController.setMoveDirection(Vector3.zero);
             }
 
             if(elapsedTime > impactTime + stopTime){
@@ -178,7 +178,7 @@ public class CharacterHitView extends ObjectBehaviourBase
 
         Transform transform = getGameObject().getTransform();
 
-        Vector3 localDirection = new Vector3Impl(impactDirection.getX(), 0, impactDirection.getY());
+        Vector3 localDirection = new Vector3(impactDirection.getX(), 0, impactDirection.getY());
         localDirection = transform.inverseTransformDirection(localDirection);
         impactDir = VectorUtils.findMainDirection(localDirection);
     }

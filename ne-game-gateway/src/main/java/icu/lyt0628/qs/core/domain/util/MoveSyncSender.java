@@ -3,12 +3,12 @@ package icu.lyt0628.qs.core.domain.util;
 import icu.lyt0628.physics.api.math.Quaternion;
 import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.core.domain.GameEntity;
-import top.kzre.neframework.engine.GameWorld;
-import top.kzre.neframework.engine.ObjectBehaviourBase;
-import top.kzre.neframework.engine.Transform;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
+import top.kzre.neframework.engine.Transform;
 
 /**
  * 把 移动信息同步到客户端的同步通信组件，

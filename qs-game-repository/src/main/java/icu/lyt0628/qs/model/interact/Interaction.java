@@ -2,7 +2,6 @@ package icu.lyt0628.qs.model.interact;
 
 import lombok.Data;
 import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
 
 /**
  * 交互形式基类，用于 把几个子类型聚合在MongoDB 文档中

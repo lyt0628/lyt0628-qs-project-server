@@ -1,17 +1,17 @@
 package icu.lyt0628.qs.core.domain.agent;
 
-import top.kzre.negame.world.component.GameWorldHolder;
 import icu.lyt0628.qs.core.domain.GameEntity;
 import icu.lyt0628.qs.core.domain.agent.sensor.AgentSensor;
 import icu.lyt0628.qs.core.domain.agent.sensor.UnitSensor;
 import icu.lyt0628.qs.core.domain.util.ClientHolder;
-import top.kzre.neframework.engine.GameWorld;
-import top.kzre.neframework.engine.ObjectBehaviourBase;
 import lombok.Getter;
 import lombok.Setter;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 import top.kzre.neframework.core.Entity;
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
+import top.kzre.negame.world.component.GameWorldHolder;
 
 
 @Component

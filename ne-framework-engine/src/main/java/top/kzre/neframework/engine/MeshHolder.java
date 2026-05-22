@@ -3,7 +3,6 @@ package top.kzre.neframework.engine;
 import icu.lyt0628.physics.api.collision.shape.MeshModel;
 import icu.lyt0628.physics.api.collision.shape.MeshModelImpl;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
 import lombok.Getter;
 import lombok.Setter;
 
@@ -27,14 +26,14 @@ public class MeshHolder extends ObjectBehaviourBase {
     public MeshHolder(){
 
         Vector3[] cubeVertices = {
-                new Vector3Impl(-0.001f, -0.001f, -0.001f),
-                new Vector3Impl(0.001f, -0.001f, -0.001f),
-                new Vector3Impl(0.001f, 0.001f, -0.001f),
-                new Vector3Impl(-0.001f, 0.001f, -0.001f),
-                new Vector3Impl(-0.001f, -0.001f, 0.001f),
-                new Vector3Impl(0.001f, -0.001f, 0.001f),
-                new Vector3Impl(0.001f, 0.001f, 0.001f),
-                new Vector3Impl(-0.001f, 0.001f, 0.001f),
+                new Vector3(-0.001f, -0.001f, -0.001f),
+                new Vector3(0.001f, -0.001f, -0.001f),
+                new Vector3(0.001f, 0.001f, -0.001f),
+                new Vector3(-0.001f, 0.001f, -0.001f),
+                new Vector3(-0.001f, -0.001f, 0.001f),
+                new Vector3(0.001f, -0.001f, 0.001f),
+                new Vector3(0.001f, 0.001f, 0.001f),
+                new Vector3(-0.001f, 0.001f, 0.001f),
         };
 
         // 立方体三角形索引 (12个三角形)

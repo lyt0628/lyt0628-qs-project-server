@@ -1,9 +1,9 @@
 package icu.lyt0628.qs.core.service;
 
 import icu.lyt0628.qs.core.domain.item.Weapon;
-import top.kzre.neframework.engine.GameObject;
 import icu.lyt0628.qs.model.entity.GenericCharacter;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.engine.GameObject;
 
 public interface GenericCharacterService {
     

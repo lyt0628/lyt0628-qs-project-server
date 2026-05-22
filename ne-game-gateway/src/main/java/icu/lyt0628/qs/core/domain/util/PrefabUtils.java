@@ -5,11 +5,12 @@ import icu.lyt0628.negame.core.combat.CombatDataModel;
 import icu.lyt0628.physics.api.TransformImpl;
 import icu.lyt0628.physics.api.collision.shape.MeshModel;
 import icu.lyt0628.physics.api.collision.shape.MeshModelImpl;
-import icu.lyt0628.physics.api.math.*;
+import icu.lyt0628.physics.api.math.Matrix4x4;
+import icu.lyt0628.physics.api.math.Quaternion;
+import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.core.domain.PickableItem;
 import icu.lyt0628.qs.core.domain.agent.GenericAgentBehaviour;
 import icu.lyt0628.qs.core.domain.combat.CombaterBehaviour;
-import icu.lyt0628.qs.core.resource.ResourceManager;
 import icu.lyt0628.qs.jfbx.FBXDataType;
 import icu.lyt0628.qs.jfbx.FBXFile;
 import icu.lyt0628.qs.jfbx.FBXNode;
@@ -29,6 +30,7 @@ import reactor.core.publisher.Mono;
 import top.kzre.neframework.engine.*;
 import top.kzre.neframework.engine.MeshCollider;
 import top.kzre.neframework.engine.Transform;
+import top.kzre.neframework.resource.ResourceManager;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -337,20 +339,20 @@ public class PrefabUtils {
 
     // 提取变换数据（原样保留，内部已做 cm→m 单位转换）
     private static TransformImpl extractTransformFromModel(FBXNode modelNode) {
-        Vector3 position = Vector3Impl.zero;
-        Quaternion rotation = QuaternionImpl.identity;
-        Vector3 scale = Vector3Impl.one;
+        Vector3 position = Vector3.zero;
+        Quaternion rotation = Quaternion.identity;
+        Vector3 scale = Vector3.one;
 
         // 辅助：从 FBXProperty 中提取 Vector3 数值
         Function<FBXProperty, Vector3> extractVector3 = prop -> {
             Object data = prop.getData();
             if (data instanceof double[] arr) {
                 if (arr.length >= 3) {
-                    return new Vector3Impl((float) arr[0], (float) arr[1], (float) arr[2]);
+                    return new Vector3((float) arr[0], (float) arr[1], (float) arr[2]);
                 }
             } else if (data instanceof List<?> list) {
                 if (list.size() >= 3 && list.get(0) instanceof Number) {
-                    return new Vector3Impl(
+                    return new Vector3(
                             ((Number) list.get(0)).floatValue(),
                             ((Number) list.get(1)).floatValue(),
                             ((Number) list.get(2)).floatValue()
@@ -361,7 +363,7 @@ public class PrefabUtils {
                 String[] parts = str.split(",");
                 if (parts.length >= 3) {
                     try {
-                        return new Vector3Impl(
+                        return new Vector3(
                                 Float.parseFloat(parts[0].trim()),
                                 Float.parseFloat(parts[1].trim()),
                                 Float.parseFloat(parts[2].trim())
@@ -384,7 +386,7 @@ public class PrefabUtils {
         FBXNode rotNode = modelNode.getChildByName("Lcl Rotation");
         if (rotNode != null && !rotNode.getProperties().isEmpty()) {
             Vector3 v = extractVector3.apply(rotNode.getProperties().getFirst());
-            if (v != null) rotation = QuaternionImpl.euler(v.getX(), v.getY(), v.getZ());
+            if (v != null) rotation = Quaternion.euler(v.getX(), v.getY(), v.getZ());
         }
 
         FBXNode scaleNode = modelNode.getChildByName("Lcl Scaling");
@@ -407,7 +409,7 @@ public class PrefabUtils {
                         Double x = (Double) props.get(4).getData();
                         Double y = (Double) props.get(5).getData();
                         Double z = (Double) props.get(6).getData();
-                        position = new Vector3Impl(x.floatValue(), y.floatValue(), z.floatValue());
+                        position = new Vector3(x.floatValue(), y.floatValue(), z.floatValue());
                     }else {
                         throw new NotImplementedException("Unsupported data type for lcl translation: " + propType);
                     }
@@ -417,23 +419,23 @@ public class PrefabUtils {
                         Double y = (Double) props.get(5).getData();
                         Double z = (Double) props.get(6).getData();
 
-                        rotation = QuaternionImpl.euler(x.floatValue(), y.floatValue(), z.floatValue());
+                        rotation = Quaternion.euler(x.floatValue(), y.floatValue(), z.floatValue());
                         Vector3 a = rotation.getEulerAngle();
-                        var b = new Vector3Impl(x.floatValue(), y.floatValue(), z.floatValue());
+                        var b = new Vector3(x.floatValue(), y.floatValue(), z.floatValue());
                     }
                 } else if (("Lcl Scaling".equals(propName) || "Scaling".equals(propName))) {
                     if (props.size() >= 5) {
                         Double x = (Double) props.get(4).getData();
                         Double y = (Double) props.get(5).getData();
                         Double z = (Double) props.get(6).getData();
-                        scale = new Vector3Impl(x.floatValue(), y.floatValue(), z.floatValue());
+                        scale = new Vector3(x.floatValue(), y.floatValue(), z.floatValue());
                     }
                 }
             }
         }
 
         // 3. 如果还没有，尝试从模型的属性列表中查找（某些导出格式）
-        if (position.equals(Vector3Impl.zero) && rotation.equals(QuaternionImpl.identity) && scale.equals(Vector3Impl.one)) {
+        if (position.equals(Vector3.zero) && rotation.equals(Quaternion.identity) && scale.equals(Vector3.one)) {
             List<FBXProperty> props = modelNode.getProperties();
             for (int i = 0; i < props.size() - 1; i++) {
                 FBXProperty nameProp = props.get(i);
@@ -444,7 +446,7 @@ public class PrefabUtils {
                         if (v != null) position = v;
                     } else if ("Lcl Rotation".equals(name) || "Rotation".equals(name)) {
                         Vector3 v = extractVector3.apply(props.get(i + 1));
-                        if (v != null) rotation = QuaternionImpl.euler(v.getX(), v.getY(), v.getZ());
+                        if (v != null) rotation = Quaternion.euler(v.getX(), v.getY(), v.getZ());
                     } else if ("Lcl Scaling".equals(name) || "Scaling".equals(name)) {
                         Vector3 v = extractVector3.apply(props.get(i + 1));
                         if (v != null) scale = v;
@@ -457,7 +459,7 @@ public class PrefabUtils {
         position = position.scale(0.01f);
 
         // 调试输出（可选）
-        if (position.equals(Vector3Impl.zero) && rotation.equals(QuaternionImpl.identity) && scale.equals(Vector3Impl.one)) {
+        if (position.equals(Vector3.zero) && rotation.equals(Quaternion.identity) && scale.equals(Vector3.one)) {
             System.out.println("WARNING: Could not extract transform for model: " + modelNode);
         }
 
@@ -507,7 +509,7 @@ public class PrefabUtils {
                 double[] vertices = (double[]) prop.getData();
                 Vector3[] positions = new Vector3[vertices.length / 3];
                 for (int i = 0; i < vertices.length / 3; i++) {
-                    positions[i] = new Vector3Impl(
+                    positions[i] = new Vector3(
                             (float) vertices[i * 3],
                             (float) vertices[i * 3 + 1],
                             (float) vertices[i * 3 + 2]
@@ -633,12 +635,12 @@ public class PrefabUtils {
      */
     private static Vector3 getAxisVector(int axis) {
         return switch (axis) {
-            case 0 -> new Vector3Impl(1, 0, 0); // x
-            case 1 -> new Vector3Impl(0, 1, 0); // y
-            case 2 -> new Vector3Impl(0, 0, 1); // z
+            case 0 -> new Vector3(1, 0, 0); // x
+            case 1 -> new Vector3(0, 1, 0); // y
+            case 2 -> new Vector3(0, 0, 1); // z
             default -> {
                 System.out.println("Unknown axis: " + axis + ", assuming Y");
-                yield new Vector3Impl(0, 1, 0);
+                yield new Vector3(0, 1, 0);
             }
         };
     }

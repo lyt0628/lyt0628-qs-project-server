@@ -1,6 +1,6 @@
 package icu.lyt0628.qs.core.domain.character.support;
 
-import icu.lyt0628.physics.api.math.Vector2;
+import icu.lyt0628.physics.api.math.Vector2Interface;
 
 
 /**
@@ -13,6 +13,6 @@ public interface BehaviourContext {
      * 因此不会放到这个接口中
      * 所有行为视图共享一个上下文
      */
-    Vector2 getDirection();
+    Vector2Interface getDirection();
 
 }

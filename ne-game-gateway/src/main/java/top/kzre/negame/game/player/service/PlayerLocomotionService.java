@@ -1,7 +1,7 @@
 package top.kzre.negame.game.player.service;
 
-import icu.lyt0628.physics.api.math.Vector2Impl;
-import icu.lyt0628.physics.api.math.Vector3Impl;
+import icu.lyt0628.physics.api.math.Vector2;
+import icu.lyt0628.physics.api.math.Vector3;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
@@ -19,7 +19,7 @@ public class PlayerLocomotionService {
     /**
      * 处理移动意图，返回 Mono<Void> 表示操作已执行（或跳过）。
      */
-    public Mono<Void> move(Entity client, Vector3Impl direction, boolean isRunning) {
+    public Mono<Void> move(Entity client, Vector3 direction, boolean isRunning) {
         return Mono.fromRunnable(() ->
                 PlayerLocomotionUtils.setMovement(client, direction, isRunning)
         );
@@ -37,7 +37,7 @@ public class PlayerLocomotionService {
     /**
      * 执行闪避，默认方向为角色前方（传入零向量）。
      */
-    public Mono<Void> dodge(Entity client, Vector2Impl direction) {
+    public Mono<Void> dodge(Entity client, Vector2 direction) {
         return Mono.fromRunnable(() ->
                 PlayerLocomotionUtils.dodge(client, direction)
         );

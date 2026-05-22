@@ -1,7 +1,7 @@
 package top.kzre.negame.game.character.entitybuilder;
 
-import top.kzre.neframework.engine.GameObject;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.engine.GameObject;
 
 /**
  * 实体工厂，负责生产实体.

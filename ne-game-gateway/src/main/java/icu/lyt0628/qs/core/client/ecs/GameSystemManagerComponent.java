@@ -1,15 +1,14 @@
 package icu.lyt0628.qs.core.client.ecs;
 
 import icu.lyt0628.qs.core.ComponentBase;
-import top.kzre.negame.world.component.GameWorldHolder;
 import icu.lyt0628.qs.core.service.WorldManager;
-import top.kzre.neframework.engine.GameWorld;
-import top.kzre.neframework.engine.GameWorldListenerAdapter;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 import top.kzre.neframework.core.Entity;
-
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.engine.GameWorldListenerAdapter;
+import top.kzre.negame.world.component.GameWorldHolder;
 
 import java.util.*;
 

@@ -1,9 +1,9 @@
 package icu.lyt0628.qs.core.domain;
 
-import top.kzre.neframework.engine.ObjectBehaviourBase;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 /**
  * 实体表示作为组件实现.

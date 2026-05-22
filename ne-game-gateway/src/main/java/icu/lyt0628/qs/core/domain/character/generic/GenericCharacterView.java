@@ -1,6 +1,6 @@
 package icu.lyt0628.qs.core.domain.character.generic;
 
-import icu.lyt0628.physics.api.math.Vector2;
+import icu.lyt0628.physics.api.math.Vector2Interface;
 import icu.lyt0628.qs.core.domain.character.support.CharacterDodgeView;
 import icu.lyt0628.qs.core.domain.character.support.CharacterHitView;
 import icu.lyt0628.qs.core.domain.character.support.CharacterLocomotionView;
@@ -58,12 +58,12 @@ public final class GenericCharacterView {
     }
 
     
-    public Vector2 getMoveDirection() {
+    public Vector2Interface getMoveDirection() {
         return locomotionView.getMoveVelocity();
     }
 
     
-    public void setMoveDirection(Vector2 moveDir) {
+    public void setMoveDirection(Vector2Interface moveDir) {
         locomotionView.setMoveVelocity(moveDir);
     }
 
@@ -113,7 +113,7 @@ public final class GenericCharacterView {
     }
 
     
-    public void setDodgeVelocity(Vector2 dodgeDirection) {
+    public void setDodgeVelocity(Vector2Interface dodgeDirection) {
         if(dodgeView != null){
             dodgeView.velocity = dodgeDirection;
         }
@@ -143,7 +143,7 @@ public final class GenericCharacterView {
 
 
     
-    public void setHitImpactDirection(Vector2 direction) {
+    public void setHitImpactDirection(Vector2Interface direction) {
         if(hitView != null){
             hitView.impactDirection = direction;
         }

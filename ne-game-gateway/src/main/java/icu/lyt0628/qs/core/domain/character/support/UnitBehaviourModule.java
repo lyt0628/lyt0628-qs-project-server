@@ -1,10 +1,10 @@
 package icu.lyt0628.qs.core.domain.character.support;
 
 import icu.lyt0628.qs.core.domain.GameEntity;
+import org.springframework.statemachine.StateMachine;
 import top.kzre.neframework.engine.GameWorld;
 import top.kzre.neframework.engine.KinematicCharacterController;
 import top.kzre.neframework.engine.Transform;
-import org.springframework.statemachine.StateMachine;
 
 /**
  * 空对象模式，空行为模组

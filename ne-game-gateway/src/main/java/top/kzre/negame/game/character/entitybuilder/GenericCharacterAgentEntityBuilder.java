@@ -1,6 +1,5 @@
 package top.kzre.negame.game.character.entitybuilder;
 
-import top.kzre.negame.world.component.LuaEnvHolder;
 import icu.lyt0628.qs.core.domain.agent.GenericAgent;
 import icu.lyt0628.qs.core.domain.agent.GenericAgentBehaviour;
 import icu.lyt0628.qs.core.domain.agent.GenericAgentControllerModule;
@@ -10,12 +9,11 @@ import icu.lyt0628.qs.core.domain.character.generic.GenericCharacterInitializer;
 import icu.lyt0628.qs.core.domain.character.generic.GenericCharacterModelImpl;
 import icu.lyt0628.qs.core.domain.item.WeaponFactoryFacade;
 import icu.lyt0628.qs.core.service.GenericCharacterService;
-import top.kzre.neframework.engine.GameObject;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
-
-
+import top.kzre.neframework.engine.GameObject;
 import top.kzre.negame.game.player.component.PlayerSessionComponent;
+import top.kzre.negame.world.component.LuaEnvHolder;
 
 import java.util.Optional;
 import java.util.concurrent.CompletableFuture;

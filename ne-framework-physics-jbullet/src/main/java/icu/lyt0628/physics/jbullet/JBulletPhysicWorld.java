@@ -21,7 +21,6 @@ import icu.lyt0628.physics.api.Transform;
 import icu.lyt0628.physics.api.collision.*;
 import icu.lyt0628.physics.api.collision.shape.*;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
 import icu.lyt0628.physics.api.rigid.RigidBody;
 import icu.lyt0628.physics.api.rigid.RigidBodyDesc;
 import lombok.Getter;
@@ -319,11 +318,11 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
         world.rayTest(jfrom, jto, cb);
         if(cb.hasHit()){
 
-            var hitPoint = new Vector3Impl(
+            var hitPoint = new Vector3(
                     cb.hitPointWorld.x,
                     cb.hitPointWorld.y,
                     cb.hitPointWorld.z);
-            var hitNormal = new Vector3Impl(
+            var hitNormal = new Vector3(
                     cb.hitNormalWorld.x,
                     cb.hitNormalWorld.y,
                     cb.hitNormalWorld.z
@@ -403,12 +402,12 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
         var cb = new CollisionWorld.ClosestConvexResultCallback(jfrom.origin, jto.origin);
         world.convexSweepTest(convexShape, jfrom, jto, cb);
         if(cb.hasHit()){
-            var hitPoint = new Vector3Impl(
+            var hitPoint = new Vector3(
                     cb.hitPointWorld.x,
                     cb.hitPointWorld.y,
                     cb.hitPointWorld.z
             );
-            var hitNormal = new Vector3Impl(
+            var hitNormal = new Vector3(
                     cb.hitNormalWorld.x,
                     cb.hitNormalWorld.y,
                     cb.hitNormalWorld.z
@@ -565,7 +564,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
                     if (contactPoint.getDistance() < 0f) {
                         var ptA = contactPoint.positionWorldOnA;
                         var ptB = contactPoint.positionWorldOnB;
-                        var point = new Vector3Impl(
+                        var point = new Vector3(
                                 (ptA.x + ptB.x) / 2f,
                                 (ptA.y + ptB.y) / 2f,
                                 (ptA.z + ptB.z) / 2f
@@ -647,7 +646,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
             }
 
             /// convexResult.hitPointLocal 就是 hitPointWorld
-            var hitPoint =new Vector3Impl(
+            var hitPoint =new Vector3(
                     convexResult.hitPointLocal.x,
                     convexResult.hitPointLocal.y,
                     convexResult.hitPointLocal.z

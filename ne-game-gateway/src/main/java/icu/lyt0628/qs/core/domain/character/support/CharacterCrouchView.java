@@ -1,8 +1,8 @@
 package icu.lyt0628.qs.core.domain.character.support;
 
-import top.kzre.neframework.engine.ObjectBehaviourBase;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 /**
  * 下蹲视图

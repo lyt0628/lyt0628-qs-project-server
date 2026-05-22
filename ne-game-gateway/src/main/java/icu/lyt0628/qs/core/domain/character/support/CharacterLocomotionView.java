@@ -1,14 +1,12 @@
 package icu.lyt0628.qs.core.domain.character.support;
 
-import icu.lyt0628.physics.api.math.*;
+import icu.lyt0628.physics.api.math.Quaternion;
+import icu.lyt0628.physics.api.math.Vector2Interface;
+import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.physics.api.util.QuaternionUtils;
 import icu.lyt0628.qs.constant.Constants;
 import icu.lyt0628.qs.core.domain.character.CharacterCreationContext;
 import icu.lyt0628.qs.core.domain.character.CharacterInitializationContext;
-import top.kzre.neframework.engine.GameWorld;
-import top.kzre.neframework.engine.KinematicCharacterController;
-import top.kzre.neframework.engine.ObjectBehaviourBase;
-import top.kzre.neframework.engine.Transform;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.extern.slf4j.Slf4j;
@@ -23,6 +21,10 @@ import org.springframework.statemachine.state.State;
 import org.springframework.statemachine.transition.Transition;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.engine.KinematicCharacterController;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
+import top.kzre.neframework.engine.Transform;
 
 import java.util.Objects;
 
@@ -54,7 +56,7 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
 
     @Setter
     @Getter
-    protected Vector2 moveVelocity;
+    protected Vector2Interface moveVelocity;
     /**
      * 锁定目标
      */
@@ -124,7 +126,7 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
             }
 
         } else {
-            characterController.setMoveDirection(Vector3Impl.zero);
+            characterController.setMoveDirection(Vector3.zero);
         }
 
 
@@ -142,10 +144,10 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
      */
     private void updateRotation(float dt) {
         // 修正旋转计算：只根据水平移动方向旋转角色，且只绕Y轴旋转
-        Vector3 moveDirection3D = new Vector3Impl(moveVelocity.getX(), 0, moveVelocity.getY());
+        Vector3 moveDirection3D = new Vector3(moveVelocity.getX(), 0, moveVelocity.getY());
         if (moveDirection3D.magnitude() > Constants.SIMD_EPSILON) {
             // 计算目标朝向的欧拉角（只绕Y轴）
-            Quaternion targetRotation = QuaternionImpl.lookRotation(moveDirection3D, characterController.upAxis);
+            Quaternion targetRotation = Quaternion.lookRotation(moveDirection3D, characterController.upAxis);
             Quaternion currentRotation = transform.getRotation();
             // 使用插值平滑旋转
             currentRotation = QuaternionUtils.slerp(currentRotation, targetRotation, Math.min(dt * TURN_SPEED, 1f)); // 转速太慢了
@@ -155,7 +157,7 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
     }
 
     private void updateTranslation(float dt) {
-        Vector3 moveDirection = new Vector3Impl(this.moveVelocity.getX(), 0, this.moveVelocity.getY());
+        Vector3 moveDirection = new Vector3(this.moveVelocity.getX(), 0, this.moveVelocity.getY());
 
         characterController.setMoveDirection(moveDirection.scale(dt));
     }
@@ -176,7 +178,7 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
         String s = state.getId();
         log.info(s);
         if(Objects.equals(s, STATE_DEAD)){
-            characterController.setMoveDirection(Vector3Impl.zero);
+            characterController.setMoveDirection(Vector3.zero);
         }
     }
 

@@ -3,8 +3,8 @@ package icu.lyt0628.qs.core.domain.service.combat;
 import icu.lyt0628.negame.core.combat.CombatData;
 import icu.lyt0628.negame.core.combat.Combater;
 import icu.lyt0628.negame.core.combat.Heal;
-import top.kzre.neframework.engine.GameObject;
 import org.springframework.stereotype.Service;
+import top.kzre.neframework.engine.GameObject;
 
 @Service
 public class CombaterAccessorImpl implements CombaterAccessor {

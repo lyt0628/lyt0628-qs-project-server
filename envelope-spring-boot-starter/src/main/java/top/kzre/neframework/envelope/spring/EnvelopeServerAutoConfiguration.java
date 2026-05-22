@@ -1,19 +1,24 @@
 package top.kzre.neframework.envelope.spring;
 
-import jakarta.annotation.PreDestroy;
-import org.springframework.context.ApplicationContext;
-import org.springframework.context.annotation.Scope;
-import top.kzre.neframework.envelope.*;
 import io.netty.bootstrap.ServerBootstrap;
-import io.netty.channel.*;
+import io.netty.channel.Channel;
+import io.netty.channel.ChannelFuture;
+import io.netty.channel.ChannelInitializer;
+import io.netty.channel.EventLoopGroup;
 import io.netty.channel.nio.NioEventLoopGroup;
 import io.netty.channel.socket.nio.NioServerSocketChannel;
 import io.netty.handler.logging.LogLevel;
 import io.netty.handler.logging.LoggingHandler;
+import jakarta.annotation.PreDestroy;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
+import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Scope;
+import top.kzre.neframework.envelope.DefaultRequestHandlerRegistry;
+import top.kzre.neframework.envelope.DefaultRequestRegistry;
+import top.kzre.neframework.envelope.ServerDispatchHandler;
 import top.kzre.neframework.envelope.protocol.EnvelopeFrameDecoder;
 import top.kzre.neframework.envelope.protocol.EnvelopeFrameEncoder;
 

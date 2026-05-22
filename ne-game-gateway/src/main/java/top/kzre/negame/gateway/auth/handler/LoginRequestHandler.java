@@ -1,35 +1,28 @@
 package top.kzre.negame.gateway.auth.handler;
 
 import com.google.protobuf.InvalidProtocolBufferException;
-
 import icu.lyt0628.qs.core.ClientManager;
 import icu.lyt0628.qs.core.EntityImpl;
-import top.kzre.negame.gateway.auth.service.AuthService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.messaging.support.MessageBuilder;
 import org.springframework.statemachine.StateMachine;
 import org.springframework.statemachine.config.StateMachineFactory;
 import reactor.core.publisher.Mono;
-
-
 import top.kzre.neframework.common.util.Attribute;
-
 import top.kzre.neframework.core.Entity;
 import top.kzre.neframework.envelope.*;
 import top.kzre.neframework.envelope.spring.annotation.EnvelopeHandler;
-
+import top.kzre.negame.constant.SessionAttrKeys;
+import top.kzre.negame.gateway.auth.service.AuthService;
 import top.kzre.negame.gateway.config.ClientEvent;
 import top.kzre.negame.gateway.config.ClientState;
-import top.kzre.negame.constant.SessionAttrKeys;
+import top.kzre.negame.gateway.util.ConnectionHolder;
+import top.kzre.negame.gateway.util.GameStateMachineHolder;
+import top.kzre.negame.gateway.util.RequestSenderHolder;
+import top.kzre.negame.gateway.util.SessionHolder;
 import top.kzre.negame.messages.MessageType;
 import top.kzre.negame.messages.msg.auth.v1.LoginRequest;
 import top.kzre.negame.messages.msg.auth.v1.LoginResponse;
-import top.kzre.negame.gateway.util.ConnectionHolder;
-import top.kzre.negame.gateway.util.GameStateMachineHolder;
-
-import top.kzre.negame.gateway.util.RequestSenderHolder;
-import top.kzre.negame.gateway.util.SessionHolder;
-
 
 import java.util.Optional;
 import java.util.UUID;

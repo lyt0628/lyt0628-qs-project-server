@@ -1,0 +1,21 @@
+# Rakefile for auth-grpc module
+
+PROTOC = 'protoc'
+PROTO_PATH = 'src/main/proto'
+JAVA_OUT = 'src/main/java'
+PROTO_FILES = FileList["#{PROTO_PATH}/auth.proto"]
+
+task :proto do
+  mkdir_p JAVA_OUT
+  sh "#{PROTOC} \
+      --proto_path=#{PROTO_PATH} \
+      --java_out=#{JAVA_OUT} \
+      --grpc-java_out=#{JAVA_OUT} \
+      #{PROTO_FILES.join(' ')}"
+end
+
+task :clean do
+  rm_rf "#{JAVA_OUT}/top/kzre/negame/authgrpc"
+end
+
+task :default => :proto

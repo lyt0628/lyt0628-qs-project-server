@@ -2,9 +2,9 @@ package top.kzre.negame.game.character.entitybuilder;
 
 import icu.lyt0628.physics.api.math.Quaternion;
 import icu.lyt0628.physics.api.math.Vector3;
-import top.kzre.neframework.engine.GameWorld;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
+import top.kzre.neframework.engine.GameWorld;
 
 
 @AllArgsConstructor

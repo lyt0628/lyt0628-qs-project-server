@@ -41,6 +41,9 @@
         <module>ne-game-service-world</module>
         <module>ne-game-service-inventory</module>
         <module>ne-game-service-inventory-grpc</module>
+        <module>ne-game-service-player-grpc</module>
+        <module>ne-game-service-player</module>
+        <module>ne-framework-simplemessager</module>
     </modules>
 
     <properties>

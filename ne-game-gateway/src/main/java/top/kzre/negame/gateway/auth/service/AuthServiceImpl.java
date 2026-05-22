@@ -1,9 +1,7 @@
 package top.kzre.negame.gateway.auth.service;
 
 
-import top.kzre.negame.gateway.config.ClientEvent;
 import icu.lyt0628.qs.core.ClientManager;
-
 import org.springframework.context.ApplicationContext;
 import org.springframework.messaging.support.MessageBuilder;
 import org.springframework.stereotype.Service;
@@ -12,6 +10,7 @@ import reactor.core.publisher.Mono;
 import top.kzre.neframework.core.Entity;
 import top.kzre.negame.game.player.component.PlayerSessionComponent;
 import top.kzre.negame.game.player.domain.DefaultPlayer;
+import top.kzre.negame.gateway.config.ClientEvent;
 import top.kzre.negame.gateway.rpc.AuthRpcClient;
 import top.kzre.negame.gateway.util.GameStateMachineHolder;
 
@@ -40,7 +39,7 @@ public class AuthServiceImpl implements AuthService {
 
                     PlayerSessionComponent playerComp = client.getOrAddComponent(
                             PlayerSessionComponent.class, PlayerSessionComponent::new);
-                    return playerComp.login(player);
+                    return playerComp.login(player, response.getToken());
                 })
                 .then(client.getComponentReactively(GameStateMachineHolder.class)
                         .map(GameStateMachineHolder::getStateMachine)

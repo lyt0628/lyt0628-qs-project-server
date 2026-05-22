@@ -1,7 +1,7 @@
 package icu.lyt0628.qs.api.dto;
 
 
-import icu.lyt0628.physics.api.math.Vector2;
+import icu.lyt0628.physics.api.math.Vector2Interface;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -14,7 +14,7 @@ import java.util.Objects;
 public final class GenericCharacterViewActionEventDto {
     private String entityId;
     private GenericCharacterViewAction action;
-    private Vector2 moveDirection;
+    private Vector2Interface moveDirection;
     private boolean isDead;
     private float locomotionSpeed;
 

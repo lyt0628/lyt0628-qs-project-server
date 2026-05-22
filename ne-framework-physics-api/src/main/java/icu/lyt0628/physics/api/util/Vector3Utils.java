@@ -1,7 +1,7 @@
 package icu.lyt0628.physics.api.util;
 
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
+
 
 /**
  * 非定义的计算，移动到 Utils 实现
@@ -12,7 +12,7 @@ public class Vector3Utils {
         float x = start.getX() + (end.getX() - start.getX()) * t;
         float y = start.getY() + (end.getY() - start.getY()) * t;
         float z = start.getZ() + (end.getZ() - start.getZ()) * t;
-        return new Vector3Impl(x, y, z);
+        return new Vector3(x, y, z);
     }
 
     /**

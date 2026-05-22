@@ -4,9 +4,9 @@ import icu.lyt0628.qs.core.domain.character.agent.AgentCharacter;
 import icu.lyt0628.qs.core.domain.character.agent.AgentCharacterInitializer;
 import icu.lyt0628.qs.core.domain.character.agent.AgentCharacterModel;
 import icu.lyt0628.qs.core.service.AgentCharacterService;
-import top.kzre.neframework.engine.GameObject;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.engine.GameObject;
 
 import java.util.Map;
 import java.util.Optional;

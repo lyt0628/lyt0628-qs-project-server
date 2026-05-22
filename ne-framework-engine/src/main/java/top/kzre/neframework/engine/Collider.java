@@ -6,7 +6,6 @@ import icu.lyt0628.physics.api.collision.Collision;
 import icu.lyt0628.physics.api.collision.CollisionListener;
 import icu.lyt0628.physics.api.collision.shape.CollisionShapeModel;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
 import icu.lyt0628.physics.api.rigid.RigidBody;
 import icu.lyt0628.physics.api.rigid.RigidBodyDescImpl;
 import lombok.Getter;
@@ -23,7 +22,7 @@ public abstract class Collider extends ObjectBehaviourBase {
     private RigidBody rigidBody;
 
     public Vector3 getCenter() {
-        return Vector3Impl.zero;
+        return Vector3.zero;
     }
 
     protected abstract CollisionShapeModel getShape();

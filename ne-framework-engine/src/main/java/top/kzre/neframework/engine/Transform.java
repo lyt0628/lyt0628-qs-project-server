@@ -1,9 +1,7 @@
 package top.kzre.neframework.engine;
 
 import icu.lyt0628.physics.api.math.Quaternion;
-import icu.lyt0628.physics.api.math.QuaternionImpl;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.ToString;
@@ -67,8 +65,8 @@ public class Transform extends ObjectBehaviourBase {
 
 
     public Transform(){
-         position = new Vector3Impl();
-         rotation = new QuaternionImpl();
+         position = new Vector3();
+         rotation = new Quaternion();
      }
 
 
@@ -258,7 +256,7 @@ public class Transform extends ObjectBehaviourBase {
             }
         }
         if(scale == null){
-            scale = Vector3Impl.zero;
+            scale = Vector3.zero;
         }
         return scale;
     }
@@ -288,9 +286,9 @@ public class Transform extends ObjectBehaviourBase {
      */
     public Vector3 transformDirection(Vector3 v){
          Quaternion q = getRotation();
-         Quaternion p = new QuaternionImpl(v.getX(), v.getY(), v.getZ(), 0);
+         Quaternion p = new Quaternion(v.getX(), v.getY(), v.getZ(), 0);
          Quaternion rotated = q.mul(p).mul(q.conjugate());
-         return new Vector3Impl(rotated.getX(), rotated.getY(), rotated.getZ());
+         return new Vector3(rotated.getX(), rotated.getY(), rotated.getZ());
     }
 
     /**
@@ -304,13 +302,13 @@ public class Transform extends ObjectBehaviourBase {
         Quaternion inverseQ = q.conjugate();
 
         // 将向量转换为四元数形式（实部为0）
-        Quaternion p = new QuaternionImpl(v.getX(), v.getY(), v.getZ(), 0);
+        Quaternion p = new Quaternion(v.getX(), v.getY(), v.getZ(), 0);
 
         // 应用逆旋转：q⁻¹ * v * q
         Quaternion rotated = inverseQ.mul(p).mul(q);
 
         // 返回旋转后的向量部分
-        return new Vector3Impl(rotated.getX(), rotated.getY(), rotated.getZ());
+        return new Vector3(rotated.getX(), rotated.getY(), rotated.getZ());
     }
 
 
@@ -320,7 +318,7 @@ public class Transform extends ObjectBehaviourBase {
      */
     public Vector3 forward(){
         // 将本地坐标系的前向向量(0, 0, 1)转换到世界坐标系
-        return transformDirection(new Vector3Impl(0, 0, 1));
+        return transformDirection(new Vector3(0, 0, 1));
     }
 
     /**
@@ -329,7 +327,7 @@ public class Transform extends ObjectBehaviourBase {
      */
     public Vector3 right(){
         // 将本地坐标系的右向向量(1, 0, 0)转换到世界坐标系
-        return transformDirection(new Vector3Impl(1, 0, 0));
+        return transformDirection(new Vector3(1, 0, 0));
     }
 
     /**
@@ -338,7 +336,7 @@ public class Transform extends ObjectBehaviourBase {
      */
     public Vector3 up(){
         // 将本地坐标系的上向向量(0, 1, 0)转换到世界坐标系
-        return transformDirection(new Vector3Impl(0, 1, 0));
+        return transformDirection(new Vector3(0, 1, 0));
     }
 
 

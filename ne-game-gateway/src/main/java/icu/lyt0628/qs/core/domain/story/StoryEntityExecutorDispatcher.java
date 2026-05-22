@@ -1,9 +1,9 @@
 package icu.lyt0628.qs.core.domain.story;
 
 import icu.lyt0628.qs.core.domain.GameEntity;
-import top.kzre.neframework.engine.GameObject;
 import icu.lyt0628.qs.model.constant.EntityTypes;
 import org.springframework.stereotype.Component;
+import top.kzre.neframework.engine.GameObject;
 
 import java.util.HashMap;
 import java.util.Map;

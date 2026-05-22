@@ -1,0 +1,26 @@
+# Rakefile for world-grpc module
+
+PROTOC = 'protoc'
+PROTO_PATH = 'src/main/proto'
+SHARED_PROTO_PATH = '../../messages/proto'
+JAVA_OUT = 'src/main/java'
+PROTO_FILES = FileList["#{PROTO_PATH}/world.proto"]  # 若有多个 .proto，可继续添加
+
+task :proto do
+  mkdir_p JAVA_OUT
+  sh "#{PROTOC} \
+      -I=#{PROTO_PATH} \
+      -I=#{SHARED_PROTO_PATH} \
+      --java_out=#{JAVA_OUT} \
+      --grpc-java_out=#{JAVA_OUT} \
+      #{PROTO_FILES.join(' ')}"
+end
+
+task :clean do
+  # 删除生成的服务和共享消息 Java 文件（根据包名谨慎清理）
+  rm_rf "#{JAVA_OUT}/top/kzre/negame/worldgrpc"
+  # 如果共享消息不希望被清理，可注释掉下面一行
+  # rm_rf "#{JAVA_OUT}/top/kzre/negame/messages"
+end
+
+task :default => :proto

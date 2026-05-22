@@ -1,37 +1,36 @@
 package top.kzre.negame.world.spawn;
 
 import icu.lyt0628.physics.api.math.Quaternion;
-import icu.lyt0628.physics.api.math.QuaternionImpl;
+import icu.lyt0628.physics.api.math.Quaternion;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
+import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.constant.Messages;
 import icu.lyt0628.qs.core.ComponentBase;
-
-import top.kzre.negame.world.component.GameWorldHolder;
-import top.kzre.negame.world.component.MessagerHolder;
 import icu.lyt0628.qs.core.client.ecs.GameSystemManager;
 import icu.lyt0628.qs.core.client.ecs.GameSystemManagerComponent;
 import icu.lyt0628.qs.core.domain.GameEntity;
 import icu.lyt0628.qs.core.util.messager.DefaultMessager;
-import icu.lyt0628.qs.proto.msg.entity.v2.DespawnNotify;
-import org.springframework.context.ApplicationContext;
-import top.kzre.neframework.core.Entity;
-import top.kzre.neframework.envelope.RegisteredRequestSender;
-import top.kzre.negame.game.character.entitybuilder.EntityBuilderDispatcher;
-import top.kzre.negame.game.character.entitybuilder.EntityContextImpl;
 import icu.lyt0628.qs.core.util.messager.Messager;
-import top.kzre.neframework.engine.GameObject;
-import top.kzre.neframework.engine.GameWorld;
+import icu.lyt0628.qs.proto.msg.entity.v2.DespawnNotify;
 import io.netty.channel.EventLoop;
 import io.netty.util.concurrent.ScheduledFuture;
 import lombok.Setter;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.core.Entity;
+import top.kzre.neframework.engine.GameObject;
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.envelope.RegisteredRequestSender;
+import top.kzre.negame.game.character.entitybuilder.EntityBuilderDispatcher;
+import top.kzre.negame.game.character.entitybuilder.EntityContextImpl;
 import top.kzre.negame.gateway.util.ConnectionHolder;
 import top.kzre.negame.gateway.util.RequestSenderHolder;
+import top.kzre.negame.world.component.GameWorldHolder;
+import top.kzre.negame.world.component.MessagerHolder;
 
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
@@ -71,7 +70,7 @@ public class SpawnServiceImpl extends ComponentBase implements SpawnService, Ent
                             EntityBuilderDispatcher entityBuilder) {
         this.applicationContext = applicationContext;
         this.entityBuilder = entityBuilder;
-        concernPosition = Vector3Impl.zero;
+        concernPosition = Vector3.zero;
 
         filteredEntitySpawnSource = new FilteredEntitySpawnSource();
         filteredEntitySpawnSource.addSpawnSource(spawnConfigSpawnSource);
@@ -252,8 +251,8 @@ public class SpawnServiceImpl extends ComponentBase implements SpawnService, Ent
                         client,
                         world,
                         spawnTask.getPrefabPath(),
-                        new Vector3Impl(position.getX(), position.getY(), position.getZ()),
-                        new QuaternionImpl(rotation.getX(), rotation.getY(), rotation.getZ(), rotation.getW())))
+                        new Vector3(position.getX(), position.getY(), position.getZ()),
+                        new Quaternion(rotation.getX(), rotation.getY(), rotation.getZ(), rotation.getW())))
                 .doOnNext(gameObject -> {
                     gameObject.start();
                     addGameEntity(gameObject);

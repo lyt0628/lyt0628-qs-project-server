@@ -14,7 +14,6 @@ spring:
 
 qs:
   server:
-    port: 8081
     luaScriptPath: D:\qs-server\qs-project\qs-netty\lua_scripts
 
   physic:
@@ -36,5 +35,8 @@ envelope:
 grpc:
   client:
     auth-service:
-      address: 'static://localhost:9092'
+      address: 'static://localhost:9002'
+      negotiation-type: plaintext
+    world-service:
+      address: 'static://localhost:9004'
       negotiation-type: plaintext

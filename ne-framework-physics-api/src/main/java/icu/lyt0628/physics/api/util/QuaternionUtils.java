@@ -1,7 +1,7 @@
 package icu.lyt0628.physics.api.util;
 
 import icu.lyt0628.physics.api.math.Quaternion;
-import icu.lyt0628.physics.api.math.QuaternionImpl;
+
 
 public class QuaternionUtils {
     public static Quaternion lerp(Quaternion start, Quaternion end, float t){
@@ -10,7 +10,7 @@ public class QuaternionUtils {
         float y = start.getY() + (end.getY() - start.getY()) * t;
         float z = start.getZ() + (end.getZ() - start.getZ()) * t;
         float w = start.getW() + (end.getW() - start.getW()) * t;
-        return new QuaternionImpl(x, y, z, w);
+        return new Quaternion(x, y, z, w);
     }
 
     public static Quaternion slerp(Quaternion start, Quaternion end, float t) {
@@ -63,6 +63,6 @@ public class QuaternionUtils {
         }
 
         // 返回新四元数（假设存在Vector3Impl类似的实现类）
-        return new QuaternionImpl(x, y, z, w);
+        return new Quaternion(x, y, z, w);
     }
 }

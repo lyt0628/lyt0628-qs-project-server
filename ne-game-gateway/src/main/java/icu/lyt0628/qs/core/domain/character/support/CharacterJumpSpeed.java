@@ -2,13 +2,13 @@ package icu.lyt0628.qs.core.domain.character.support;
 
 import icu.lyt0628.qs.core.domain.character.CharacterCreationContext;
 import icu.lyt0628.qs.core.domain.character.CharacterInitializationContext;
-import top.kzre.neframework.engine.ObjectBehaviourBase;
 import org.springframework.messaging.Message;
 import org.springframework.statemachine.StateContext;
 import org.springframework.statemachine.StateMachine;
 import org.springframework.statemachine.listener.StateMachineListener;
 import org.springframework.statemachine.state.State;
 import org.springframework.statemachine.transition.Transition;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 public class CharacterJumpSpeed extends ObjectBehaviourBase
         implements BehaviourView, StateMachineListener<String, String> {

@@ -1,6 +1,6 @@
 package top.kzre.negame.abstraction.combat.event;
 
-import icu.lyt0628.physics.api.math.Vector3Impl;
+import icu.lyt0628.physics.api.math.Vector3;
 
 
 /**
@@ -9,6 +9,6 @@ import icu.lyt0628.physics.api.math.Vector3Impl;
 public record HitEvent(
         String attackerId,
         String targetId,
-        Vector3Impl hitDirection
+        Vector3 hitDirection
 ) {
 }

@@ -17,27 +17,36 @@ public class PlayerSessionComponent extends ComponentBase implements PlayerSessi
 
     // 当前登录的玩家（null 表示未登录）
     private volatile Player curPlayer = null;
+    // 当前会话的 token（JWT 等）
+    private volatile String curToken = null;
 
     private final Sinks.Many<PlayerSessionEvent> eventSink = Sinks.many().replay().latest();
 
     @Override
-    public Optional<Player> player(){
+    public Optional<Player> player() {
         return Optional.ofNullable(curPlayer);
     }
 
     @Override
-    public Mono<Void> login(Player player) {
+    public Optional<String> token() {
+        return Optional.ofNullable(curToken);
+    }
+
+    @Override
+    public Mono<Void> login(Player player, String token) {
         if (player == null) {
             return Mono.error(new IllegalArgumentException("Player cannot be null"));
         }
         return Mono.fromRunnable(() -> {
             Player current = curPlayer;
             if (current != null && Objects.equals(current.getPlayerId(), player.getPlayerId())) {
-                // 已是同一玩家登录，不做重复操作，但可根据业务返回错误或忽略
-                log.warn("Player {} already logged in", player.getPlayerId());
+                // 同一玩家重复登录，仅更新 token
+                curToken = token;
+                log.warn("Player {} already logged in, token updated", player.getPlayerId());
                 return;
             }
             curPlayer = player;
+            curToken = token;
             eventSink.emitNext(PlayerSessionEvent.login(player), (signalType, emitResult) -> {
                 if (emitResult.isFailure()) {
                     log.error("Failed to emit login event: {}", emitResult);
@@ -61,6 +70,7 @@ public class PlayerSessionComponent extends ComponentBase implements PlayerSessi
                 return;
             }
             curPlayer = null;
+            curToken = null;  // 清除 token
             eventSink.emitNext(PlayerSessionEvent.logout(player, reason), (signalType, emitResult) -> {
                 if (emitResult.isFailure()) {
                     log.error("Failed to emit logout event: {}", emitResult);

@@ -1,16 +1,16 @@
 package icu.lyt0628.qs.core.domain.agent;
 
-import icu.lyt0628.physics.api.math.Vector2Impl;
+import icu.lyt0628.physics.api.math.Vector2;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
+import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.core.domain.GameEntity;
 import icu.lyt0628.qs.core.domain.agent.actions.GenericCharacterMoveAction;
 import icu.lyt0628.qs.core.domain.character.generic.GenericCharacter;
 import icu.lyt0628.qs.core.domain.item.Weapon;
 import icu.lyt0628.qs.core.domain.item.WeaponFactoryFacade;
+import lombok.extern.slf4j.Slf4j;
 import top.kzre.neframework.engine.GameObject;
 import top.kzre.neframework.engine.ObjectBehaviourBase;
-import lombok.extern.slf4j.Slf4j;
 import top.kzre.negame.abstraction.player.PlayerSession;
 
 import java.util.HashMap;
@@ -57,7 +57,7 @@ public abstract class GenericAgentControllerModule extends ObjectBehaviourBase {
             return;
         }
         GenericCharacter controller = go.requireComponent(GenericCharacter.class);
-        GenericCharacterMoveAction moveAction = new GenericCharacterMoveAction(controller, new Vector2Impl(x, z));
+        GenericCharacterMoveAction moveAction = new GenericCharacterMoveAction(controller, new Vector2(x, z));
 
         GenericAgentBrain brain = agent.getBrain();
         brain.addAction(moveAction);
@@ -66,7 +66,7 @@ public abstract class GenericAgentControllerModule extends ObjectBehaviourBase {
     /**
      * 我们约定，命名为 direction 的时候表示没有 归一化， 命名为 dir 的时候有归一化
      */
-    public Vector3  direction2Player(){
+    public Vector3 direction2Player(){
 
 //        GameObject playerCharacter = playerData.getCharacter();
 //        if(playerCharacter == null){
@@ -79,7 +79,7 @@ public abstract class GenericAgentControllerModule extends ObjectBehaviourBase {
 //        Vector3 pos = go.getTransform().getPosition();
 //
 //        return playerPos.sub(pos);
-        return Vector3Impl.zero;
+        return Vector3.zero;
     }
 
     public void genericCharacterLightAttack(){

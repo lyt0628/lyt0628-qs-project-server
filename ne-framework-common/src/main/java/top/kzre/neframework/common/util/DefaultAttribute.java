@@ -1,6 +1,5 @@
 package top.kzre.neframework.common.util;
 
-import java.nio.channels.Channel;
 import java.util.Optional;
 import java.util.concurrent.atomic.AtomicReference;
 

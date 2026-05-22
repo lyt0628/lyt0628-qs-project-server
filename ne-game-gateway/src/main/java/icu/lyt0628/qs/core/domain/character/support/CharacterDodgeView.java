@@ -1,16 +1,11 @@
 package icu.lyt0628.qs.core.domain.character.support;
 
-import icu.lyt0628.physics.api.math.QuaternionImpl;
-import icu.lyt0628.physics.api.math.Vector2;
+import icu.lyt0628.physics.api.math.Quaternion;
+import icu.lyt0628.physics.api.math.Vector2Interface;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
 import icu.lyt0628.physics.api.util.Vector3Utils;
 import icu.lyt0628.qs.core.domain.character.CharacterCreationContext;
 import icu.lyt0628.qs.core.domain.character.CharacterInitializationContext;
-import top.kzre.neframework.engine.GameWorld;
-import top.kzre.neframework.engine.KinematicCharacterController;
-import top.kzre.neframework.engine.ObjectBehaviourBase;
-import top.kzre.neframework.engine.Transform;
 import lombok.Getter;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Scope;
@@ -24,6 +19,10 @@ import org.springframework.statemachine.state.State;
 import org.springframework.statemachine.transition.Transition;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.engine.KinematicCharacterController;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
+import top.kzre.neframework.engine.Transform;
 
 import java.util.Objects;
 
@@ -57,7 +56,7 @@ public class CharacterDodgeView extends ObjectBehaviourBase
     /**
      * 翻滚的速度，矢量, 相对于世界座标系
      */
-    public Vector2 velocity;
+    public Vector2Interface velocity;
 
     public float dodgeTime = 1;
     public float stopTime = 0.5f;
@@ -103,7 +102,7 @@ public class CharacterDodgeView extends ObjectBehaviourBase
             if(elapsedTime < dodgeTime){
                 characterController.setMoveDirection(dodgeVelocity.scale(dt));
             }else {
-                characterController.setMoveDirection(Vector3Impl.zero);
+                characterController.setMoveDirection(Vector3.zero);
             }
 
             if(elapsedTime > dodgeTime + stopTime){
@@ -162,12 +161,12 @@ public class CharacterDodgeView extends ObjectBehaviourBase
     private void processDirection(){
         log.info("processDirection, velocity={}", velocity);
         // 将属性值加载成状态值
-        dodgeVelocity = new Vector3Impl(velocity.getX(), 0, velocity.getY());
+        dodgeVelocity = new Vector3(velocity.getX(), 0, velocity.getY());
         Transform transform = getGameObject().getTransform();
 
         if (dodgeVelocity.magnitude() < 0.001f)
         {
-            dodgeVelocity = Vector3Impl.zero;
+            dodgeVelocity = Vector3.zero;
             return;
         }
 
@@ -194,7 +193,7 @@ public class CharacterDodgeView extends ObjectBehaviourBase
 
         if(Math.abs(angleF) < 90) // 偏向前的翻滚直接纠正旋转
         {
-            var r = QuaternionImpl.lookRotation(dodgeVelocity, Vector3Impl.up);
+            var r = Quaternion.lookRotation(dodgeVelocity, Vector3.up);
             transform.setRotation(r);
         }
 

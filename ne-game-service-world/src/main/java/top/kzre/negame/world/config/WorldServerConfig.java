@@ -6,8 +6,6 @@ import icu.lyt0628.physics.api.PhysicWorld;
 import icu.lyt0628.physics.api.PhysicsDomainFactory;
 import icu.lyt0628.physics.jbullet.JBulletDomainFactory;
 import icu.lyt0628.physics.jbullet.JBulletPhysicWorld;
-import org.luaj.vm2.Globals;
-import org.luaj.vm2.lib.jse.JsePlatform;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -26,11 +24,6 @@ public class WorldServerConfig {
     @Bean
     public PhysicsDomainFactory physicsDomainFactory() {
         return new JBulletDomainFactory();
-    }
-
-    @Bean
-    public ImageReaderFactory imageReaderFactory() {
-        return new DefaultImageReaderFactory();
     }
 
 

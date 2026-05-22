@@ -5,7 +5,7 @@ import java.util.Arrays;
  * 4x4 矩阵（行优先存储）
  * 支持仿射变换（平移、旋转、缩放）以及透视投影。
  */
-public class Matrix4x4 {
+public final class Matrix4x4 {
     // 行优先存储：m[0]~m[3] 为第 0 行，m[4]~m[7] 为第 1 行，依此类推
     private final float[] m = new float[16];
 
@@ -87,7 +87,7 @@ public class Matrix4x4 {
         if (w != 0.0f && w != 1.0f) {
             x /= w; y /= w; z /= w;
         }
-        return new Vector3Impl(x, y, z);
+        return new Vector3(x, y, z);
     }
 
     // 向量变换（3D 方向向量，忽略平移）
@@ -95,7 +95,7 @@ public class Matrix4x4 {
         float x = get(0,0) * v.getX() + get(0,1) * v.getY() + get(0,2) * v.getZ();
         float y = get(1,0) * v.getX() + get(1,1) * v.getY() + get(1,2) * v.getZ();
         float z = get(2,0) * v.getX() + get(2,1) * v.getY() + get(2,2) * v.getZ();
-        return new Vector3Impl(x, y, z);
+        return new Vector3(x, y, z);
     }
 
     // 转置
@@ -246,7 +246,7 @@ public class Matrix4x4 {
                 qz = 0.25f * s;
             }
         }
-        Quaternion q = new QuaternionImpl(qx, qy, qz, qw);
+        Quaternion q = new Quaternion(qx, qy, qz, qw);
         return q.normalized();
     }
 

@@ -2,11 +2,13 @@ package top.kzre.negame.world.service;
 
 import io.grpc.Status;
 import io.grpc.stub.StreamObserver;
+import lombok.extern.slf4j.Slf4j;
 import net.devh.boot.grpc.server.service.GrpcService;
+import top.kzre.negame.world.world.WorldInstanceImpl;
 import top.kzre.negame.world.world.WorldManager;
-import top.kzre.negame.world.world.WorldInstance;
 import top.kzre.negame.worldgrpc.proto.*;
 
+@Slf4j
 @GrpcService
 public class WorldServiceImpl extends WorldServiceGrpc.WorldServiceImplBase {
 
@@ -19,55 +21,65 @@ public class WorldServiceImpl extends WorldServiceGrpc.WorldServiceImplBase {
     @Override
     public void createWorld(CreateWorldRequest request,
                             StreamObserver<CreateWorldResponse> responseObserver) {
-        // 校验 token（可调用 Auth 服务或本地 JWT）
-        String worldId = worldManager.createWorld(request.getPlayerId());
-        responseObserver.onNext(CreateWorldResponse.newBuilder()
-                .setSuccess(true)
-                .setWorldId(worldId)
-                .build());
-        responseObserver.onCompleted();
+        log.info(">>> createWorld request: playerId={}", request.getPlayerId());
+        try {
+            String worldId = worldManager.createWorld(request.getPlayerId());
+            log.info("<<< createWorld success: worldId={}", worldId);
+            responseObserver.onNext(CreateWorldResponse.newBuilder()
+                    .setSuccess(true)
+                    .setWorldId(worldId)
+                    .build());
+            responseObserver.onCompleted();
+        } catch (Exception e) {
+            log.error("createWorld failed", e);
+            responseObserver.onError(Status.INTERNAL.withDescription(e.getMessage()).asRuntimeException());
+        }
     }
 
     @Override
     public void enterWorld(EnterWorldRequest request,
                            StreamObserver<WorldEvent> responseObserver) {
         String worldId = request.getWorldId();
-        WorldInstance world = worldManager.getWorld(worldId);
+        String playerId = request.getPlayerId();
+        log.info(">>> enterWorld request: worldId={}, playerId={}", worldId, playerId);
+
+        WorldInstanceImpl world = worldManager.getWorld(worldId);
         if (world == null) {
-            responseObserver.onError(Status.NOT_FOUND
-                    .withDescription("世界不存在").asRuntimeException());
+            log.warn("enterWorld: world not found, worldId={}", worldId);
+            responseObserver.onError(Status.NOT_FOUND.withDescription("世界不存在").asRuntimeException());
+            return;
+        }
+        if (!world.isOwner(playerId)) {
+            log.warn("enterWorld: permission denied, playerId={}", playerId);
+            responseObserver.onError(Status.PERMISSION_DENIED.withDescription("不是世界的所有者").asRuntimeException());
             return;
         }
 
-        // 将玩家加入世界，同时传入战斗快照
-        world.addPlayer(request.getPlayerId(), responseObserver);
-        // 加载玩家战斗属性到世界内实体
-//        world.applyCombatData(request.getPlayerId(), request.getCombatData());
+        world.addPlayer(playerId, responseObserver);
+        log.info("enterWorld: player added, playerId={}", playerId);
 
-        // 发送进入成功事件
+        // 发送进入成功
         responseObserver.onNext(WorldEvent.newBuilder()
                 .setEnterSuccess(WorldEnterSuccess.getDefaultInstance())
                 .build());
+        log.info("enterWorld: sent WorldEnterSuccess, playerId={}", playerId);
 
-        // 保持 observer 不关闭，后续通过 update 循环持续推送事件
-    }
+        world.addPendingPlayer(playerId);
+        log.info("enterWorld: added pending player, playerId={}", playerId);
 
-    @Override
-    public void leaveWorld(LeaveWorldRequest request,
-                           StreamObserver<LeaveWorldResponse> responseObserver) {
-        WorldInstance world = worldManager.getWorld(request.getWorldId());
-        if (world != null) {
-            world.removePlayer(request.getPlayerId());
-        }
-        responseObserver.onNext(LeaveWorldResponse.newBuilder().setSuccess(true).build());
-        responseObserver.onCompleted();
+        world.performInitialSpawn(playerId);
+        log.info("enterWorld: performInitialSpawn initiated, playerId={}", playerId);
     }
 
     @Override
     public void destroyWorld(DestroyWorldRequest request,
                              StreamObserver<DestroyWorldResponse> responseObserver) {
+        log.info(">>> destroyWorld request: worldId={}", request.getWorldId());
         worldManager.destroyWorld(request.getWorldId());
-        responseObserver.onNext(DestroyWorldResponse.newBuilder().setSuccess(true).build());
+        responseObserver.onNext(DestroyWorldResponse.newBuilder()
+                .setSuccess(true)
+                .build());
         responseObserver.onCompleted();
+        log.info("<<< destroyWorld success: worldId={}", request.getWorldId());
     }
 }

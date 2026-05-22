@@ -1,8 +1,8 @@
 package icu.lyt0628.qs.core.domain.item;
 
-import top.kzre.neframework.engine.GameObject;
 import icu.lyt0628.qs.model.item.WeaponImplementType;
 import icu.lyt0628.qs.model.item.WeaponModel;
+import top.kzre.neframework.engine.GameObject;
 
 public interface WeaponFactoryContext {
     /**

@@ -1,7 +1,7 @@
 package icu.lyt0628.qs.core.domain.character;
 
-import top.kzre.neframework.engine.GameObject;
 import reactor.core.publisher.Mono;
+import top.kzre.neframework.engine.GameObject;
 
 public interface CharacterInitializer {
     /**

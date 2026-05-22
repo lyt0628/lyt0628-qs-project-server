@@ -1,7 +1,6 @@
 package top.kzre.negame.abstraction.player.intent;
 
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3Impl;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -15,6 +14,6 @@ import top.kzre.neframework.core.Entity;
 @AllArgsConstructor
 public class MoveIntent {
     private Entity client;
-    private Vector3Impl direction;
+    private Vector3 direction;
     private boolean isRunning;
 }

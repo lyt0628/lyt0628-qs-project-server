@@ -2,9 +2,9 @@ package icu.lyt0628.qs.core.domain.item;
 
 import icu.lyt0628.qs.core.domain.character.support.BehaviourModuleProvider;
 import icu.lyt0628.qs.core.domain.character.support.BehaviourModuleSpec;
-import top.kzre.neframework.engine.GameObject;
 import icu.lyt0628.qs.model.item.WeaponLevel;
 import org.springframework.stereotype.Component;
+import top.kzre.neframework.engine.GameObject;
 
 /**
  * 用简单模组方式实现的武器

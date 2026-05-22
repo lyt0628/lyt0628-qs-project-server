@@ -6,7 +6,7 @@ import top.kzre.negame.world.domain.model.factory.WeaponFactory;
 import top.kzre.negame.world.domain.model.repo.WeaponClassRepo;
 import top.kzre.negame.world.domain.model.repo.WeaponInstanceRepo;
 
-@Component
+//@Component
 public class WeaponBuilderImpl implements WeaponBuilder {
     private final WeaponFactory factory;
     private final WeaponInstanceRepo instanceRepo;

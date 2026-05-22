@@ -1,11 +1,11 @@
 package icu.lyt0628.qs.config;
 
-import top.kzre.negame.world.spawn.SpawnConfigSpawnSource;
-import top.kzre.negame.world.spawn.SpawnSource;
 import icu.lyt0628.qs.core.service.entity.EntityService;
 import icu.lyt0628.qs.repo.SpawnConfigRepo;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import top.kzre.negame.world.spawn.SpawnConfigSpawnSource;
+import top.kzre.negame.world.spawn.SpawnSource;
 
 @Configuration
 public class SpawnSourceConfig {

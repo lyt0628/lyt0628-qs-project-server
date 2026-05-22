@@ -1,6 +1,5 @@
 package top.kzre.negame.gateway.config;
 
-
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.context.ApplicationContext;
 import org.springframework.statemachine.StateContext;
@@ -20,12 +19,14 @@ import java.util.function.Function;
  */
 @EnableStateMachineFactory(contextEvents = false)
 public class ClientStateMachineConfig
-                    extends StateMachineConfigurerAdapter<ClientState, ClientEvent> {
+        extends StateMachineConfigurerAdapter<ClientState, ClientEvent> {
 
     private final ApplicationContext context;
     private final Function<StateContext<ClientState, ClientEvent>, Mono<Void>> enterWorldAction;
+
     public ClientStateMachineConfig(ApplicationContext context,
-                                    @Qualifier("enterWorldAction") Function<StateContext<ClientState, ClientEvent>, Mono<Void>> enterWorldAction) {
+                                    @Qualifier("enterWorldAction")
+                                    Function<StateContext<ClientState, ClientEvent>, Mono<Void>> enterWorldAction) {
         this.context = context;
         this.enterWorldAction = enterWorldAction;
     }
@@ -33,58 +34,58 @@ public class ClientStateMachineConfig
     @Override
     public void configure(StateMachineConfigurationConfigurer<ClientState, ClientEvent> config)
             throws Exception {
-
         config
-            .withConfiguration()
-            .beanFactory(context)
-            .autoStartup(true)
-            .listener(new ClientStateMachineLogListener());
+                .withConfiguration()
+                .beanFactory(context)
+                .autoStartup(true)
+                .listener(new ClientStateMachineLogListener());
     }
 
     @Override
     public void configure(StateMachineStateConfigurer<ClientState, ClientEvent> states)
             throws Exception {
-
         states
-            .withStates()
-            .initial(ClientState.DISCONNECTED)
-            .states(EnumSet.allOf(ClientState.class))
-                .stateEntryFunction(ClientState.LOADING_WORLD, enterWorldAction);
+                .withStates()
+                .initial(ClientState.DISCONNECTED)
+                .states(EnumSet.allOf(ClientState.class))
+        // 将 enterWorldAction 作为进入 IN_WORLD 状态的进入动作？
+        // 实际上应该在 HAS_LOGIN 状态下接收到 TRY_ENTER_WORLD 事件时执行动作，
+        // 然后根据动作结果决定是否转移到 IN_WORLD。
+        // 这里改为使用内部动作 + 转移守卫或直接由动作负责转移。
+        // 为简化，我们使用 HAS_LOGIN 的进入动作？但进入动作会在每次进入 HAS_LOGIN 时执行，不合适。
+        // 正确的做法是使用 transitions 中的内部转换（withInternal）或者使用 Action 并手动发送事件。
+        // 由于当前是 StateMachineConfigurerAdapter，我们可以在 Transition 中使用 Action，
+        // 并在 Action 中根据成功/失败发送 ENTER_WORLD_SUCCESS 或留在当前状态。
+        // 但为了代码最小改动，我们将 enterWorldAction 绑定到 TRY_ENTER_WORLD 事件的内部转换上，
+        // 并让 enterWorldAction 内部发送 ENTER_WORLD_SUCCESS 事件。
+        ;
     }
 
     @Override
     public void configure(StateMachineTransitionConfigurer<ClientState, ClientEvent> transitions)
             throws Exception {
-
-//        Mono
         transitions
-            // 基本状态转移，离线->连接->登录->大世界->离线
-            .withExternal()
+                .withExternal()
                 .source(ClientState.DISCONNECTED).target(ClientState.HAS_CONNECTED).event(ClientEvent.HAS_CONNECTED)
                 .and()
                 .withExternal()
                 .source(ClientState.HAS_CONNECTED).target(ClientState.HAS_LOGIN).event(ClientEvent.HAS_LOGIN)
+                // 移除 LOADING_WORLD 相关转移，改为内部动作
+                .and()
+                .withInternal()
+                .source(ClientState.HAS_LOGIN).event(ClientEvent.TRY_ENTER_WORLD)
+                .actionFunction(enterWorldAction) // 动作内部根据结果发送 ENTER_WORLD_SUCCESS 或留在当前状态
                 .and()
                 .withExternal()
-                .source(ClientState.HAS_LOGIN).target(ClientState.LOADING_WORLD).event(ClientEvent.TRY_ENTER_WORLD)
-
-                .and()
-                .withExternal()
-                .source(ClientState.LOADING_WORLD).target(ClientState.IN_WORLD).event(ClientEvent.ENTER_WORLD_SUCCESS)
+                .source(ClientState.HAS_LOGIN).target(ClientState.IN_WORLD).event(ClientEvent.ENTER_WORLD_SUCCESS)
                 .and()
                 .withExternal()
                 .source(ClientState.IN_WORLD).target(ClientState.HAS_LOGIN).event(ClientEvent.TRY_EXIT_WORLD)
                 .and()
                 .withExternal()
                 .source(ClientState.HAS_LOGIN).target(ClientState.DISCONNECTED).event(ClientEvent.DISCONNECT)
-
-                 //玩家登出
                 .and()
                 .withExternal()
                 .source(ClientState.HAS_LOGIN).target(ClientState.HAS_CONNECTED).event(ClientEvent.LOGOUT);
-
     }
-
-
-
 }

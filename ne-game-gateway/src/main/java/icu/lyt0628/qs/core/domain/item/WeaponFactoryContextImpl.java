@@ -1,11 +1,11 @@
 package icu.lyt0628.qs.core.domain.item;
 
-import top.kzre.neframework.engine.GameObject;
 import icu.lyt0628.qs.model.item.WeaponImplementType;
 import icu.lyt0628.qs.model.item.WeaponModel;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import top.kzre.neframework.engine.GameObject;
 
 @NoArgsConstructor
 @AllArgsConstructor

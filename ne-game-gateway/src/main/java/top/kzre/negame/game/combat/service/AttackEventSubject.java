@@ -1,7 +1,7 @@
 package top.kzre.negame.game.combat.service;
 
 import icu.lyt0628.negame.core.combat.*;
-import icu.lyt0628.physics.api.math.Vector3Impl;
+import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.core.ClientManager;
 import icu.lyt0628.qs.core.client.ecs.GameSystemManagerComponent;
 import icu.lyt0628.qs.core.domain.combat.CombatEffectManagerComponent;
@@ -100,7 +100,7 @@ public class AttackEventSubject implements CombatEventSource {
                     );
                     DamageEvent damageEvent = new DamageEvent(attack.attackerId(), targetId, detail);
                     // 发布 HitEvent
-                    HitEvent hitEvent = new HitEvent(attack.attackerId(), targetId, new Vector3Impl(1.0f, 0.25f, 0.5f));
+                    HitEvent hitEvent = new HitEvent(attack.attackerId(), targetId, new Vector3(1.0f, 0.25f, 0.5f));
                     hitSink.tryEmitNext(client.eventOf(hitEvent));
                     return Mono.just(damageEvent);
                 });

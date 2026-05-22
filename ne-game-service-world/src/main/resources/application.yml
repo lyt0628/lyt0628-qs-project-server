@@ -1,6 +1,9 @@
+spring:
+  name: ne-game-service-world
+  port: 9003
 grpc:
   server:
-    port: 9094   # 世界服务 gRPC 端口
+    port: 9004   # 世界服务 gRPC 端口
 
 qs:
   physic:
@@ -12,3 +15,6 @@ qs:
 world:
   terrain:
     heightmap-path: classpath:terrain.raw   # 文件放入 resources 目录下
+  aoi:
+    radius: 80
+    enabled: true

@@ -1,19 +1,19 @@
 package icu.lyt0628.qs.core.domain.character.generic;
 
 import icu.lyt0628.physics.api.math.Vector2;
-import icu.lyt0628.physics.api.math.Vector2Impl;
+import icu.lyt0628.physics.api.math.Vector2Interface;
 import icu.lyt0628.qs.core.domain.character.support.CharacterDodgeView;
 import icu.lyt0628.qs.core.domain.character.support.CharacterHitView;
 import icu.lyt0628.qs.core.domain.character.support.CharacterLocomotionView;
 import icu.lyt0628.qs.core.domain.character.support.CharacterStateMachineHolder;
 import icu.lyt0628.qs.core.domain.item.Armor;
 import icu.lyt0628.qs.core.domain.item.Weapon;
-import top.kzre.neframework.engine.GameObject;
-import top.kzre.neframework.engine.ObjectBehaviourBase;
 import lombok.Getter;
 import org.springframework.context.annotation.Scope;
 import org.springframework.statemachine.StateMachine;
 import org.springframework.stereotype.Component;
+import top.kzre.neframework.engine.GameObject;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 @Component
 @Scope("prototype")
@@ -77,7 +77,7 @@ public final class GenericCharacterBehaviour extends ObjectBehaviourBase impleme
     }
 
     @Override
-    public void hit(Vector2 direction, float speed, float impactTime, float stopTime) {
+    public void hit(Vector2Interface direction, float speed, float impactTime, float stopTime) {
         view.setHitImpactDirection(direction);
         view.setHitImpactSpeed(speed);
         view.setHitImpactTime(impactTime);
@@ -86,8 +86,8 @@ public final class GenericCharacterBehaviour extends ObjectBehaviourBase impleme
     }
 
     @Override
-    public void setMoveDirection(Vector2 moveDirection) {
-        moveDirection = new Vector2Impl(Math.clamp(moveDirection.getX(), -1, 1), Math.clamp(moveDirection.getY(), -1, 1));
+    public void setMoveDirection(Vector2Interface moveDirection) {
+        moveDirection = new Vector2(Math.clamp(moveDirection.getX(), -1, 1), Math.clamp(moveDirection.getY(), -1, 1));
 
         // 根据领域设置速度
         moveDirection = moveDirection.scale(SPEED_FACTOR);
@@ -96,7 +96,7 @@ public final class GenericCharacterBehaviour extends ObjectBehaviourBase impleme
     }
 
     @Override
-    public void dodge(Vector2 direction) {
+    public void dodge(Vector2Interface direction) {
         view.setDodgeVelocity(direction);
 
         view.dodge();

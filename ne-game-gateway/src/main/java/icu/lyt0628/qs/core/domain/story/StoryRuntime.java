@@ -4,7 +4,6 @@ import icu.lyt0628.qs.core.ComponentBase;
 import lombok.Getter;
 import lombok.Setter;
 
-
 import java.util.HashMap;
 import java.util.Map;
 

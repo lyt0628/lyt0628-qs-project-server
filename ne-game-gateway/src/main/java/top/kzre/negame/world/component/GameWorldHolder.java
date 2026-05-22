@@ -2,12 +2,11 @@ package top.kzre.negame.world.component;
 
 import icu.lyt0628.qs.core.ComponentBase;
 import icu.lyt0628.qs.core.service.WorldManager;
-import io.netty.channel.ChannelHandlerContext;
-import top.kzre.neframework.engine.GameWorld;
 import lombok.Getter;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
+import top.kzre.neframework.engine.GameWorld;
 
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;

@@ -2,16 +2,14 @@ package top.kzre.negame.gateway.util;
 
 import icu.lyt0628.qs.api.event_ack.GameEventFacade;
 import icu.lyt0628.qs.core.client.ClientGameEventFacadeHolder;
-import top.kzre.negame.world.component.GameWorldHolder;
-import top.kzre.negame.world.component.MessagerHolder;
 import icu.lyt0628.qs.core.domain.story.StoryRuntime;
-import icu.lyt0628.qs.core.util.messager.Messager;
-import top.kzre.neframework.engine.GameObject;
-import top.kzre.neframework.engine.GameWorld;
 import reactor.core.publisher.Flux;
 import top.kzre.neframework.core.Entity;
+import top.kzre.neframework.engine.GameObject;
+import top.kzre.neframework.engine.GameWorld;
 import top.kzre.negame.abstraction.player.Player;
 import top.kzre.negame.game.player.component.PlayerSessionComponent;
+import top.kzre.negame.world.component.GameWorldHolder;
 
 import java.util.Optional;
 
@@ -57,12 +55,6 @@ public class ClientEntityUtils {
     }
 
 
-    public static Optional<GameWorld> findWorld(Entity client){
-        return client.findComponent(GameWorldHolder.class)
-                .flatMap(holder->Optional.ofNullable(holder.getWorld()));
-    }
-
-
 
     public static Optional<String> findPlayerId(Entity client){
         if(client == null){
@@ -77,14 +69,5 @@ public class ClientEntityUtils {
     }
 
 
-    public static Messager getMessager(Entity client){
-        if(client == null){
-            return null;
-        }
-        if(!client.containsComponent(MessagerHolder.class)){
-            return null;
-        }
-        MessagerHolder holder = client.requireComponent(MessagerHolder.class);
-        return holder.getMessager();
-    }
+
 }

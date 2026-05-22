@@ -1,8 +1,8 @@
 package icu.lyt0628.qs.core.domain.character.support;
 
-import top.kzre.neframework.engine.ObjectBehaviourBase;
 import lombok.Getter;
 import lombok.Setter;
+import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 @Setter
 @Getter

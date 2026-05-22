@@ -1,9 +1,7 @@
 package top.kzre.negame.gateway.world.service;
 
 import icu.lyt0628.qs.core.ClientManager;
-import top.kzre.negame.world.component.GameWorldHolder;
 import icu.lyt0628.qs.core.client.ecs.GameSystemManagerComponent;
-import top.kzre.negame.world.spawn.SpawnServiceImpl;
 import icu.lyt0628.qs.core.domain.combat.CombatEffectManagerComponent;
 import icu.lyt0628.qs.core.domain.system.CombatEffectSystem;
 import org.springframework.context.ApplicationContext;
@@ -12,11 +10,13 @@ import org.springframework.statemachine.StateMachine;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 import top.kzre.neframework.core.Entity;
-import top.kzre.negame.gateway.config.ClientEvent;
-import top.kzre.negame.gateway.config.ClientState;
 import top.kzre.negame.constant.GameStateMachineHeaderKeys;
 import top.kzre.negame.game.player.component.PlayerEquipmentComponent;
+import top.kzre.negame.gateway.config.ClientEvent;
+import top.kzre.negame.gateway.config.ClientState;
 import top.kzre.negame.gateway.util.GameStateMachineHolder;
+import top.kzre.negame.world.component.GameWorldHolder;
+import top.kzre.negame.world.spawn.SpawnServiceImpl;
 
 @Service
 public class WorldServiceImpl implements WorldService{
@@ -39,10 +39,10 @@ public class WorldServiceImpl implements WorldService{
 
             // Client 的 start/destroy 对应玩家连接和退出游戏
             // enable/disable 对应玩家进出游戏世界.
-            addClientWorldHolderComponent(client);
-            addGameSystemManagerComponent(client);
-            addSpawnServiceComponent(client);
-            addPlayerEquipmentComponent(client);
+//            addClientWorldHolderComponent(client);
+//            addGameSystemManagerComponent(client);
+//            addSpawnServiceComponent(client);
+//            addPlayerEquipmentComponent(client);
 
 
             return stateMachine.sendEvent(Mono.just(MessageBuilder
