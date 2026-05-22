@@ -9,6 +9,7 @@ import java.util.Set;
 public interface EntityManager {
     void register(Entity entity);
     void unregister(Entity entity);
+    GameObject unregister(String entityId);
 
     Optional<GameObject> findByEntityId(String entityId);
     List<GameObject> findByEntityRid(String entityRid);

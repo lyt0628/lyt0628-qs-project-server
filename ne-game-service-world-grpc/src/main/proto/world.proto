@@ -54,6 +54,7 @@ message WorldEvent {
         EntityUpdate entity_update = 3;        // 实体状态更新
         EntityDespawn entity_despawn = 4;      // 实体消失
         WorldInitialSpawnComplete initial_spawn_complete = 5;
+        WorldError error = 6;
     }
 }
 message WorldError {
@@ -82,7 +83,7 @@ message EntityUpdate {
     string entity_id = 1;
     model.common.v1.Vector3 position = 2;
     model.common.v1.Quaternion rotation = 3;
-    
+    model.combat.v1.CombatDataVitals combat_data_vitals = 4; // 可选战斗数据（如血量、状态等）
 }
 
 message EntityDespawn {

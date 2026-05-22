@@ -3,6 +3,7 @@ package top.kzre.neframework.engine;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.experimental.Accessors;
+import lombok.extern.slf4j.Slf4j;
 
 import java.util.List;
 import java.util.Optional;
@@ -12,10 +13,12 @@ import java.util.function.Supplier;
 /**
  * 游戏对象实现。
  * 每个 GameObject 拥有一个全局唯一的 id，以及可选的 name（默认与 id 相同）。
+ * 支持防重入保护，避免组件重复添加、重复启动/销毁等问题。
  */
 @Getter
 @Setter
 @Accessors(chain = true)
+@Slf4j
 public class GameObjectImpl implements GameObject {
 
     // ===================== 基础属性 =====================
@@ -30,9 +33,9 @@ public class GameObjectImpl implements GameObject {
 
     // ===================== 组件管理 =====================
     private final ConcurrentLinkedDeque<ObjectBehaviour> behaviours = new ConcurrentLinkedDeque<>();
-    private boolean started;
-    private boolean enabled;
-    private boolean destroyed = false;
+    private volatile boolean started;
+    private volatile boolean enabled;
+    private volatile boolean destroyed = false;
 
     /**
      * 构造一个游戏对象。
@@ -74,6 +77,16 @@ public class GameObjectImpl implements GameObject {
 
     @Override
     public void addComponent(ObjectBehaviour objectBehaviour) {
+        if (objectBehaviour == null) {
+            throw new IllegalArgumentException("Component cannot be null");
+        }
+        // 防重入：检查是否已存在相同类型的组件
+        if (findComponent(objectBehaviour.getClass()).isPresent()) {
+            log.warn("GameObject {} already has a component of type {}, ignoring duplicate add",
+                    id, objectBehaviour.getClass().getSimpleName());
+            return;
+        }
+
         if (objectBehaviour instanceof ObjectBehaviourBase behaviour) {
             behaviours.add(behaviour);
             behaviour.setGameObject(this);
@@ -89,7 +102,6 @@ public class GameObjectImpl implements GameObject {
     }
 
     @Override
-    @SuppressWarnings("unchecked")
     public <T> T getOrAddComponent(Class<T> clz, Supplier<T> creator) {
         // 快速非同步检查
         Optional<T> existing = findComponent(clz);
@@ -105,25 +117,23 @@ public class GameObjectImpl implements GameObject {
             }
 
             T component = creator.get();
-            if (component == null) {
-                throw new IllegalArgumentException("Creator returned null component");
-            }
-
-            if (component instanceof ObjectBehaviourBase behaviour) {
-                behaviours.add(behaviour);
-                behaviour.setGameObject(this);
-                if (started) {
-                    behaviour.start();
-                    if (enabled) {
-                        behaviour.enable();
+            switch (component) {
+                case null -> throw new IllegalArgumentException("Creator returned null component");
+                case ObjectBehaviourBase behaviour -> {
+                    behaviours.add(behaviour);
+                    behaviour.setGameObject(this);
+                    if (started) {
+                        behaviour.start();
+                        if (enabled) {
+                            behaviour.enable();
+                        }
                     }
                 }
-            } else if (component instanceof ObjectBehaviour) {
-                behaviours.add((ObjectBehaviour) component);
-            } else {
-                throw new IllegalArgumentException(
+                case ObjectBehaviour objectBehaviour -> behaviours.add(objectBehaviour);
+                default -> throw new IllegalArgumentException(
                         "Component must implement ObjectBehaviour, got: " + component.getClass().getName());
             }
+
             return component;
         }
     }
@@ -142,23 +152,32 @@ public class GameObjectImpl implements GameObject {
                 .toList();
     }
 
-    // ===================== 生命周期 =====================
+    // ===================== 生命周期（防重入） =====================
 
     @Override
     public void start() {
+        if (started) {
+            log.warn("GameObject {} already started, skipping duplicate start", id);
+            return;
+        }
         started = true;
         enabled = true;
         for (ObjectBehaviour b : behaviours.toArray(new ObjectBehaviour[0])) {
             b.start();
         }
+        // 启动后自动 enable（已在构造函数中设置，但确保逻辑完整）
         if (enabled) {
-            enable();
+            enableComponents();
         }
     }
 
     @Override
     public void destroy() {
-        if (enabled()) {
+        if (destroyed) {
+            log.warn("GameObject {} already destroyed, skipping duplicate destroy", id);
+            return;
+        }
+        if (enabled) {
             disable();
         }
         started = false;
@@ -171,6 +190,7 @@ public class GameObjectImpl implements GameObject {
 
     @Override
     public void destroy(ObjectBehaviour behaviour) {
+        if (behaviour == null) return;
         assert behaviour.getGameObject() == this;
         behaviour.onDestroy();
         behaviours.remove(behaviour);
@@ -178,20 +198,30 @@ public class GameObjectImpl implements GameObject {
 
     @Override
     public void enable() {
-        enabled = true;
-        for (ObjectBehaviour b : behaviours.toArray(new ObjectBehaviour[0])) {
-            if (enabled()) {
-                b.enable();
-            }
+        if (enabled) {
+            log.warn("GameObject {} already enabled, skipping duplicate enable", id);
+            return;
         }
+        enabled = true;
+        enableComponents();
     }
 
     @Override
     public void disable() {
+        if (!enabled) {
+            log.warn("GameObject {} already disabled, skipping duplicate disable", id);
+            return;
+        }
         enabled = false;
         for (ObjectBehaviour b : behaviours.toArray(new ObjectBehaviour[0])) {
-            if (enabled()) {
-                b.disable();
+            b.disable();
+        }
+    }
+
+    private void enableComponents() {
+        for (ObjectBehaviour b : behaviours.toArray(new ObjectBehaviour[0])) {
+            if (enabled) {
+                b.enable();
             }
         }
     }
@@ -208,6 +238,7 @@ public class GameObjectImpl implements GameObject {
 
     // ===================== 辅助方法 =====================
 
+    @Override
     public boolean isDestroyed() {
         return destroyed;
     }
@@ -216,6 +247,9 @@ public class GameObjectImpl implements GameObject {
     public boolean equals(Object obj) {
         if (this.destroyed) {
             return obj == null;
+        }
+        if(obj.getClass() != getClass()){
+            return false;
         }
         return this == obj;
     }

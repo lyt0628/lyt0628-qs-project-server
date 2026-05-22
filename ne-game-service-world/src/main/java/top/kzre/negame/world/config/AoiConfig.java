@@ -18,4 +18,6 @@ public class AoiConfig {
      * 是否启用 AOI 过滤（false 则全量广播）
      */
     private boolean enabled = true;
+
+    private long intervalMs = 200;   // 新增，默认 200ms
 }

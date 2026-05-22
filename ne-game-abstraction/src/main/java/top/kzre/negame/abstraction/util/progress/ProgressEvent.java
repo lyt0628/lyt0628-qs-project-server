@@ -2,6 +2,7 @@ package top.kzre.negame.abstraction.util.progress;
 
 
 import lombok.Getter;
+import lombok.ToString;
 import lombok.Value;
 
 /**
@@ -10,6 +11,7 @@ import lombok.Value;
  */
 @Value
 @Getter
+@ToString
 public class ProgressEvent {
 
     public enum EventType {

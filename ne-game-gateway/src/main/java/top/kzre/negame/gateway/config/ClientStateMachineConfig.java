@@ -9,6 +9,7 @@ import org.springframework.statemachine.config.builders.StateMachineConfiguratio
 import org.springframework.statemachine.config.builders.StateMachineStateConfigurer;
 import org.springframework.statemachine.config.builders.StateMachineTransitionConfigurer;
 import reactor.core.publisher.Mono;
+import top.kzre.negame.gateway.constant.StateMachineActionQualifiers;
 import top.kzre.negame.gateway.util.ClientStateMachineLogListener;
 
 import java.util.EnumSet;
@@ -22,13 +23,14 @@ public class ClientStateMachineConfig
         extends StateMachineConfigurerAdapter<ClientState, ClientEvent> {
 
     private final ApplicationContext context;
-    private final Function<StateContext<ClientState, ClientEvent>, Mono<Void>> enterWorldAction;
-
+    private final Function<StateContext<ClientState, ClientEvent>, Mono<Void>> enterWorldTransitionAction;
+    private final Function<StateContext<ClientState, ClientEvent>, Mono<Void>> exitWorldStateAction;
     public ClientStateMachineConfig(ApplicationContext context,
-                                    @Qualifier("enterWorldAction")
-                                    Function<StateContext<ClientState, ClientEvent>, Mono<Void>> enterWorldAction) {
+                                    @Qualifier(StateMachineActionQualifiers.ENTER_WORLD_TRANSITION_ACTION) Function<StateContext<ClientState, ClientEvent>, Mono<Void>> enterWorldTransitionAction,
+                                    @Qualifier(StateMachineActionQualifiers.EXIT_WORLD_STATE_ACTION) Function<StateContext<ClientState, ClientEvent>, Mono<Void>> exitWorldStateAction) {
         this.context = context;
-        this.enterWorldAction = enterWorldAction;
+        this.enterWorldTransitionAction = enterWorldTransitionAction;
+        this.exitWorldStateAction = exitWorldStateAction;
     }
 
     @Override
@@ -48,6 +50,8 @@ public class ClientStateMachineConfig
                 .withStates()
                 .initial(ClientState.DISCONNECTED)
                 .states(EnumSet.allOf(ClientState.class))
+//                .stateEntryFunction(ClientState.IN_WORLD, entryWorldStateAction)
+                .stateExitFunction(ClientState.IN_WORLD, exitWorldStateAction)
         // 将 enterWorldAction 作为进入 IN_WORLD 状态的进入动作？
         // 实际上应该在 HAS_LOGIN 状态下接收到 TRY_ENTER_WORLD 事件时执行动作，
         // 然后根据动作结果决定是否转移到 IN_WORLD。
@@ -74,13 +78,16 @@ public class ClientStateMachineConfig
                 .and()
                 .withInternal()
                 .source(ClientState.HAS_LOGIN).event(ClientEvent.TRY_ENTER_WORLD)
-                .actionFunction(enterWorldAction) // 动作内部根据结果发送 ENTER_WORLD_SUCCESS 或留在当前状态
+                .actionFunction(enterWorldTransitionAction) // 动作内部根据结果发送 ENTER_WORLD_SUCCESS 或留在当前状态
                 .and()
                 .withExternal()
                 .source(ClientState.HAS_LOGIN).target(ClientState.IN_WORLD).event(ClientEvent.ENTER_WORLD_SUCCESS)
                 .and()
                 .withExternal()
                 .source(ClientState.IN_WORLD).target(ClientState.HAS_LOGIN).event(ClientEvent.TRY_EXIT_WORLD)
+                .and()
+                .withExternal()
+                .source(ClientState.IN_WORLD).target(ClientState.DISCONNECTED).event(ClientEvent.DISCONNECT)
                 .and()
                 .withExternal()
                 .source(ClientState.HAS_LOGIN).target(ClientState.DISCONNECTED).event(ClientEvent.DISCONNECT)

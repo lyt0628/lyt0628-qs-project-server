@@ -19,6 +19,7 @@ import top.kzre.negame.world.spawn.EntitySpawnManagerImpl;
 import top.kzre.negame.world.spawn.PlayerSpawnSource;
 import top.kzre.negame.world.spawn.SpawnSource;
 import top.kzre.negame.world.world.aoi.AoiStrategy;
+import top.kzre.negame.world.world.aoi.DebugFullAoi;
 import top.kzre.negame.world.world.aoi.SimpleRadiusAoi;
 import top.kzre.negame.worldgrpc.proto.WorldEvent;
 import top.kzre.negame.worldgrpc.proto.WorldInitialSpawnComplete;
@@ -38,8 +39,13 @@ public class WorldInstanceImpl implements WorldInstance {
     private ScheduledFuture<?> updateFuture;
     private final PlayerManager playerManager;
     private final AoiStrategy aoiStrategy;
-    private final Map<String, Vector3> lastKnownPositions = new HashMap<>();
+
     private final WorldSystemManagerImpl systemManager;
+
+    // AOI 频率控制
+    private long lastAoiTime = 0;
+    private final long aoiIntervalMs;
+
     public WorldInstanceImpl(GameWorld gameWorld,
                              long timeStepMs,
                              EntityBuilder builderDispatcher,
@@ -47,11 +53,12 @@ public class WorldInstanceImpl implements WorldInstance {
                              PlayerSpawnSource playerSpawnSource,
                              boolean aoiEnabled,
                              float aoiRadius,
-                             ComponentTypeRegistry componentTypeRegistry,
+                             ComponentTypeRegistry componentTypeRegistry, long aoiIntervalMs,
                              SpawnSource... baseSpawnSources) {
         this.gameWorld = gameWorld;
         this.timeStepMs = timeStepMs;
-        this.playerManager = new PlayerManager();
+        this.aoiIntervalMs = aoiIntervalMs;
+        this.playerManager = new PlayerManagerImpl();
 
         // 挂载 WorldMeta
         WorldMeta meta = new WorldMeta(gameWorld.getWorldId(), ownerId);
@@ -78,7 +85,7 @@ public class WorldInstanceImpl implements WorldInstance {
         this.entitySpawnManager = new EntitySpawnManagerImpl(gameWorld, builderDispatcher, spawnPipeline.getTopSource());
 
         // AOI 策略
-        this.aoiStrategy = aoiEnabled ? new SimpleRadiusAoi(aoiRadius) : (pm, ent, pos, em) -> {};
+        this.aoiStrategy = aoiEnabled ? new SimpleRadiusAoi(aoiRadius) : new DebugFullAoi();
 
         // 执行器
         this.executor = Executors.newSingleThreadScheduledExecutor(r -> {
@@ -109,11 +116,9 @@ public class WorldInstanceImpl implements WorldInstance {
 
                 EntityManager em = getEntityManager();
                 Map<String, Vector3> positions = playerManager.getPlayerPositions(em);
-                if (!positions.isEmpty()) {
-                    entitySpawnManager.flush(new ArrayList<>(positions.values()));
-                }
+                entitySpawnManager.flush(new ArrayList<>(positions.values()));
                 worldScheduler.drain();
-                pushWorldEvents();
+                pushWorldEvents(false);
             } catch (Exception e) {
                 log.error("World update error", e);
             }
@@ -161,7 +166,12 @@ public class WorldInstanceImpl implements WorldInstance {
 
     @Override
     public void performInitialSpawn(String playerId) {
+
         EntityManager em = getEntityManager();
+        log.info("pushWorldEvents called, player count: {}, entity count: {}",
+                playerManager.getOnlinePlayerIds().size(),
+                em.getAllGameObjects().size());
+
         Map<String, Vector3> positions = playerManager.getPlayerPositions(em);
         List<Vector3> posList = new ArrayList<>(positions.values());
 
@@ -172,13 +182,20 @@ public class WorldInstanceImpl implements WorldInstance {
                         v -> {}, // Mono<Void> 不会触发 onNext，这里留空
                         error -> log.error("Initial spawn failed for player {}", playerId, error),
                         () -> {
-                            log.info("flushAsync completed for playerId={}", playerId);
+                            log.error("!!! performInitialSpawn onComplete START for playerId={}", playerId);
+                            // 立即打印当前实体数量
+                            List<GameObject> all = em.getAllGameObjects();
+                            log.error("!!! Before pushWorldEvents - entity count: {}", all.size());
+                            // 手动广播一次
+                            pushWorldEvents(true);
+                            log.error("!!! After pushWorldEvents");
+
                             playerManager.updateEntityId(playerId, playerId);
                             playerManager.getObserver(playerId).ifPresent(obs -> {
                                 obs.onNext(WorldEvent.newBuilder()
                                         .setInitialSpawnComplete(WorldInitialSpawnComplete.getDefaultInstance())
                                         .build());
-                                log.info("Sent WorldInitialSpawnComplete to playerId={}", playerId);
+                                log.error("!!! Sent WorldInitialSpawnComplete to playerId={}", playerId);
                             });
                         }
                 );
@@ -203,16 +220,29 @@ public class WorldInstanceImpl implements WorldInstance {
     }
 
     // ==================== 内部辅助 ====================
-
-    private EntityManager getEntityManager() {
+    @Override
+    public EntityManager getEntityManager() {
         return gameWorld.attr(WorldAttributes.ENTITY_MANAGER_KEY)
                 .get()
                 .orElseThrow(() -> new IllegalStateException("EntityManager not set"));
     }
 
-    private void pushWorldEvents() {
+    private void pushWorldEvents(boolean force) {
+        if(!force){
+            long now = gameWorld.getTimeMillis();
+            if (now - lastAoiTime < aoiIntervalMs) {
+                return;   // 未到间隔，跳过本次广播
+            }
+            lastAoiTime = now;
+        }
+
         EntityManager em = getEntityManager();
         List<GameObject> allEntities = em.getAllGameObjects();
-        aoiStrategy.broadcast(playerManager, allEntities, lastKnownPositions, em);
+        aoiStrategy.broadcast(playerManager, allEntities, em);
+    }
+
+    @Override
+    public PlayerManager getPlayerManager() {
+        return playerManager;
     }
 }

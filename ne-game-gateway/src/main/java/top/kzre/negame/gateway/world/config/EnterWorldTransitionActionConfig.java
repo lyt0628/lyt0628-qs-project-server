@@ -1,6 +1,6 @@
 package top.kzre.negame.gateway.world.config;
 
-import icu.lyt0628.qs.proto.msg.world.v2.ProgressEventType;
+
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.context.annotation.Bean;
@@ -15,32 +15,37 @@ import top.kzre.negame.abstraction.player.Player;
 import top.kzre.negame.abstraction.util.EntityTaskCoordinatorFactory;
 import top.kzre.negame.abstraction.util.progress.ProgressEvent;
 import top.kzre.negame.abstraction.util.progress.TaskCoordinator;
-import top.kzre.negame.constant.GameStateMachineHeaderKeys;
+import top.kzre.negame.constant.GameStateMachineExtendedStateKeys;
 import top.kzre.negame.game.player.component.PlayerSessionComponent;
 import top.kzre.negame.gateway.config.ClientEvent;
 import top.kzre.negame.gateway.config.ClientState;
+import top.kzre.negame.gateway.constant.StateMachineActionQualifiers;
 import top.kzre.negame.gateway.rpc.WorldGrpcClient;
 import top.kzre.negame.gateway.util.SessionHolder;
 import top.kzre.negame.gateway.world.component.WorldHolder;
 import top.kzre.negame.messages.MessageType;
 
+
 import java.util.Objects;
 import java.util.Optional;
 import java.util.function.Function;
 
+/**
+ * 加载大世界需要做的准备工作的行动
+ */
 @Slf4j
 @Configuration
 public class EnterWorldTransitionActionConfig {
 
-    @Bean("enterWorldAction")
+    @Bean(StateMachineActionQualifiers.ENTER_WORLD_TRANSITION_ACTION)
     public Function<StateContext<ClientState, ClientEvent>, Mono<Void>> enterWorldAction(
             @Qualifier("loadWorldTaskCoordinator") EntityTaskCoordinatorFactory factory,
             WorldGrpcClient worldGrpcClient) {
 
         return stateContext -> {
             log.info("Enter world action triggered");
-            Entity client = stateContext.getMessageHeaders()
-                    .get(GameStateMachineHeaderKeys.CLIENT, Entity.class);
+            Entity client =  stateContext.getExtendedState()
+                    .get(GameStateMachineExtendedStateKeys.CLIENT, Entity.class);
             if (client == null) {
                 log.error("Client entity not found in state context");
                 return Mono.error(new IllegalStateException("Client entity not found"));
@@ -81,12 +86,16 @@ public class EnterWorldTransitionActionConfig {
 
             // 2. 等待加载完成或失败，驱动状态机
             return sharedProgress
+                    .doOnNext(e->log.info(e.toString()))
                     .filter(e -> e.getType() == ProgressEvent.EventType.COMPLETED
                             || e.getType() == ProgressEvent.EventType.FAILED)
                     .take(1)
                     .flatMap(lastEvent -> {
                         if (lastEvent.getType() == ProgressEvent.EventType.COMPLETED) {
                             log.info("Player {} world loading completed successfully", playerId);
+
+                            // 世界事件流已在 LoadWorldTaskConfig 中保存到 WorldHolder，此处无需再保存
+                            // 直接通知状态机进入 IN_WORLD 状态，后续由 IN_WORLD 状态的动作负责转发事件
                             return stateContext.getStateMachine()
                                     .sendEvent(Mono.just(MessageBuilder
                                             .withPayload(ClientEvent.ENTER_WORLD_SUCCESS)

@@ -3,6 +3,7 @@ package top.kzre.negame.world.prefab;
 
 import icu.lyt0628.physics.api.math.Quaternion;
 import icu.lyt0628.physics.api.math.Vector3;
+import lombok.extern.slf4j.Slf4j;
 import top.kzre.neframework.engine.GameObject;
 import top.kzre.neframework.engine.GameWorld;
 import top.kzre.negame.world.prefab.handler.ComponentHandlerRegistry;
@@ -10,7 +11,9 @@ import top.kzre.negame.world.prefab.model.BehaviourModel;
 import top.kzre.negame.world.prefab.model.Prefab;
 
 import java.util.List;
+import java.util.Optional;
 
+@Slf4j
 public class PrefabInstantiator {
 
     private final PrefabRegistry registry;
@@ -36,10 +39,7 @@ public class PrefabInstantiator {
     public GameObject instantiate(String prefabId, GameWorld world,
                                   Vector3 position, Quaternion rotation,
                                   GameObject parent) {
-        Prefab template = registry.get(prefabId)
-                .orElseThrow(() -> new IllegalArgumentException("Unknown prefab: " + prefabId));
-
-        // 创建根 GameObject
+        // 创建根 GameObject（无论预制体是否存在）
         GameObject root = world.createGameObject();
         root.getTransform().setPosition(position);
         root.getTransform().setRotation(rotation);
@@ -48,13 +48,19 @@ public class PrefabInstantiator {
             root.getTransform().setParent(parent.getTransform());
         }
 
-        // 装配当前预制体的组件
-        applyComponents(root, template.getComponents());
-
-        // 递归实例化子预制体（子节点的位置/旋转相对于父节点，由预制体定义决定）
-        for (Prefab childTemplate : template.getChildren()) {
-            // 子预制体的变换通常在预制体数据中，此处简化：子节点使用世界原点，实际应从子预制体数据获取
-            instantiateChild(childTemplate, world, root);
+        // 尝试获取预制体模板
+        Optional<Prefab> template = registry.get(prefabId);
+        if (template.isPresent()) {
+            Prefab prefab = template.get();
+            // 装配组件
+            applyComponents(root, prefab.getComponents());
+            // 递归实例化子预制体
+            for (Prefab child : prefab.getChildren()) {
+                instantiateChild(child, world, root);
+            }
+        } else {
+            log.warn("Prefab not found: {}, creating empty GameObject", prefabId);
+            // 没有预制体，仅返回空 GameObject，业务方会添加必要组件（如 Entity）
         }
 
         return root;

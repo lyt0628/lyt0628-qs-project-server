@@ -45,7 +45,7 @@ public class ServerDispatchHandler extends ChannelInboundHandlerAdapter {
 
     @Override
     public void channelInactive(ChannelHandlerContext ctx) {
-        var session =ctx.channel().attr(ChannelAttrKeys.SESSION_KEY).getAndSet(null);
+        var session = ctx.channel().attr(ChannelAttrKeys.SESSION_KEY).getAndSet(null);
         if (session != null) {
             session.notifyChannelClose();
         }

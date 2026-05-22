@@ -2,6 +2,7 @@ package top.kzre.negame.world.world.aoi;
 
 import icu.lyt0628.physics.api.math.Vector3;
 import io.grpc.stub.StreamObserver;
+import lombok.extern.slf4j.Slf4j;
 import top.kzre.neframework.engine.GameObject;
 import top.kzre.negame.world.entity.Entity;
 import top.kzre.negame.world.entity.EntityManager;
@@ -12,9 +13,12 @@ import top.kzre.negame.worldgrpc.proto.EntitySpawn;
 import top.kzre.negame.worldgrpc.proto.EntityUpdate;
 import top.kzre.negame.worldgrpc.proto.WorldEvent;
 
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
+@Slf4j
 public class SimpleRadiusAoi implements AoiStrategy {
 
     private final float radiusSqr;
@@ -26,9 +30,15 @@ public class SimpleRadiusAoi implements AoiStrategy {
     @Override
     public void broadcast(PlayerManager playerManager,
                           List<GameObject> allEntities,
-                          Map<String, Vector3> lastKnownPositions,
                           EntityManager entityManager) {
         if (playerManager.isEmpty() || allEntities.isEmpty()) return;
+
+        // 构建当前实体 ID 集合，用于清理消失实体
+        Set<String> currentEntityIds = new HashSet<>();
+        for (GameObject go : allEntities) {
+            Entity entity = go.requireComponent(Entity.class);
+            currentEntityIds.add(entity.getEntityId());
+        }
 
         for (String playerId : playerManager.getOnlinePlayerIds()) {
             StreamObserver<WorldEvent> observer = playerManager.getObserver(playerId).orElse(null);
@@ -42,10 +52,13 @@ public class SimpleRadiusAoi implements AoiStrategy {
                     .orElse(null);
             if (playerPos == null) continue;
 
+            // 获取该玩家私有的已知位置缓存
+            Map<String, Vector3> lastKnownPositions = playerManager.getOrCreateKnownPositions(playerId);
+
             for (GameObject go : allEntities) {
                 Entity entity = go.requireComponent(Entity.class);
                 String entityId = entity.getEntityId();
-                if (entityId.equals(selfEntityId)) continue; // 跳过玩家自身
+                // 不再跳过自身实体，因为客户端需要接收自身状态同步（用于本地验证/校正）
 
                 Vector3 entityPos = go.getTransform().getPosition();
                 float dx = playerPos.getX() - entityPos.getX();
@@ -56,6 +69,8 @@ public class SimpleRadiusAoi implements AoiStrategy {
                 if (distSqr <= radiusSqr) {
                     Vector3 lastPos = lastKnownPositions.get(entityId);
                     if (lastPos == null) {
+                        // 新进入 AOI
+                        log.info("AOI SPAWN: entityId={}, pos=({}, {}, {})", entityId, entityPos.getX(), entityPos.getY(), entityPos.getZ());
                         observer.onNext(WorldEvent.newBuilder()
                                 .setEntitySpawn(EntitySpawn.newBuilder()
                                         .setEntityId(entityId)
@@ -63,6 +78,9 @@ public class SimpleRadiusAoi implements AoiStrategy {
                                         .setRotation(ProtoConverter.toProto(go.getTransform().getRotation())))
                                 .build());
                     } else if (!lastPos.equals(entityPos)) {
+                        log.info("AOI UPDATE: entityId={}, oldPos=({}, {}, {}), newPos=({}, {}, {})",
+                                entityId, lastPos.getX(), lastPos.getY(), lastPos.getZ(),
+                                entityPos.getX(), entityPos.getY(), entityPos.getZ());
                         observer.onNext(WorldEvent.newBuilder()
                                 .setEntityUpdate(EntityUpdate.newBuilder()
                                         .setEntityId(entityId)
@@ -73,6 +91,7 @@ public class SimpleRadiusAoi implements AoiStrategy {
                     lastKnownPositions.put(entityId, entityPos);
                 } else {
                     if (lastKnownPositions.containsKey(entityId)) {
+                        log.info("AOI DESPAWN: entityId={}", entityId);
                         observer.onNext(WorldEvent.newBuilder()
                                 .setEntityDespawn(EntityDespawn.newBuilder().setEntityId(entityId))
                                 .build());
@@ -80,6 +99,9 @@ public class SimpleRadiusAoi implements AoiStrategy {
                     }
                 }
             }
+
+            // 清理已经消失的实体（在 currentEntityIds 中不存在）
+            lastKnownPositions.keySet().removeIf(id -> !currentEntityIds.contains(id));
         }
     }
 }

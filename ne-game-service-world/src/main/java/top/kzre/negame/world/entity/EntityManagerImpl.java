@@ -58,8 +58,28 @@ public class EntityManagerImpl implements EntityManager, EcsComponentManager {
             return;
         }
 
+        // 如果已存在，则替换旧的 GameObject（同时更新辅助索引）
         if (entityIdMap.containsKey(entityId)) {
-            log.warn("EntityId [{}] already registered, skipping duplicate registration", entityId);
+            log.warn("EntityId [{}] already registered, replacing old GameObject: {} with new: {}",
+                    entityId, entityIdMap.get(entityId).getId(), gameObject.getId());
+            GameObject old = entityIdMap.get(entityId);
+            if (entity.getGameObject() == old) {
+                log.warn("dulplicate register. with same gameobject.");
+            }else {
+                log.error("dulplicate register. with different gameobject.");
+                // 从旧索引中移除
+
+                String oldRid = entity.getEntityRid(); // 注意：这里获取旧实体的 rid 需要谨慎，可以从 Entity 组件获取
+                // 简便处理：直接覆盖，并更新 rid/type 索引
+                entityIdMap.put(entityId, gameObject);
+                // 更新 rid 映射
+                Optional.ofNullable(entity.getEntityRid()).ifPresent(rid -> {
+                    entityRidMap.computeIfAbsent(rid, k -> new ArrayList<>()).add(gameObject);
+                });
+                Optional.ofNullable(entity.getEntityType()).ifPresent(type -> {
+                    entityTypeMap.computeIfAbsent(type, k -> new ArrayList<>()).add(gameObject);
+                });
+            }
             return;
         }
 
@@ -86,6 +106,17 @@ public class EntityManagerImpl implements EntityManager, EcsComponentManager {
 
         // 清理 ECS 索引
         cleanupEcsEntity(entityId);
+    }
+
+    @Override
+    public GameObject unregister(String entityId) {
+        var gameObject =  entityIdMap.remove(entityId);
+        var entity = gameObject.requireComponent(Entity.class);
+        safeRemoveFromList(entityRidMap, entity.getEntityRid(), gameObject);
+        safeRemoveFromList(entityTypeMap, entity.getEntityType(), gameObject);
+        // 清理 ECS 索引
+        cleanupEcsEntity(entityId);
+        return gameObject;
     }
 
     private void safeRemoveFromList(Map<String, List<GameObject>> map, String key, GameObject obj) {

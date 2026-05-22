@@ -43,6 +43,7 @@ public class WorldServiceImpl extends WorldServiceGrpc.WorldServiceImplBase {
         String playerId = request.getPlayerId();
         log.info(">>> enterWorld request: worldId={}, playerId={}", worldId, playerId);
 
+
         WorldInstanceImpl world = worldManager.getWorld(worldId);
         if (world == null) {
             log.warn("enterWorld: world not found, worldId={}", worldId);
@@ -54,6 +55,21 @@ public class WorldServiceImpl extends WorldServiceGrpc.WorldServiceImplBase {
             responseObserver.onError(Status.PERMISSION_DENIED.withDescription("不是世界的所有者").asRuntimeException());
             return;
         }
+
+        // 防重复进入
+        if (world.getPlayerManager().getObserver(playerId).isPresent()) {
+            log.warn("Player already in world, reusing existing connection. playerId={}", playerId);
+            // 直接发送进入成功和初始完成事件（假设世界已生成）
+            world.getPlayerManager().getObserver(playerId).ifPresent(obs -> {
+                obs.onNext(WorldEvent.newBuilder().setEnterSuccess(WorldEnterSuccess.getDefaultInstance()).build());
+                // 如果已有实体，可能需要发送 WorldInitialSpawnComplete
+                if (world.getEntityManager().existsByEntityId(playerId)) {
+                    obs.onNext(WorldEvent.newBuilder().setInitialSpawnComplete(WorldInitialSpawnComplete.getDefaultInstance()).build());
+                }
+            });
+            return;
+        }
+
 
         world.addPlayer(playerId, responseObserver);
         log.info("enterWorld: player added, playerId={}", playerId);

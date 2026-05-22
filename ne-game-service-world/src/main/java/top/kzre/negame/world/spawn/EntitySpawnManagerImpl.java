@@ -7,8 +7,8 @@ import reactor.core.publisher.Mono;
 import top.kzre.neframework.engine.GameObject;
 import top.kzre.neframework.engine.GameWorld;
 import top.kzre.negame.world.builder.EntityBuilder;
-import top.kzre.negame.world.builder.EntityBuilderDispatcher;
 import top.kzre.negame.world.builder.EntityContext;
+import top.kzre.negame.world.entity.Entity;
 import top.kzre.negame.world.entity.EntityManager;
 import top.kzre.negame.world.entity.WorldAttributes;
 import top.kzre.negame.world.world.WorldThreadScheduler;
@@ -40,12 +40,12 @@ public class EntitySpawnManagerImpl implements EntitySpawnManager {
 
     @Override
     public void flush(List<Vector3> concernPositions) {
-        if (concernPositions.isEmpty()) return;
         SpawnContext ctx = new SpawnContextImpl(concernPositions);
-        if (!activeSource.isDirty(ctx)) return;
-
+        if (!activeSource.isDirty(ctx)) {
+            log.debug("spawn source is clean. skip spawn check.");
+            return;
+        }
         activeSource.query(ctx)
-
                 .publishOn(worldScheduler)
                 .subscribe(this::handleSpawnResult,
                         e -> log.error("Spawn query error", e));
@@ -55,8 +55,10 @@ public class EntitySpawnManagerImpl implements EntitySpawnManager {
     public Mono<Void> flushAsync(List<Vector3> concernPositions) {
         SpawnContext ctx = new SpawnContextImpl(concernPositions);
         if (!activeSource.isDirty(ctx)) {
+            log.debug("spawn source is clean. skip spawn check.");
             return Mono.empty();
         }
+        log.info("do flushAsync");
         return activeSource.query(ctx)
                 .publishOn(worldScheduler)
                 .doOnNext(result -> log.info("flushAsync: got SpawnResult, spawns={}, despawns={}",
@@ -64,7 +66,7 @@ public class EntitySpawnManagerImpl implements EntitySpawnManager {
                 .flatMapMany(result -> {
                     Flux<Void> destroys = Flux.fromIterable(result.despawns())
                             .flatMap(id -> {
-                                entityManager.findByEntityId(id).ifPresent(GameObject::destroy);
+                                unregisterEntity(id);
                                 return Mono.empty();
                             });
                     List<Mono<Void>> spawnMonos = result.spawns().stream()
@@ -76,7 +78,7 @@ public class EntitySpawnManagerImpl implements EntitySpawnManager {
                                 return builderDispatcher.createEntity(c)
                                         .doOnNext(go -> log.info("Entity created: entityId={}", go.getId()))
                                         .publishOn(worldScheduler)
-                                        .doOnNext(GameObject::start)
+                                        .doOnNext(this::registerEntity)
                                         .doOnError(e -> log.error("Failed to create entity {}: {}", task.getEntityId(), e.getMessage()))
                                         .onErrorResume(e -> Mono.empty())  // 跳过失败实体
                                         .then();
@@ -91,8 +93,9 @@ public class EntitySpawnManagerImpl implements EntitySpawnManager {
         log.info("handleSpawnResult: spawns={}, despawns={}",
                 result.spawns().size(), result.despawns().size());
 
+        // 销毁实体前先注销
         for (String id : result.despawns()) {
-            entityManager.findByEntityId(id).ifPresent(GameObject::destroy);
+            unregisterEntity(id);
         }
         for (SpawnTask task : result.spawns()) {
             log.info("Creating entity from task: entityId={}, type={}", task.getEntityId(), task.getEntityType());
@@ -101,9 +104,22 @@ public class EntitySpawnManagerImpl implements EntitySpawnManager {
                     task.getEntityId(), task.getEntityRid(), task.getEntityType(),
                     world, task.getPrefabPath(), task.getPosition(), task.getRotation());
              builderDispatcher.createEntity(ctx)
-                    .doOnNext(GameObject::start)
+                    .doOnNext(this::registerEntity)
                     .subscribe(go -> {}, err -> log.error("Create entity failed: {}", task.getEntityId(), err));
         }
+    }
+
+    private void unregisterEntity(String id) {
+        var go = entityManager.unregister(id);  // 确保业务索引移除
+        if(go != null){
+            go.destroy();
+        }
+    }
+
+    private void registerEntity(GameObject gameObject) {
+        gameObject.start();
+        Entity entity = gameObject.requireComponent(Entity.class);
+        entityManager.register(entity);
     }
 
     @Override
@@ -126,7 +142,7 @@ public class EntitySpawnManagerImpl implements EntitySpawnManager {
         }
         Set<String> ids = entityManager.allEntityIds();
         for (String id : ids) {
-            entityManager.findByEntityId(id).ifPresent(GameObject::destroy);
+            unregisterEntity(id);
         }
     }
 

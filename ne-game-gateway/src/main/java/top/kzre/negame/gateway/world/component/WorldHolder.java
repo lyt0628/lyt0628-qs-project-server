@@ -3,19 +3,21 @@ package top.kzre.negame.gateway.world.component;
 import icu.lyt0628.qs.core.ComponentBase;
 import lombok.Getter;
 import lombok.Setter;
+import reactor.core.Disposable;
+import reactor.core.publisher.Flux;
+import top.kzre.neframework.envelope.PushStream;
+import top.kzre.negame.worldgrpc.proto.WorldEvent;
 
-/**
- * 挂载在网关 Entity 上的组件，存储玩家当前所在世界的 ID。
- * 在进入世界成功后设置，离开世界时清除。
- */
-@Setter
-@Getter
 public class WorldHolder extends ComponentBase {
+    @Getter @Setter
     private String worldId;
+    @Getter @Setter
+    private Flux<WorldEvent> worldEventStream;
+    @Getter @Setter
+    private Disposable worldEventSubscription;
+    @Getter @Setter
+    private PushStream worldPushStream;
 
-    /**
-     * 便捷方法：判断玩家是否已进入世界
-     */
     public boolean isInWorld() {
         return worldId != null && !worldId.isBlank();
     }

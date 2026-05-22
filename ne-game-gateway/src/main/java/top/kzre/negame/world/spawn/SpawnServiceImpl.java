@@ -263,7 +263,7 @@ public class SpawnServiceImpl extends ComponentBase implements SpawnService, Ent
     private Mono<Void> notifyClientSpawnEntity(SpawnTask entity) {
         RegisteredRequestSender sender = client.requireComponent(RequestSenderHolder.class).getSender();
 
-        var build = top.kzre.negame.messages.model.entity.v1.EntitySnapshot.newBuilder()
+        var build = top.kzre.negame.messages.model.entity.v1.EntityData.newBuilder()
                 .setEntityId(entity.getEntityId())
                 .setEntityRid(entity.getEntityRid())
                 .setPrefab(entity.getPrefabPath())

@@ -11,6 +11,7 @@ import top.kzre.negame.messages.MessageType;
 import top.kzre.negame.messages.msg.auth.v1.TokenValidateRequest;
 import top.kzre.negame.messages.msg.auth.v1.TokenValidateResponse;
 
+
 @Slf4j
 @EnvelopeHandler(messageType = MessageType.CS_VALIDATE_TOKEN, mapperClass = TokenValidateRequestHandler.class)
 public class TokenValidateRequestHandler implements

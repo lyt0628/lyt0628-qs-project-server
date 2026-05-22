@@ -37,4 +37,6 @@ public interface GameObject {
     boolean enabled();
 
     Transform getTransform();
+
+    boolean isDestroyed();
 }

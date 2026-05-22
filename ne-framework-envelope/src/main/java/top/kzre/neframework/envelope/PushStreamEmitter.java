@@ -1,9 +1,11 @@
 package top.kzre.neframework.envelope;
 
 import io.netty.channel.ChannelHandlerContext;
+import lombok.extern.slf4j.Slf4j;
 import top.kzre.neframework.envelope.constant.EnvelopeFlags;
 import top.kzre.neframework.envelope.protocol.Envelope;
 
+@Slf4j
 public class PushStreamEmitter implements PushStream {
     private final ChannelHandlerContext ctx;
     private final int messageType;
@@ -17,6 +19,7 @@ public class PushStreamEmitter implements PushStream {
     @Override
     public void push(byte[] payload) {
         if (!ctx.channel().isActive()) {
+
             throw new IllegalStateException("Connection closed, cannot push progress");
         }
         Envelope env = new Envelope(messageType, payload);

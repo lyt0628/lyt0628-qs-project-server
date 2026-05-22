@@ -61,7 +61,7 @@ public class WorldInstanceBuilder {
     public WorldInstanceImpl build() {
         boolean aoiEnabled = aoiConfig != null && aoiConfig.isEnabled();
         float aoiRadius = aoiConfig != null ? aoiConfig.getRadius() : 0f;
-
+        long aoiIntervalMs = aoiConfig != null ? aoiConfig.getIntervalMs() : 200;
         return new WorldInstanceImpl(
                 gameWorld,
                 timeStepMs,
@@ -71,6 +71,7 @@ public class WorldInstanceBuilder {
                 aoiEnabled,
                 aoiRadius,
                 componentTypeRegistry,
+                aoiIntervalMs,
                 baseSpawnSources
         );
     }

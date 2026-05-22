@@ -13,6 +13,10 @@ public interface EntitySpawnManager {
     Mono<Void> flushAsync(List<Vector3> concernPositions);
 
     void reset();
+
+    /**
+     * 销毁所有实体，在世界销毁前调用
+     */
     void destroyAllEntities();
     void addSpawnSource(SpawnSource source);
     void removeSpawnSource(SpawnSource source);

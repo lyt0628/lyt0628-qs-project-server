@@ -38,8 +38,6 @@ public class PrefabEntityBuilder implements EntityBuilder {
                     // 2. 添加业务标识组件
                     Entity entity = new Entity(context.entityId(), context.entityRid(), context.entityType());
                     go.addComponent(entity);
-                    // 3. 启动实体（注册到 EntityManager）
-                    go.start();
                     return go;
                 })
                 .publishOn(worldScheduler); // 确保上面 Callable 及后续操作在世界线程执行
