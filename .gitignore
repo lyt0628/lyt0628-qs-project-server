@@ -36,3 +36,8 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# for protobuf generate files
+ne-game-messages/src/main/java/top/kzre/negame/messages/
+# for grpc generate files
+**/ne-game-*-grpc/src/main/java/top/kzre/negame/*/proto/
