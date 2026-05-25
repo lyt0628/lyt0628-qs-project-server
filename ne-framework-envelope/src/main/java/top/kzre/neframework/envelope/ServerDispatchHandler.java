@@ -88,7 +88,7 @@ public class ServerDispatchHandler extends ChannelInboundHandlerAdapter {
                         Envelope respEnv = new Envelope(messageType, body);
                         sendResponse(envelope, session, respEnv, ctx);
                     },
-                    error -> log.error("Handler error for messageType={}", messageType, error)
+                    error -> log.error("Handler error for messageType={}, stackTrack={}", messageType, error.getStackTrace())
             );
         } else if (entry.streamHandler != null) {
             Flux<Object> flux = entry.streamHandler.handle(requestObj, context);

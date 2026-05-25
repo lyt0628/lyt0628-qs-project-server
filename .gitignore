@@ -41,3 +41,9 @@ build/
 ne-game-messages/src/main/java/top/kzre/negame/messages/
 # for grpc generate files
 **/ne-game-*-grpc/src/main/java/top/kzre/negame/*/proto/
+
+# 共享 proto 消息， git子模块管理
+proto/
+
+# gradle 缓存
+.gradle/

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/buildSrc" name="buildSrc">
+                <projects>
+                  <project path="$PROJECT_DIR$/buildSrc" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/buildSrc" />
+            <option value="$PROJECT_DIR$/envelope-spring-boot-starter" />
+            <option value="$PROJECT_DIR$/ne-framework-common" />
+            <option value="$PROJECT_DIR$/ne-framework-core" />
+            <option value="$PROJECT_DIR$/ne-framework-engine" />
+            <option value="$PROJECT_DIR$/ne-framework-envelope" />
+            <option value="$PROJECT_DIR$/ne-framework-navigation" />
+            <option value="$PROJECT_DIR$/ne-framework-physics-api" />
+            <option value="$PROJECT_DIR$/ne-framework-physics-jbullet" />
+            <option value="$PROJECT_DIR$/ne-framework-resource" />
+            <option value="$PROJECT_DIR$/ne-framework-simplemessager" />
+            <option value="$PROJECT_DIR$/ne-framework-terrain" />
+            <option value="$PROJECT_DIR$/ne-game-abstraction" />
+            <option value="$PROJECT_DIR$/ne-game-core" />
+            <option value="$PROJECT_DIR$/ne-game-gateway" />
+            <option value="$PROJECT_DIR$/ne-game-messages" />
+            <option value="$PROJECT_DIR$/ne-game-service-auth" />
+            <option value="$PROJECT_DIR$/ne-game-service-auth-grpc" />
+            <option value="$PROJECT_DIR$/ne-game-service-inventory-grpc" />
+            <option value="$PROJECT_DIR$/ne-game-service-player" />
+            <option value="$PROJECT_DIR$/ne-game-service-player-grpc" />
+            <option value="$PROJECT_DIR$/ne-game-service-world" />
+            <option value="$PROJECT_DIR$/ne-game-service-world-grpc" />
+            <option value="$PROJECT_DIR$/ne-game-service-world-player-snapshot-persistence" />
+            <option value="$PROJECT_DIR$/qs-game-repository" />
+            <option value="$PROJECT_DIR$/qs-hierarchyconfigurer" />
+            <option value="$PROJECT_DIR$/qs-http" />
+            <option value="$PROJECT_DIR$/qs-image" />
+            <option value="$PROJECT_DIR$/qs-jfbx" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
