@@ -17,6 +17,7 @@ public class PlayerInventoryActionServiceImpl implements PlayerInventoryActionSe
 
     private final PlayerInventoryService playerInventoryService;
     private final PropFactoryFacade propFactoryFacade;
+
     public PlayerInventoryActionServiceImpl(PlayerInventoryService playerInventoryService, PropFactoryFacade propFactoryFacade) {
         this.playerInventoryService = playerInventoryService;
         this.propFactoryFacade = propFactoryFacade;
@@ -25,8 +26,8 @@ public class PlayerInventoryActionServiceImpl implements PlayerInventoryActionSe
     @Override
     public Mono<Void> dropItem(Entity client, String itemId, int amount) {
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         log.info("[InventoryAction] dropItem requested: playerId={}, itemId={}, amount={}", playerId, itemId, amount);

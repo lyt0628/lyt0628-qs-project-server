@@ -15,6 +15,7 @@ public class UntilDefeatStoryPoint extends StoryPoint {
      * 需要被击败的目标实体 id
      */
     private List<String> targetIds = new ArrayList<>();
+
     @Override
     public StoryPointType getType() {
         return StoryPointType.UNTIL_DEFEAT;

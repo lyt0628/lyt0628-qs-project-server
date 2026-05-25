@@ -7,6 +7,7 @@ import java.util.function.Supplier;
 
 public interface Entity {
     String getId();
+
     @Deprecated
     <T> Mono<T> getComponentReactively(Class<T> clz);
 
@@ -14,26 +15,33 @@ public interface Entity {
      * 包含有这个类型的组件吗
      */
     <T> boolean containsComponent(Class<T> clz);
+
     /**
      * 同时提供非响应式接口，来提高灵活度，
      * 当然，复杂计算绝对不能提供非响应式接口
      */
 
     <T> T requireComponent(Class<T> clz);
-    <T>Optional<T> findComponent(Class<T> clz);
-    void  addComponent(Component component);
+
+    <T> Optional<T> findComponent(Class<T> clz);
+
+    void addComponent(Component component);
 
     /**
      * 退出大世界的时候应该销毁所有大世界相关组件
      */
     void destroyComponent(Component component);
+
     void start();
+
     void destroy();
 
     void enable();
+
     void disable();
 
     boolean started();
+
     boolean enabled();
 
     default <T> ContextEvent<T> eventOf(T event) {

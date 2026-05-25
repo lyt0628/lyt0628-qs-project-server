@@ -19,11 +19,11 @@ public class MeshHolder extends ObjectBehaviourBase {
 
     private Mesh mesh;
 
-    public MeshHolder(MeshModel model){
+    public MeshHolder(MeshModel model) {
         this.meshModel = model;
     }
 
-    public MeshHolder(){
+    public MeshHolder() {
 
         Vector3[] cubeVertices = {
                 new Vector3(-0.001f, -0.001f, -0.001f),
@@ -39,17 +39,17 @@ public class MeshHolder extends ObjectBehaviourBase {
         // 立方体三角形索引 (12个三角形)
         int[] cubeIndices = {
                 // 底面
-                0, 1, 2,  0, 2, 3,
+                0, 1, 2, 0, 2, 3,
                 // 顶面
-                4, 6, 5,  4, 7, 6,
+                4, 6, 5, 4, 7, 6,
                 // 前面
-                0, 3, 7,  0, 7, 4,
+                0, 3, 7, 0, 7, 4,
                 // 后面
-                1, 5, 6,  1, 6, 2,
+                1, 5, 6, 1, 6, 2,
                 // 左面
-                0, 4, 5,  0, 5, 1,
+                0, 4, 5, 0, 5, 1,
                 // 右面
-                3, 2, 6,  3, 6, 7
+                3, 2, 6, 3, 6, 7
         };
 
 

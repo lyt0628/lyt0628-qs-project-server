@@ -1,4 +1,3 @@
-
 package top.kzre.negame.auth.security;
 
 import org.mindrot.jbcrypt.BCrypt;

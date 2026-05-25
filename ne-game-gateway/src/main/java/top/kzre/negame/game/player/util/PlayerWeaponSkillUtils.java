@@ -10,7 +10,8 @@ import top.kzre.neframework.core.Entity;
 @Slf4j
 public final class PlayerWeaponSkillUtils {
 
-    private PlayerWeaponSkillUtils() {}
+    private PlayerWeaponSkillUtils() {
+    }
 
     public static void lightAttack(Entity client) {
         PlayerCharacterUtils.getCurrentCharacter(client).ifPresentOrElse(

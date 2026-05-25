@@ -6,7 +6,7 @@ import top.kzre.neframework.core.Entity;
 
 @AllArgsConstructor
 @Data
-public class DefaultStoryPointContext implements StoryPointContext{
+public class DefaultStoryPointContext implements StoryPointContext {
     private String id;
     private String eventId;
     private Entity client;

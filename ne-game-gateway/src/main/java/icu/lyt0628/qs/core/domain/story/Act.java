@@ -18,6 +18,7 @@ public class Act extends StoryLayerBase {
         this.playerActStateRepo = playerActStateRepo;
         this.playerStoryContextRepo = playerStoryContextRepo;
     }
+
     // 退出和进入是同时发生的，但是客户端只请求退出，指针就会知道下一位了
     // 存在前一幕完成，后一幕还未开始的情况
     @Override
@@ -45,6 +46,7 @@ public class Act extends StoryLayerBase {
 
     /**
      * 考虑统一处理，逻辑上置于 exit 头部
+     *
      * @param context
      * @return
      */

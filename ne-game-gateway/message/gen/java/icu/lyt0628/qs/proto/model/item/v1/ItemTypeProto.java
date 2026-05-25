@@ -7,50 +7,55 @@ package icu.lyt0628.qs.proto.model.item.v1;
 
 @com.google.protobuf.Generated
 public final class ItemTypeProto extends com.google.protobuf.GeneratedFile {
-  private ItemTypeProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "ItemTypeProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "ItemTypeProto");
+    }
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\035model/item/v1/item_type.proto\022\023proto.m" +
-      "odel.item.v1*d\n\010ItemType\022\031\n\025ITEM_TYPE_UN" +
-      "SPECIFIED\020\000\022\024\n\020ITEM_TYPE_WEAPON\020\001\022\022\n\016ITE" +
-      "M_TYPE_PROP\020\002\022\023\n\017ITEM_TYPE_ARMOR\020\003B\250\001\n\"i" +
-      "cu.lyt0628.qs.proto.model.item.v1B\rItemT" +
-      "ypeProtoP\001\242\002\003PMI\252\002\031QS.IO.Proto.Model.Ite" +
-      "m.V1\312\002\023Proto\\Model\\Item\\V1\342\002\037Proto\\Model" +
-      "\\Item\\V1\\GPBMetadata\352\002\026Proto::Model::Ite" +
-      "m::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\035model/item/v1/item_type.proto\022\023proto.m" +
+                        "odel.item.v1*d\n\010ItemType\022\031\n\025ITEM_TYPE_UN" +
+                        "SPECIFIED\020\000\022\024\n\020ITEM_TYPE_WEAPON\020\001\022\022\n\016ITE" +
+                        "M_TYPE_PROP\020\002\022\023\n\017ITEM_TYPE_ARMOR\020\003B\250\001\n\"i" +
+                        "cu.lyt0628.qs.proto.model.item.v1B\rItemT" +
+                        "ypeProtoP\001\242\002\003PMI\252\002\031QS.IO.Proto.Model.Ite" +
+                        "m.V1\312\002\023Proto\\Model\\Item\\V1\342\002\037Proto\\Model" +
+                        "\\Item\\V1\\GPBMetadata\352\002\026Proto::Model::Ite" +
+                        "m::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        descriptor.resolveAllFeaturesImmutable();
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    private ItemTypeProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

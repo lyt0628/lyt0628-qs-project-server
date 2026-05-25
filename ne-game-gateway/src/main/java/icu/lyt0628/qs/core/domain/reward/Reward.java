@@ -7,6 +7,8 @@ import icu.lyt0628.qs.model.reward.RewardType;
  */
 public interface Reward {
     RewardType type();
+
     int amount();
+
     String referenceId();
 }

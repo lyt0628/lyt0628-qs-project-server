@@ -8,8 +8,12 @@ import top.kzre.neframework.engine.GameObject;
 
 public interface CombaterAccessor {
     boolean isCombater(GameObject go);
+
     Combater getCombater(GameObject go);
+
     CombatData getCombatData(GameObject go);
+
     float getHealth(GameObject go);
+
     void takeHeal(GameObject go, Heal value);
 }

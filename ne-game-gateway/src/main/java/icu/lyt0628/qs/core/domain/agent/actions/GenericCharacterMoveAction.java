@@ -22,7 +22,7 @@ public class GenericCharacterMoveAction extends GenericAgentActionBase {
     }
 
     // 初始化方法，用于池化
-    public void reset(Vector2Interface moveDir){
+    public void reset(Vector2Interface moveDir) {
         this.moveDir = moveDir;
 
     }

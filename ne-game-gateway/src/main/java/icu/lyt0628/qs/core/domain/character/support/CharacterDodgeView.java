@@ -42,25 +42,18 @@ public class CharacterDodgeView extends ObjectBehaviourBase
     public static final String STATE_DODGE = "STATE_DODGE";
     public static final String EVENT_DODGE = "EVENT_DODGE";
     public static final String EVENT_DODGE_END = "EVENT_DODGE_END";
-
-
-    private StateMachine<String, String> stateMachine;
-    private KinematicCharacterController characterController;
-
-
     /**
      * 方向误差，如果与 四向 差距小于这个角度的话，就直接简化为四向
      */
     private static final float DIRECTION_ERROR = 15;
-
     /**
      * 翻滚的速度，矢量, 相对于世界座标系
      */
     public Vector2Interface velocity;
-
     public float dodgeTime = 1;
     public float stopTime = 0.5f;
-
+    private StateMachine<String, String> stateMachine;
+    private KinematicCharacterController characterController;
     /**
      * 翻滚开始到现在进行的时间，用于进行无敌状态时间判定
      * 翻滚时长和速度不一样，但是无敌时间应该是固定的，不可能整个翻滚都是无敌的
@@ -73,39 +66,39 @@ public class CharacterDodgeView extends ObjectBehaviourBase
     /**
      * 判断当前是否处于翻滚状态
      */
-    public boolean isDodging(){
-        if(stateMachine == null) return false;
+    public boolean isDodging() {
+        if (stateMachine == null) return false;
         return Objects.equals(stateMachine.getState().getId(), STATE_DODGE);
     }
 
-    public void dodge(){
+    public void dodge() {
         stateMachine.sendEvent(Mono.just(MessageBuilder
                 .withPayload(CharacterDodgeView.EVENT_DODGE).build())).subscribe();
     }
 
     @Override
     public void update() {
-        if(stateMachine == null){
+        if (stateMachine == null) {
             return;
         }
         State<String, String> state = stateMachine.getState();
-        if(state ==null){
+        if (state == null) {
             return;
         }
         String s = state.getId();
-        if(Objects.equals(s, STATE_DODGE)){
-            log.info("state={}, elapsedTime={}, velocity={}",STATE_DODGE, elapsedTime,dodgeVelocity);
+        if (Objects.equals(s, STATE_DODGE)) {
+            log.info("state={}, elapsedTime={}, velocity={}", STATE_DODGE, elapsedTime, dodgeVelocity);
             GameWorld world = getGameObject().getWorld();
             float dt = world.getDeltaTime();
             elapsedTime += dt;
 
-            if(elapsedTime < dodgeTime){
+            if (elapsedTime < dodgeTime) {
                 characterController.setMoveDirection(dodgeVelocity.scale(dt));
-            }else {
+            } else {
                 characterController.setMoveDirection(Vector3.zero);
             }
 
-            if(elapsedTime > dodgeTime + stopTime){
+            if (elapsedTime > dodgeTime + stopTime) {
                 stateMachine.sendEvent(Mono.just(MessageBuilder
                         .withPayload(EVENT_DODGE_END).build())).subscribe();
             }
@@ -149,7 +142,7 @@ public class CharacterDodgeView extends ObjectBehaviourBase
     @Override
     public void stateEntered(State<String, String> state) {
         String s = state.getId();
-        if(Objects.equals(s, STATE_DODGE)){
+        if (Objects.equals(s, STATE_DODGE)) {
             elapsedTime = 0;
             processDirection();
         }
@@ -158,14 +151,13 @@ public class CharacterDodgeView extends ObjectBehaviourBase
     /**
      * 预处理翻滚方向
      */
-    private void processDirection(){
+    private void processDirection() {
         log.info("processDirection, velocity={}", velocity);
         // 将属性值加载成状态值
         dodgeVelocity = new Vector3(velocity.getX(), 0, velocity.getY());
         Transform transform = getGameObject().getTransform();
 
-        if (dodgeVelocity.magnitude() < 0.001f)
-        {
+        if (dodgeVelocity.magnitude() < 0.001f) {
             dodgeVelocity = Vector3.zero;
             return;
         }
@@ -191,14 +183,14 @@ public class CharacterDodgeView extends ObjectBehaviourBase
             return;
         }
 
-        if(Math.abs(angleF) < 90) // 偏向前的翻滚直接纠正旋转
+        if (Math.abs(angleF) < 90) // 偏向前的翻滚直接纠正旋转
         {
             var r = Quaternion.lookRotation(dodgeVelocity, Vector3.up);
             transform.setRotation(r);
         }
 
         // 向后翻滚直接简化成一个方向
-        dodgeVelocity =  forward.scale(-1 * dodgeVelocity.magnitude());
+        dodgeVelocity = forward.scale(-1 * dodgeVelocity.magnitude());
     }
 
     @Override

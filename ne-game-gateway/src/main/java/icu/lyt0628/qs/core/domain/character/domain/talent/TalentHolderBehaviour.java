@@ -6,6 +6,6 @@ import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 @Setter
 @Getter
-public class TalentHolderBehaviour extends ObjectBehaviourBase implements TalentHolder{
+public class TalentHolderBehaviour extends ObjectBehaviourBase implements TalentHolder {
     private Talent talent;
 }

@@ -7,6 +7,7 @@ public interface StoryPointContext {
      * 获取故事点所属的事件id
      */
     String getEventId();
+
     /**
      * 当前故事故事点的id
      */

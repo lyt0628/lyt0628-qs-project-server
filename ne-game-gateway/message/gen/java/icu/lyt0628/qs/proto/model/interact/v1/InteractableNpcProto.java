@@ -7,81 +7,85 @@ package icu.lyt0628.qs.proto.model.interact.v1;
 
 @com.google.protobuf.Generated
 public final class InteractableNpcProto extends com.google.protobuf.GeneratedFile {
-  private InteractableNpcProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "InteractableNpcProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_interact_v1_Interaction_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_interact_v1_Interaction_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_interact_v1_Interaction_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_interact_v1_InteractableNpc_descriptor;
-  static final 
+            internal_static_proto_model_interact_v1_Interaction_fieldAccessorTable;
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_interact_v1_InteractableNpc_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_interact_v1_InteractableNpc_fieldAccessorTable;
+            internal_static_proto_model_interact_v1_InteractableNpc_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n(model/interact/v1/interactable_npc.pro" +
-      "to\022\027proto.model.interact.v1\"\344\001\n\013Interact" +
-      "ion\0229\n\004type\030\001 \001(\0162%.proto.model.interact" +
-      ".v1.InteractTypeR\004type\022\026\n\006repeat\030\002 \001(\010R\006" +
-      "repeat\022!\n\014repeat_limit\030\003 \001(\005R\013repeatLimi" +
-      "t\022\030\n\007persist\030\004 \001(\010R\007persist\022\034\n\treference" +
-      "\030\005 \001(\tR\treference\022\016\n\002id\030\n \001(\tR\002id\022\027\n\007nex" +
-      "t_id\030\013 \001(\tR\006nextId\"[\n\017InteractableNpc\022H\n" +
-      "\014interactions\030\005 \003(\0132$.proto.model.intera" +
-      "ct.v1.InteractionR\014interactions*`\n\014Inter" +
-      "actType\022\035\n\031INTERACT_TYPE_UNSPECIFIED\020\000\022\030" +
-      "\n\024INTERACT_TYPE_DIALOG\020\001\022\027\n\023INTERACT_TYP" +
-      "E_EVENT\020\002B\303\001\n&icu.lyt0628.qs.proto.model" +
-      ".interact.v1B\024InteractableNpcProtoP\001\242\002\003P" +
-      "MI\252\002\035QS.IO.Proto.Model.Interact.V1\312\002\027Pro" +
-      "to\\Model\\Interact\\V1\342\002#Proto\\Model\\Inter" +
-      "act\\V1\\GPBMetadata\352\002\032Proto::Model::Inter" +
-      "act::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_model_interact_v1_Interaction_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_interact_v1_Interaction_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_interact_v1_Interaction_descriptor,
-        new java.lang.String[] { "Type", "Repeat", "RepeatLimit", "Persist", "Reference", "Id", "NextId", });
-    internal_static_proto_model_interact_v1_InteractableNpc_descriptor =
-      getDescriptor().getMessageType(1);
-    internal_static_proto_model_interact_v1_InteractableNpc_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_interact_v1_InteractableNpc_descriptor,
-        new java.lang.String[] { "Interactions", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "InteractableNpcProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n(model/interact/v1/interactable_npc.pro" +
+                        "to\022\027proto.model.interact.v1\"\344\001\n\013Interact" +
+                        "ion\0229\n\004type\030\001 \001(\0162%.proto.model.interact" +
+                        ".v1.InteractTypeR\004type\022\026\n\006repeat\030\002 \001(\010R\006" +
+                        "repeat\022!\n\014repeat_limit\030\003 \001(\005R\013repeatLimi" +
+                        "t\022\030\n\007persist\030\004 \001(\010R\007persist\022\034\n\treference" +
+                        "\030\005 \001(\tR\treference\022\016\n\002id\030\n \001(\tR\002id\022\027\n\007nex" +
+                        "t_id\030\013 \001(\tR\006nextId\"[\n\017InteractableNpc\022H\n" +
+                        "\014interactions\030\005 \003(\0132$.proto.model.intera" +
+                        "ct.v1.InteractionR\014interactions*`\n\014Inter" +
+                        "actType\022\035\n\031INTERACT_TYPE_UNSPECIFIED\020\000\022\030" +
+                        "\n\024INTERACT_TYPE_DIALOG\020\001\022\027\n\023INTERACT_TYP" +
+                        "E_EVENT\020\002B\303\001\n&icu.lyt0628.qs.proto.model" +
+                        ".interact.v1B\024InteractableNpcProtoP\001\242\002\003P" +
+                        "MI\252\002\035QS.IO.Proto.Model.Interact.V1\312\002\027Pro" +
+                        "to\\Model\\Interact\\V1\342\002#Proto\\Model\\Inter" +
+                        "act\\V1\\GPBMetadata\352\002\032Proto::Model::Inter" +
+                        "act::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_model_interact_v1_Interaction_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_interact_v1_Interaction_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_interact_v1_Interaction_descriptor,
+                new java.lang.String[]{"Type", "Repeat", "RepeatLimit", "Persist", "Reference", "Id", "NextId",});
+        internal_static_proto_model_interact_v1_InteractableNpc_descriptor =
+                getDescriptor().getMessageType(1);
+        internal_static_proto_model_interact_v1_InteractableNpc_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_interact_v1_InteractableNpc_descriptor,
+                new java.lang.String[]{"Interactions",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private InteractableNpcProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

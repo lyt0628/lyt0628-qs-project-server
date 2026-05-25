@@ -1,7 +1,4 @@
-
-
-
-行为视图(Behaviour View)：角色状态 
+行为视图(Behaviour View)：角色状态
 行为模组(Behaviour Module)：向外部提供对角色进行控制的能力
 通用角色(Generic Character): 玩家控制的角色，定义的玩家角色的数据和行为等信息
 

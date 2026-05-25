@@ -7,40 +7,50 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface LoginReqOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.LoginReq)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.LoginReq)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required string phone = 1 [json_name = "phone"];</code>
-   * @return Whether the phone field is set.
-   */
-  boolean hasPhone();
-  /**
-   * <code>required string phone = 1 [json_name = "phone"];</code>
-   * @return The phone.
-   */
-  java.lang.String getPhone();
-  /**
-   * <code>required string phone = 1 [json_name = "phone"];</code>
-   * @return The bytes for phone.
-   */
-  com.google.protobuf.ByteString
-      getPhoneBytes();
+    /**
+     * <code>required string phone = 1 [json_name = "phone"];</code>
+     *
+     * @return Whether the phone field is set.
+     */
+    boolean hasPhone();
 
-  /**
-   * <code>required string password = 2 [json_name = "password"];</code>
-   * @return Whether the password field is set.
-   */
-  boolean hasPassword();
-  /**
-   * <code>required string password = 2 [json_name = "password"];</code>
-   * @return The password.
-   */
-  java.lang.String getPassword();
-  /**
-   * <code>required string password = 2 [json_name = "password"];</code>
-   * @return The bytes for password.
-   */
-  com.google.protobuf.ByteString
-      getPasswordBytes();
+    /**
+     * <code>required string phone = 1 [json_name = "phone"];</code>
+     *
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+
+    /**
+     * <code>required string phone = 1 [json_name = "phone"];</code>
+     *
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+    getPhoneBytes();
+
+    /**
+     * <code>required string password = 2 [json_name = "password"];</code>
+     *
+     * @return Whether the password field is set.
+     */
+    boolean hasPassword();
+
+    /**
+     * <code>required string password = 2 [json_name = "password"];</code>
+     *
+     * @return The password.
+     */
+    java.lang.String getPassword();
+
+    /**
+     * <code>required string password = 2 [json_name = "password"];</code>
+     *
+     * @return The bytes for password.
+     */
+    com.google.protobuf.ByteString
+    getPasswordBytes();
 }

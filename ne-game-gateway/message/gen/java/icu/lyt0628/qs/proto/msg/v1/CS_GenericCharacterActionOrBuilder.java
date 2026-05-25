@@ -7,80 +7,98 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface CS_GenericCharacterActionOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_GenericCharacterAction)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_GenericCharacterAction)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return Whether the entityId field is set.
-   */
-  boolean hasEntityId();
-  /**
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The entityId.
-   */
-  java.lang.String getEntityId();
-  /**
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The bytes for entityId.
-   */
-  com.google.protobuf.ByteString
-      getEntityIdBytes();
+    /**
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return Whether the entityId field is set.
+     */
+    boolean hasEntityId();
 
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterAction action = 2 [json_name = "action"];</code>
-   * @return Whether the action field is set.
-   */
-  boolean hasAction();
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterAction action = 2 [json_name = "action"];</code>
-   * @return The action.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.GenericCharacterAction getAction();
+    /**
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The entityId.
+     */
+    java.lang.String getEntityId();
 
-  /**
-   * <code>repeated string target_ids = 5 [json_name = "targetIds"];</code>
-   * @return A list containing the targetIds.
-   */
-  java.util.List<java.lang.String>
-      getTargetIdsList();
-  /**
-   * <code>repeated string target_ids = 5 [json_name = "targetIds"];</code>
-   * @return The count of targetIds.
-   */
-  int getTargetIdsCount();
-  /**
-   * <code>repeated string target_ids = 5 [json_name = "targetIds"];</code>
-   * @param index The index of the element to return.
-   * @return The targetIds at the given index.
-   */
-  java.lang.String getTargetIds(int index);
-  /**
-   * <code>repeated string target_ids = 5 [json_name = "targetIds"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the targetIds at the given index.
-   */
-  com.google.protobuf.ByteString
-      getTargetIdsBytes(int index);
+    /**
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The bytes for entityId.
+     */
+    com.google.protobuf.ByteString
+    getEntityIdBytes();
 
-  /**
-   * <pre>
-   * 使用技能的阶段，简单分为 触发和提交，提交用于提交攻击判定结果，现阶段使用客户端检测用
-   * 后面完全使用服务器检测就废弃了
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.UseWeaponSkillStage skill_stage = 50 [json_name = "skillStage"];</code>
-   * @return Whether the skillStage field is set.
-   */
-  boolean hasSkillStage();
-  /**
-   * <pre>
-   * 使用技能的阶段，简单分为 触发和提交，提交用于提交攻击判定结果，现阶段使用客户端检测用
-   * 后面完全使用服务器检测就废弃了
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.UseWeaponSkillStage skill_stage = 50 [json_name = "skillStage"];</code>
-   * @return The skillStage.
-   */
-  icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStage getSkillStage();
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacterAction action = 2 [json_name = "action"];</code>
+     *
+     * @return Whether the action field is set.
+     */
+    boolean hasAction();
+
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacterAction action = 2 [json_name = "action"];</code>
+     *
+     * @return The action.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterAction getAction();
+
+    /**
+     * <code>repeated string target_ids = 5 [json_name = "targetIds"];</code>
+     *
+     * @return A list containing the targetIds.
+     */
+    java.util.List<java.lang.String>
+    getTargetIdsList();
+
+    /**
+     * <code>repeated string target_ids = 5 [json_name = "targetIds"];</code>
+     *
+     * @return The count of targetIds.
+     */
+    int getTargetIdsCount();
+
+    /**
+     * <code>repeated string target_ids = 5 [json_name = "targetIds"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The targetIds at the given index.
+     */
+    java.lang.String getTargetIds(int index);
+
+    /**
+     * <code>repeated string target_ids = 5 [json_name = "targetIds"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the targetIds at the given index.
+     */
+    com.google.protobuf.ByteString
+    getTargetIdsBytes(int index);
+
+    /**
+     * <pre>
+     * 使用技能的阶段，简单分为 触发和提交，提交用于提交攻击判定结果，现阶段使用客户端检测用
+     * 后面完全使用服务器检测就废弃了
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.UseWeaponSkillStage skill_stage = 50 [json_name = "skillStage"];</code>
+     *
+     * @return Whether the skillStage field is set.
+     */
+    boolean hasSkillStage();
+
+    /**
+     * <pre>
+     * 使用技能的阶段，简单分为 触发和提交，提交用于提交攻击判定结果，现阶段使用客户端检测用
+     * 后面完全使用服务器检测就废弃了
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.UseWeaponSkillStage skill_stage = 50 [json_name = "skillStage"];</code>
+     *
+     * @return The skillStage.
+     */
+    icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStage getSkillStage();
 }

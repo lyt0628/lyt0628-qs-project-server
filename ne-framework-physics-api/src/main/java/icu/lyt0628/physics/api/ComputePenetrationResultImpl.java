@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
-public class ComputePenetrationResultImpl implements ComputePenetrationResult{
+public class ComputePenetrationResultImpl implements ComputePenetrationResult {
     private boolean isPenetration;
     private Vector3 direction;
     private float distance;

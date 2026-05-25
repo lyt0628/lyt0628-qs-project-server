@@ -12,6 +12,10 @@ import org.springframework.data.mongodb.core.mapping.Document;
 @Data
 @Document
 public class PlayerCharacter {
+    /**
+     * 玩家装备，只记录防具的部分.
+     */
+    GenericCharacterEquipment equipment;
     @Id
     private String id;
     /**
@@ -26,18 +30,12 @@ public class PlayerCharacter {
      * 等级
      */
     private int level;
-
     /**
      * 经验值
      */
     private int exp;
-
     /**
      * 角色的天赋加点
      */
     private Talent talent;
-    /**
-     * 玩家装备，只记录防具的部分.
-     */
-    GenericCharacterEquipment equipment;
 }

@@ -12,7 +12,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class DialogPerformance extends Performance{
+public class DialogPerformance extends Performance {
 
     private String dialogId;
 

@@ -9,5 +9,6 @@ public interface EntityRepo extends ReactiveMongoRepository<Entity, String> {
     // 故事线进度中用的是记录 id
 
     Flux<Entity> findByType(String tag);
+
     Flux<Entity> findByPrefab(String prefab);
 }

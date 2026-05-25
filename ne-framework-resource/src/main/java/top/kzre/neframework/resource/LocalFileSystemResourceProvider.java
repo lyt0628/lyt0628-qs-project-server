@@ -18,7 +18,7 @@ import java.nio.file.Paths;
  * 本地文件系统的资源加载
  */
 @Slf4j
-public class LocalFileSystemResourceProvider implements ResourceProvider{
+public class LocalFileSystemResourceProvider implements ResourceProvider {
     private static final String BASE_PATH = "D:\\qs-server\\qs-project\\qs-netty\\resources";
     private final ImageReader raw16pcImageReader;
 

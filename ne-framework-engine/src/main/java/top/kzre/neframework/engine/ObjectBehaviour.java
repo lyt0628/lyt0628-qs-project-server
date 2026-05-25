@@ -5,10 +5,16 @@ package top.kzre.neframework.engine;
  */
 public interface ObjectBehaviour {
     void start();
+
     void update();
+
     void onDestroy();
+
     void enable();
+
     void disable();
+
     GameObject getGameObject();
+
     boolean enabled();
 }

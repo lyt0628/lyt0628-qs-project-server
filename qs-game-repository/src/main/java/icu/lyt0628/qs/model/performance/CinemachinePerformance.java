@@ -12,7 +12,7 @@ import java.util.List;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class CinemachinePerformance  extends Performance{
+public class CinemachinePerformance extends Performance {
     private List<EntityBinding> entityBindings = new ArrayList<>();
     private List<ContextBinding> contextBindings = new ArrayList<>();
     // 其他需要绑定的对象，都以对上面绑定引用的形式获取

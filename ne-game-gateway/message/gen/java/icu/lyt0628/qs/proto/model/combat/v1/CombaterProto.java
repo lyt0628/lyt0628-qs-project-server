@@ -7,63 +7,67 @@ package icu.lyt0628.qs.proto.model.combat.v1;
 
 @com.google.protobuf.Generated
 public final class CombaterProto extends com.google.protobuf.GeneratedFile {
-  private CombaterProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CombaterProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_combat_v1_Combater_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_combat_v1_Combater_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_combat_v1_Combater_fieldAccessorTable;
+            internal_static_proto_model_combat_v1_Combater_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\036model/combat/v1/combater.proto\022\025proto." +
-      "model.combat.v1\"\271\001\n\010Combater\022\026\n\006health\030\001" +
-      " \001(\002R\006health\022\022\n\004mana\030\002 \001(\002R\004mana\022!\n\014atta" +
-      "ck_power\030\003 \001(\002R\013attackPower\022\037\n\013magic_pow" +
-      "er\030\004 \001(\002R\nmagicPower\022\030\n\007defence\030\005 \001(\002R\007d" +
-      "efence\022#\n\rmagic_defence\030\006 \001(\002R\014magicDefe" +
-      "nceB\262\001\n$icu.lyt0628.qs.proto.model.comba" +
-      "t.v1B\rCombaterProtoP\001\242\002\003PMC\252\002\033QS.IO.Prot" +
-      "o.Model.Combat.V1\312\002\025Proto\\Model\\Combat\\V" +
-      "1\342\002!Proto\\Model\\Combat\\V1\\GPBMetadata\352\002\030" +
-      "Proto::Model::Combat::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_model_combat_v1_Combater_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_combat_v1_Combater_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_combat_v1_Combater_descriptor,
-        new java.lang.String[] { "Health", "Mana", "AttackPower", "MagicPower", "Defence", "MagicDefence", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CombaterProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\036model/combat/v1/combater.proto\022\025proto." +
+                        "model.combat.v1\"\271\001\n\010Combater\022\026\n\006health\030\001" +
+                        " \001(\002R\006health\022\022\n\004mana\030\002 \001(\002R\004mana\022!\n\014atta" +
+                        "ck_power\030\003 \001(\002R\013attackPower\022\037\n\013magic_pow" +
+                        "er\030\004 \001(\002R\nmagicPower\022\030\n\007defence\030\005 \001(\002R\007d" +
+                        "efence\022#\n\rmagic_defence\030\006 \001(\002R\014magicDefe" +
+                        "nceB\262\001\n$icu.lyt0628.qs.proto.model.comba" +
+                        "t.v1B\rCombaterProtoP\001\242\002\003PMC\252\002\033QS.IO.Prot" +
+                        "o.Model.Combat.V1\312\002\025Proto\\Model\\Combat\\V" +
+                        "1\342\002!Proto\\Model\\Combat\\V1\\GPBMetadata\352\002\030" +
+                        "Proto::Model::Combat::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_model_combat_v1_Combater_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_combat_v1_Combater_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_combat_v1_Combater_descriptor,
+                new java.lang.String[]{"Health", "Mana", "AttackPower", "MagicPower", "Defence", "MagicDefence",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private CombaterProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

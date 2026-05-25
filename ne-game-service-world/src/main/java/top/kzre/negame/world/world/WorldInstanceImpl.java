@@ -27,7 +27,10 @@ import top.kzre.negame.world.world.player.PlayerManagerImpl;
 import top.kzre.negame.worldgrpc.proto.WorldEvent;
 import top.kzre.negame.worldgrpc.proto.WorldInitialSpawnComplete;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.Queue;
 import java.util.concurrent.*;
 
 @Slf4j
@@ -39,15 +42,13 @@ public class WorldInstanceImpl implements WorldInstance {
     private final SpawnPipeline spawnPipeline;          // 替代原来的多个生成源字段
     private final WorldThreadScheduler worldScheduler;
     private final ScheduledExecutorService executor;
-    private ScheduledFuture<?> updateFuture;
     private final PlayerManager playerManager;
     private final AoiStrategy aoiStrategy;
-
     private final WorldSystemManagerImpl systemManager;
-
+    private final long aoiIntervalMs;
+    private ScheduledFuture<?> updateFuture;
     // AOI 频率控制
     private long lastAoiTime = 0;
-    private final long aoiIntervalMs;
 
     public WorldInstanceImpl(GameWorld gameWorld,
                              long timeStepMs,
@@ -159,7 +160,9 @@ public class WorldInstanceImpl implements WorldInstance {
         playerManager.unregister(playerId);
     }
 
-    /** 委托给生成管道 */
+    /**
+     * 委托给生成管道
+     */
     @Override
     public void addPendingPlayer(String playerId) {
         log.info("WorldInstance.addPendingPlayer: playerId={}", playerId);
@@ -182,7 +185,8 @@ public class WorldInstanceImpl implements WorldInstance {
         entitySpawnManager.flushAsync(posList)
                 .publishOn(worldScheduler)
                 .subscribe(
-                        v -> {}, // Mono<Void> 不会触发 onNext，这里留空
+                        v -> {
+                        }, // Mono<Void> 不会触发 onNext，这里留空
                         error -> log.error("Initial spawn failed for player {}", playerId, error),
                         () -> {
                             log.info("!!! performInitialSpawn onComplete START for playerId={}", playerId);
@@ -209,7 +213,9 @@ public class WorldInstanceImpl implements WorldInstance {
 
     // ==================== 死亡通知 ====================
 
-    /** 委托给生成管道 */
+    /**
+     * 委托给生成管道
+     */
     @Override
     public void onEntityDeath(String entityId) {
         spawnPipeline.onEntityDeath(entityId);
@@ -239,7 +245,7 @@ public class WorldInstanceImpl implements WorldInstance {
     }
 
     private void pushWorldEvents(boolean force) {
-        if(!force){
+        if (!force) {
             long now = gameWorld.getTimeMillis();
             if (now - lastAoiTime < aoiIntervalMs) {
                 return;   // 未到间隔，跳过本次广播

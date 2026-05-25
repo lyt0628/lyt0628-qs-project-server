@@ -21,10 +21,10 @@ public abstract class CharacterInitializerBase implements CharacterInitializer {
 
     @Override
     public Mono<Void> initialize(GameObject go) {
-        return Mono.defer(()->{
+        return Mono.defer(() -> {
             var behaviours = getBehaviourViews();
             for (BehaviourView behaviour : behaviours) {
-                if(behaviour instanceof ObjectBehaviour b){
+                if (behaviour instanceof ObjectBehaviour b) {
                     go.addComponent(b);
                 }
             }
@@ -32,7 +32,7 @@ public abstract class CharacterInitializerBase implements CharacterInitializer {
             // 应用行为模组构建
             StateMachineBuilder.Builder<String, String> stateMachineBuilder = new StateMachineBuilder.Builder<>();
             CharacterCreationContext buildCharacterContext = new CharacterCreationContextImpl(stateMachineBuilder);
-            behaviours.forEach(b-> {
+            behaviours.forEach(b -> {
                 try {
                     b.onBuildCharacter(buildCharacterContext);
                 } catch (Exception e) {
@@ -46,7 +46,7 @@ public abstract class CharacterInitializerBase implements CharacterInitializer {
             go.addComponent(new CharacterStateMachineHolder(stateMachine));
 
             var initializationContext = new CharacterInitializationContextImpl(stateMachine);
-            behaviours.forEach(b-> {
+            behaviours.forEach(b -> {
                 try {
                     b.onCharacterInitialized(initializationContext);
                 } catch (Exception e) {

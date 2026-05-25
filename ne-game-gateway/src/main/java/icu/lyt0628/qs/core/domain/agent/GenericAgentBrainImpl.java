@@ -6,15 +6,15 @@ import java.util.LinkedList;
 import java.util.List;
 
 public class GenericAgentBrainImpl implements GenericAgentBrain {
-    private final List<GenericAgentAction> actions = new LinkedList<>();
     private static final GenericAgentAction UNIT_ACTION = new UnitAction();
+    private final List<GenericAgentAction> actions = new LinkedList<>();
     private GenericAgentAction activeAction = UNIT_ACTION;
 
     private float elapsedTime = 0f;
 
     @Override
     public void addAction(GenericAgentAction action) {
-        if(action != null){
+        if (action != null) {
             actions.add(action);
         }
     }
@@ -35,15 +35,15 @@ public class GenericAgentBrainImpl implements GenericAgentBrain {
         return activeAction;
     }
 
-    private void update(GenericAgentContext context){
+    private void update(GenericAgentContext context) {
         float deltaTime = context.deltaTime();
 
         // 行动生命周期结束，检查更新
-        if(activeAction.getLifespan() < elapsedTime){
+        if (activeAction.getLifespan() < elapsedTime) {
             elapsedTime = 0f;
-            if(!actions.isEmpty()){
+            if (!actions.isEmpty()) {
                 activeAction = actions.removeFirst();
-            }else {
+            } else {
                 activeAction = UNIT_ACTION;
             }
         }

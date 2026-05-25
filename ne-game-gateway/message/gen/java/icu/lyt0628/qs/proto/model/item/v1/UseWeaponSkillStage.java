@@ -10,137 +10,142 @@ package icu.lyt0628.qs.proto.model.item.v1;
  */
 @com.google.protobuf.Generated
 public enum UseWeaponSkillStage
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <pre>
-   * 未知阶段
-   * </pre>
-   *
-   * <code>USE_WEAPON_SKILL_STAGE_UNSPECIFIED = 0;</code>
-   */
-  USE_WEAPON_SKILL_STAGE_UNSPECIFIED(0),
-  /**
-   * <pre>
-   * 开始使用武器技能
-   * </pre>
-   *
-   * <code>USE_WEAPON_SKILL_STAGE_TRIGGER = 1;</code>
-   */
-  USE_WEAPON_SKILL_STAGE_TRIGGER(1),
-  /**
-   * <pre>
-   * 提交检测结果
-   * </pre>
-   *
-   * <code>USE_WEAPON_SKILL_STAGE_COMMIT = 2;</code>
-   */
-  USE_WEAPON_SKILL_STAGE_COMMIT(2),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <pre>
+     * 未知阶段
+     * </pre>
+     *
+     * <code>USE_WEAPON_SKILL_STAGE_UNSPECIFIED = 0;</code>
+     */
+    USE_WEAPON_SKILL_STAGE_UNSPECIFIED(0),
+    /**
+     * <pre>
+     * 开始使用武器技能
+     * </pre>
+     *
+     * <code>USE_WEAPON_SKILL_STAGE_TRIGGER = 1;</code>
+     */
+    USE_WEAPON_SKILL_STAGE_TRIGGER(1),
+    /**
+     * <pre>
+     * 提交检测结果
+     * </pre>
+     *
+     * <code>USE_WEAPON_SKILL_STAGE_COMMIT = 2;</code>
+     */
+    USE_WEAPON_SKILL_STAGE_COMMIT(2),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "UseWeaponSkillStage");
-  }
-  /**
-   * <pre>
-   * 未知阶段
-   * </pre>
-   *
-   * <code>USE_WEAPON_SKILL_STAGE_UNSPECIFIED = 0;</code>
-   */
-  public static final int USE_WEAPON_SKILL_STAGE_UNSPECIFIED_VALUE = 0;
-  /**
-   * <pre>
-   * 开始使用武器技能
-   * </pre>
-   *
-   * <code>USE_WEAPON_SKILL_STAGE_TRIGGER = 1;</code>
-   */
-  public static final int USE_WEAPON_SKILL_STAGE_TRIGGER_VALUE = 1;
-  /**
-   * <pre>
-   * 提交检测结果
-   * </pre>
-   *
-   * <code>USE_WEAPON_SKILL_STAGE_COMMIT = 2;</code>
-   */
-  public static final int USE_WEAPON_SKILL_STAGE_COMMIT_VALUE = 2;
+    /**
+     * <pre>
+     * 未知阶段
+     * </pre>
+     *
+     * <code>USE_WEAPON_SKILL_STAGE_UNSPECIFIED = 0;</code>
+     */
+    public static final int USE_WEAPON_SKILL_STAGE_UNSPECIFIED_VALUE = 0;
+    /**
+     * <pre>
+     * 开始使用武器技能
+     * </pre>
+     *
+     * <code>USE_WEAPON_SKILL_STAGE_TRIGGER = 1;</code>
+     */
+    public static final int USE_WEAPON_SKILL_STAGE_TRIGGER_VALUE = 1;
+    /**
+     * <pre>
+     * 提交检测结果
+     * </pre>
+     *
+     * <code>USE_WEAPON_SKILL_STAGE_COMMIT = 2;</code>
+     */
+    public static final int USE_WEAPON_SKILL_STAGE_COMMIT_VALUE = 2;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            UseWeaponSkillStage> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<UseWeaponSkillStage>() {
+                public UseWeaponSkillStage findValueByNumber(int number) {
+                    return UseWeaponSkillStage.forNumber(number);
+                }
+            };
+    private static final UseWeaponSkillStage[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static UseWeaponSkillStage valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static UseWeaponSkillStage forNumber(int value) {
-    switch (value) {
-      case 0: return USE_WEAPON_SKILL_STAGE_UNSPECIFIED;
-      case 1: return USE_WEAPON_SKILL_STAGE_TRIGGER;
-      case 2: return USE_WEAPON_SKILL_STAGE_COMMIT;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "UseWeaponSkillStage");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<UseWeaponSkillStage>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      UseWeaponSkillStage> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<UseWeaponSkillStage>() {
-          public UseWeaponSkillStage findValueByNumber(int number) {
-            return UseWeaponSkillStage.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStageProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final UseWeaponSkillStage[] VALUES = values();
-
-  public static UseWeaponSkillStage valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private UseWeaponSkillStage(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static UseWeaponSkillStage valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private UseWeaponSkillStage(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static UseWeaponSkillStage forNumber(int value) {
+        switch (value) {
+            case 0:
+                return USE_WEAPON_SKILL_STAGE_UNSPECIFIED;
+            case 1:
+                return USE_WEAPON_SKILL_STAGE_TRIGGER;
+            case 2:
+                return USE_WEAPON_SKILL_STAGE_COMMIT;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.item.v1.UseWeaponSkillStage)
+    public static com.google.protobuf.Internal.EnumLiteMap<UseWeaponSkillStage>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStageProto.getDescriptor().getEnumType(0);
+    }
+
+    public static UseWeaponSkillStage valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.item.v1.UseWeaponSkillStage)
 }
 

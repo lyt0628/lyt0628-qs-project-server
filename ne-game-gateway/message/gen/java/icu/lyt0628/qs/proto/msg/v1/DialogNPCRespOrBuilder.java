@@ -7,21 +7,25 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface DialogNPCRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.DialogNPCResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.DialogNPCResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required .proto.model.dialog.v1.DialogNPC npc = 1 [json_name = "npc"];</code>
-   * @return Whether the npc field is set.
-   */
-  boolean hasNpc();
-  /**
-   * <code>required .proto.model.dialog.v1.DialogNPC npc = 1 [json_name = "npc"];</code>
-   * @return The npc.
-   */
-  icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC getNpc();
-  /**
-   * <code>required .proto.model.dialog.v1.DialogNPC npc = 1 [json_name = "npc"];</code>
-   */
-  icu.lyt0628.qs.proto.model.dialog.v1.DialogNPCOrBuilder getNpcOrBuilder();
+    /**
+     * <code>required .proto.model.dialog.v1.DialogNPC npc = 1 [json_name = "npc"];</code>
+     *
+     * @return Whether the npc field is set.
+     */
+    boolean hasNpc();
+
+    /**
+     * <code>required .proto.model.dialog.v1.DialogNPC npc = 1 [json_name = "npc"];</code>
+     *
+     * @return The npc.
+     */
+    icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC getNpc();
+
+    /**
+     * <code>required .proto.model.dialog.v1.DialogNPC npc = 1 [json_name = "npc"];</code>
+     */
+    icu.lyt0628.qs.proto.model.dialog.v1.DialogNPCOrBuilder getNpcOrBuilder();
 }

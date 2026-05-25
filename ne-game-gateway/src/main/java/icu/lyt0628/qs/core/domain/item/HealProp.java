@@ -18,7 +18,7 @@ import java.util.Optional;
  * 服务器的表演就只是简单的剥夺玩家行动而已
  */
 @Slf4j
-public class HealProp extends PropAdapter{
+public class HealProp extends PropAdapter {
     private final BehaviourModuleSpec module;
     private final float hpRatio;
     private final float hpDelta;
@@ -74,7 +74,8 @@ public class HealProp extends PropAdapter{
                                 )
                 )
                 .ifPresentOrElse(
-                        executed -> {}, // 操作成功，无需额外动作
+                        executed -> {
+                        }, // 操作成功，无需额外动作
                         () -> log.warn("HealProp: cannot apply effect, missing component(s) on {}", gameObject)
                 );
     }

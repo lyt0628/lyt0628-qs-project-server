@@ -7,6 +7,6 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface LoginRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.LoginResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.LoginResp)
+        com.google.protobuf.MessageOrBuilder {
 }

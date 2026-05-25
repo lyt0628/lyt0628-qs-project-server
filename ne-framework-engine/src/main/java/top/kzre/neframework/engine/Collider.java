@@ -14,9 +14,11 @@ import lombok.Setter;
 public abstract class Collider extends ObjectBehaviourBase {
 
     private final CollisionNotifier notifier = new CollisionNotifier();
-    @Getter @Setter
+    @Getter
+    @Setter
     private int collisionGroup = 1;
-    @Getter @Setter
+    @Getter
+    @Setter
     private int collisionMask = -1;
     @Getter
     private RigidBody rigidBody;

@@ -7,293 +7,347 @@ package icu.lyt0628.qs.proto.model.story.v1;
 
 @com.google.protobuf.Generated
 public interface StoryPointOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.story.v1.StoryPoint)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.story.v1.StoryPoint)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 故事点id
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  boolean hasId();
-  /**
-   * <pre>
-   * 故事点id
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The id.
-   */
-  java.lang.String getId();
-  /**
-   * <pre>
-   * 故事点id
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  com.google.protobuf.ByteString
-      getIdBytes();
+    /**
+     * <pre>
+     * 故事点id
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return Whether the id field is set.
+     */
+    boolean hasId();
 
-  /**
-   * <pre>
-   * 故事点类型
-   * </pre>
-   *
-   * <code>optional .proto.model.story.v1.StoryPoint.StoryPointType type = 2 [json_name = "type"];</code>
-   * @return Whether the type field is set.
-   */
-  boolean hasType();
-  /**
-   * <pre>
-   * 故事点类型
-   * </pre>
-   *
-   * <code>optional .proto.model.story.v1.StoryPoint.StoryPointType type = 2 [json_name = "type"];</code>
-   * @return The type.
-   */
-  icu.lyt0628.qs.proto.model.story.v1.StoryPoint.StoryPointType getType();
+    /**
+     * <pre>
+     * 故事点id
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return The id.
+     */
+    java.lang.String getId();
 
-  /**
-   * <pre>
-   * 邻接表
-   * </pre>
-   *
-   * <code>repeated string adjacent_node_ids = 3 [json_name = "adjacentNodeIds"];</code>
-   * @return A list containing the adjacentNodeIds.
-   */
-  java.util.List<java.lang.String>
-      getAdjacentNodeIdsList();
-  /**
-   * <pre>
-   * 邻接表
-   * </pre>
-   *
-   * <code>repeated string adjacent_node_ids = 3 [json_name = "adjacentNodeIds"];</code>
-   * @return The count of adjacentNodeIds.
-   */
-  int getAdjacentNodeIdsCount();
-  /**
-   * <pre>
-   * 邻接表
-   * </pre>
-   *
-   * <code>repeated string adjacent_node_ids = 3 [json_name = "adjacentNodeIds"];</code>
-   * @param index The index of the element to return.
-   * @return The adjacentNodeIds at the given index.
-   */
-  java.lang.String getAdjacentNodeIds(int index);
-  /**
-   * <pre>
-   * 邻接表
-   * </pre>
-   *
-   * <code>repeated string adjacent_node_ids = 3 [json_name = "adjacentNodeIds"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the adjacentNodeIds at the given index.
-   */
-  com.google.protobuf.ByteString
-      getAdjacentNodeIdsBytes(int index);
+    /**
+     * <pre>
+     * 故事点id
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+    getIdBytes();
 
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
-   */
-  int getInitTransformsCount();
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
-   */
-  boolean containsInitTransforms(
-      java.lang.String key);
-  /**
-   * Use {@link #getInitTransformsMap()} instead.
-   */
-  @java.lang.Deprecated
-  java.util.Map<java.lang.String, icu.lyt0628.qs.proto.model.v1.Transform>
-  getInitTransforms();
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
-   */
-  java.util.Map<java.lang.String, icu.lyt0628.qs.proto.model.v1.Transform>
-  getInitTransformsMap();
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
-   */
-  /* nullable */
-icu.lyt0628.qs.proto.model.v1.Transform getInitTransformsOrDefault(
-      java.lang.String key,
-      /* nullable */
-icu.lyt0628.qs.proto.model.v1.Transform defaultValue);
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.Transform getInitTransformsOrThrow(
-      java.lang.String key);
+    /**
+     * <pre>
+     * 故事点类型
+     * </pre>
+     *
+     * <code>optional .proto.model.story.v1.StoryPoint.StoryPointType type = 2 [json_name = "type"];</code>
+     *
+     * @return Whether the type field is set.
+     */
+    boolean hasType();
 
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
-   */
-  int getFinalTransformsCount();
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
-   */
-  boolean containsFinalTransforms(
-      java.lang.String key);
-  /**
-   * Use {@link #getFinalTransformsMap()} instead.
-   */
-  @java.lang.Deprecated
-  java.util.Map<java.lang.String, icu.lyt0628.qs.proto.model.v1.Transform>
-  getFinalTransforms();
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
-   */
-  java.util.Map<java.lang.String, icu.lyt0628.qs.proto.model.v1.Transform>
-  getFinalTransformsMap();
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
-   */
-  /* nullable */
-icu.lyt0628.qs.proto.model.v1.Transform getFinalTransformsOrDefault(
-      java.lang.String key,
-      /* nullable */
-icu.lyt0628.qs.proto.model.v1.Transform defaultValue);
-  /**
-   * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.Transform getFinalTransformsOrThrow(
-      java.lang.String key);
+    /**
+     * <pre>
+     * 故事点类型
+     * </pre>
+     *
+     * <code>optional .proto.model.story.v1.StoryPoint.StoryPointType type = 2 [json_name = "type"];</code>
+     *
+     * @return The type.
+     */
+    icu.lyt0628.qs.proto.model.story.v1.StoryPoint.StoryPointType getType();
 
-  /**
-   * <code>repeated string control_entities = 12 [json_name = "controlEntities"];</code>
-   * @return A list containing the controlEntities.
-   */
-  java.util.List<java.lang.String>
-      getControlEntitiesList();
-  /**
-   * <code>repeated string control_entities = 12 [json_name = "controlEntities"];</code>
-   * @return The count of controlEntities.
-   */
-  int getControlEntitiesCount();
-  /**
-   * <code>repeated string control_entities = 12 [json_name = "controlEntities"];</code>
-   * @param index The index of the element to return.
-   * @return The controlEntities at the given index.
-   */
-  java.lang.String getControlEntities(int index);
-  /**
-   * <code>repeated string control_entities = 12 [json_name = "controlEntities"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the controlEntities at the given index.
-   */
-  com.google.protobuf.ByteString
-      getControlEntitiesBytes(int index);
+    /**
+     * <pre>
+     * 邻接表
+     * </pre>
+     *
+     * <code>repeated string adjacent_node_ids = 3 [json_name = "adjacentNodeIds"];</code>
+     *
+     * @return A list containing the adjacentNodeIds.
+     */
+    java.util.List<java.lang.String>
+    getAdjacentNodeIdsList();
 
-  /**
-   * <pre>
-   * 如果是表演类型的故事点，表示表演的id. 这两部分还是减小耦合比较好维护
-   * </pre>
-   *
-   * <code>string performance_id = 50 [json_name = "performanceId"];</code>
-   * @return Whether the performanceId field is set.
-   */
-  boolean hasPerformanceId();
-  /**
-   * <pre>
-   * 如果是表演类型的故事点，表示表演的id. 这两部分还是减小耦合比较好维护
-   * </pre>
-   *
-   * <code>string performance_id = 50 [json_name = "performanceId"];</code>
-   * @return The performanceId.
-   */
-  java.lang.String getPerformanceId();
-  /**
-   * <pre>
-   * 如果是表演类型的故事点，表示表演的id. 这两部分还是减小耦合比较好维护
-   * </pre>
-   *
-   * <code>string performance_id = 50 [json_name = "performanceId"];</code>
-   * @return The bytes for performanceId.
-   */
-  com.google.protobuf.ByteString
-      getPerformanceIdBytes();
+    /**
+     * <pre>
+     * 邻接表
+     * </pre>
+     *
+     * <code>repeated string adjacent_node_ids = 3 [json_name = "adjacentNodeIds"];</code>
+     *
+     * @return The count of adjacentNodeIds.
+     */
+    int getAdjacentNodeIdsCount();
 
-  /**
-   * <pre>
-   * 表演树的id
-   * </pre>
-   *
-   * <code>string perf_tree_id = 51 [json_name = "perfTreeId"];</code>
-   * @return Whether the perfTreeId field is set.
-   */
-  boolean hasPerfTreeId();
-  /**
-   * <pre>
-   * 表演树的id
-   * </pre>
-   *
-   * <code>string perf_tree_id = 51 [json_name = "perfTreeId"];</code>
-   * @return The perfTreeId.
-   */
-  java.lang.String getPerfTreeId();
-  /**
-   * <pre>
-   * 表演树的id
-   * </pre>
-   *
-   * <code>string perf_tree_id = 51 [json_name = "perfTreeId"];</code>
-   * @return The bytes for perfTreeId.
-   */
-  com.google.protobuf.ByteString
-      getPerfTreeIdBytes();
+    /**
+     * <pre>
+     * 邻接表
+     * </pre>
+     *
+     * <code>repeated string adjacent_node_ids = 3 [json_name = "adjacentNodeIds"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The adjacentNodeIds at the given index.
+     */
+    java.lang.String getAdjacentNodeIds(int index);
 
-  /**
-   * <code>.proto.model.story.v1.UntilDefeatStoryPointData until_defeat_story_point_data = 60 [json_name = "untilDefeatStoryPointData"];</code>
-   * @return Whether the untilDefeatStoryPointData field is set.
-   */
-  boolean hasUntilDefeatStoryPointData();
-  /**
-   * <code>.proto.model.story.v1.UntilDefeatStoryPointData until_defeat_story_point_data = 60 [json_name = "untilDefeatStoryPointData"];</code>
-   * @return The untilDefeatStoryPointData.
-   */
-  icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData getUntilDefeatStoryPointData();
-  /**
-   * <code>.proto.model.story.v1.UntilDefeatStoryPointData until_defeat_story_point_data = 60 [json_name = "untilDefeatStoryPointData"];</code>
-   */
-  icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointDataOrBuilder getUntilDefeatStoryPointDataOrBuilder();
+    /**
+     * <pre>
+     * 邻接表
+     * </pre>
+     *
+     * <code>repeated string adjacent_node_ids = 3 [json_name = "adjacentNodeIds"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the adjacentNodeIds at the given index.
+     */
+    com.google.protobuf.ByteString
+    getAdjacentNodeIdsBytes(int index);
 
-  /**
-   * <code>.proto.model.story.v1.UntilInteractionStoryPointData until_interaction_story_point_data = 70 [json_name = "untilInteractionStoryPointData"];</code>
-   * @return Whether the untilInteractionStoryPointData field is set.
-   */
-  boolean hasUntilInteractionStoryPointData();
-  /**
-   * <code>.proto.model.story.v1.UntilInteractionStoryPointData until_interaction_story_point_data = 70 [json_name = "untilInteractionStoryPointData"];</code>
-   * @return The untilInteractionStoryPointData.
-   */
-  icu.lyt0628.qs.proto.model.story.v1.UntilInteractionStoryPointData getUntilInteractionStoryPointData();
-  /**
-   * <code>.proto.model.story.v1.UntilInteractionStoryPointData until_interaction_story_point_data = 70 [json_name = "untilInteractionStoryPointData"];</code>
-   */
-  icu.lyt0628.qs.proto.model.story.v1.UntilInteractionStoryPointDataOrBuilder getUntilInteractionStoryPointDataOrBuilder();
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
+     */
+    int getInitTransformsCount();
 
-  /**
-   * <code>.proto.model.story.v1.UntilPositionStoryPointData until_position_story_point_data = 80 [json_name = "untilPositionStoryPointData"];</code>
-   * @return Whether the untilPositionStoryPointData field is set.
-   */
-  boolean hasUntilPositionStoryPointData();
-  /**
-   * <code>.proto.model.story.v1.UntilPositionStoryPointData until_position_story_point_data = 80 [json_name = "untilPositionStoryPointData"];</code>
-   * @return The untilPositionStoryPointData.
-   */
-  icu.lyt0628.qs.proto.model.story.v1.UntilPositionStoryPointData getUntilPositionStoryPointData();
-  /**
-   * <code>.proto.model.story.v1.UntilPositionStoryPointData until_position_story_point_data = 80 [json_name = "untilPositionStoryPointData"];</code>
-   */
-  icu.lyt0628.qs.proto.model.story.v1.UntilPositionStoryPointDataOrBuilder getUntilPositionStoryPointDataOrBuilder();
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
+     */
+    boolean containsInitTransforms(
+            java.lang.String key);
 
-  icu.lyt0628.qs.proto.model.story.v1.StoryPoint.DataCase getDataCase();
+    /**
+     * Use {@link #getInitTransformsMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.String, icu.lyt0628.qs.proto.model.v1.Transform>
+    getInitTransforms();
+
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
+     */
+    java.util.Map<java.lang.String, icu.lyt0628.qs.proto.model.v1.Transform>
+    getInitTransformsMap();
+
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
+     */
+    /* nullable */
+    icu.lyt0628.qs.proto.model.v1.Transform getInitTransformsOrDefault(
+            java.lang.String key,
+            /* nullable */
+            icu.lyt0628.qs.proto.model.v1.Transform defaultValue);
+
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; init_transforms = 10 [json_name = "initTransforms"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.Transform getInitTransformsOrThrow(
+            java.lang.String key);
+
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
+     */
+    int getFinalTransformsCount();
+
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
+     */
+    boolean containsFinalTransforms(
+            java.lang.String key);
+
+    /**
+     * Use {@link #getFinalTransformsMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.String, icu.lyt0628.qs.proto.model.v1.Transform>
+    getFinalTransforms();
+
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
+     */
+    java.util.Map<java.lang.String, icu.lyt0628.qs.proto.model.v1.Transform>
+    getFinalTransformsMap();
+
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
+     */
+    /* nullable */
+    icu.lyt0628.qs.proto.model.v1.Transform getFinalTransformsOrDefault(
+            java.lang.String key,
+            /* nullable */
+            icu.lyt0628.qs.proto.model.v1.Transform defaultValue);
+
+    /**
+     * <code>map&lt;string, .proto.model.v1.Transform&gt; final_transforms = 11 [json_name = "finalTransforms"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.Transform getFinalTransformsOrThrow(
+            java.lang.String key);
+
+    /**
+     * <code>repeated string control_entities = 12 [json_name = "controlEntities"];</code>
+     *
+     * @return A list containing the controlEntities.
+     */
+    java.util.List<java.lang.String>
+    getControlEntitiesList();
+
+    /**
+     * <code>repeated string control_entities = 12 [json_name = "controlEntities"];</code>
+     *
+     * @return The count of controlEntities.
+     */
+    int getControlEntitiesCount();
+
+    /**
+     * <code>repeated string control_entities = 12 [json_name = "controlEntities"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The controlEntities at the given index.
+     */
+    java.lang.String getControlEntities(int index);
+
+    /**
+     * <code>repeated string control_entities = 12 [json_name = "controlEntities"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the controlEntities at the given index.
+     */
+    com.google.protobuf.ByteString
+    getControlEntitiesBytes(int index);
+
+    /**
+     * <pre>
+     * 如果是表演类型的故事点，表示表演的id. 这两部分还是减小耦合比较好维护
+     * </pre>
+     *
+     * <code>string performance_id = 50 [json_name = "performanceId"];</code>
+     *
+     * @return Whether the performanceId field is set.
+     */
+    boolean hasPerformanceId();
+
+    /**
+     * <pre>
+     * 如果是表演类型的故事点，表示表演的id. 这两部分还是减小耦合比较好维护
+     * </pre>
+     *
+     * <code>string performance_id = 50 [json_name = "performanceId"];</code>
+     *
+     * @return The performanceId.
+     */
+    java.lang.String getPerformanceId();
+
+    /**
+     * <pre>
+     * 如果是表演类型的故事点，表示表演的id. 这两部分还是减小耦合比较好维护
+     * </pre>
+     *
+     * <code>string performance_id = 50 [json_name = "performanceId"];</code>
+     *
+     * @return The bytes for performanceId.
+     */
+    com.google.protobuf.ByteString
+    getPerformanceIdBytes();
+
+    /**
+     * <pre>
+     * 表演树的id
+     * </pre>
+     *
+     * <code>string perf_tree_id = 51 [json_name = "perfTreeId"];</code>
+     *
+     * @return Whether the perfTreeId field is set.
+     */
+    boolean hasPerfTreeId();
+
+    /**
+     * <pre>
+     * 表演树的id
+     * </pre>
+     *
+     * <code>string perf_tree_id = 51 [json_name = "perfTreeId"];</code>
+     *
+     * @return The perfTreeId.
+     */
+    java.lang.String getPerfTreeId();
+
+    /**
+     * <pre>
+     * 表演树的id
+     * </pre>
+     *
+     * <code>string perf_tree_id = 51 [json_name = "perfTreeId"];</code>
+     *
+     * @return The bytes for perfTreeId.
+     */
+    com.google.protobuf.ByteString
+    getPerfTreeIdBytes();
+
+    /**
+     * <code>.proto.model.story.v1.UntilDefeatStoryPointData until_defeat_story_point_data = 60 [json_name = "untilDefeatStoryPointData"];</code>
+     *
+     * @return Whether the untilDefeatStoryPointData field is set.
+     */
+    boolean hasUntilDefeatStoryPointData();
+
+    /**
+     * <code>.proto.model.story.v1.UntilDefeatStoryPointData until_defeat_story_point_data = 60 [json_name = "untilDefeatStoryPointData"];</code>
+     *
+     * @return The untilDefeatStoryPointData.
+     */
+    icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData getUntilDefeatStoryPointData();
+
+    /**
+     * <code>.proto.model.story.v1.UntilDefeatStoryPointData until_defeat_story_point_data = 60 [json_name = "untilDefeatStoryPointData"];</code>
+     */
+    icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointDataOrBuilder getUntilDefeatStoryPointDataOrBuilder();
+
+    /**
+     * <code>.proto.model.story.v1.UntilInteractionStoryPointData until_interaction_story_point_data = 70 [json_name = "untilInteractionStoryPointData"];</code>
+     *
+     * @return Whether the untilInteractionStoryPointData field is set.
+     */
+    boolean hasUntilInteractionStoryPointData();
+
+    /**
+     * <code>.proto.model.story.v1.UntilInteractionStoryPointData until_interaction_story_point_data = 70 [json_name = "untilInteractionStoryPointData"];</code>
+     *
+     * @return The untilInteractionStoryPointData.
+     */
+    icu.lyt0628.qs.proto.model.story.v1.UntilInteractionStoryPointData getUntilInteractionStoryPointData();
+
+    /**
+     * <code>.proto.model.story.v1.UntilInteractionStoryPointData until_interaction_story_point_data = 70 [json_name = "untilInteractionStoryPointData"];</code>
+     */
+    icu.lyt0628.qs.proto.model.story.v1.UntilInteractionStoryPointDataOrBuilder getUntilInteractionStoryPointDataOrBuilder();
+
+    /**
+     * <code>.proto.model.story.v1.UntilPositionStoryPointData until_position_story_point_data = 80 [json_name = "untilPositionStoryPointData"];</code>
+     *
+     * @return Whether the untilPositionStoryPointData field is set.
+     */
+    boolean hasUntilPositionStoryPointData();
+
+    /**
+     * <code>.proto.model.story.v1.UntilPositionStoryPointData until_position_story_point_data = 80 [json_name = "untilPositionStoryPointData"];</code>
+     *
+     * @return The untilPositionStoryPointData.
+     */
+    icu.lyt0628.qs.proto.model.story.v1.UntilPositionStoryPointData getUntilPositionStoryPointData();
+
+    /**
+     * <code>.proto.model.story.v1.UntilPositionStoryPointData until_position_story_point_data = 80 [json_name = "untilPositionStoryPointData"];</code>
+     */
+    icu.lyt0628.qs.proto.model.story.v1.UntilPositionStoryPointDataOrBuilder getUntilPositionStoryPointDataOrBuilder();
+
+    icu.lyt0628.qs.proto.model.story.v1.StoryPoint.DataCase getDataCase();
 }

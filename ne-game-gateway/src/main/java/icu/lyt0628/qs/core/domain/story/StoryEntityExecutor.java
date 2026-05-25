@@ -7,5 +7,6 @@ import top.kzre.neframework.engine.GameObject;
  */
 public interface StoryEntityExecutor {
     void beginControl(GameObject go);
+
     void endControl(GameObject go);
 }

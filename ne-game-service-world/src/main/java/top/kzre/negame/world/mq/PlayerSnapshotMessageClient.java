@@ -11,7 +11,7 @@ public class PlayerSnapshotMessageClient {
         this.kafka = kafka;
     }
 
-    public void sendSnapshot(String playerId, String worldId){
-        kafka.send("test", worldId+":"+playerId );
+    public void sendSnapshot(String playerId, String worldId) {
+        kafka.send("test", worldId + ":" + playerId);
     }
 }

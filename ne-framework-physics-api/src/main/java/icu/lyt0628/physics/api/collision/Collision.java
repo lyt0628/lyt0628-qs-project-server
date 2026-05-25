@@ -5,8 +5,12 @@ import icu.lyt0628.physics.api.rigid.RigidBody;
 
 public interface Collision {
     RigidBody getBodyA();
+
     RigidBody getBodyB();
+
     Vector3 getContactPoint();
+
     Vector3 getContactNormal();
+
     float getPenetrationDepth();
 }

@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Getter
-public class RaycastResultImpl implements RaycastResult{
+public class RaycastResultImpl implements RaycastResult {
     private RigidBody rigidBody;
     private Vector3 point;
     private Vector3 normal;

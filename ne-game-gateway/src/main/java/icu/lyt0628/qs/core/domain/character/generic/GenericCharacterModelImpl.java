@@ -7,23 +7,21 @@ import lombok.Data;
  * 构造完之后引用就不要再改变了
  */
 @Data
-public final class GenericCharacterModelImpl implements GenericCharacterModel{
+public final class GenericCharacterModelImpl implements GenericCharacterModel {
 
     private final GenericCharacterEquipment equipment;
     private final GenericCharacterMagic magic;
     private final String characterId;
+    private final CompositeGenericCharacterModelListener listener = new CompositeGenericCharacterModelListener();
     private boolean isDead;
     private int level;
 
-    private final CompositeGenericCharacterModelListener listener = new CompositeGenericCharacterModelListener();
-
-    public GenericCharacterModelImpl(String characterId, int level){
+    public GenericCharacterModelImpl(String characterId, int level) {
         this.characterId = characterId;
         this.equipment = new GenericCharacterEquipmentImpl();
         this.magic = new GenericCharacterMagicImpl();
         this.level = level;
     }
-
 
 
     @Override
@@ -33,12 +31,12 @@ public final class GenericCharacterModelImpl implements GenericCharacterModel{
 
     @Override
     public void setDead(boolean isDead) {
-        if(this.isDead == isDead){
+        if (this.isDead == isDead) {
             return;
         }
         this.isDead = isDead;
 
-        if(isDead){
+        if (isDead) {
             listener.onEvent(GenericCharacterModelEvent.CHARACTER_DIE, this);
         }
     }

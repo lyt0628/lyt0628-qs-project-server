@@ -20,7 +20,7 @@ public class PropFactoryFacadeImpl implements PropFactoryFacade {
     @Override
     public Mono<Prop> getProp(String propId, GameObject gameObject) {
         return propModelRepo.findById(propId)
-                .flatMap(model->{
+                .flatMap(model -> {
 
                     // 根据实现类型设置详细的数据
                     PropModel m;

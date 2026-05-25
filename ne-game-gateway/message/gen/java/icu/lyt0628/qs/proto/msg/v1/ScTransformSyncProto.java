@@ -7,62 +7,66 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class ScTransformSyncProto extends com.google.protobuf.GeneratedFile {
-  private ScTransformSyncProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "ScTransformSyncProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_SC_TransformSync_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_SC_TransformSync_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_SC_TransformSync_fieldAccessorTable;
+            internal_static_proto_msg_v1_SC_TransformSync_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\036msg/v1/sc_transform_sync.proto\022\014proto." +
-      "msg.v1\"\272\001\n\020SC_TransformSync\022\032\n\010entityId\030" +
-      "\001 \001(\tR\010entityId\022\022\n\004posX\030\n \001(\002R\004posX\022\022\n\004p" +
-      "osY\030\013 \001(\002R\004posY\022\022\n\004posZ\030\014 \001(\002R\004posZ\022\022\n\004r" +
-      "otX\030\024 \001(\002R\004rotX\022\022\n\004rotY\030\025 \001(\002R\004rotY\022\022\n\004r" +
-      "otZ\030\026 \001(\002R\004rotZ\022\022\n\004rotW\030\027 \001(\002R\004rotWB\213\001\n\033" +
-      "icu.lyt0628.qs.proto.msg.v1B\024ScTransform" +
-      "SyncProtoP\001\242\002\003PMX\252\002\022QS.IO.Proto.Msg.V1\312\002" +
-      "\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\GPBMetadata" +
-      "\352\002\016Proto::Msg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_msg_v1_SC_TransformSync_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_SC_TransformSync_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_SC_TransformSync_descriptor,
-        new java.lang.String[] { "EntityId", "PosX", "PosY", "PosZ", "RotX", "RotY", "RotZ", "RotW", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "ScTransformSyncProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\036msg/v1/sc_transform_sync.proto\022\014proto." +
+                        "msg.v1\"\272\001\n\020SC_TransformSync\022\032\n\010entityId\030" +
+                        "\001 \001(\tR\010entityId\022\022\n\004posX\030\n \001(\002R\004posX\022\022\n\004p" +
+                        "osY\030\013 \001(\002R\004posY\022\022\n\004posZ\030\014 \001(\002R\004posZ\022\022\n\004r" +
+                        "otX\030\024 \001(\002R\004rotX\022\022\n\004rotY\030\025 \001(\002R\004rotY\022\022\n\004r" +
+                        "otZ\030\026 \001(\002R\004rotZ\022\022\n\004rotW\030\027 \001(\002R\004rotWB\213\001\n\033" +
+                        "icu.lyt0628.qs.proto.msg.v1B\024ScTransform" +
+                        "SyncProtoP\001\242\002\003PMX\252\002\022QS.IO.Proto.Msg.V1\312\002" +
+                        "\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\GPBMetadata" +
+                        "\352\002\016Proto::Msg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_msg_v1_SC_TransformSync_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_SC_TransformSync_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_SC_TransformSync_descriptor,
+                new java.lang.String[]{"EntityId", "PosX", "PosY", "PosZ", "RotX", "RotY", "RotZ", "RotW",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private ScTransformSyncProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

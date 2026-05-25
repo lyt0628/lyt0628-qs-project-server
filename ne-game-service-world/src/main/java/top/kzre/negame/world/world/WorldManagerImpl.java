@@ -1,13 +1,11 @@
 package top.kzre.negame.world.world;
 
-import icu.lyt0628.image.Image;
 import icu.lyt0628.physics.api.PhysicWorld;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.stereotype.Service;
 import top.kzre.neframework.engine.*;
 import top.kzre.neframework.resource.ResourceManager;
-import top.kzre.negame.world.config.AoiConfig;
 import top.kzre.negame.world.config.WorldConfig;
 import top.kzre.negame.world.spawn.PlayerSpawnSource;
 import top.kzre.negame.world.spawn.SpawnSource;
@@ -30,7 +28,7 @@ public class WorldManagerImpl implements WorldManager {
 
     public WorldManagerImpl(WorldConfig config,
                             ObjectProvider<PhysicWorld> physicWorldProvider,
-                             ObjectProvider<WorldInstanceBuilder> builderProvider,
+                            ObjectProvider<WorldInstanceBuilder> builderProvider,
 
                             SpawnSource... baseSpawnSources) {
         this.config = config;
@@ -109,7 +107,7 @@ public class WorldManagerImpl implements WorldManager {
         WorldInstanceImpl removed = worlds.remove(worldId);
         if (removed != null) {
             removed.destroy();
-        }else {
+        } else {
             log.warn("try to destroy a world that already destroyed. worldId={}", worldId);
         }
     }

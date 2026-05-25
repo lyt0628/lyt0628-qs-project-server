@@ -7,64 +7,68 @@ package icu.lyt0628.qs.proto.model.character.v1;
 
 @com.google.protobuf.Generated
 public final class GenericCharacterProto extends com.google.protobuf.GeneratedFile {
-  private GenericCharacterProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GenericCharacterProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_character_v1_GenericCharacter_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_character_v1_GenericCharacter_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_character_v1_GenericCharacter_fieldAccessorTable;
+            internal_static_proto_model_character_v1_GenericCharacter_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n*model/character/v1/generic_character.p" +
-      "roto\022\030proto.model.character.v1\"\274\001\n\020Gener" +
-      "icCharacter\022!\n\014character_id\030\001 \001(\tR\013chara" +
-      "cterId\022\024\n\005level\030\002 \001(\005R\005level\022\026\n\006script\030\003" +
-      " \001(\tR\006script\022\033\n\tweapon_id\030\n \001(\tR\010weaponI" +
-      "d\022\037\n\013is_combater\030\024 \001(\010R\nisCombater\022\031\n\010is" +
-      "_agent\030\036 \001(\010R\007isAgentB\311\001\n\'icu.lyt0628.qs" +
-      ".proto.model.character.v1B\025GenericCharac" +
-      "terProtoP\001\242\002\003PMC\252\002\036QS.IO.Proto.Model.Cha" +
-      "racter.V1\312\002\030Proto\\Model\\Character\\V1\342\002$P" +
-      "roto\\Model\\Character\\V1\\GPBMetadata\352\002\033Pr" +
-      "oto::Model::Character::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_model_character_v1_GenericCharacter_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_character_v1_GenericCharacter_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_character_v1_GenericCharacter_descriptor,
-        new java.lang.String[] { "CharacterId", "Level", "Script", "WeaponId", "IsCombater", "IsAgent", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GenericCharacterProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n*model/character/v1/generic_character.p" +
+                        "roto\022\030proto.model.character.v1\"\274\001\n\020Gener" +
+                        "icCharacter\022!\n\014character_id\030\001 \001(\tR\013chara" +
+                        "cterId\022\024\n\005level\030\002 \001(\005R\005level\022\026\n\006script\030\003" +
+                        " \001(\tR\006script\022\033\n\tweapon_id\030\n \001(\tR\010weaponI" +
+                        "d\022\037\n\013is_combater\030\024 \001(\010R\nisCombater\022\031\n\010is" +
+                        "_agent\030\036 \001(\010R\007isAgentB\311\001\n\'icu.lyt0628.qs" +
+                        ".proto.model.character.v1B\025GenericCharac" +
+                        "terProtoP\001\242\002\003PMC\252\002\036QS.IO.Proto.Model.Cha" +
+                        "racter.V1\312\002\030Proto\\Model\\Character\\V1\342\002$P" +
+                        "roto\\Model\\Character\\V1\\GPBMetadata\352\002\033Pr" +
+                        "oto::Model::Character::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_model_character_v1_GenericCharacter_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_character_v1_GenericCharacter_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_character_v1_GenericCharacter_descriptor,
+                new java.lang.String[]{"CharacterId", "Level", "Script", "WeaponId", "IsCombater", "IsAgent",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private GenericCharacterProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

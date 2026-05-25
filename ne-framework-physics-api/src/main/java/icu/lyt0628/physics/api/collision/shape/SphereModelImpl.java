@@ -5,7 +5,7 @@ import lombok.Data;
 
 @AllArgsConstructor
 @Data
-public class SphereModelImpl implements SphereModel{
+public class SphereModelImpl implements SphereModel {
     private float radius;
 
     @Override

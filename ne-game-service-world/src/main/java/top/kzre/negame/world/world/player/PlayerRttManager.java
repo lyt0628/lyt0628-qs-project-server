@@ -6,5 +6,6 @@ import java.util.Optional;
 
 public interface PlayerRttManager {
     void updatePlayerRtt(String playerId, PlayerRttInfo newInfo);
+
     Optional<PlayerRttInfo> getPlayerRttInfo(String playerId);
 }

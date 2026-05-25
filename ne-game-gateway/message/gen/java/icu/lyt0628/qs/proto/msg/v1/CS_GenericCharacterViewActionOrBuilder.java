@@ -7,75 +7,87 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface CS_GenericCharacterViewActionOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_GenericCharacterViewAction)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_GenericCharacterViewAction)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return Whether the entityId field is set.
-   */
-  boolean hasEntityId();
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The entityId.
-   */
-  java.lang.String getEntityId();
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The bytes for entityId.
-   */
-  com.google.protobuf.ByteString
-      getEntityIdBytes();
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return Whether the entityId field is set.
+     */
+    boolean hasEntityId();
 
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterViewAction action = 2 [json_name = "action"];</code>
-   * @return Whether the action field is set.
-   */
-  boolean hasAction();
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterViewAction action = 2 [json_name = "action"];</code>
-   * @return The action.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction getAction();
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The entityId.
+     */
+    java.lang.String getEntityId();
 
-  /**
-   * <pre>
-   * 移动方向
-   * </pre>
-   *
-   * <code>.proto.model.physics.v1.Vector2 move_direction = 30 [json_name = "moveDirection"];</code>
-   * @return Whether the moveDirection field is set.
-   */
-  boolean hasMoveDirection();
-  /**
-   * <pre>
-   * 移动方向
-   * </pre>
-   *
-   * <code>.proto.model.physics.v1.Vector2 move_direction = 30 [json_name = "moveDirection"];</code>
-   * @return The moveDirection.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector2 getMoveDirection();
-  /**
-   * <pre>
-   * 移动方向
-   * </pre>
-   *
-   * <code>.proto.model.physics.v1.Vector2 move_direction = 30 [json_name = "moveDirection"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder getMoveDirectionOrBuilder();
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The bytes for entityId.
+     */
+    com.google.protobuf.ByteString
+    getEntityIdBytes();
 
-  icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterViewAction.PayloadCase getPayloadCase();
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacterViewAction action = 2 [json_name = "action"];</code>
+     *
+     * @return Whether the action field is set.
+     */
+    boolean hasAction();
+
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacterViewAction action = 2 [json_name = "action"];</code>
+     *
+     * @return The action.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction getAction();
+
+    /**
+     * <pre>
+     * 移动方向
+     * </pre>
+     *
+     * <code>.proto.model.physics.v1.Vector2 move_direction = 30 [json_name = "moveDirection"];</code>
+     *
+     * @return Whether the moveDirection field is set.
+     */
+    boolean hasMoveDirection();
+
+    /**
+     * <pre>
+     * 移动方向
+     * </pre>
+     *
+     * <code>.proto.model.physics.v1.Vector2 move_direction = 30 [json_name = "moveDirection"];</code>
+     *
+     * @return The moveDirection.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector2 getMoveDirection();
+
+    /**
+     * <pre>
+     * 移动方向
+     * </pre>
+     *
+     * <code>.proto.model.physics.v1.Vector2 move_direction = 30 [json_name = "moveDirection"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder getMoveDirectionOrBuilder();
+
+    icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterViewAction.PayloadCase getPayloadCase();
 }

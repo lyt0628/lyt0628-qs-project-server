@@ -7,64 +7,74 @@ package icu.lyt0628.qs.proto.model.v1;
 
 @com.google.protobuf.Generated
 public interface EntityAnimationClipPerformanceDataOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.v1.EntityAnimationClipPerformanceData)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.v1.EntityAnimationClipPerformanceData)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 进行表演的实体id
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return Whether the entityId field is set.
-   */
-  boolean hasEntityId();
-  /**
-   * <pre>
-   * 进行表演的实体id
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The entityId.
-   */
-  java.lang.String getEntityId();
-  /**
-   * <pre>
-   * 进行表演的实体id
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The bytes for entityId.
-   */
-  com.google.protobuf.ByteString
-      getEntityIdBytes();
+    /**
+     * <pre>
+     * 进行表演的实体id
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return Whether the entityId field is set.
+     */
+    boolean hasEntityId();
 
-  /**
-   * <pre>
-   * 表演配置so 的资源路径
-   * </pre>
-   *
-   * <code>optional string performance = 2 [json_name = "performance"];</code>
-   * @return Whether the performance field is set.
-   */
-  boolean hasPerformance();
-  /**
-   * <pre>
-   * 表演配置so 的资源路径
-   * </pre>
-   *
-   * <code>optional string performance = 2 [json_name = "performance"];</code>
-   * @return The performance.
-   */
-  java.lang.String getPerformance();
-  /**
-   * <pre>
-   * 表演配置so 的资源路径
-   * </pre>
-   *
-   * <code>optional string performance = 2 [json_name = "performance"];</code>
-   * @return The bytes for performance.
-   */
-  com.google.protobuf.ByteString
-      getPerformanceBytes();
+    /**
+     * <pre>
+     * 进行表演的实体id
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The entityId.
+     */
+    java.lang.String getEntityId();
+
+    /**
+     * <pre>
+     * 进行表演的实体id
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The bytes for entityId.
+     */
+    com.google.protobuf.ByteString
+    getEntityIdBytes();
+
+    /**
+     * <pre>
+     * 表演配置so 的资源路径
+     * </pre>
+     *
+     * <code>optional string performance = 2 [json_name = "performance"];</code>
+     *
+     * @return Whether the performance field is set.
+     */
+    boolean hasPerformance();
+
+    /**
+     * <pre>
+     * 表演配置so 的资源路径
+     * </pre>
+     *
+     * <code>optional string performance = 2 [json_name = "performance"];</code>
+     *
+     * @return The performance.
+     */
+    java.lang.String getPerformance();
+
+    /**
+     * <pre>
+     * 表演配置so 的资源路径
+     * </pre>
+     *
+     * <code>optional string performance = 2 [json_name = "performance"];</code>
+     *
+     * @return The bytes for performance.
+     */
+    com.google.protobuf.ByteString
+    getPerformanceBytes();
 }

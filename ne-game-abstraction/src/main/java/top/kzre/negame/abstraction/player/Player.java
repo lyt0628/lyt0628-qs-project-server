@@ -6,9 +6,11 @@ import java.util.Optional;
 
 public interface Player {
     String getPlayerId();
+
     /**
      * 当前控制角色的实体id
      */
     Flux<Optional<String>> avatarEntityId();
+
     Optional<String> currentAvatarEntityId();
 }

@@ -9,7 +9,7 @@ import java.util.Map;
 /**
  * 一些故事点只具有客户端作用，服务器只需要基本行为，就使用这个默认故事点
  */
-public class DefaultStoryPoint extends AbstractStoryPoint{
+public class DefaultStoryPoint extends AbstractStoryPoint {
 
 
     protected DefaultStoryPoint(Map<String, Transform> initTransform, Map<String, Transform> finalTransform, List<String> controlEntities) {

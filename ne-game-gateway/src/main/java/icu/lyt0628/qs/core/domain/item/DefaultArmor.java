@@ -22,13 +22,13 @@ import java.util.Map;
 public class DefaultArmor implements Armor {
     private final String id;
     private final String classId;
+    private final ArmorType armorType;
+    private final ArmorSlot slot;
     private int level;
     private int exp;
     private float healthPercent;
     private float defencePercent;
     private float magicDefencePercent;
-    private final ArmorType armorType;
-    private final ArmorSlot slot;
 
     @Override
     public void upgrade(int exp, ArmorLevelCfg cfg) {

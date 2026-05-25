@@ -17,13 +17,19 @@ public class Quest {
     @Id
     private String id;
 
-    /** 任务分类：主线、支线、日常 */
+    /**
+     * 任务分类：主线、支线、日常
+     */
     private QuestCategory category;
 
-    /** 前置任务 ID 列表，用于解锁条件 */
+    /**
+     * 前置任务 ID 列表，用于解锁条件
+     */
     private List<String> prerequisiteQuestIds = new ArrayList<>();
 
-    /** 任务奖励列表 */
+    /**
+     * 任务奖励列表
+     */
     private List<Reward> rewards = new ArrayList<>();
 
     /**

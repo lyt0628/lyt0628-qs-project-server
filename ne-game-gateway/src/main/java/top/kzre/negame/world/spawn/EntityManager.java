@@ -11,13 +11,16 @@ import java.util.Optional;
 public interface EntityManager {
 
     boolean existsEntity(String entityId);
+
     /**
      * 明显的非异步，无异常，无计算的接口就不要用响应式方式暴露，
      * 减小复杂度
      */
     @Deprecated
     GameEntity getGameEntity(String entryId);
+
     @Deprecated
     GameObject getEntityx(String entityId);
+
     Optional<GameObject> getEntity(String entity);
 }

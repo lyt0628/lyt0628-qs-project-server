@@ -7,275 +7,279 @@ package icu.lyt0628.qs.proto;
 
 @com.google.protobuf.Generated
 public final class GameRespProto extends com.google.protobuf.GeneratedFile {
-  private GameRespProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GameRespProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_GameResp_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_GameResp_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_GameResp_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_GameResp_RespHeader_descriptor;
-  static final 
+            internal_static_proto_GameResp_fieldAccessorTable;
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_GameResp_RespHeader_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_GameResp_RespHeader_fieldAccessorTable;
+            internal_static_proto_GameResp_RespHeader_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\016GameResp.proto\022\005proto\032+model/character" +
-      "/v1/agent_character_v1.proto\032*model/comb" +
-      "at/v1/combat_data_snapshot.proto\032#model/" +
-      "combat/v1/damage_result.proto\032\"model/ite" +
-      "m/v1/armor_instance.proto\032\030model/item/v1" +
-      "/prop.proto\032\032model/item/v1/weapon.proto\032" +
-      "#model/item/v1/weapon_instance.proto\032&mo" +
-      "del/player/v1/player_character.proto\032&mo" +
-      "del/player/v1/player_inventory.proto\032-mo" +
-      "del/player/v1/player_quest_state_list.pr" +
-      "oto\032*model/player/v1/player_story_contex" +
-      "t.proto\032\037model/quest/v1/quest_list.proto" +
-      "\032\035model/quest/v1/quest_v1.proto\032\036model/u" +
-      "i/item/v1/ui_item.proto\032\036model/ui/item/v" +
-      "1/ui_prop.proto\032 model/ui/item/v1/ui_wea" +
-      "pon.proto\032 msg/v1/chapter_events_resp.pr" +
-      "oto\032!msg/v1/combater_status_sync.proto\032\030" +
-      "msg/v1/cs_act_resp.proto\032\034msg/v1/cs_chap" +
-      "ter_resp.proto\032\032msg/v1/cs_event_resp.pro" +
-      "to\032\037msg/v1/cs_game_story_resp.proto\032 msg" +
-      "/v1/cs_performance_resp.proto\032\035msg/v1/cs" +
-      "_pickable_item.proto\032\031msg/v1/despawn_syn" +
-      "c.proto\032\030msg/v1/dialog_resp.proto\032\025msg/v" +
-      "1/envelope.proto\032$msg/v1/event_story_poi" +
-      "nts_resp.proto\032+msg/v1/generic_character" +
-      "_command_resp.proto\032#msg/v1/generic_char" +
-      "acter_resp.proto\032/msg/v1/generic_charact" +
-      "er_view_action_sync.proto\032\"msg/v1/intera" +
-      "ctable_npc_resp.proto\032%msg/v1/load_world" +
-      "_progress_resp.proto\032\027msg/v1/login_resp." +
-      "proto\032\026msg/v1/move_sync.proto\032\035msg/v1/sc" +
-      "_combater_sync.proto\032(msg/v1/sc_generic_" +
-      "character_action.proto\032-msg/v1/sc_generi" +
-      "c_character_view_action.proto\032*msg/v1/sc" +
-      "_player_quest_action_result.proto\032\033msg/v" +
-      "1/sc_spawn_event.proto\032\036msg/v1/sc_transf" +
-      "orm_sync.proto\032\027msg/v1/spawn_sync.proto\"" +
-      "\324\032\n\010GameResp\0222\n\006header\030\002 \001(\0132\032.proto.Gam" +
-      "eResp.RespHeaderR\006header\022\034\n\treference\030\n " +
-      "\001(\tR\treference\022/\n\005spawn\030\020 \001(\0132\027.proto.ms" +
-      "g.v1.SpawnSyncH\000R\005spawn\022,\n\004move\030\021 \001(\0132\026." +
-      "proto.msg.v1.MoveSyncH\000R\004move\0225\n\007despawn" +
-      "\030\036 \001(\0132\031.proto.msg.v1.DespawnSyncH\000R\007des" +
-      "pawn\022C\n\016sc_spawn_event\030e \001(\0132\033.proto.msg" +
-      ".v1.SC_SpawnEventH\000R\014scSpawnEvent\022O\n\017wea" +
-      "pon_instance\030\350\007 \001(\0132#.proto.model.item.v" +
-      "1.WeaponInstanceH\000R\016weaponInstance\0226\n\006we" +
-      "apon\030\362\007 \001(\0132\033.proto.model.item.v1.Weapon" +
-      "H\000R\006weapon\022S\n\023cs_performance_resp\030\374\007 \001(\013" +
-      "2 .proto.msg.v1.CS_PerformanceRespH\000R\021cs" +
-      "PerformanceResp\022N\n\022cs_game_story_resp\030\206\010" +
-      " \001(\0132\036.proto.msg.v1.CS_GameStoryRespH\000R\017" +
-      "csGameStoryResp\022;\n\013cs_act_resp\030\220\010 \001(\0132\030." +
-      "proto.msg.v1.CS_ActRespH\000R\tcsActResp\022G\n\017" +
-      "cs_chapter_resp\030\232\010 \001(\0132\034.proto.msg.v1.CS" +
-      "_ChapterRespH\000R\rcsChapterResp\022A\n\rcs_even" +
-      "t_resp\030\244\010 \001(\0132\032.proto.msg.v1.CS_EventRes" +
-      "pH\000R\013csEventResp\0220\n\004prop\030\256\010 \001(\0132\031.proto." +
-      "model.item.v1.PropH\000R\004prop\022J\n\020cs_pickabl" +
-      "e_item\030\270\010 \001(\0132\035.proto.msg.v1.CS_Pickable" +
-      "ItemH\000R\016csPickableItem\022A\n\nquest_list\030\271\010 " +
-      "\001(\0132\037.proto.model.quest.v1.QuestListH\000R\t" +
-      "questList\022e\n\027player_quest_state_list\030\272\010 " +
-      "\001(\0132+.proto.model.player.v1.PlayerQuestS" +
-      "tateListH\000R\024playerQuestStateList\022^\n\024play" +
-      "er_story_context\030\273\010 \001(\0132).proto.model.pl" +
-      "ayer.v1.PlayerStoryContextH\000R\022playerStor" +
-      "yContext\0224\n\005quest\030\274\010 \001(\0132\033.proto.model.q" +
-      "uest.v1.QuestH\000R\005quest\022^\n\024combat_data_sn" +
-      "apshot\030\275\010 \001(\0132).proto.model.combat.v1.Co" +
-      "mbatDataSnapshotH\000R\022combatDataSnapshot\022T" +
-      "\n\020player_character\030\276\010 \001(\0132&.proto.model." +
-      "player.v1.PlayerCharacterH\000R\017playerChara" +
-      "cter\022T\n\017agent_character\030\277\010 \001(\0132(.proto.m" +
-      "odel.character.v1.AgentCharacterH\000R\016agen" +
-      "tCharacter\022L\n\016armor_instance\030\300\010 \001(\0132\".pr" +
-      "oto.model.item.v1.ArmorInstanceH\000R\rarmor" +
-      "Instance\022K\n\rdamage_result\030\301\010 \001(\0132#.proto" +
-      ".model.combat.v1.DamageResultH\000R\014damageR" +
-      "esult\022v\n sc_generic_character_view_actio" +
-      "n\030\320\017 \001(\0132+.proto.msg.v1.SC_GenericCharac" +
-      "terViewActionH\000R\034scGenericCharacterViewA" +
-      "ction\022i\n\033sc_generic_character_action\030\332\017 " +
-      "\001(\0132\'.proto.msg.v1.SC_GenericCharacterAc" +
-      "tionH\000R\030scGenericCharacterAction\022l\n\035sc_p" +
-      "layer_quest_action_result\030\333\017 \001(\0132\'.proto" +
-      ".msg.v1.ScPlayerQuestActionResultH\000R\031scP" +
-      "layerQuestActionResult\022J\n\020sc_combater_sy" +
-      "nc\030\270\027 \001(\0132\035.proto.msg.v1.SC_CombaterSync" +
-      "H\000R\016scCombaterSync\022M\n\021sc_transform_sync\030" +
-      "\302\027 \001(\0132\036.proto.msg.v1.SC_TransformSyncH\000" +
-      "R\017scTransformSync\022T\n\020player_inventory\030\240\037" +
-      " \001(\0132&.proto.model.player.v1.PlayerInven" +
-      "toryH\000R\017playerInventory\022[\n\027event_story_p" +
-      "oints_resp\0302 \001(\0132\".proto.msg.v1.EventSto" +
-      "ryPointsRespH\000R\024eventStoryPointsResp\022Q\n\023" +
-      "chapter_events_resp\0303 \001(\0132\037.proto.msg.v1" +
-      ".ChapterEventsRespH\000R\021chapterEventsResp\022" +
-      "T\n\024combater_status_sync\0304 \001(\0132 .proto.ms" +
-      "g.v1.CombaterStatusSyncH\000R\022combaterStatu" +
-      "sSync\022v\n\037generic_character_action_result" +
-      "\030\344\206\003 \001(\0132+.proto.msg.v1.GenericCharacter" +
-      "CommandResultH\000R\034genericCharacterActionR" +
-      "esult\022=\n\013dialog_resp\030\356\206\003 \001(\0132\030.proto.msg" +
-      ".v1.DialogRespH\000R\ndialogResp\022Y\n\025interact" +
-      "able_npc_resp\030\370\206\003 \001(\0132!.proto.msg.v1.Int" +
-      "eractableNpcRespH\000R\023interactableNpcResp\022" +
-      "\\\n\026generic_character_resp\030\202\207\003 \001(\0132\".prot" +
-      "o.msg.v1.GenericCharacterRespH\000R\024generic" +
-      "CharacterResp\022|\n\"generic_character_view_" +
-      "action_sync\030\214\207\003 \001(\0132,.proto.msg.v1.Gener" +
-      "icCharacterViewActionSyncH\000R\036genericChar" +
-      "acterViewActionSync\022:\n\nlogin_resp\030\252\215\006 \001(" +
-      "\0132\027.proto.msg.v1.LoginRespH\000R\tloginResp\022" +
-      "`\n\030load_world_progress_resp\030\264\215\006 \001(\0132#.pr" +
-      "oto.msg.v1.LoadWorldProgressRespH\000R\025load" +
-      "WorldProgressResp\0227\n\010envelope\030d \001(\0132\026.pr" +
-      "oto.msg.v1.EnvelopeH\001R\010envelope\210\001\001\032\231\001\n\nR" +
-      "espHeader\022\022\n\004path\030\001 \001(\tR\004path\022\020\n\003tag\030\002 \001" +
-      "(\tR\003tag\022\034\n\ttimestamp\030\003 \001(\003R\ttimestamp\022#\n" +
-      "\004type\030\004 \001(\0162\017.proto.RespTypeR\004type\022\"\n\ren" +
-      "d_of_stream\030\005 \001(\010R\013endOfStreamB\t\n\007payloa" +
-      "dB\013\n\t_envelope*b\n\010RespType\022\031\n\025RESP_TYPE_" +
-      "UNSPECIFIED\020\000\022\021\n\rRESP_TYPE_REQ\020\001\022\022\n\016RESP" +
-      "_TYPE_RESP\020\002\022\024\n\020RESP_TYPE_STREAM\020\003B_\n\024ic" +
-      "u.lyt0628.qs.protoB\rGameRespProtoP\001\242\002\003PX" +
-      "X\252\002\013QS.IO.Proto\312\002\005Proto\342\002\021Proto\\GPBMetad" +
-      "ata\352\002\005Protob\006proto3"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.character.v1.AgentCharacterV1Proto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.combat.v1.DamageResultProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.item.v1.PropProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.item.v1.WeaponProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.quest.v1.QuestListProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.quest.v1.QuestV1Proto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.ui.item.v1.UiPropProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.ui.item.v1.UiWeaponProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsActRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsPickableItemProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.DespawnSyncProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.DialogRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.EnvelopeProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.LoginRespProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.ScCombaterSyncProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.ScGenericCharacterActionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.ScGenericCharacterViewActionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.ScSpawnEventProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.ScTransformSyncProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.getDescriptor(),
-        });
-    internal_static_proto_GameResp_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_GameResp_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_GameResp_descriptor,
-        new java.lang.String[] { "Header", "Reference", "Spawn", "Move", "Despawn", "ScSpawnEvent", "WeaponInstance", "Weapon", "CsPerformanceResp", "CsGameStoryResp", "CsActResp", "CsChapterResp", "CsEventResp", "Prop", "CsPickableItem", "QuestList", "PlayerQuestStateList", "PlayerStoryContext", "Quest", "CombatDataSnapshot", "PlayerCharacter", "AgentCharacter", "ArmorInstance", "DamageResult", "ScGenericCharacterViewAction", "ScGenericCharacterAction", "ScPlayerQuestActionResult", "ScCombaterSync", "ScTransformSync", "PlayerInventory", "EventStoryPointsResp", "ChapterEventsResp", "CombaterStatusSync", "GenericCharacterActionResult", "DialogResp", "InteractableNpcResp", "GenericCharacterResp", "GenericCharacterViewActionSync", "LoginResp", "LoadWorldProgressResp", "Envelope", "Payload", });
-    internal_static_proto_GameResp_RespHeader_descriptor =
-      internal_static_proto_GameResp_descriptor.getNestedType(0);
-    internal_static_proto_GameResp_RespHeader_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_GameResp_RespHeader_descriptor,
-        new java.lang.String[] { "Path", "Tag", "Timestamp", "Type", "EndOfStream", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.character.v1.AgentCharacterV1Proto.getDescriptor();
-    icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.combat.v1.DamageResultProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.item.v1.PropProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.item.v1.WeaponProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.quest.v1.QuestListProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.quest.v1.QuestV1Proto.getDescriptor();
-    icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.ui.item.v1.UiPropProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.ui.item.v1.UiWeaponProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsActRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsPickableItemProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.DespawnSyncProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.DialogRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.EnvelopeProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.LoginRespProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.ScCombaterSyncProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.ScGenericCharacterActionProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.ScGenericCharacterViewActionProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.ScSpawnEventProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.ScTransformSyncProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GameRespProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\016GameResp.proto\022\005proto\032+model/character" +
+                        "/v1/agent_character_v1.proto\032*model/comb" +
+                        "at/v1/combat_data_snapshot.proto\032#model/" +
+                        "combat/v1/damage_result.proto\032\"model/ite" +
+                        "m/v1/armor_instance.proto\032\030model/item/v1" +
+                        "/prop.proto\032\032model/item/v1/weapon.proto\032" +
+                        "#model/item/v1/weapon_instance.proto\032&mo" +
+                        "del/player/v1/player_character.proto\032&mo" +
+                        "del/player/v1/player_inventory.proto\032-mo" +
+                        "del/player/v1/player_quest_state_list.pr" +
+                        "oto\032*model/player/v1/player_story_contex" +
+                        "t.proto\032\037model/quest/v1/quest_list.proto" +
+                        "\032\035model/quest/v1/quest_v1.proto\032\036model/u" +
+                        "i/item/v1/ui_item.proto\032\036model/ui/item/v" +
+                        "1/ui_prop.proto\032 model/ui/item/v1/ui_wea" +
+                        "pon.proto\032 msg/v1/chapter_events_resp.pr" +
+                        "oto\032!msg/v1/combater_status_sync.proto\032\030" +
+                        "msg/v1/cs_act_resp.proto\032\034msg/v1/cs_chap" +
+                        "ter_resp.proto\032\032msg/v1/cs_event_resp.pro" +
+                        "to\032\037msg/v1/cs_game_story_resp.proto\032 msg" +
+                        "/v1/cs_performance_resp.proto\032\035msg/v1/cs" +
+                        "_pickable_item.proto\032\031msg/v1/despawn_syn" +
+                        "c.proto\032\030msg/v1/dialog_resp.proto\032\025msg/v" +
+                        "1/envelope.proto\032$msg/v1/event_story_poi" +
+                        "nts_resp.proto\032+msg/v1/generic_character" +
+                        "_command_resp.proto\032#msg/v1/generic_char" +
+                        "acter_resp.proto\032/msg/v1/generic_charact" +
+                        "er_view_action_sync.proto\032\"msg/v1/intera" +
+                        "ctable_npc_resp.proto\032%msg/v1/load_world" +
+                        "_progress_resp.proto\032\027msg/v1/login_resp." +
+                        "proto\032\026msg/v1/move_sync.proto\032\035msg/v1/sc" +
+                        "_combater_sync.proto\032(msg/v1/sc_generic_" +
+                        "character_action.proto\032-msg/v1/sc_generi" +
+                        "c_character_view_action.proto\032*msg/v1/sc" +
+                        "_player_quest_action_result.proto\032\033msg/v" +
+                        "1/sc_spawn_event.proto\032\036msg/v1/sc_transf" +
+                        "orm_sync.proto\032\027msg/v1/spawn_sync.proto\"" +
+                        "\324\032\n\010GameResp\0222\n\006header\030\002 \001(\0132\032.proto.Gam" +
+                        "eResp.RespHeaderR\006header\022\034\n\treference\030\n " +
+                        "\001(\tR\treference\022/\n\005spawn\030\020 \001(\0132\027.proto.ms" +
+                        "g.v1.SpawnSyncH\000R\005spawn\022,\n\004move\030\021 \001(\0132\026." +
+                        "proto.msg.v1.MoveSyncH\000R\004move\0225\n\007despawn" +
+                        "\030\036 \001(\0132\031.proto.msg.v1.DespawnSyncH\000R\007des" +
+                        "pawn\022C\n\016sc_spawn_event\030e \001(\0132\033.proto.msg" +
+                        ".v1.SC_SpawnEventH\000R\014scSpawnEvent\022O\n\017wea" +
+                        "pon_instance\030\350\007 \001(\0132#.proto.model.item.v" +
+                        "1.WeaponInstanceH\000R\016weaponInstance\0226\n\006we" +
+                        "apon\030\362\007 \001(\0132\033.proto.model.item.v1.Weapon" +
+                        "H\000R\006weapon\022S\n\023cs_performance_resp\030\374\007 \001(\013" +
+                        "2 .proto.msg.v1.CS_PerformanceRespH\000R\021cs" +
+                        "PerformanceResp\022N\n\022cs_game_story_resp\030\206\010" +
+                        " \001(\0132\036.proto.msg.v1.CS_GameStoryRespH\000R\017" +
+                        "csGameStoryResp\022;\n\013cs_act_resp\030\220\010 \001(\0132\030." +
+                        "proto.msg.v1.CS_ActRespH\000R\tcsActResp\022G\n\017" +
+                        "cs_chapter_resp\030\232\010 \001(\0132\034.proto.msg.v1.CS" +
+                        "_ChapterRespH\000R\rcsChapterResp\022A\n\rcs_even" +
+                        "t_resp\030\244\010 \001(\0132\032.proto.msg.v1.CS_EventRes" +
+                        "pH\000R\013csEventResp\0220\n\004prop\030\256\010 \001(\0132\031.proto." +
+                        "model.item.v1.PropH\000R\004prop\022J\n\020cs_pickabl" +
+                        "e_item\030\270\010 \001(\0132\035.proto.msg.v1.CS_Pickable" +
+                        "ItemH\000R\016csPickableItem\022A\n\nquest_list\030\271\010 " +
+                        "\001(\0132\037.proto.model.quest.v1.QuestListH\000R\t" +
+                        "questList\022e\n\027player_quest_state_list\030\272\010 " +
+                        "\001(\0132+.proto.model.player.v1.PlayerQuestS" +
+                        "tateListH\000R\024playerQuestStateList\022^\n\024play" +
+                        "er_story_context\030\273\010 \001(\0132).proto.model.pl" +
+                        "ayer.v1.PlayerStoryContextH\000R\022playerStor" +
+                        "yContext\0224\n\005quest\030\274\010 \001(\0132\033.proto.model.q" +
+                        "uest.v1.QuestH\000R\005quest\022^\n\024combat_data_sn" +
+                        "apshot\030\275\010 \001(\0132).proto.model.combat.v1.Co" +
+                        "mbatDataSnapshotH\000R\022combatDataSnapshot\022T" +
+                        "\n\020player_character\030\276\010 \001(\0132&.proto.model." +
+                        "player.v1.PlayerCharacterH\000R\017playerChara" +
+                        "cter\022T\n\017agent_character\030\277\010 \001(\0132(.proto.m" +
+                        "odel.character.v1.AgentCharacterH\000R\016agen" +
+                        "tCharacter\022L\n\016armor_instance\030\300\010 \001(\0132\".pr" +
+                        "oto.model.item.v1.ArmorInstanceH\000R\rarmor" +
+                        "Instance\022K\n\rdamage_result\030\301\010 \001(\0132#.proto" +
+                        ".model.combat.v1.DamageResultH\000R\014damageR" +
+                        "esult\022v\n sc_generic_character_view_actio" +
+                        "n\030\320\017 \001(\0132+.proto.msg.v1.SC_GenericCharac" +
+                        "terViewActionH\000R\034scGenericCharacterViewA" +
+                        "ction\022i\n\033sc_generic_character_action\030\332\017 " +
+                        "\001(\0132\'.proto.msg.v1.SC_GenericCharacterAc" +
+                        "tionH\000R\030scGenericCharacterAction\022l\n\035sc_p" +
+                        "layer_quest_action_result\030\333\017 \001(\0132\'.proto" +
+                        ".msg.v1.ScPlayerQuestActionResultH\000R\031scP" +
+                        "layerQuestActionResult\022J\n\020sc_combater_sy" +
+                        "nc\030\270\027 \001(\0132\035.proto.msg.v1.SC_CombaterSync" +
+                        "H\000R\016scCombaterSync\022M\n\021sc_transform_sync\030" +
+                        "\302\027 \001(\0132\036.proto.msg.v1.SC_TransformSyncH\000" +
+                        "R\017scTransformSync\022T\n\020player_inventory\030\240\037" +
+                        " \001(\0132&.proto.model.player.v1.PlayerInven" +
+                        "toryH\000R\017playerInventory\022[\n\027event_story_p" +
+                        "oints_resp\0302 \001(\0132\".proto.msg.v1.EventSto" +
+                        "ryPointsRespH\000R\024eventStoryPointsResp\022Q\n\023" +
+                        "chapter_events_resp\0303 \001(\0132\037.proto.msg.v1" +
+                        ".ChapterEventsRespH\000R\021chapterEventsResp\022" +
+                        "T\n\024combater_status_sync\0304 \001(\0132 .proto.ms" +
+                        "g.v1.CombaterStatusSyncH\000R\022combaterStatu" +
+                        "sSync\022v\n\037generic_character_action_result" +
+                        "\030\344\206\003 \001(\0132+.proto.msg.v1.GenericCharacter" +
+                        "CommandResultH\000R\034genericCharacterActionR" +
+                        "esult\022=\n\013dialog_resp\030\356\206\003 \001(\0132\030.proto.msg" +
+                        ".v1.DialogRespH\000R\ndialogResp\022Y\n\025interact" +
+                        "able_npc_resp\030\370\206\003 \001(\0132!.proto.msg.v1.Int" +
+                        "eractableNpcRespH\000R\023interactableNpcResp\022" +
+                        "\\\n\026generic_character_resp\030\202\207\003 \001(\0132\".prot" +
+                        "o.msg.v1.GenericCharacterRespH\000R\024generic" +
+                        "CharacterResp\022|\n\"generic_character_view_" +
+                        "action_sync\030\214\207\003 \001(\0132,.proto.msg.v1.Gener" +
+                        "icCharacterViewActionSyncH\000R\036genericChar" +
+                        "acterViewActionSync\022:\n\nlogin_resp\030\252\215\006 \001(" +
+                        "\0132\027.proto.msg.v1.LoginRespH\000R\tloginResp\022" +
+                        "`\n\030load_world_progress_resp\030\264\215\006 \001(\0132#.pr" +
+                        "oto.msg.v1.LoadWorldProgressRespH\000R\025load" +
+                        "WorldProgressResp\0227\n\010envelope\030d \001(\0132\026.pr" +
+                        "oto.msg.v1.EnvelopeH\001R\010envelope\210\001\001\032\231\001\n\nR" +
+                        "espHeader\022\022\n\004path\030\001 \001(\tR\004path\022\020\n\003tag\030\002 \001" +
+                        "(\tR\003tag\022\034\n\ttimestamp\030\003 \001(\003R\ttimestamp\022#\n" +
+                        "\004type\030\004 \001(\0162\017.proto.RespTypeR\004type\022\"\n\ren" +
+                        "d_of_stream\030\005 \001(\010R\013endOfStreamB\t\n\007payloa" +
+                        "dB\013\n\t_envelope*b\n\010RespType\022\031\n\025RESP_TYPE_" +
+                        "UNSPECIFIED\020\000\022\021\n\rRESP_TYPE_REQ\020\001\022\022\n\016RESP" +
+                        "_TYPE_RESP\020\002\022\024\n\020RESP_TYPE_STREAM\020\003B_\n\024ic" +
+                        "u.lyt0628.qs.protoB\rGameRespProtoP\001\242\002\003PX" +
+                        "X\252\002\013QS.IO.Proto\312\002\005Proto\342\002\021Proto\\GPBMetad" +
+                        "ata\352\002\005Protob\006proto3"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.character.v1.AgentCharacterV1Proto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.combat.v1.DamageResultProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.item.v1.PropProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.item.v1.WeaponProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.quest.v1.QuestListProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.quest.v1.QuestV1Proto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.ui.item.v1.UiPropProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.ui.item.v1.UiWeaponProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsActRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsPickableItemProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.DespawnSyncProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.DialogRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.EnvelopeProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.LoginRespProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.ScCombaterSyncProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.ScGenericCharacterActionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.ScGenericCharacterViewActionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.ScSpawnEventProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.ScTransformSyncProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.getDescriptor(),
+                        });
+        internal_static_proto_GameResp_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_GameResp_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_GameResp_descriptor,
+                new java.lang.String[]{"Header", "Reference", "Spawn", "Move", "Despawn", "ScSpawnEvent", "WeaponInstance", "Weapon", "CsPerformanceResp", "CsGameStoryResp", "CsActResp", "CsChapterResp", "CsEventResp", "Prop", "CsPickableItem", "QuestList", "PlayerQuestStateList", "PlayerStoryContext", "Quest", "CombatDataSnapshot", "PlayerCharacter", "AgentCharacter", "ArmorInstance", "DamageResult", "ScGenericCharacterViewAction", "ScGenericCharacterAction", "ScPlayerQuestActionResult", "ScCombaterSync", "ScTransformSync", "PlayerInventory", "EventStoryPointsResp", "ChapterEventsResp", "CombaterStatusSync", "GenericCharacterActionResult", "DialogResp", "InteractableNpcResp", "GenericCharacterResp", "GenericCharacterViewActionSync", "LoginResp", "LoadWorldProgressResp", "Envelope", "Payload",});
+        internal_static_proto_GameResp_RespHeader_descriptor =
+                internal_static_proto_GameResp_descriptor.getNestedType(0);
+        internal_static_proto_GameResp_RespHeader_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_GameResp_RespHeader_descriptor,
+                new java.lang.String[]{"Path", "Tag", "Timestamp", "Type", "EndOfStream",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.character.v1.AgentCharacterV1Proto.getDescriptor();
+        icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.combat.v1.DamageResultProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.item.v1.PropProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.item.v1.WeaponProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.quest.v1.QuestListProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.quest.v1.QuestV1Proto.getDescriptor();
+        icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.ui.item.v1.UiPropProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.ui.item.v1.UiWeaponProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsActRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsPickableItemProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.DespawnSyncProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.DialogRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.EnvelopeProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.LoginRespProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.ScCombaterSyncProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.ScGenericCharacterActionProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.ScGenericCharacterViewActionProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.ScSpawnEventProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.ScTransformSyncProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.getDescriptor();
+    }
+    private GameRespProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

@@ -10,732 +10,775 @@ package icu.lyt0628.qs.proto.msg.v1;
  */
 @com.google.protobuf.Generated
 public final class CS_EventResp extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_EventResp)
-    CS_EventRespOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CS_EventResp");
-  }
-  // Use CS_EventResp.newBuilder() to construct.
-  private CS_EventResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private CS_EventResp() {
-    storyPoints_ = java.util.Collections.emptyList();
-  }
-
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.CS_EventResp.class, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder.class);
-  }
-
-  public static final int STORY_POINTS_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint> storyPoints_;
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint> getStoryPointsList() {
-    return storyPoints_;
-  }
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<? extends icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder> 
-      getStoryPointsOrBuilderList() {
-    return storyPoints_;
-  }
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  @java.lang.Override
-  public int getStoryPointsCount() {
-    return storyPoints_.size();
-  }
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.story.v1.StoryPoint getStoryPoints(int index) {
-    return storyPoints_.get(index);
-  }
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder getStoryPointsOrBuilder(
-      int index) {
-    return storyPoints_.get(index);
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    for (int i = 0; i < getStoryPointsCount(); i++) {
-      if (!getStoryPoints(i).isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    for (int i = 0; i < storyPoints_.size(); i++) {
-      output.writeMessage(1, storyPoints_.get(i));
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-
-        {
-          final int count = storyPoints_.size();
-          for (int i = 0; i < count; i++) {
-            size += com.google.protobuf.CodedOutputStream
-              .computeMessageSizeNoTag(storyPoints_.get(i));
-          }
-          size += 1 * count;
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_EventResp)
+        CS_EventRespOrBuilder {
+    public static final int STORY_POINTS_FIELD_NUMBER = 1;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_EventResp)
+    private static final icu.lyt0628.qs.proto.msg.v1.CS_EventResp DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<CS_EventResp>
+            PARSER = new com.google.protobuf.AbstractParser<CS_EventResp>() {
+        @java.lang.Override
+        public CS_EventResp parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
         }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
+    };
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CS_EventResp");
     }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_EventResp)) {
-      return super.equals(obj);
+
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_EventResp();
     }
-    icu.lyt0628.qs.proto.msg.v1.CS_EventResp other = (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) obj;
 
-    if (!getStoryPointsList()
-        .equals(other.getStoryPointsList())) return false;
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
+    @SuppressWarnings("serial")
+    private java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint> storyPoints_;
+    private byte memoizedIsInitialized = -1;
+    // Use CS_EventResp.newBuilder() to construct.
+    private CS_EventResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (getStoryPointsCount() > 0) {
-      hash = (37 * hash) + STORY_POINTS_FIELD_NUMBER;
-      hash = (53 * hash) + getStoryPointsList().hashCode();
+
+    private CS_EventResp() {
+        storyPoints_ = java.util.Collections.emptyList();
     }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
 
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_EventResp prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.msg.v1.CS_EventResp}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_EventResp)
-      icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_EventResp prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<CS_EventResp> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.CS_EventResp.class, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.CS_EventResp.class, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.CS_EventResp.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      if (storyPointsBuilder_ == null) {
-        storyPoints_ = java.util.Collections.emptyList();
-      } else {
-        storyPoints_ = null;
-        storyPointsBuilder_.clear();
-      }
-      bitField0_ = (bitField0_ & ~0x00000001);
-      return this;
+    public java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint> getStoryPointsList() {
+        return storyPoints_;
     }
 
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_descriptor;
+    public java.util.List<? extends icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder>
+    getStoryPointsOrBuilderList() {
+        return storyPoints_;
     }
 
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_EventResp getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
+    public int getStoryPointsCount() {
+        return storyPoints_.size();
     }
 
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_EventResp build() {
-      icu.lyt0628.qs.proto.msg.v1.CS_EventResp result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
+    public icu.lyt0628.qs.proto.model.story.v1.StoryPoint getStoryPoints(int index) {
+        return storyPoints_.get(index);
     }
 
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_EventResp buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.CS_EventResp result = new icu.lyt0628.qs.proto.msg.v1.CS_EventResp(this);
-      buildPartialRepeatedFields(result);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.msg.v1.CS_EventResp result) {
-      if (storyPointsBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0)) {
-          storyPoints_ = java.util.Collections.unmodifiableList(storyPoints_);
-          bitField0_ = (bitField0_ & ~0x00000001);
-        }
-        result.storyPoints_ = storyPoints_;
-      } else {
-        result.storyPoints_ = storyPointsBuilder_.build();
-      }
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_EventResp result) {
-      int from_bitField0_ = bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_EventResp) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_EventResp)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_EventResp other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance()) return this;
-      if (storyPointsBuilder_ == null) {
-        if (!other.storyPoints_.isEmpty()) {
-          if (storyPoints_.isEmpty()) {
-            storyPoints_ = other.storyPoints_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-          } else {
-            ensureStoryPointsIsMutable();
-            storyPoints_.addAll(other.storyPoints_);
-          }
-          onChanged();
-        }
-      } else {
-        if (!other.storyPoints_.isEmpty()) {
-          if (storyPointsBuilder_.isEmpty()) {
-            storyPointsBuilder_.dispose();
-            storyPointsBuilder_ = null;
-            storyPoints_ = other.storyPoints_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-            storyPointsBuilder_ = 
-              com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                 internalGetStoryPointsFieldBuilder() : null;
-          } else {
-            storyPointsBuilder_.addAllMessages(other.storyPoints_);
-          }
-        }
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    public icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder getStoryPointsOrBuilder(
+            int index) {
+        return storyPoints_.get(index);
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      for (int i = 0; i < getStoryPointsCount(); i++) {
-        if (!getStoryPoints(i).isInitialized()) {
-          return false;
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        for (int i = 0; i < getStoryPointsCount(); i++) {
+            if (!getStoryPoints(i).isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
         }
-      }
-      return true;
+        memoizedIsInitialized = 1;
+        return true;
     }
 
     @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              icu.lyt0628.qs.proto.model.story.v1.StoryPoint m =
-                  input.readMessage(
-                      icu.lyt0628.qs.proto.model.story.v1.StoryPoint.parser(),
-                      extensionRegistry);
-              if (storyPointsBuilder_ == null) {
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        for (int i = 0; i < storyPoints_.size(); i++) {
+            output.writeMessage(1, storyPoints_.get(i));
+        }
+        getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+
+        {
+            final int count = storyPoints_.size();
+            for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                        .computeMessageSizeNoTag(storyPoints_.get(i));
+            }
+            size += 1 * count;
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_EventResp)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.CS_EventResp other = (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) obj;
+
+        if (!getStoryPointsList()
+                .equals(other.getStoryPointsList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getStoryPointsCount() > 0) {
+            hash = (37 * hash) + STORY_POINTS_FIELD_NUMBER;
+            hash = (53 * hash) + getStoryPointsList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CS_EventResp> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.CS_EventResp getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * Protobuf type {@code proto.msg.v1.CS_EventResp}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_EventResp)
+            icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder {
+        private int bitField0_;
+        private java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint> storyPoints_ =
+                java.util.Collections.emptyList();
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.model.story.v1.StoryPoint, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder, icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder> storyPointsBuilder_;
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.CS_EventResp.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.CS_EventResp.class, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            if (storyPointsBuilder_ == null) {
+                storyPoints_ = java.util.Collections.emptyList();
+            } else {
+                storyPoints_ = null;
+                storyPointsBuilder_.clear();
+            }
+            bitField0_ = (bitField0_ & ~0x00000001);
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CsEventRespProto.internal_static_proto_msg_v1_CS_EventResp_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_EventResp getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_EventResp build() {
+            icu.lyt0628.qs.proto.msg.v1.CS_EventResp result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_EventResp buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.CS_EventResp result = new icu.lyt0628.qs.proto.msg.v1.CS_EventResp(this);
+            buildPartialRepeatedFields(result);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.msg.v1.CS_EventResp result) {
+            if (storyPointsBuilder_ == null) {
+                if (((bitField0_ & 0x00000001) != 0)) {
+                    storyPoints_ = java.util.Collections.unmodifiableList(storyPoints_);
+                    bitField0_ = (bitField0_ & ~0x00000001);
+                }
+                result.storyPoints_ = storyPoints_;
+            } else {
+                result.storyPoints_ = storyPointsBuilder_.build();
+            }
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_EventResp result) {
+            int from_bitField0_ = bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_EventResp) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_EventResp) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_EventResp other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance()) return this;
+            if (storyPointsBuilder_ == null) {
+                if (!other.storyPoints_.isEmpty()) {
+                    if (storyPoints_.isEmpty()) {
+                        storyPoints_ = other.storyPoints_;
+                        bitField0_ = (bitField0_ & ~0x00000001);
+                    } else {
+                        ensureStoryPointsIsMutable();
+                        storyPoints_.addAll(other.storyPoints_);
+                    }
+                    onChanged();
+                }
+            } else {
+                if (!other.storyPoints_.isEmpty()) {
+                    if (storyPointsBuilder_.isEmpty()) {
+                        storyPointsBuilder_.dispose();
+                        storyPointsBuilder_ = null;
+                        storyPoints_ = other.storyPoints_;
+                        bitField0_ = (bitField0_ & ~0x00000001);
+                        storyPointsBuilder_ =
+                                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                                        internalGetStoryPointsFieldBuilder() : null;
+                    } else {
+                        storyPointsBuilder_.addAllMessages(other.storyPoints_);
+                    }
+                }
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            for (int i = 0; i < getStoryPointsCount(); i++) {
+                if (!getStoryPoints(i).isInitialized()) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            icu.lyt0628.qs.proto.model.story.v1.StoryPoint m =
+                                    input.readMessage(
+                                            icu.lyt0628.qs.proto.model.story.v1.StoryPoint.parser(),
+                                            extensionRegistry);
+                            if (storyPointsBuilder_ == null) {
+                                ensureStoryPointsIsMutable();
+                                storyPoints_.add(m);
+                            } else {
+                                storyPointsBuilder_.addMessage(m);
+                            }
+                            break;
+                        } // case 10
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        private void ensureStoryPointsIsMutable() {
+            if (!((bitField0_ & 0x00000001) != 0)) {
+                storyPoints_ = new java.util.ArrayList<icu.lyt0628.qs.proto.model.story.v1.StoryPoint>(storyPoints_);
+                bitField0_ |= 0x00000001;
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint> getStoryPointsList() {
+            if (storyPointsBuilder_ == null) {
+                return java.util.Collections.unmodifiableList(storyPoints_);
+            } else {
+                return storyPointsBuilder_.getMessageList();
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public int getStoryPointsCount() {
+            if (storyPointsBuilder_ == null) {
+                return storyPoints_.size();
+            } else {
+                return storyPointsBuilder_.getCount();
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.story.v1.StoryPoint getStoryPoints(int index) {
+            if (storyPointsBuilder_ == null) {
+                return storyPoints_.get(index);
+            } else {
+                return storyPointsBuilder_.getMessage(index);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public Builder setStoryPoints(
+                int index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint value) {
+            if (storyPointsBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
                 ensureStoryPointsIsMutable();
-                storyPoints_.add(m);
-              } else {
-                storyPointsBuilder_.addMessage(m);
-              }
-              break;
-            } // case 10
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint> storyPoints_ =
-      java.util.Collections.emptyList();
-    private void ensureStoryPointsIsMutable() {
-      if (!((bitField0_ & 0x00000001) != 0)) {
-        storyPoints_ = new java.util.ArrayList<icu.lyt0628.qs.proto.model.story.v1.StoryPoint>(storyPoints_);
-        bitField0_ |= 0x00000001;
-       }
-    }
-
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.model.story.v1.StoryPoint, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder, icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder> storyPointsBuilder_;
-
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint> getStoryPointsList() {
-      if (storyPointsBuilder_ == null) {
-        return java.util.Collections.unmodifiableList(storyPoints_);
-      } else {
-        return storyPointsBuilder_.getMessageList();
-      }
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public int getStoryPointsCount() {
-      if (storyPointsBuilder_ == null) {
-        return storyPoints_.size();
-      } else {
-        return storyPointsBuilder_.getCount();
-      }
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.story.v1.StoryPoint getStoryPoints(int index) {
-      if (storyPointsBuilder_ == null) {
-        return storyPoints_.get(index);
-      } else {
-        return storyPointsBuilder_.getMessage(index);
-      }
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public Builder setStoryPoints(
-        int index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint value) {
-      if (storyPointsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+                storyPoints_.set(index, value);
+                onChanged();
+            } else {
+                storyPointsBuilder_.setMessage(index, value);
+            }
+            return this;
         }
-        ensureStoryPointsIsMutable();
-        storyPoints_.set(index, value);
-        onChanged();
-      } else {
-        storyPointsBuilder_.setMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public Builder setStoryPoints(
-        int index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder builderForValue) {
-      if (storyPointsBuilder_ == null) {
-        ensureStoryPointsIsMutable();
-        storyPoints_.set(index, builderForValue.build());
-        onChanged();
-      } else {
-        storyPointsBuilder_.setMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public Builder addStoryPoints(icu.lyt0628.qs.proto.model.story.v1.StoryPoint value) {
-      if (storyPointsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public Builder setStoryPoints(
+                int index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder builderForValue) {
+            if (storyPointsBuilder_ == null) {
+                ensureStoryPointsIsMutable();
+                storyPoints_.set(index, builderForValue.build());
+                onChanged();
+            } else {
+                storyPointsBuilder_.setMessage(index, builderForValue.build());
+            }
+            return this;
         }
-        ensureStoryPointsIsMutable();
-        storyPoints_.add(value);
-        onChanged();
-      } else {
-        storyPointsBuilder_.addMessage(value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public Builder addStoryPoints(
-        int index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint value) {
-      if (storyPointsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public Builder addStoryPoints(icu.lyt0628.qs.proto.model.story.v1.StoryPoint value) {
+            if (storyPointsBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensureStoryPointsIsMutable();
+                storyPoints_.add(value);
+                onChanged();
+            } else {
+                storyPointsBuilder_.addMessage(value);
+            }
+            return this;
         }
-        ensureStoryPointsIsMutable();
-        storyPoints_.add(index, value);
-        onChanged();
-      } else {
-        storyPointsBuilder_.addMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public Builder addStoryPoints(
-        icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder builderForValue) {
-      if (storyPointsBuilder_ == null) {
-        ensureStoryPointsIsMutable();
-        storyPoints_.add(builderForValue.build());
-        onChanged();
-      } else {
-        storyPointsBuilder_.addMessage(builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public Builder addStoryPoints(
-        int index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder builderForValue) {
-      if (storyPointsBuilder_ == null) {
-        ensureStoryPointsIsMutable();
-        storyPoints_.add(index, builderForValue.build());
-        onChanged();
-      } else {
-        storyPointsBuilder_.addMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public Builder addAllStoryPoints(
-        java.lang.Iterable<? extends icu.lyt0628.qs.proto.model.story.v1.StoryPoint> values) {
-      if (storyPointsBuilder_ == null) {
-        ensureStoryPointsIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, storyPoints_);
-        onChanged();
-      } else {
-        storyPointsBuilder_.addAllMessages(values);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public Builder clearStoryPoints() {
-      if (storyPointsBuilder_ == null) {
-        storyPoints_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-      } else {
-        storyPointsBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public Builder removeStoryPoints(int index) {
-      if (storyPointsBuilder_ == null) {
-        ensureStoryPointsIsMutable();
-        storyPoints_.remove(index);
-        onChanged();
-      } else {
-        storyPointsBuilder_.remove(index);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder getStoryPointsBuilder(
-        int index) {
-      return internalGetStoryPointsFieldBuilder().getBuilder(index);
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder getStoryPointsOrBuilder(
-        int index) {
-      if (storyPointsBuilder_ == null) {
-        return storyPoints_.get(index);  } else {
-        return storyPointsBuilder_.getMessageOrBuilder(index);
-      }
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public java.util.List<? extends icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder> 
-         getStoryPointsOrBuilderList() {
-      if (storyPointsBuilder_ != null) {
-        return storyPointsBuilder_.getMessageOrBuilderList();
-      } else {
-        return java.util.Collections.unmodifiableList(storyPoints_);
-      }
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder addStoryPointsBuilder() {
-      return internalGetStoryPointsFieldBuilder().addBuilder(
-          icu.lyt0628.qs.proto.model.story.v1.StoryPoint.getDefaultInstance());
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder addStoryPointsBuilder(
-        int index) {
-      return internalGetStoryPointsFieldBuilder().addBuilder(
-          index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.getDefaultInstance());
-    }
-    /**
-     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-     */
-    public java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder> 
-         getStoryPointsBuilderList() {
-      return internalGetStoryPointsFieldBuilder().getBuilderList();
-    }
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.model.story.v1.StoryPoint, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder, icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder> 
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public Builder addStoryPoints(
+                int index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint value) {
+            if (storyPointsBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensureStoryPointsIsMutable();
+                storyPoints_.add(index, value);
+                onChanged();
+            } else {
+                storyPointsBuilder_.addMessage(index, value);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public Builder addStoryPoints(
+                icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder builderForValue) {
+            if (storyPointsBuilder_ == null) {
+                ensureStoryPointsIsMutable();
+                storyPoints_.add(builderForValue.build());
+                onChanged();
+            } else {
+                storyPointsBuilder_.addMessage(builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public Builder addStoryPoints(
+                int index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder builderForValue) {
+            if (storyPointsBuilder_ == null) {
+                ensureStoryPointsIsMutable();
+                storyPoints_.add(index, builderForValue.build());
+                onChanged();
+            } else {
+                storyPointsBuilder_.addMessage(index, builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public Builder addAllStoryPoints(
+                java.lang.Iterable<? extends icu.lyt0628.qs.proto.model.story.v1.StoryPoint> values) {
+            if (storyPointsBuilder_ == null) {
+                ensureStoryPointsIsMutable();
+                com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                        values, storyPoints_);
+                onChanged();
+            } else {
+                storyPointsBuilder_.addAllMessages(values);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public Builder clearStoryPoints() {
+            if (storyPointsBuilder_ == null) {
+                storyPoints_ = java.util.Collections.emptyList();
+                bitField0_ = (bitField0_ & ~0x00000001);
+                onChanged();
+            } else {
+                storyPointsBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public Builder removeStoryPoints(int index) {
+            if (storyPointsBuilder_ == null) {
+                ensureStoryPointsIsMutable();
+                storyPoints_.remove(index);
+                onChanged();
+            } else {
+                storyPointsBuilder_.remove(index);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder getStoryPointsBuilder(
+                int index) {
+            return internalGetStoryPointsFieldBuilder().getBuilder(index);
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder getStoryPointsOrBuilder(
+                int index) {
+            if (storyPointsBuilder_ == null) {
+                return storyPoints_.get(index);
+            } else {
+                return storyPointsBuilder_.getMessageOrBuilder(index);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public java.util.List<? extends icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder>
+        getStoryPointsOrBuilderList() {
+            if (storyPointsBuilder_ != null) {
+                return storyPointsBuilder_.getMessageOrBuilderList();
+            } else {
+                return java.util.Collections.unmodifiableList(storyPoints_);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder addStoryPointsBuilder() {
+            return internalGetStoryPointsFieldBuilder().addBuilder(
+                    icu.lyt0628.qs.proto.model.story.v1.StoryPoint.getDefaultInstance());
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder addStoryPointsBuilder(
+                int index) {
+            return internalGetStoryPointsFieldBuilder().addBuilder(
+                    index, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.getDefaultInstance());
+        }
+
+        /**
+         * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder>
+        getStoryPointsBuilderList() {
+            return internalGetStoryPointsFieldBuilder().getBuilderList();
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.model.story.v1.StoryPoint, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder, icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder>
         internalGetStoryPointsFieldBuilder() {
-      if (storyPointsBuilder_ == null) {
-        storyPointsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-            icu.lyt0628.qs.proto.model.story.v1.StoryPoint, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder, icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder>(
-                storyPoints_,
-                ((bitField0_ & 0x00000001) != 0),
-                getParentForChildren(),
-                isClean());
-        storyPoints_ = null;
-      }
-      return storyPointsBuilder_;
+            if (storyPointsBuilder_ == null) {
+                storyPointsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                        icu.lyt0628.qs.proto.model.story.v1.StoryPoint, icu.lyt0628.qs.proto.model.story.v1.StoryPoint.Builder, icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder>(
+                        storyPoints_,
+                        ((bitField0_ & 0x00000001) != 0),
+                        getParentForChildren(),
+                        isClean());
+                storyPoints_ = null;
+            }
+            return storyPointsBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_EventResp)
     }
-
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_EventResp)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_EventResp)
-  private static final icu.lyt0628.qs.proto.msg.v1.CS_EventResp DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_EventResp();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_EventResp getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<CS_EventResp>
-      PARSER = new com.google.protobuf.AbstractParser<CS_EventResp>() {
-    @java.lang.Override
-    public CS_EventResp parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
-    }
-  };
-
-  public static com.google.protobuf.Parser<CS_EventResp> parser() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Parser<CS_EventResp> getParserForType() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_EventResp getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
 
 }
 

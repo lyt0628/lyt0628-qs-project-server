@@ -158,7 +158,8 @@ public class PlayerQuestServiceImpl implements PlayerQuestLifecyclesService,
                 if (lastUpdated != null && lastUpdated.plusSeconds(7 * 24 * 3600).isBefore(Instant.now())) return false;
             }
             if (snapshot.getCategory() == QuestCategory.DAILY &&
-                    (snapshot.getState() == QuestState.CLAIMED || snapshot.getState() == QuestState.EXPIRED)) return false;
+                    (snapshot.getState() == QuestState.CLAIMED || snapshot.getState() == QuestState.EXPIRED))
+                return false;
             return true;
         });
     }
@@ -321,41 +322,41 @@ public class PlayerQuestServiceImpl implements PlayerQuestLifecyclesService,
         GameEventFacade eventFacade = ClientEntityUtils.getEventFacade(client);
         return questQueryService.getQuest(questId)
                 .flatMap(quest -> getPlayerQuestState(playerId, questId)
-                        .flatMap(questState -> {
-                            Mono<Boolean> checkMono;
-                            switch (questState.getType()) {
-                                case QuestTypes.EVENT_WATCH -> {
-                                    EventWatchQuest eventWatchQuest = (EventWatchQuest) quest;
-                                    String endEventId = eventWatchQuest.getEndEventId();
-                                    checkMono = playerEventService.isEventCompleted(playerId, endEventId);
-                                }
-                                case QuestTypes.ACCEPTABLE -> {
-                                    AcceptableQuest acceptableQuest = (AcceptableQuest) quest;
-                                    AcceptableQuestImplementType implementType = acceptableQuest.getImplementType();
-                                    String refId = acceptableQuest.getRefId();
-                                    if (implementType == AcceptableQuestImplementType.EVENT) {
-                                        checkMono = playerEventService.isEventCompleted(playerId, refId);
-                                    } else if (implementType == AcceptableQuestImplementType.CHAPTER) {
-                                        checkMono = playerChapterService.isChapterCompleted(playerId, refId);
-                                    } else {
-                                        throw new NotImplementedException();
+                                .flatMap(questState -> {
+                                    Mono<Boolean> checkMono;
+                                    switch (questState.getType()) {
+                                        case QuestTypes.EVENT_WATCH -> {
+                                            EventWatchQuest eventWatchQuest = (EventWatchQuest) quest;
+                                            String endEventId = eventWatchQuest.getEndEventId();
+                                            checkMono = playerEventService.isEventCompleted(playerId, endEventId);
+                                        }
+                                        case QuestTypes.ACCEPTABLE -> {
+                                            AcceptableQuest acceptableQuest = (AcceptableQuest) quest;
+                                            AcceptableQuestImplementType implementType = acceptableQuest.getImplementType();
+                                            String refId = acceptableQuest.getRefId();
+                                            if (implementType == AcceptableQuestImplementType.EVENT) {
+                                                checkMono = playerEventService.isEventCompleted(playerId, refId);
+                                            } else if (implementType == AcceptableQuestImplementType.CHAPTER) {
+                                                checkMono = playerChapterService.isChapterCompleted(playerId, refId);
+                                            } else {
+                                                throw new NotImplementedException();
+                                            }
+                                        }
+                                        default -> throw new NotImplementedException();
                                     }
-                                }
-                                default -> throw new NotImplementedException();
-                            }
-                            return checkMono.flatMap(canComplete -> {
-                                if (canComplete) {
-                                    questState.setState(QuestState.COMPLETED);
-                                    return playerQuestStateRepo.save(questState)
-                                            .flatMap(latestState -> {
-                                                // 推送同步事件
-                                                return Mono.error(new NotImplementedException());
+                                    return checkMono.flatMap(canComplete -> {
+                                        if (canComplete) {
+                                            questState.setState(QuestState.COMPLETED);
+                                            return playerQuestStateRepo.save(questState)
+                                                    .flatMap(latestState -> {
+                                                        // 推送同步事件
+                                                        return Mono.error(new NotImplementedException());
 //                                                return eventFacade.send(QuestStateSyncEvent.create(latestState));
-                                            });
-                                }
-                                return Mono.empty();
-                            });
-                        })
+                                                    });
+                                        }
+                                        return Mono.empty();
+                                    });
+                                })
 
                 );
     }

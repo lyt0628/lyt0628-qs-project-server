@@ -1,13 +1,10 @@
 package icu.lyt0628.qs.core.service;
 
-import icu.lyt0628.image.Image;
-import icu.lyt0628.image.ImageFormat;
-import icu.lyt0628.image.ImageReader;
-import icu.lyt0628.image.ImageReaderFactory;
 import icu.lyt0628.physics.api.PhysicWorld;
 import org.springframework.context.ApplicationContext;
 import org.springframework.stereotype.Component;
-import top.kzre.neframework.engine.*;
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.engine.GameWorldImpl;
 import top.kzre.negame.world.config.WorldConfig;
 
 import java.util.HashMap;
@@ -70,7 +67,7 @@ public class WorldManagerImpl implements WorldManager {
     @Override
     public void destroyWorld(String worldId) {
         GameWorldImpl removed = worlds.remove(worldId);
-        if(removed != null){
+        if (removed != null) {
             removed.destroyAllGameObjects();
         }
     }

@@ -191,8 +191,8 @@ public class WeaponUpgradeServiceImpl implements WeaponUpgradeService {
     /**
      * @param originalMaterials 用于持久化时扣减材料
      */ // ---------- 内部上下文类 ----------
-        private record UpgradeContext(Weapon weapon, WeaponLevelCfg levelCfg,
-                                      Map<EquipmentMaterial, Integer> materialDomains,
-                                      Map<String, Integer> originalMaterials) {
+    private record UpgradeContext(Weapon weapon, WeaponLevelCfg levelCfg,
+                                  Map<EquipmentMaterial, Integer> materialDomains,
+                                  Map<String, Integer> originalMaterials) {
     }
 }

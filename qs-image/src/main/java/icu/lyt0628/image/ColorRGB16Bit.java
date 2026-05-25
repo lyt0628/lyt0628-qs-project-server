@@ -26,6 +26,22 @@ public class ColorRGB16Bit implements Color {
         return new ColorRGB16Bit(r, g, b);
     }
 
+    /**
+     * 从 16 位整型分量创建颜色
+     *
+     * @param r 红色 (0-65535)
+     * @param g 绿色 (0-65535)
+     * @param b 蓝色 (0-65535)
+     */
+    public static ColorRGB16Bit fromRGB(int r, int g, int b) {
+        return new ColorRGB16Bit(r, g, b);
+    }
+
+    // 确保分量在 0-65535 范围内
+    private static int clamp(int value) {
+        return Math.max(0, Math.min(65535, value));
+    }
+
     @Override
     public boolean hasChannel(Channel ch) {
         // RGB 格式不支持 Alpha 通道
@@ -48,6 +64,8 @@ public class ColorRGB16Bit implements Color {
         return g / 65535.0f;
     }
 
+    //----------- 工具方法 -----------//
+
     /**
      * 归一化蓝色通道值 (范围: 0.0-1.0)
      */
@@ -62,18 +80,6 @@ public class ColorRGB16Bit implements Color {
     @Override
     public float a() {
         return 1.0f; // 无 Alpha 通道，默认不透明
-    }
-
-    //----------- 工具方法 -----------//
-
-    /**
-     * 从 16 位整型分量创建颜色
-     * @param r 红色 (0-65535)
-     * @param g 绿色 (0-65535)
-     * @param b 蓝色 (0-65535)
-     */
-    public static ColorRGB16Bit fromRGB(int r, int g, int b) {
-        return new ColorRGB16Bit(r, g, b);
     }
 
     /**
@@ -91,10 +97,5 @@ public class ColorRGB16Bit implements Color {
         int g8 = g >> 8;
         int b8 = b >> 8;
         return 0xFF000000 | (r8 << 16) | (g8 << 8) | b8;
-    }
-
-    // 确保分量在 0-65535 范围内
-    private static int clamp(int value) {
-        return Math.max(0, Math.min(65535, value));
     }
 }

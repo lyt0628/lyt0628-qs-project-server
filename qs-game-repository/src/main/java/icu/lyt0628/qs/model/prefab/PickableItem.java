@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
-public class PickableItem extends BehaviourModel{
+public class PickableItem extends BehaviourModel {
     private String itemId;
     private String itemClassId;
     private ItemType itemType;

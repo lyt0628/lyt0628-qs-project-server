@@ -10,532 +10,573 @@ package icu.lyt0628.qs.proto.msg.v1;
  */
 @com.google.protobuf.Generated
 public final class ChapterEventsReq extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.ChapterEventsReq)
-    ChapterEventsReqOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "ChapterEventsReq");
-  }
-  // Use ChapterEventsReq.newBuilder() to construct.
-  private ChapterEventsReq(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private ChapterEventsReq() {
-    chapterId_ = "";
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.ChapterEventsReq)
+        ChapterEventsReqOrBuilder {
+    public static final int CHAPTER_ID_FIELD_NUMBER = 1;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.ChapterEventsReq)
+    private static final icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<ChapterEventsReq>
+            PARSER = new com.google.protobuf.AbstractParser<ChapterEventsReq>() {
+        @java.lang.Override
+        public ChapterEventsReq parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.class, icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int CHAPTER_ID_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object chapterId_ = "";
-  /**
-   * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-   * @return Whether the chapterId field is set.
-   */
-  @java.lang.Override
-  public boolean hasChapterId() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-   * @return The chapterId.
-   */
-  @java.lang.Override
-  public java.lang.String getChapterId() {
-    java.lang.Object ref = chapterId_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        chapterId_ = s;
-      }
-      return s;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "ChapterEventsReq");
     }
-  }
-  /**
-   * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-   * @return The bytes for chapterId.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getChapterIdBytes() {
-    java.lang.Object ref = chapterId_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      chapterId_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
+
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq();
     }
-  }
 
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    if (!hasChapterId()) {
-      memoizedIsInitialized = 0;
-      return false;
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object chapterId_ = "";
+    private byte memoizedIsInitialized = -1;
+    // Use ChapterEventsReq.newBuilder() to construct.
+    private ChapterEventsReq(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    memoizedIsInitialized = 1;
-    return true;
-  }
 
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, chapterId_);
+    private ChapterEventsReq() {
+        chapterId_ = "";
     }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(1, chapterId_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq other = (icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq) obj;
-
-    if (hasChapterId() != other.hasChapterId()) return false;
-    if (hasChapterId()) {
-      if (!getChapterId()
-          .equals(other.getChapterId())) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasChapterId()) {
-      hash = (37 * hash) + CHAPTER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getChapterId().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.msg.v1.ChapterEventsReq}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.ChapterEventsReq)
-      icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<ChapterEventsReq> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.class, icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.class, icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
+    /**
+     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+     *
+     * @return Whether the chapterId field is set.
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      chapterId_ = "";
-      return this;
+    public boolean hasChapterId() {
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
+    /**
+     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+     *
+     * @return The chapterId.
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_descriptor;
+    public java.lang.String getChapterId() {
+        java.lang.Object ref = chapterId_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                chapterId_ = s;
+            }
+            return s;
+        }
     }
 
+    /**
+     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+     *
+     * @return The bytes for chapterId.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq build() {
-      icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq result = new icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.chapterId_ = chapterId_;
-        to_bitField0_ |= 0x00000001;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.getDefaultInstance()) return this;
-      if (other.hasChapterId()) {
-        chapterId_ = other.chapterId_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    public com.google.protobuf.ByteString
+    getChapterIdBytes() {
+        java.lang.Object ref = chapterId_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            chapterId_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      if (!hasChapterId()) {
-        return false;
-      }
-      return true;
-    }
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
 
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              chapterId_ = input.readBytes();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object chapterId_ = "";
-    /**
-     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-     * @return Whether the chapterId field is set.
-     */
-    public boolean hasChapterId() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-     * @return The chapterId.
-     */
-    public java.lang.String getChapterId() {
-      java.lang.Object ref = chapterId_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          chapterId_ = s;
+        if (!hasChapterId()) {
+            memoizedIsInitialized = 0;
+            return false;
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-     * @return The bytes for chapterId.
-     */
-    public com.google.protobuf.ByteString
-        getChapterIdBytes() {
-      java.lang.Object ref = chapterId_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        chapterId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-     * @param value The chapterId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setChapterId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      chapterId_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearChapterId() {
-      chapterId_ = getDefaultInstance().getChapterId();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-     * @param value The bytes for chapterId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setChapterIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      chapterId_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
+        memoizedIsInitialized = 1;
+        return true;
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.ChapterEventsReq)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.ChapterEventsReq)
-  private static final icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<ChapterEventsReq>
-      PARSER = new com.google.protobuf.AbstractParser<ChapterEventsReq>() {
     @java.lang.Override
-    public ChapterEventsReq parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, chapterId_);
+        }
+        getUnknownFields().writeTo(output);
     }
-  };
 
-  public static com.google.protobuf.Parser<ChapterEventsReq> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<ChapterEventsReq> getParserForType() {
-    return PARSER;
-  }
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(1, chapterId_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq other = (icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq) obj;
+
+        if (hasChapterId() != other.hasChapterId()) return false;
+        if (hasChapterId()) {
+            if (!getChapterId()
+                    .equals(other.getChapterId())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasChapterId()) {
+            hash = (37 * hash) + CHAPTER_ID_FIELD_NUMBER;
+            hash = (53 * hash) + getChapterId().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ChapterEventsReq> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * Protobuf type {@code proto.msg.v1.ChapterEventsReq}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.ChapterEventsReq)
+            icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqOrBuilder {
+        private int bitField0_;
+        private java.lang.Object chapterId_ = "";
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.class, icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            chapterId_ = "";
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.internal_static_proto_msg_v1_ChapterEventsReq_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq build() {
+            icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq result = new icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.chapterId_ = chapterId_;
+                to_bitField0_ |= 0x00000001;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq.getDefaultInstance()) return this;
+            if (other.hasChapterId()) {
+                chapterId_ = other.chapterId_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            if (!hasChapterId()) {
+                return false;
+            }
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            chapterId_ = input.readBytes();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+         *
+         * @return Whether the chapterId field is set.
+         */
+        public boolean hasChapterId() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+         *
+         * @return The chapterId.
+         */
+        public java.lang.String getChapterId() {
+            java.lang.Object ref = chapterId_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    chapterId_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+         *
+         * @param value The chapterId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setChapterId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            chapterId_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+         *
+         * @return The bytes for chapterId.
+         */
+        public com.google.protobuf.ByteString
+        getChapterIdBytes() {
+            java.lang.Object ref = chapterId_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                chapterId_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+         *
+         * @param value The bytes for chapterId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setChapterIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            chapterId_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearChapterId() {
+            chapterId_ = getDefaultInstance().getChapterId();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.ChapterEventsReq)
+    }
 
 }
 

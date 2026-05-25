@@ -10,6 +10,7 @@ import top.kzre.neframework.engine.GameWorld;
 public class TerrainRuntimeTest {
     @Autowired
     GameWorld worldService;
+
     @Test
     void getHeight() {
         PhysicWorld world = worldService.getWorld();

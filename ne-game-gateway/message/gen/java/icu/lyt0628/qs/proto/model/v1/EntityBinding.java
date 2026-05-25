@@ -9,694 +9,756 @@ package icu.lyt0628.qs.proto.model.v1;
  * <pre>
  * Timeline GenericBinding 指向实体对象
  * </pre>
- *
+ * <p>
  * Protobuf type {@code proto.model.v1.EntityBinding}
  */
 @com.google.protobuf.Generated
 public final class EntityBinding extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.model.v1.EntityBinding)
-    EntityBindingOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "EntityBinding");
-  }
-  // Use EntityBinding.newBuilder() to construct.
-  private EntityBinding(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private EntityBinding() {
-    trackName_ = "";
-    entityId_ = "";
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.model.v1.EntityBinding)
+        EntityBindingOrBuilder {
+    public static final int TRACK_NAME_FIELD_NUMBER = 1;
+    public static final int ENTITY_ID_FIELD_NUMBER = 2;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.model.v1.EntityBinding)
+    private static final icu.lyt0628.qs.proto.model.v1.EntityBinding DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<EntityBinding>
+            PARSER = new com.google.protobuf.AbstractParser<EntityBinding>() {
+        @java.lang.Override
+        public EntityBinding parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.model.v1.EntityBinding.class, icu.lyt0628.qs.proto.model.v1.EntityBinding.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int TRACK_NAME_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object trackName_ = "";
-  /**
-   * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-   * @return Whether the trackName field is set.
-   */
-  @java.lang.Override
-  public boolean hasTrackName() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-   * @return The trackName.
-   */
-  @java.lang.Override
-  public java.lang.String getTrackName() {
-    java.lang.Object ref = trackName_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        trackName_ = s;
-      }
-      return s;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "EntityBinding");
     }
-  }
-  /**
-   * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-   * @return The bytes for trackName.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getTrackNameBytes() {
-    java.lang.Object ref = trackName_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      trackName_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
 
-  public static final int ENTITY_ID_FIELD_NUMBER = 2;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object entityId_ = "";
-  /**
-   * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-   * @return Whether the entityId field is set.
-   */
-  @java.lang.Override
-  public boolean hasEntityId() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-   * @return The entityId.
-   */
-  @java.lang.Override
-  public java.lang.String getEntityId() {
-    java.lang.Object ref = entityId_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        entityId_ = s;
-      }
-      return s;
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.v1.EntityBinding();
     }
-  }
-  /**
-   * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-   * @return The bytes for entityId.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getEntityIdBytes() {
-    java.lang.Object ref = entityId_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      entityId_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
+
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object trackName_ = "";
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object entityId_ = "";
+    private byte memoizedIsInitialized = -1;
+
+    // Use EntityBinding.newBuilder() to construct.
+    private EntityBinding(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-  }
 
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, trackName_);
+    private EntityBinding() {
+        trackName_ = "";
+        entityId_ = "";
     }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 2, entityId_);
-    }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(1, trackName_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(2, entityId_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.model.v1.EntityBinding)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.model.v1.EntityBinding other = (icu.lyt0628.qs.proto.model.v1.EntityBinding) obj;
-
-    if (hasTrackName() != other.hasTrackName()) return false;
-    if (hasTrackName()) {
-      if (!getTrackName()
-          .equals(other.getTrackName())) return false;
-    }
-    if (hasEntityId() != other.hasEntityId()) return false;
-    if (hasEntityId()) {
-      if (!getEntityId()
-          .equals(other.getEntityId())) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasTrackName()) {
-      hash = (37 * hash) + TRACK_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getTrackName().hashCode();
-    }
-    if (hasEntityId()) {
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.model.v1.EntityBinding prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * <pre>
-   * Timeline GenericBinding 指向实体对象
-   * </pre>
-   *
-   * Protobuf type {@code proto.model.v1.EntityBinding}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.model.v1.EntityBinding)
-      icu.lyt0628.qs.proto.model.v1.EntityBindingOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.model.v1.EntityBinding prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.EntityBinding getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<EntityBinding> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.model.v1.EntityBinding.class, icu.lyt0628.qs.proto.model.v1.EntityBinding.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.model.v1.EntityBinding.class, icu.lyt0628.qs.proto.model.v1.EntityBinding.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.model.v1.EntityBinding.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
+    /**
+     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+     *
+     * @return Whether the trackName field is set.
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      trackName_ = "";
-      entityId_ = "";
-      return this;
+    public boolean hasTrackName() {
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
+    /**
+     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+     *
+     * @return The trackName.
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_descriptor;
+    public java.lang.String getTrackName() {
+        java.lang.Object ref = trackName_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                trackName_ = s;
+            }
+            return s;
+        }
     }
 
+    /**
+     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+     *
+     * @return The bytes for trackName.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.model.v1.EntityBinding getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.model.v1.EntityBinding.getDefaultInstance();
+    public com.google.protobuf.ByteString
+    getTrackNameBytes() {
+        java.lang.Object ref = trackName_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            trackName_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
+    /**
+     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+     *
+     * @return Whether the entityId field is set.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.model.v1.EntityBinding build() {
-      icu.lyt0628.qs.proto.model.v1.EntityBinding result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
+    public boolean hasEntityId() {
+        return ((bitField0_ & 0x00000002) != 0);
     }
 
+    /**
+     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+     *
+     * @return The entityId.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.model.v1.EntityBinding buildPartial() {
-      icu.lyt0628.qs.proto.model.v1.EntityBinding result = new icu.lyt0628.qs.proto.model.v1.EntityBinding(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
+    public java.lang.String getEntityId() {
+        java.lang.Object ref = entityId_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                entityId_ = s;
+            }
+            return s;
+        }
     }
 
-    private void buildPartial0(icu.lyt0628.qs.proto.model.v1.EntityBinding result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.trackName_ = trackName_;
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.entityId_ = entityId_;
-        to_bitField0_ |= 0x00000002;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
+    /**
+     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+     *
+     * @return The bytes for entityId.
+     */
     @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.model.v1.EntityBinding) {
-        return mergeFrom((icu.lyt0628.qs.proto.model.v1.EntityBinding)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.model.v1.EntityBinding other) {
-      if (other == icu.lyt0628.qs.proto.model.v1.EntityBinding.getDefaultInstance()) return this;
-      if (other.hasTrackName()) {
-        trackName_ = other.trackName_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      if (other.hasEntityId()) {
-        entityId_ = other.entityId_;
-        bitField0_ |= 0x00000002;
-        onChanged();
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    public com.google.protobuf.ByteString
+    getEntityIdBytes() {
+        java.lang.Object ref = entityId_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            entityId_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      return true;
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
 
     @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              trackName_ = input.readBytes();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 18: {
-              entityId_ = input.readBytes();
-              bitField0_ |= 0x00000002;
-              break;
-            } // case 18
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object trackName_ = "";
-    /**
-     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-     * @return Whether the trackName field is set.
-     */
-    public boolean hasTrackName() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-     * @return The trackName.
-     */
-    public java.lang.String getTrackName() {
-      java.lang.Object ref = trackName_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          trackName_ = s;
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, trackName_);
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 2, entityId_);
+        }
+        getUnknownFields().writeTo(output);
     }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(1, trackName_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(2, entityId_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.model.v1.EntityBinding)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.model.v1.EntityBinding other = (icu.lyt0628.qs.proto.model.v1.EntityBinding) obj;
+
+        if (hasTrackName() != other.hasTrackName()) return false;
+        if (hasTrackName()) {
+            if (!getTrackName()
+                    .equals(other.getTrackName())) return false;
+        }
+        if (hasEntityId() != other.hasEntityId()) return false;
+        if (hasEntityId()) {
+            if (!getEntityId()
+                    .equals(other.getEntityId())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasTrackName()) {
+            hash = (37 * hash) + TRACK_NAME_FIELD_NUMBER;
+            hash = (53 * hash) + getTrackName().hashCode();
+        }
+        if (hasEntityId()) {
+            hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+            hash = (53 * hash) + getEntityId().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<EntityBinding> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.v1.EntityBinding getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
     /**
-     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-     * @return The bytes for trackName.
+     * <pre>
+     * Timeline GenericBinding 指向实体对象
+     * </pre>
+     * <p>
+     * Protobuf type {@code proto.model.v1.EntityBinding}
      */
-    public com.google.protobuf.ByteString
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.model.v1.EntityBinding)
+            icu.lyt0628.qs.proto.model.v1.EntityBindingOrBuilder {
+        private int bitField0_;
+        private java.lang.Object trackName_ = "";
+        private java.lang.Object entityId_ = "";
+
+        // Construct using icu.lyt0628.qs.proto.model.v1.EntityBinding.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.model.v1.EntityBinding.class, icu.lyt0628.qs.proto.model.v1.EntityBinding.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            trackName_ = "";
+            entityId_ = "";
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.model.v1.PerformanceProto.internal_static_proto_model_v1_EntityBinding_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.v1.EntityBinding getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.model.v1.EntityBinding.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.v1.EntityBinding build() {
+            icu.lyt0628.qs.proto.model.v1.EntityBinding result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.v1.EntityBinding buildPartial() {
+            icu.lyt0628.qs.proto.model.v1.EntityBinding result = new icu.lyt0628.qs.proto.model.v1.EntityBinding(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.model.v1.EntityBinding result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.trackName_ = trackName_;
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.entityId_ = entityId_;
+                to_bitField0_ |= 0x00000002;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.model.v1.EntityBinding) {
+                return mergeFrom((icu.lyt0628.qs.proto.model.v1.EntityBinding) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.model.v1.EntityBinding other) {
+            if (other == icu.lyt0628.qs.proto.model.v1.EntityBinding.getDefaultInstance()) return this;
+            if (other.hasTrackName()) {
+                trackName_ = other.trackName_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            if (other.hasEntityId()) {
+                entityId_ = other.entityId_;
+                bitField0_ |= 0x00000002;
+                onChanged();
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            trackName_ = input.readBytes();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 18: {
+                            entityId_ = input.readBytes();
+                            bitField0_ |= 0x00000002;
+                            break;
+                        } // case 18
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+         *
+         * @return Whether the trackName field is set.
+         */
+        public boolean hasTrackName() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+         *
+         * @return The trackName.
+         */
+        public java.lang.String getTrackName() {
+            java.lang.Object ref = trackName_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    trackName_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+         *
+         * @param value The trackName to set.
+         * @return This builder for chaining.
+         */
+        public Builder setTrackName(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            trackName_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+         *
+         * @return The bytes for trackName.
+         */
+        public com.google.protobuf.ByteString
         getTrackNameBytes() {
-      java.lang.Object ref = trackName_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        trackName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-     * @param value The trackName to set.
-     * @return This builder for chaining.
-     */
-    public Builder setTrackName(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      trackName_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearTrackName() {
-      trackName_ = getDefaultInstance().getTrackName();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-     * @param value The bytes for trackName to set.
-     * @return This builder for chaining.
-     */
-    public Builder setTrackNameBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      trackName_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-
-    private java.lang.Object entityId_ = "";
-    /**
-     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-     * @return Whether the entityId field is set.
-     */
-    public boolean hasEntityId() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-     * @return The entityId.
-     */
-    public java.lang.String getEntityId() {
-      java.lang.Object ref = entityId_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          entityId_ = s;
+            java.lang.Object ref = trackName_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                trackName_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-     * @return The bytes for entityId.
-     */
-    public com.google.protobuf.ByteString
+
+        /**
+         * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+         *
+         * @param value The bytes for trackName to set.
+         * @return This builder for chaining.
+         */
+        public Builder setTrackNameBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            trackName_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearTrackName() {
+            trackName_ = getDefaultInstance().getTrackName();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+         *
+         * @return Whether the entityId field is set.
+         */
+        public boolean hasEntityId() {
+            return ((bitField0_ & 0x00000002) != 0);
+        }
+
+        /**
+         * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+         *
+         * @return The entityId.
+         */
+        public java.lang.String getEntityId() {
+            java.lang.Object ref = entityId_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    entityId_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+         *
+         * @param value The entityId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setEntityId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            entityId_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+         *
+         * @return The bytes for entityId.
+         */
+        public com.google.protobuf.ByteString
         getEntityIdBytes() {
-      java.lang.Object ref = entityId_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        entityId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+            java.lang.Object ref = entityId_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                entityId_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+         *
+         * @param value The bytes for entityId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setEntityIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            entityId_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearEntityId() {
+            entityId_ = getDefaultInstance().getEntityId();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.model.v1.EntityBinding)
     }
-    /**
-     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-     * @param value The entityId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setEntityId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      entityId_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearEntityId() {
-      entityId_ = getDefaultInstance().getEntityId();
-      bitField0_ = (bitField0_ & ~0x00000002);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-     * @param value The bytes for entityId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setEntityIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      entityId_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-
-    // @@protoc_insertion_point(builder_scope:proto.model.v1.EntityBinding)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.model.v1.EntityBinding)
-  private static final icu.lyt0628.qs.proto.model.v1.EntityBinding DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.v1.EntityBinding();
-  }
-
-  public static icu.lyt0628.qs.proto.model.v1.EntityBinding getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<EntityBinding>
-      PARSER = new com.google.protobuf.AbstractParser<EntityBinding>() {
-    @java.lang.Override
-    public EntityBinding parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
-    }
-  };
-
-  public static com.google.protobuf.Parser<EntityBinding> parser() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Parser<EntityBinding> getParserForType() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.v1.EntityBinding getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
 
 }
 

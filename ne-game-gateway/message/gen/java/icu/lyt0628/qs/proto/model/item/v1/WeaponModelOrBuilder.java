@@ -7,6 +7,6 @@ package icu.lyt0628.qs.proto.model.item.v1;
 
 @com.google.protobuf.Generated
 public interface WeaponModelOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.item.v1.WeaponModel)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.item.v1.WeaponModel)
+        com.google.protobuf.MessageOrBuilder {
 }

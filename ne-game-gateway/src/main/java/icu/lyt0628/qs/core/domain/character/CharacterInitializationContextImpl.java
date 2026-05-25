@@ -5,7 +5,7 @@ import org.springframework.statemachine.StateMachine;
 
 @Getter
 public class CharacterInitializationContextImpl
-    implements CharacterInitializationContext {
+        implements CharacterInitializationContext {
     private final StateMachine<String, String> stateMachine;
 
     public CharacterInitializationContextImpl(StateMachine<String, String> stateMachine) {

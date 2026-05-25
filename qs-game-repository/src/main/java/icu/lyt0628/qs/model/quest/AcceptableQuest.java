@@ -8,7 +8,7 @@ import lombok.ToString;
 @EqualsAndHashCode(callSuper = true)
 @Data
 @ToString
-public class AcceptableQuest extends Quest{
+public class AcceptableQuest extends Quest {
     private AcceptableQuestImplementType implementType;
     /**
      * 对应故事层级的id

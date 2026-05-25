@@ -10,161 +10,168 @@ package icu.lyt0628.qs.proto.model.character.v1;
  */
 @com.google.protobuf.Generated
 public enum GenericCharacterViewAction
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <pre>
-   * 未知
-   * </pre>
-   *
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN = 0;</code>
-   */
-  GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN(0),
-  /**
-   * <pre>
-   * &#47;// 视图级别行动
-   * </pre>
-   *
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION = 1;</code>
-   */
-  GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION(1),
-  /**
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD = 20;</code>
-   */
-  GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD(20),
-  /**
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_DODGE = 30;</code>
-   */
-  GENERIC_CHARACTER_VIEW_ACTION_DODGE(30),
-  /**
-   * <pre>
-   * &#47;/// 领域门面级别行动
-   * 同步是可以直接同步到客户端的对应实体，因为是两端 在维护 
-   * 但是请求必须从角色级别往下索引，索引到武器
-   * 所以放到 角色层级更合适
-   * </pre>
-   *
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A = 50;</code>
-   */
-  GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A(50),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <pre>
+     * 未知
+     * </pre>
+     *
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN = 0;</code>
+     */
+    GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN(0),
+    /**
+     * <pre>
+     * &#47;// 视图级别行动
+     * </pre>
+     *
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION = 1;</code>
+     */
+    GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION(1),
+    /**
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD = 20;</code>
+     */
+    GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD(20),
+    /**
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_DODGE = 30;</code>
+     */
+    GENERIC_CHARACTER_VIEW_ACTION_DODGE(30),
+    /**
+     * <pre>
+     * &#47;/// 领域门面级别行动
+     * 同步是可以直接同步到客户端的对应实体，因为是两端 在维护
+     * 但是请求必须从角色级别往下索引，索引到武器
+     * 所以放到 角色层级更合适
+     * </pre>
+     *
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A = 50;</code>
+     */
+    GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A(50),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GenericCharacterViewAction");
-  }
-  /**
-   * <pre>
-   * 未知
-   * </pre>
-   *
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN = 0;</code>
-   */
-  public static final int GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN_VALUE = 0;
-  /**
-   * <pre>
-   * &#47;// 视图级别行动
-   * </pre>
-   *
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION = 1;</code>
-   */
-  public static final int GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION_VALUE = 1;
-  /**
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD = 20;</code>
-   */
-  public static final int GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD_VALUE = 20;
-  /**
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_DODGE = 30;</code>
-   */
-  public static final int GENERIC_CHARACTER_VIEW_ACTION_DODGE_VALUE = 30;
-  /**
-   * <pre>
-   * &#47;/// 领域门面级别行动
-   * 同步是可以直接同步到客户端的对应实体，因为是两端 在维护 
-   * 但是请求必须从角色级别往下索引，索引到武器
-   * 所以放到 角色层级更合适
-   * </pre>
-   *
-   * <code>GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A = 50;</code>
-   */
-  public static final int GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A_VALUE = 50;
+    /**
+     * <pre>
+     * 未知
+     * </pre>
+     *
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN = 0;</code>
+     */
+    public static final int GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN_VALUE = 0;
+    /**
+     * <pre>
+     * &#47;// 视图级别行动
+     * </pre>
+     *
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION = 1;</code>
+     */
+    public static final int GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION_VALUE = 1;
+    /**
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD = 20;</code>
+     */
+    public static final int GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD_VALUE = 20;
+    /**
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_DODGE = 30;</code>
+     */
+    public static final int GENERIC_CHARACTER_VIEW_ACTION_DODGE_VALUE = 30;
+    /**
+     * <pre>
+     * &#47;/// 领域门面级别行动
+     * 同步是可以直接同步到客户端的对应实体，因为是两端 在维护
+     * 但是请求必须从角色级别往下索引，索引到武器
+     * 所以放到 角色层级更合适
+     * </pre>
+     *
+     * <code>GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A = 50;</code>
+     */
+    public static final int GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A_VALUE = 50;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            GenericCharacterViewAction> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<GenericCharacterViewAction>() {
+                public GenericCharacterViewAction findValueByNumber(int number) {
+                    return GenericCharacterViewAction.forNumber(number);
+                }
+            };
+    private static final GenericCharacterViewAction[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static GenericCharacterViewAction valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static GenericCharacterViewAction forNumber(int value) {
-    switch (value) {
-      case 0: return GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN;
-      case 1: return GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION;
-      case 20: return GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD;
-      case 30: return GENERIC_CHARACTER_VIEW_ACTION_DODGE;
-      case 50: return GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GenericCharacterViewAction");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<GenericCharacterViewAction>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      GenericCharacterViewAction> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<GenericCharacterViewAction>() {
-          public GenericCharacterViewAction findValueByNumber(int number) {
-            return GenericCharacterViewAction.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewActionProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final GenericCharacterViewAction[] VALUES = values();
-
-  public static GenericCharacterViewAction valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private GenericCharacterViewAction(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static GenericCharacterViewAction valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private GenericCharacterViewAction(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static GenericCharacterViewAction forNumber(int value) {
+        switch (value) {
+            case 0:
+                return GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN;
+            case 1:
+                return GENERIC_CHARACTER_VIEW_ACTION_SET_MOVE_DIRECTION;
+            case 20:
+                return GENERIC_CHARACTER_VIEW_ACTION_SET_DEAD;
+            case 30:
+                return GENERIC_CHARACTER_VIEW_ACTION_DODGE;
+            case 50:
+                return GENERIC_CHARACTER_VIEW_ACTION_USE_WEAPON_SKILL_A;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.character.v1.GenericCharacterViewAction)
+    public static com.google.protobuf.Internal.EnumLiteMap<GenericCharacterViewAction>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewActionProto.getDescriptor().getEnumType(0);
+    }
+
+    public static GenericCharacterViewAction valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.character.v1.GenericCharacterViewAction)
 }
 

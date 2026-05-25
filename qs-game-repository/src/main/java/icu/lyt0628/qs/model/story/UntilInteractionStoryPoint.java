@@ -10,7 +10,7 @@ import java.util.List;
 @EqualsAndHashCode(callSuper = true)
 @Data
 @ToString(callSuper = true)
-public class UntilInteractionStoryPoint extends StoryPoint{
+public class UntilInteractionStoryPoint extends StoryPoint {
     /**
      * 交互id
      */

@@ -6,5 +6,6 @@ import java.util.Optional;
 
 public interface PrefabRegistry {
     Optional<Prefab> get(String prefabId);
+
     void register(String prefabId, Prefab prefab);
 }

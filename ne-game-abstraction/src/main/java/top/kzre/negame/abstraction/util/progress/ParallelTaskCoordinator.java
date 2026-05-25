@@ -19,7 +19,8 @@ public final class ParallelTaskCoordinator implements TaskCoordinator {
     private final AtomicBoolean executing = new AtomicBoolean(false);
     private final List<Task> tasks = new ArrayList<>();
 
-    @Getter @Setter
+    @Getter
+    @Setter
     private int concurrency;
 
     public ParallelTaskCoordinator() {

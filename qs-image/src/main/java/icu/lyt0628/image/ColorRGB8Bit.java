@@ -9,6 +9,25 @@ public class ColorRGB8Bit implements Color {
         this.data = data & 0x00FFFFFF; // 屏蔽高8位
     }
 
+    /**
+     * 从 8 位整型分量创建颜色
+     *
+     * @param r 红色 (0-255)
+     * @param g 绿色 (0-255)
+     * @param b 蓝色 (0-255)
+     */
+    public static ColorRGB8Bit fromRGB(int r, int g, int b) {
+        r = clamp(r);
+        g = clamp(g);
+        b = clamp(b);
+        return new ColorRGB8Bit((r << 16) | (g << 8) | b);
+    }
+
+    // 确保分量在 0-255 范围内
+    private static int clamp(int value) {
+        return Math.max(0, Math.min(255, value));
+    }
+
     @Override
     public boolean hasChannel(Channel ch) {
         // RGB 格式不支持 Alpha 通道
@@ -31,6 +50,8 @@ public class ColorRGB8Bit implements Color {
         return ((data >> 8) & 0xFF) / 255.0f;
     }
 
+    //----------- 工具方法 -----------//
+
     /**
      * 归一化蓝色通道值 (范围: 0.0-1.0)
      */
@@ -47,30 +68,10 @@ public class ColorRGB8Bit implements Color {
         return 1.0f; // 无 Alpha 通道，默认不透明
     }
 
-    //----------- 工具方法 -----------//
-
-    /**
-     * 从 8 位整型分量创建颜色
-     * @param r 红色 (0-255)
-     * @param g 绿色 (0-255)
-     * @param b 蓝色 (0-255)
-     */
-    public static ColorRGB8Bit fromRGB(int r, int g, int b) {
-        r = clamp(r);
-        g = clamp(g);
-        b = clamp(b);
-        return new ColorRGB8Bit((r << 16) | (g << 8) | b);
-    }
-
     /**
      * 转换为 32 位 ARGB 整型 (Alpha=0xFF)
      */
     public int toARGB() {
         return 0xFF000000 | data;
-    }
-
-    // 确保分量在 0-255 范围内
-    private static int clamp(int value) {
-        return Math.max(0, Math.min(255, value));
     }
 }

@@ -12,7 +12,7 @@ import java.util.List;
  */
 @EqualsAndHashCode(callSuper = true)
 @Data
-public class PersistStoryLayer extends StoryLayer{
+public class PersistStoryLayer extends StoryLayer {
     /**
      * 完成该故事层级后，对玩家发放的物品奖励.
      */

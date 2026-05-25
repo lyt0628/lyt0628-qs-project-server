@@ -4,10 +4,10 @@ import "model/player/v1/quest_state.proto";
 
 
 message PlayerQuestState {
-//    optional string id = 1;           // 文档主键（MongoDB ObjectId 转字符串）
+    //    optional string id = 1;           // 文档主键（MongoDB ObjectId 转字符串）
     optional string player_id = 2;    // 玩家ID
     optional string quest_id = 3;     // 任务ID
     optional QuestState state = 4;    // 当前状态
 //    optional int32 type = 5;          // 任务类型（0=可接取任务，1=事件监听任务）
-    optional bool  is_tracing = 6;
+    optional bool is_tracing = 6;
 }

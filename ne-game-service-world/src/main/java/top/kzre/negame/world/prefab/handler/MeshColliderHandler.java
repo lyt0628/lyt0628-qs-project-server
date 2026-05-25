@@ -7,7 +7,9 @@ import top.kzre.negame.world.prefab.model.BehaviourType;
 
 public class MeshColliderHandler implements ComponentHandler {
     @Override
-    public BehaviourType handledType() { return BehaviourType.MESH_COLLIDER; }
+    public BehaviourType handledType() {
+        return BehaviourType.MESH_COLLIDER;
+    }
 
     @Override
     public void apply(GameObject go, BehaviourModel model) {

@@ -12,7 +12,7 @@ import org.springframework.data.mongodb.core.mapping.Document;
 @AllArgsConstructor
 @Data
 @Document
-public class PickableItem extends EntityComponent{
+public class PickableItem extends EntityComponent {
     private String itemId;
     private String itemClassId;
     private ItemType itemType;

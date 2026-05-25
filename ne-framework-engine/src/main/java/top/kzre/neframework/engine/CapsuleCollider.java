@@ -10,7 +10,7 @@ import lombok.Setter;
 @Setter
 @Getter
 
-public class CapsuleCollider extends Collider{
+public class CapsuleCollider extends Collider {
     private float radius;
     private float height;
     private Vector3 center; // 中心点偏移

@@ -12,9 +12,9 @@ class OneArgMessageListener<T> implements MessageListener {
     @SuppressWarnings("unchecked")
     @Override
     public void onMessage(Message message) {
-        if(message instanceof OneArgMessage<?> oneArgMessage){
+        if (message instanceof OneArgMessage<?> oneArgMessage) {
             action.accept((T) oneArgMessage.getValue());
-        }else {
+        } else {
             throw new MessageTypeMismatchException("expect OneArgMessage, but.");
         }
     }

@@ -7,50 +7,54 @@ package icu.lyt0628.qs.proto.model.player.v1;
 
 @com.google.protobuf.Generated
 public interface PlayerInventoryOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.player.v1.PlayerInventory)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.player.v1.PlayerInventory)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> 
-      getPlayerInventoryItemsList();
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem getPlayerInventoryItems(int index);
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  int getPlayerInventoryItemsCount();
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder> 
-      getPlayerInventoryItemsOrBuilderList();
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder getPlayerInventoryItemsOrBuilder(
-      int index);
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem>
+    getPlayerInventoryItemsList();
+
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem getPlayerInventoryItems(int index);
+
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
+    int getPlayerInventoryItemsCount();
+
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder>
+    getPlayerInventoryItemsOrBuilderList();
+
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder getPlayerInventoryItemsOrBuilder(
+            int index);
 }

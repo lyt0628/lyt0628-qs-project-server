@@ -8,6 +8,8 @@ import reactor.core.publisher.Mono;
 
 public interface PlayerQuestStateRepo extends ReactiveMongoRepository<PlayerQuestState, String> {
     Flux<PlayerQuestState> findAllByPlayerIdAndStateAndType(String playerId, QuestState state, int type);
+
     Mono<PlayerQuestState> findByPlayerIdAndQuestId(String playerId, String questId);
+
     Flux<PlayerQuestState> findAllByPlayerId(String playerId);
 }

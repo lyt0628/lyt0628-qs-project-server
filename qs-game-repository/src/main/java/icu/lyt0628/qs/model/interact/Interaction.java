@@ -31,14 +31,14 @@ public abstract class Interaction {
      * 是否持久化交互，如果持久化交互
      * 那么如果一个对话次数优先，累积用外
      * 反之，每次登录都会重新触发
-     *
+     * <p>
      * 由其他系统控制进度的应该设置为False，像是 Story 关注的对话
      */
     private boolean persist;
 
     public abstract InteractionType getType();
 
-    public boolean IsDeadRepeat(){
+    public boolean IsDeadRepeat() {
         return repeat && repeatLimit == 0;
     }
 }

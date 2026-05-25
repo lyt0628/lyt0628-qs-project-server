@@ -6,9 +6,8 @@ import lombok.Data;
 @Data
 @AllArgsConstructor
 public class Vector3 {
+    public static final Vector3 zero = new Vector3(0, 0, 0);
     private float x;
     private float y;
     private float z;
-
-    public static final Vector3 zero = new Vector3(0,0 , 0);
 }

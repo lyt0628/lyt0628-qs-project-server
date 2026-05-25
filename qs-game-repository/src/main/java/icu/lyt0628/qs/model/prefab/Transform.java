@@ -11,11 +11,11 @@ import lombok.EqualsAndHashCode;
 @EqualsAndHashCode(callSuper = true)
 @Data
 @Deprecated
-public class Transform extends BehaviourModel{
+public class Transform extends BehaviourModel {
     private Vector3 position;
     private Quaternion rotation;
 
-    private Transform(){
+    private Transform() {
 
     }
 

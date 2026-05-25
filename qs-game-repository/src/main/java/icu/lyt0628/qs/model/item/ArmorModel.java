@@ -10,7 +10,7 @@ import java.util.List;
 @EqualsAndHashCode(callSuper = true)
 @Data
 @Document
-public class ArmorModel extends ItemModel{
+public class ArmorModel extends ItemModel {
     private ArmorType armorType;
     private ArmorSlot slot;
     private List<ArmorLevel> levels = new ArrayList<>();

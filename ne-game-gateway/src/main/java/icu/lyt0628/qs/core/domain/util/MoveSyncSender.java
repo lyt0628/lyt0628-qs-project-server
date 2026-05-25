@@ -22,7 +22,7 @@ public class MoveSyncSender extends ObjectBehaviourBase {
     private float elapsedTime; // 保证实体出现在正确的初始位置靠的是 spawnTask 的信息
     private String entityId;
 
-//    private GameEventFacade eventFacade;
+    //    private GameEventFacade eventFacade;
     private Transform transform;
 
     @Override
@@ -39,12 +39,12 @@ public class MoveSyncSender extends ObjectBehaviourBase {
         var go = getGameObject();
         GameWorld world = go.getWorld();
         elapsedTime += world.getDeltaTime();
-        if(elapsedTime > 2.0f){
+        if (elapsedTime > 2.0f) {
 
             elapsedTime = 0;
             Vector3 pos = transform.getPosition();
             Quaternion rot = transform.getRotation();
-            log.info("entityId={},elapsedTime={}, position={},rotation={}",entityId, elapsedTime, pos, rot);
+            log.info("entityId={},elapsedTime={}, position={},rotation={}", entityId, elapsedTime, pos, rot);
 //            eventFacade.send(Mono.just(new TransformSyncEvent(new TransformSyncEventDto(entityId,
 //                    pos.getX(), pos.getY(), pos.getZ(),
 //                    rot.getX(), rot.getY(), rot.getZ(), rot.getW())))).subscribe();

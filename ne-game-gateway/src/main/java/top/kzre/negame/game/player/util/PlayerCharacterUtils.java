@@ -12,7 +12,8 @@ import java.util.Optional;
 @Slf4j
 public final class PlayerCharacterUtils {
 
-    private PlayerCharacterUtils() {}
+    private PlayerCharacterUtils() {
+    }
 
     public static Optional<GenericCharacter> getCurrentCharacter(Entity client) {
 //        Optional<GenericCharacter> result = client.findComponent(PlayerSession.class)

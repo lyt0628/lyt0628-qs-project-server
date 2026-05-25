@@ -7,36 +7,44 @@ package icu.lyt0628.qs.proto.model.v1;
 
 @com.google.protobuf.Generated
 public interface TransformOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.v1.Transform)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.v1.Transform)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   * @return Whether the position field is set.
-   */
-  boolean hasPosition();
-  /**
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   * @return The position.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition();
-  /**
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder();
+    /**
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     *
+     * @return Whether the position field is set.
+     */
+    boolean hasPosition();
 
-  /**
-   * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-   * @return Whether the rotation field is set.
-   */
-  boolean hasRotation();
-  /**
-   * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-   * @return The rotation.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation();
-  /**
-   * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder();
+    /**
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     *
+     * @return The position.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition();
+
+    /**
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder();
+
+    /**
+     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+     *
+     * @return Whether the rotation field is set.
+     */
+    boolean hasRotation();
+
+    /**
+     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+     *
+     * @return The rotation.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation();
+
+    /**
+     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder();
 }

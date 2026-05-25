@@ -11,7 +11,8 @@ import top.kzre.neframework.core.Entity;
 @Slf4j
 public final class PlayerHitUtils {
 
-    private PlayerHitUtils() {}
+    private PlayerHitUtils() {
+    }
 
     public static void applyHit(Entity client, Vector2Interface direction, float speed, float impactTime, float stopTime) {
         PlayerCharacterUtils.getCurrentCharacter(client).ifPresentOrElse(

@@ -7,52 +7,59 @@ package icu.lyt0628.qs.proto.model.character.v1;
 
 @com.google.protobuf.Generated
 public interface MoveCommandOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.character.v1.MoveCommand)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.character.v1.MoveCommand)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector2 move_dir = 10 [json_name = "moveDir"];</code>
-   * @return Whether the moveDir field is set.
-   */
-  boolean hasMoveDir();
-  /**
-   * <pre>
-   * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector2 move_dir = 10 [json_name = "moveDir"];</code>
-   * @return The moveDir.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector2 getMoveDir();
-  /**
-   * <pre>
-   * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector2 move_dir = 10 [json_name = "moveDir"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder getMoveDirOrBuilder();
+    /**
+     * <pre>
+     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 10 [json_name = "moveDir"];</code>
+     *
+     * @return Whether the moveDir field is set.
+     */
+    boolean hasMoveDir();
 
-  /**
-   * <pre>
-   * 是否奔跑
-   * </pre>
-   *
-   * <code>optional bool run = 20 [json_name = "run"];</code>
-   * @return Whether the run field is set.
-   */
-  boolean hasRun();
-  /**
-   * <pre>
-   * 是否奔跑
-   * </pre>
-   *
-   * <code>optional bool run = 20 [json_name = "run"];</code>
-   * @return The run.
-   */
-  boolean getRun();
+    /**
+     * <pre>
+     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 10 [json_name = "moveDir"];</code>
+     *
+     * @return The moveDir.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector2 getMoveDir();
+
+    /**
+     * <pre>
+     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 10 [json_name = "moveDir"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder getMoveDirOrBuilder();
+
+    /**
+     * <pre>
+     * 是否奔跑
+     * </pre>
+     *
+     * <code>optional bool run = 20 [json_name = "run"];</code>
+     *
+     * @return Whether the run field is set.
+     */
+    boolean hasRun();
+
+    /**
+     * <pre>
+     * 是否奔跑
+     * </pre>
+     *
+     * <code>optional bool run = 20 [json_name = "run"];</code>
+     *
+     * @return The run.
+     */
+    boolean getRun();
 }

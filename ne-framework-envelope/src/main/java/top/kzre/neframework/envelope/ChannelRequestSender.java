@@ -27,13 +27,13 @@ class ChannelRequestSender implements RequestSender, StreamRequestSender {
         this.channelHandlerContext = channelHandlerContext;
     }
 
+    private static short getLowerShort(int val) {
+        return (short) (val & 0xFFFF);
+    }
+
     private short nextSeq() {
         int val = nextSequence.getAndIncrement();
         return getLowerShort(val);
-    }
-
-    private static short getLowerShort(int val) {
-        return (short) (val & 0xFFFF);
     }
 
     public void cancelAll(Throwable cause) {

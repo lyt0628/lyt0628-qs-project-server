@@ -19,9 +19,9 @@ message StoryPoint {
     map<string, proto.model.v1.Transform> final_transforms = 11;
     repeated string control_entities = 12;
     oneof data {
-         // 如果是表演类型的故事点，表示表演的id. 这两部分还是减小耦合比较好维护
+        // 如果是表演类型的故事点，表示表演的id. 这两部分还是减小耦合比较好维护
         string performance_id = 50;
-        string  perf_tree_id = 51; // 表演树的id
+        string perf_tree_id = 51; // 表演树的id
         UntilDefeatStoryPointData until_defeat_story_point_data = 60;
         UntilInteractionStoryPointData until_interaction_story_point_data = 70;
         UntilPositionStoryPointData until_position_story_point_data = 80;

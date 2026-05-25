@@ -7,59 +7,63 @@ package icu.lyt0628.qs.proto.model.physics.v1;
 
 @com.google.protobuf.Generated
 public final class Vector2Proto extends com.google.protobuf.GeneratedFile {
-  private Vector2Proto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "Vector2Proto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_physics_v1_Vector2_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_physics_v1_Vector2_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_physics_v1_Vector2_fieldAccessorTable;
+            internal_static_proto_model_physics_v1_Vector2_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\036model/physics/v1/vector2.proto\022\026proto." +
-      "model.physics.v1\"%\n\007Vector2\022\014\n\001x\030\001 \002(\002R\001" +
-      "x\022\014\n\001y\030\002 \002(\002R\001yB\266\001\n%icu.lyt0628.qs.proto" +
-      ".model.physics.v1B\014Vector2ProtoP\001\242\002\003PMP\252" +
-      "\002\034QS.IO.Proto.Model.Physics.V1\312\002\026Proto\\M" +
-      "odel\\Physics\\V1\342\002\"Proto\\Model\\Physics\\V1" +
-      "\\GPBMetadata\352\002\031Proto::Model::Physics::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_model_physics_v1_Vector2_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_physics_v1_Vector2_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_physics_v1_Vector2_descriptor,
-        new java.lang.String[] { "X", "Y", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "Vector2Proto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\036model/physics/v1/vector2.proto\022\026proto." +
+                        "model.physics.v1\"%\n\007Vector2\022\014\n\001x\030\001 \002(\002R\001" +
+                        "x\022\014\n\001y\030\002 \002(\002R\001yB\266\001\n%icu.lyt0628.qs.proto" +
+                        ".model.physics.v1B\014Vector2ProtoP\001\242\002\003PMP\252" +
+                        "\002\034QS.IO.Proto.Model.Physics.V1\312\002\026Proto\\M" +
+                        "odel\\Physics\\V1\342\002\"Proto\\Model\\Physics\\V1" +
+                        "\\GPBMetadata\352\002\031Proto::Model::Physics::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_model_physics_v1_Vector2_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_physics_v1_Vector2_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_physics_v1_Vector2_descriptor,
+                new java.lang.String[]{"X", "Y",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private Vector2Proto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class HudPerformance extends Performance{
+public class HudPerformance extends Performance {
     /**
      * 视图控制器的容器地址
      */

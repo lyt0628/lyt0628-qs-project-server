@@ -10,1545 +10,1677 @@ package icu.lyt0628.qs.proto.model.item.v1;
  */
 @com.google.protobuf.Generated
 public final class WeaponInstance extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.model.item.v1.WeaponInstance)
-    WeaponInstanceOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "WeaponInstance");
-  }
-  // Use WeaponInstance.newBuilder() to construct.
-  private WeaponInstance(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private WeaponInstance() {
-    id_ = "";
-    classId_ = "";
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.model.item.v1.WeaponInstance)
+        WeaponInstanceOrBuilder {
+    public static final int ID_FIELD_NUMBER = 1;
+    public static final int CLASS_ID_FIELD_NUMBER = 2;
+    public static final int LEVEL_FIELD_NUMBER = 3;
+    public static final int EXP_FIELD_NUMBER = 4;
+    public static final int ATTACK_POWER_FIELD_NUMBER = 5;
+    public static final int ATTACK_PERCENT_FIELD_NUMBER = 6;
+    public static final int MAGIC_POWER_FIELD_NUMBER = 7;
+    public static final int MAGIC_PERCENT_FIELD_NUMBER = 8;
+    public static final int CRITICAL_RATE_FIELD_NUMBER = 9;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.model.item.v1.WeaponInstance)
+    private static final icu.lyt0628.qs.proto.model.item.v1.WeaponInstance DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<WeaponInstance>
+            PARSER = new com.google.protobuf.AbstractParser<WeaponInstance>() {
+        @java.lang.Override
+        public WeaponInstance parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_descriptor;
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "WeaponInstance");
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_descriptor;
-  }
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.item.v1.WeaponInstance();
+    }
 
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.class, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder.class);
-  }
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object id_ = "";
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object classId_ = "";
+    private int level_ = 0;
+    private int exp_ = 0;
+    private float attackPower_ = 0F;
+    private float attackPercent_ = 0F;
+    private float magicPower_ = 0F;
+    private float magicPercent_ = 0F;
+    private float criticalRate_ = 0F;
+    private byte memoizedIsInitialized = -1;
 
-  private int bitField0_;
-  public static final int ID_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object id_ = "";
-  /**
-   * <pre>
-   * 武器实例唯一标识
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  @java.lang.Override
-  public boolean hasId() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <pre>
-   * 武器实例唯一标识
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The id.
-   */
-  @java.lang.Override
-  public java.lang.String getId() {
-    java.lang.Object ref = id_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      id_ = s;
-      return s;
+    // Use WeaponInstance.newBuilder() to construct.
+    private WeaponInstance(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-  }
-  /**
-   * <pre>
-   * 武器实例唯一标识
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getIdBytes() {
-    java.lang.Object ref = id_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      id_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
 
-  public static final int CLASS_ID_FIELD_NUMBER = 2;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object classId_ = "";
-  /**
-   * <pre>
-   * 武器种类ID（用于关联静态配置表）
-   * </pre>
-   *
-   * <code>optional string class_id = 2 [json_name = "classId"];</code>
-   * @return Whether the classId field is set.
-   */
-  @java.lang.Override
-  public boolean hasClassId() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <pre>
-   * 武器种类ID（用于关联静态配置表）
-   * </pre>
-   *
-   * <code>optional string class_id = 2 [json_name = "classId"];</code>
-   * @return The classId.
-   */
-  @java.lang.Override
-  public java.lang.String getClassId() {
-    java.lang.Object ref = classId_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      classId_ = s;
-      return s;
+    private WeaponInstance() {
+        id_ = "";
+        classId_ = "";
     }
-  }
-  /**
-   * <pre>
-   * 武器种类ID（用于关联静态配置表）
-   * </pre>
-   *
-   * <code>optional string class_id = 2 [json_name = "classId"];</code>
-   * @return The bytes for classId.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getClassIdBytes() {
-    java.lang.Object ref = classId_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      classId_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
 
-  public static final int LEVEL_FIELD_NUMBER = 3;
-  private int level_ = 0;
-  /**
-   * <pre>
-   * 当前等级
-   * </pre>
-   *
-   * <code>optional int32 level = 3 [json_name = "level"];</code>
-   * @return Whether the level field is set.
-   */
-  @java.lang.Override
-  public boolean hasLevel() {
-    return ((bitField0_ & 0x00000004) != 0);
-  }
-  /**
-   * <pre>
-   * 当前等级
-   * </pre>
-   *
-   * <code>optional int32 level = 3 [json_name = "level"];</code>
-   * @return The level.
-   */
-  @java.lang.Override
-  public int getLevel() {
-    return level_;
-  }
-
-  public static final int EXP_FIELD_NUMBER = 4;
-  private int exp_ = 0;
-  /**
-   * <pre>
-   * 当前经验值
-   * </pre>
-   *
-   * <code>optional int32 exp = 4 [json_name = "exp"];</code>
-   * @return Whether the exp field is set.
-   */
-  @java.lang.Override
-  public boolean hasExp() {
-    return ((bitField0_ & 0x00000008) != 0);
-  }
-  /**
-   * <pre>
-   * 当前经验值
-   * </pre>
-   *
-   * <code>optional int32 exp = 4 [json_name = "exp"];</code>
-   * @return The exp.
-   */
-  @java.lang.Override
-  public int getExp() {
-    return exp_;
-  }
-
-  public static final int ATTACK_POWER_FIELD_NUMBER = 5;
-  private float attackPower_ = 0F;
-  /**
-   * <pre>
-   * 基础攻击力
-   * </pre>
-   *
-   * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
-   * @return Whether the attackPower field is set.
-   */
-  @java.lang.Override
-  public boolean hasAttackPower() {
-    return ((bitField0_ & 0x00000010) != 0);
-  }
-  /**
-   * <pre>
-   * 基础攻击力
-   * </pre>
-   *
-   * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
-   * @return The attackPower.
-   */
-  @java.lang.Override
-  public float getAttackPower() {
-    return attackPower_;
-  }
-
-  public static final int ATTACK_PERCENT_FIELD_NUMBER = 6;
-  private float attackPercent_ = 0F;
-  /**
-   * <pre>
-   * 攻击力百分比加成
-   * </pre>
-   *
-   * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
-   * @return Whether the attackPercent field is set.
-   */
-  @java.lang.Override
-  public boolean hasAttackPercent() {
-    return ((bitField0_ & 0x00000020) != 0);
-  }
-  /**
-   * <pre>
-   * 攻击力百分比加成
-   * </pre>
-   *
-   * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
-   * @return The attackPercent.
-   */
-  @java.lang.Override
-  public float getAttackPercent() {
-    return attackPercent_;
-  }
-
-  public static final int MAGIC_POWER_FIELD_NUMBER = 7;
-  private float magicPower_ = 0F;
-  /**
-   * <pre>
-   * 基础魔法攻击力
-   * </pre>
-   *
-   * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
-   * @return Whether the magicPower field is set.
-   */
-  @java.lang.Override
-  public boolean hasMagicPower() {
-    return ((bitField0_ & 0x00000040) != 0);
-  }
-  /**
-   * <pre>
-   * 基础魔法攻击力
-   * </pre>
-   *
-   * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
-   * @return The magicPower.
-   */
-  @java.lang.Override
-  public float getMagicPower() {
-    return magicPower_;
-  }
-
-  public static final int MAGIC_PERCENT_FIELD_NUMBER = 8;
-  private float magicPercent_ = 0F;
-  /**
-   * <pre>
-   * 魔法攻击力百分比加成
-   * </pre>
-   *
-   * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
-   * @return Whether the magicPercent field is set.
-   */
-  @java.lang.Override
-  public boolean hasMagicPercent() {
-    return ((bitField0_ & 0x00000080) != 0);
-  }
-  /**
-   * <pre>
-   * 魔法攻击力百分比加成
-   * </pre>
-   *
-   * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
-   * @return The magicPercent.
-   */
-  @java.lang.Override
-  public float getMagicPercent() {
-    return magicPercent_;
-  }
-
-  public static final int CRITICAL_RATE_FIELD_NUMBER = 9;
-  private float criticalRate_ = 0F;
-  /**
-   * <pre>
-   * 暴击率加成
-   * </pre>
-   *
-   * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
-   * @return Whether the criticalRate field is set.
-   */
-  @java.lang.Override
-  public boolean hasCriticalRate() {
-    return ((bitField0_ & 0x00000100) != 0);
-  }
-  /**
-   * <pre>
-   * 暴击率加成
-   * </pre>
-   *
-   * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
-   * @return The criticalRate.
-   */
-  @java.lang.Override
-  public float getCriticalRate() {
-    return criticalRate_;
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, id_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 2, classId_);
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      output.writeInt32(3, level_);
-    }
-    if (((bitField0_ & 0x00000008) != 0)) {
-      output.writeInt32(4, exp_);
-    }
-    if (((bitField0_ & 0x00000010) != 0)) {
-      output.writeFloat(5, attackPower_);
-    }
-    if (((bitField0_ & 0x00000020) != 0)) {
-      output.writeFloat(6, attackPercent_);
-    }
-    if (((bitField0_ & 0x00000040) != 0)) {
-      output.writeFloat(7, magicPower_);
-    }
-    if (((bitField0_ & 0x00000080) != 0)) {
-      output.writeFloat(8, magicPercent_);
-    }
-    if (((bitField0_ & 0x00000100) != 0)) {
-      output.writeFloat(9, criticalRate_);
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(1, id_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(2, classId_);
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeInt32Size(3, level_);
-    }
-    if (((bitField0_ & 0x00000008) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeInt32Size(4, exp_);
-    }
-    if (((bitField0_ & 0x00000010) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(5, attackPower_);
-    }
-    if (((bitField0_ & 0x00000020) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(6, attackPercent_);
-    }
-    if (((bitField0_ & 0x00000040) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(7, magicPower_);
-    }
-    if (((bitField0_ & 0x00000080) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(8, magicPercent_);
-    }
-    if (((bitField0_ & 0x00000100) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeFloatSize(9, criticalRate_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.model.item.v1.WeaponInstance)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.model.item.v1.WeaponInstance other = (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) obj;
-
-    if (hasId() != other.hasId()) return false;
-    if (hasId()) {
-      if (!getId()
-          .equals(other.getId())) return false;
-    }
-    if (hasClassId() != other.hasClassId()) return false;
-    if (hasClassId()) {
-      if (!getClassId()
-          .equals(other.getClassId())) return false;
-    }
-    if (hasLevel() != other.hasLevel()) return false;
-    if (hasLevel()) {
-      if (getLevel()
-          != other.getLevel()) return false;
-    }
-    if (hasExp() != other.hasExp()) return false;
-    if (hasExp()) {
-      if (getExp()
-          != other.getExp()) return false;
-    }
-    if (hasAttackPower() != other.hasAttackPower()) return false;
-    if (hasAttackPower()) {
-      if (java.lang.Float.floatToIntBits(getAttackPower())
-          != java.lang.Float.floatToIntBits(
-              other.getAttackPower())) return false;
-    }
-    if (hasAttackPercent() != other.hasAttackPercent()) return false;
-    if (hasAttackPercent()) {
-      if (java.lang.Float.floatToIntBits(getAttackPercent())
-          != java.lang.Float.floatToIntBits(
-              other.getAttackPercent())) return false;
-    }
-    if (hasMagicPower() != other.hasMagicPower()) return false;
-    if (hasMagicPower()) {
-      if (java.lang.Float.floatToIntBits(getMagicPower())
-          != java.lang.Float.floatToIntBits(
-              other.getMagicPower())) return false;
-    }
-    if (hasMagicPercent() != other.hasMagicPercent()) return false;
-    if (hasMagicPercent()) {
-      if (java.lang.Float.floatToIntBits(getMagicPercent())
-          != java.lang.Float.floatToIntBits(
-              other.getMagicPercent())) return false;
-    }
-    if (hasCriticalRate() != other.hasCriticalRate()) return false;
-    if (hasCriticalRate()) {
-      if (java.lang.Float.floatToIntBits(getCriticalRate())
-          != java.lang.Float.floatToIntBits(
-              other.getCriticalRate())) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasId()) {
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId().hashCode();
-    }
-    if (hasClassId()) {
-      hash = (37 * hash) + CLASS_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getClassId().hashCode();
-    }
-    if (hasLevel()) {
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
-    }
-    if (hasExp()) {
-      hash = (37 * hash) + EXP_FIELD_NUMBER;
-      hash = (53 * hash) + getExp();
-    }
-    if (hasAttackPower()) {
-      hash = (37 * hash) + ATTACK_POWER_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getAttackPower());
-    }
-    if (hasAttackPercent()) {
-      hash = (37 * hash) + ATTACK_PERCENT_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getAttackPercent());
-    }
-    if (hasMagicPower()) {
-      hash = (37 * hash) + MAGIC_POWER_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getMagicPower());
-    }
-    if (hasMagicPercent()) {
-      hash = (37 * hash) + MAGIC_PERCENT_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getMagicPercent());
-    }
-    if (hasCriticalRate()) {
-      hash = (37 * hash) + CRITICAL_RATE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getCriticalRate());
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.model.item.v1.WeaponInstance}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.model.item.v1.WeaponInstance)
-      icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<WeaponInstance> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.class, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.class, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      id_ = "";
-      classId_ = "";
-      level_ = 0;
-      exp_ = 0;
-      attackPower_ = 0F;
-      attackPercent_ = 0F;
-      magicPower_ = 0F;
-      magicPercent_ = 0F;
-      criticalRate_ = 0F;
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance build() {
-      icu.lyt0628.qs.proto.model.item.v1.WeaponInstance result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance buildPartial() {
-      icu.lyt0628.qs.proto.model.item.v1.WeaponInstance result = new icu.lyt0628.qs.proto.model.item.v1.WeaponInstance(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.id_ = id_;
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.classId_ = classId_;
-        to_bitField0_ |= 0x00000002;
-      }
-      if (((from_bitField0_ & 0x00000004) != 0)) {
-        result.level_ = level_;
-        to_bitField0_ |= 0x00000004;
-      }
-      if (((from_bitField0_ & 0x00000008) != 0)) {
-        result.exp_ = exp_;
-        to_bitField0_ |= 0x00000008;
-      }
-      if (((from_bitField0_ & 0x00000010) != 0)) {
-        result.attackPower_ = attackPower_;
-        to_bitField0_ |= 0x00000010;
-      }
-      if (((from_bitField0_ & 0x00000020) != 0)) {
-        result.attackPercent_ = attackPercent_;
-        to_bitField0_ |= 0x00000020;
-      }
-      if (((from_bitField0_ & 0x00000040) != 0)) {
-        result.magicPower_ = magicPower_;
-        to_bitField0_ |= 0x00000040;
-      }
-      if (((from_bitField0_ & 0x00000080) != 0)) {
-        result.magicPercent_ = magicPercent_;
-        to_bitField0_ |= 0x00000080;
-      }
-      if (((from_bitField0_ & 0x00000100) != 0)) {
-        result.criticalRate_ = criticalRate_;
-        to_bitField0_ |= 0x00000100;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) {
-        return mergeFrom((icu.lyt0628.qs.proto.model.item.v1.WeaponInstance)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance other) {
-      if (other == icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance()) return this;
-      if (other.hasId()) {
-        id_ = other.id_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      if (other.hasClassId()) {
-        classId_ = other.classId_;
-        bitField0_ |= 0x00000002;
-        onChanged();
-      }
-      if (other.hasLevel()) {
-        setLevel(other.getLevel());
-      }
-      if (other.hasExp()) {
-        setExp(other.getExp());
-      }
-      if (other.hasAttackPower()) {
-        setAttackPower(other.getAttackPower());
-      }
-      if (other.hasAttackPercent()) {
-        setAttackPercent(other.getAttackPercent());
-      }
-      if (other.hasMagicPower()) {
-        setMagicPower(other.getMagicPower());
-      }
-      if (other.hasMagicPercent()) {
-        setMagicPercent(other.getMagicPercent());
-      }
-      if (other.hasCriticalRate()) {
-        setCriticalRate(other.getCriticalRate());
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              id_ = input.readStringRequireUtf8();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 18: {
-              classId_ = input.readStringRequireUtf8();
-              bitField0_ |= 0x00000002;
-              break;
-            } // case 18
-            case 24: {
-              level_ = input.readInt32();
-              bitField0_ |= 0x00000004;
-              break;
-            } // case 24
-            case 32: {
-              exp_ = input.readInt32();
-              bitField0_ |= 0x00000008;
-              break;
-            } // case 32
-            case 45: {
-              attackPower_ = input.readFloat();
-              bitField0_ |= 0x00000010;
-              break;
-            } // case 45
-            case 53: {
-              attackPercent_ = input.readFloat();
-              bitField0_ |= 0x00000020;
-              break;
-            } // case 53
-            case 61: {
-              magicPower_ = input.readFloat();
-              bitField0_ |= 0x00000040;
-              break;
-            } // case 61
-            case 69: {
-              magicPercent_ = input.readFloat();
-              bitField0_ |= 0x00000080;
-              break;
-            } // case 69
-            case 77: {
-              criticalRate_ = input.readFloat();
-              bitField0_ |= 0x00000100;
-              break;
-            } // case 77
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object id_ = "";
     /**
      * <pre>
      * 武器实例唯一标识
      * </pre>
      *
      * <code>optional string id = 1 [json_name = "id"];</code>
+     *
      * @return Whether the id field is set.
      */
+    @java.lang.Override
     public boolean hasId() {
-      return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
     }
+
     /**
      * <pre>
      * 武器实例唯一标识
      * </pre>
      *
      * <code>optional string id = 1 [json_name = "id"];</code>
+     *
      * @return The id.
      */
+    @java.lang.Override
     public java.lang.String getId() {
-      java.lang.Object ref = id_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        id_ = s;
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
+        java.lang.Object ref = id_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            id_ = s;
+            return s;
+        }
     }
+
     /**
      * <pre>
      * 武器实例唯一标识
      * </pre>
      *
      * <code>optional string id = 1 [json_name = "id"];</code>
+     *
      * @return The bytes for id.
      */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getIdBytes() {
-      java.lang.Object ref = id_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        id_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 武器实例唯一标识
-     * </pre>
-     *
-     * <code>optional string id = 1 [json_name = "id"];</code>
-     * @param value The id to set.
-     * @return This builder for chaining.
-     */
-    public Builder setId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      id_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 武器实例唯一标识
-     * </pre>
-     *
-     * <code>optional string id = 1 [json_name = "id"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearId() {
-      id_ = getDefaultInstance().getId();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 武器实例唯一标识
-     * </pre>
-     *
-     * <code>optional string id = 1 [json_name = "id"];</code>
-     * @param value The bytes for id to set.
-     * @return This builder for chaining.
-     */
-    public Builder setIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      checkByteStringIsUtf8(value);
-      id_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
+    getIdBytes() {
+        java.lang.Object ref = id_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            id_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
-    private java.lang.Object classId_ = "";
     /**
      * <pre>
      * 武器种类ID（用于关联静态配置表）
      * </pre>
      *
      * <code>optional string class_id = 2 [json_name = "classId"];</code>
+     *
      * @return Whether the classId field is set.
      */
+    @java.lang.Override
     public boolean hasClassId() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <pre>
-     * 武器种类ID（用于关联静态配置表）
-     * </pre>
-     *
-     * <code>optional string class_id = 2 [json_name = "classId"];</code>
-     * @return The classId.
-     */
-    public java.lang.String getClassId() {
-      java.lang.Object ref = classId_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        classId_ = s;
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 武器种类ID（用于关联静态配置表）
-     * </pre>
-     *
-     * <code>optional string class_id = 2 [json_name = "classId"];</code>
-     * @return The bytes for classId.
-     */
-    public com.google.protobuf.ByteString
-        getClassIdBytes() {
-      java.lang.Object ref = classId_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        classId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 武器种类ID（用于关联静态配置表）
-     * </pre>
-     *
-     * <code>optional string class_id = 2 [json_name = "classId"];</code>
-     * @param value The classId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setClassId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      classId_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 武器种类ID（用于关联静态配置表）
-     * </pre>
-     *
-     * <code>optional string class_id = 2 [json_name = "classId"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearClassId() {
-      classId_ = getDefaultInstance().getClassId();
-      bitField0_ = (bitField0_ & ~0x00000002);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 武器种类ID（用于关联静态配置表）
-     * </pre>
-     *
-     * <code>optional string class_id = 2 [json_name = "classId"];</code>
-     * @param value The bytes for classId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setClassIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      checkByteStringIsUtf8(value);
-      classId_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
+        return ((bitField0_ & 0x00000002) != 0);
     }
 
-    private int level_ ;
+    /**
+     * <pre>
+     * 武器种类ID（用于关联静态配置表）
+     * </pre>
+     *
+     * <code>optional string class_id = 2 [json_name = "classId"];</code>
+     *
+     * @return The classId.
+     */
+    @java.lang.Override
+    public java.lang.String getClassId() {
+        java.lang.Object ref = classId_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            classId_ = s;
+            return s;
+        }
+    }
+
+    /**
+     * <pre>
+     * 武器种类ID（用于关联静态配置表）
+     * </pre>
+     *
+     * <code>optional string class_id = 2 [json_name = "classId"];</code>
+     *
+     * @return The bytes for classId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+    getClassIdBytes() {
+        java.lang.Object ref = classId_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            classId_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
+    }
+
     /**
      * <pre>
      * 当前等级
      * </pre>
      *
      * <code>optional int32 level = 3 [json_name = "level"];</code>
+     *
      * @return Whether the level field is set.
      */
     @java.lang.Override
     public boolean hasLevel() {
-      return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
     }
+
     /**
      * <pre>
      * 当前等级
      * </pre>
      *
      * <code>optional int32 level = 3 [json_name = "level"];</code>
+     *
      * @return The level.
      */
     @java.lang.Override
     public int getLevel() {
-      return level_;
-    }
-    /**
-     * <pre>
-     * 当前等级
-     * </pre>
-     *
-     * <code>optional int32 level = 3 [json_name = "level"];</code>
-     * @param value The level to set.
-     * @return This builder for chaining.
-     */
-    public Builder setLevel(int value) {
-
-      level_ = value;
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 当前等级
-     * </pre>
-     *
-     * <code>optional int32 level = 3 [json_name = "level"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearLevel() {
-      bitField0_ = (bitField0_ & ~0x00000004);
-      level_ = 0;
-      onChanged();
-      return this;
+        return level_;
     }
 
-    private int exp_ ;
     /**
      * <pre>
      * 当前经验值
      * </pre>
      *
      * <code>optional int32 exp = 4 [json_name = "exp"];</code>
+     *
      * @return Whether the exp field is set.
      */
     @java.lang.Override
     public boolean hasExp() {
-      return ((bitField0_ & 0x00000008) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
     }
+
     /**
      * <pre>
      * 当前经验值
      * </pre>
      *
      * <code>optional int32 exp = 4 [json_name = "exp"];</code>
+     *
      * @return The exp.
      */
     @java.lang.Override
     public int getExp() {
-      return exp_;
-    }
-    /**
-     * <pre>
-     * 当前经验值
-     * </pre>
-     *
-     * <code>optional int32 exp = 4 [json_name = "exp"];</code>
-     * @param value The exp to set.
-     * @return This builder for chaining.
-     */
-    public Builder setExp(int value) {
-
-      exp_ = value;
-      bitField0_ |= 0x00000008;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 当前经验值
-     * </pre>
-     *
-     * <code>optional int32 exp = 4 [json_name = "exp"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearExp() {
-      bitField0_ = (bitField0_ & ~0x00000008);
-      exp_ = 0;
-      onChanged();
-      return this;
+        return exp_;
     }
 
-    private float attackPower_ ;
     /**
      * <pre>
      * 基础攻击力
      * </pre>
      *
      * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
+     *
      * @return Whether the attackPower field is set.
      */
     @java.lang.Override
     public boolean hasAttackPower() {
-      return ((bitField0_ & 0x00000010) != 0);
+        return ((bitField0_ & 0x00000010) != 0);
     }
+
     /**
      * <pre>
      * 基础攻击力
      * </pre>
      *
      * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
+     *
      * @return The attackPower.
      */
     @java.lang.Override
     public float getAttackPower() {
-      return attackPower_;
-    }
-    /**
-     * <pre>
-     * 基础攻击力
-     * </pre>
-     *
-     * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
-     * @param value The attackPower to set.
-     * @return This builder for chaining.
-     */
-    public Builder setAttackPower(float value) {
-
-      attackPower_ = value;
-      bitField0_ |= 0x00000010;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 基础攻击力
-     * </pre>
-     *
-     * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearAttackPower() {
-      bitField0_ = (bitField0_ & ~0x00000010);
-      attackPower_ = 0F;
-      onChanged();
-      return this;
+        return attackPower_;
     }
 
-    private float attackPercent_ ;
     /**
      * <pre>
      * 攻击力百分比加成
      * </pre>
      *
      * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
+     *
      * @return Whether the attackPercent field is set.
      */
     @java.lang.Override
     public boolean hasAttackPercent() {
-      return ((bitField0_ & 0x00000020) != 0);
+        return ((bitField0_ & 0x00000020) != 0);
     }
+
     /**
      * <pre>
      * 攻击力百分比加成
      * </pre>
      *
      * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
+     *
      * @return The attackPercent.
      */
     @java.lang.Override
     public float getAttackPercent() {
-      return attackPercent_;
-    }
-    /**
-     * <pre>
-     * 攻击力百分比加成
-     * </pre>
-     *
-     * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
-     * @param value The attackPercent to set.
-     * @return This builder for chaining.
-     */
-    public Builder setAttackPercent(float value) {
-
-      attackPercent_ = value;
-      bitField0_ |= 0x00000020;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 攻击力百分比加成
-     * </pre>
-     *
-     * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearAttackPercent() {
-      bitField0_ = (bitField0_ & ~0x00000020);
-      attackPercent_ = 0F;
-      onChanged();
-      return this;
+        return attackPercent_;
     }
 
-    private float magicPower_ ;
     /**
      * <pre>
      * 基础魔法攻击力
      * </pre>
      *
      * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
+     *
      * @return Whether the magicPower field is set.
      */
     @java.lang.Override
     public boolean hasMagicPower() {
-      return ((bitField0_ & 0x00000040) != 0);
+        return ((bitField0_ & 0x00000040) != 0);
     }
+
     /**
      * <pre>
      * 基础魔法攻击力
      * </pre>
      *
      * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
+     *
      * @return The magicPower.
      */
     @java.lang.Override
     public float getMagicPower() {
-      return magicPower_;
-    }
-    /**
-     * <pre>
-     * 基础魔法攻击力
-     * </pre>
-     *
-     * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
-     * @param value The magicPower to set.
-     * @return This builder for chaining.
-     */
-    public Builder setMagicPower(float value) {
-
-      magicPower_ = value;
-      bitField0_ |= 0x00000040;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 基础魔法攻击力
-     * </pre>
-     *
-     * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearMagicPower() {
-      bitField0_ = (bitField0_ & ~0x00000040);
-      magicPower_ = 0F;
-      onChanged();
-      return this;
+        return magicPower_;
     }
 
-    private float magicPercent_ ;
     /**
      * <pre>
      * 魔法攻击力百分比加成
      * </pre>
      *
      * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
+     *
      * @return Whether the magicPercent field is set.
      */
     @java.lang.Override
     public boolean hasMagicPercent() {
-      return ((bitField0_ & 0x00000080) != 0);
+        return ((bitField0_ & 0x00000080) != 0);
     }
+
     /**
      * <pre>
      * 魔法攻击力百分比加成
      * </pre>
      *
      * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
+     *
      * @return The magicPercent.
      */
     @java.lang.Override
     public float getMagicPercent() {
-      return magicPercent_;
-    }
-    /**
-     * <pre>
-     * 魔法攻击力百分比加成
-     * </pre>
-     *
-     * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
-     * @param value The magicPercent to set.
-     * @return This builder for chaining.
-     */
-    public Builder setMagicPercent(float value) {
-
-      magicPercent_ = value;
-      bitField0_ |= 0x00000080;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 魔法攻击力百分比加成
-     * </pre>
-     *
-     * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearMagicPercent() {
-      bitField0_ = (bitField0_ & ~0x00000080);
-      magicPercent_ = 0F;
-      onChanged();
-      return this;
+        return magicPercent_;
     }
 
-    private float criticalRate_ ;
     /**
      * <pre>
      * 暴击率加成
      * </pre>
      *
      * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
+     *
      * @return Whether the criticalRate field is set.
      */
     @java.lang.Override
     public boolean hasCriticalRate() {
-      return ((bitField0_ & 0x00000100) != 0);
+        return ((bitField0_ & 0x00000100) != 0);
     }
+
     /**
      * <pre>
      * 暴击率加成
      * </pre>
      *
      * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
+     *
      * @return The criticalRate.
      */
     @java.lang.Override
     public float getCriticalRate() {
-      return criticalRate_;
-    }
-    /**
-     * <pre>
-     * 暴击率加成
-     * </pre>
-     *
-     * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
-     * @param value The criticalRate to set.
-     * @return This builder for chaining.
-     */
-    public Builder setCriticalRate(float value) {
-
-      criticalRate_ = value;
-      bitField0_ |= 0x00000100;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 暴击率加成
-     * </pre>
-     *
-     * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearCriticalRate() {
-      bitField0_ = (bitField0_ & ~0x00000100);
-      criticalRate_ = 0F;
-      onChanged();
-      return this;
+        return criticalRate_;
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.model.item.v1.WeaponInstance)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.model.item.v1.WeaponInstance)
-  private static final icu.lyt0628.qs.proto.model.item.v1.WeaponInstance DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.item.v1.WeaponInstance();
-  }
-
-  public static icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<WeaponInstance>
-      PARSER = new com.google.protobuf.AbstractParser<WeaponInstance>() {
     @java.lang.Override
-    public WeaponInstance parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
-  };
 
-  public static com.google.protobuf.Parser<WeaponInstance> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, id_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 2, classId_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            output.writeInt32(3, level_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+            output.writeInt32(4, exp_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+            output.writeFloat(5, attackPower_);
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+            output.writeFloat(6, attackPercent_);
+        }
+        if (((bitField0_ & 0x00000040) != 0)) {
+            output.writeFloat(7, magicPower_);
+        }
+        if (((bitField0_ & 0x00000080) != 0)) {
+            output.writeFloat(8, magicPercent_);
+        }
+        if (((bitField0_ & 0x00000100) != 0)) {
+            output.writeFloat(9, criticalRate_);
+        }
+        getUnknownFields().writeTo(output);
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<WeaponInstance> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(1, id_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(2, classId_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeInt32Size(3, level_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeInt32Size(4, exp_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeFloatSize(5, attackPower_);
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeFloatSize(6, attackPercent_);
+        }
+        if (((bitField0_ & 0x00000040) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeFloatSize(7, magicPower_);
+        }
+        if (((bitField0_ & 0x00000080) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeFloatSize(8, magicPercent_);
+        }
+        if (((bitField0_ & 0x00000100) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeFloatSize(9, criticalRate_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.model.item.v1.WeaponInstance)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.model.item.v1.WeaponInstance other = (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) obj;
+
+        if (hasId() != other.hasId()) return false;
+        if (hasId()) {
+            if (!getId()
+                    .equals(other.getId())) return false;
+        }
+        if (hasClassId() != other.hasClassId()) return false;
+        if (hasClassId()) {
+            if (!getClassId()
+                    .equals(other.getClassId())) return false;
+        }
+        if (hasLevel() != other.hasLevel()) return false;
+        if (hasLevel()) {
+            if (getLevel()
+                    != other.getLevel()) return false;
+        }
+        if (hasExp() != other.hasExp()) return false;
+        if (hasExp()) {
+            if (getExp()
+                    != other.getExp()) return false;
+        }
+        if (hasAttackPower() != other.hasAttackPower()) return false;
+        if (hasAttackPower()) {
+            if (java.lang.Float.floatToIntBits(getAttackPower())
+                    != java.lang.Float.floatToIntBits(
+                    other.getAttackPower())) return false;
+        }
+        if (hasAttackPercent() != other.hasAttackPercent()) return false;
+        if (hasAttackPercent()) {
+            if (java.lang.Float.floatToIntBits(getAttackPercent())
+                    != java.lang.Float.floatToIntBits(
+                    other.getAttackPercent())) return false;
+        }
+        if (hasMagicPower() != other.hasMagicPower()) return false;
+        if (hasMagicPower()) {
+            if (java.lang.Float.floatToIntBits(getMagicPower())
+                    != java.lang.Float.floatToIntBits(
+                    other.getMagicPower())) return false;
+        }
+        if (hasMagicPercent() != other.hasMagicPercent()) return false;
+        if (hasMagicPercent()) {
+            if (java.lang.Float.floatToIntBits(getMagicPercent())
+                    != java.lang.Float.floatToIntBits(
+                    other.getMagicPercent())) return false;
+        }
+        if (hasCriticalRate() != other.hasCriticalRate()) return false;
+        if (hasCriticalRate()) {
+            if (java.lang.Float.floatToIntBits(getCriticalRate())
+                    != java.lang.Float.floatToIntBits(
+                    other.getCriticalRate())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasId()) {
+            hash = (37 * hash) + ID_FIELD_NUMBER;
+            hash = (53 * hash) + getId().hashCode();
+        }
+        if (hasClassId()) {
+            hash = (37 * hash) + CLASS_ID_FIELD_NUMBER;
+            hash = (53 * hash) + getClassId().hashCode();
+        }
+        if (hasLevel()) {
+            hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+            hash = (53 * hash) + getLevel();
+        }
+        if (hasExp()) {
+            hash = (37 * hash) + EXP_FIELD_NUMBER;
+            hash = (53 * hash) + getExp();
+        }
+        if (hasAttackPower()) {
+            hash = (37 * hash) + ATTACK_POWER_FIELD_NUMBER;
+            hash = (53 * hash) + java.lang.Float.floatToIntBits(
+                    getAttackPower());
+        }
+        if (hasAttackPercent()) {
+            hash = (37 * hash) + ATTACK_PERCENT_FIELD_NUMBER;
+            hash = (53 * hash) + java.lang.Float.floatToIntBits(
+                    getAttackPercent());
+        }
+        if (hasMagicPower()) {
+            hash = (37 * hash) + MAGIC_POWER_FIELD_NUMBER;
+            hash = (53 * hash) + java.lang.Float.floatToIntBits(
+                    getMagicPower());
+        }
+        if (hasMagicPercent()) {
+            hash = (37 * hash) + MAGIC_PERCENT_FIELD_NUMBER;
+            hash = (53 * hash) + java.lang.Float.floatToIntBits(
+                    getMagicPercent());
+        }
+        if (hasCriticalRate()) {
+            hash = (37 * hash) + CRITICAL_RATE_FIELD_NUMBER;
+            hash = (53 * hash) + java.lang.Float.floatToIntBits(
+                    getCriticalRate());
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<WeaponInstance> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * Protobuf type {@code proto.model.item.v1.WeaponInstance}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.model.item.v1.WeaponInstance)
+            icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder {
+        private int bitField0_;
+        private java.lang.Object id_ = "";
+        private java.lang.Object classId_ = "";
+        private int level_;
+        private int exp_;
+        private float attackPower_;
+        private float attackPercent_;
+        private float magicPower_;
+        private float magicPercent_;
+        private float criticalRate_;
+
+        // Construct using icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.class, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            id_ = "";
+            classId_ = "";
+            level_ = 0;
+            exp_ = 0;
+            attackPower_ = 0F;
+            attackPercent_ = 0F;
+            magicPower_ = 0F;
+            magicPercent_ = 0F;
+            criticalRate_ = 0F;
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceProto.internal_static_proto_model_item_v1_WeaponInstance_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance build() {
+            icu.lyt0628.qs.proto.model.item.v1.WeaponInstance result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance buildPartial() {
+            icu.lyt0628.qs.proto.model.item.v1.WeaponInstance result = new icu.lyt0628.qs.proto.model.item.v1.WeaponInstance(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.id_ = id_;
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.classId_ = classId_;
+                to_bitField0_ |= 0x00000002;
+            }
+            if (((from_bitField0_ & 0x00000004) != 0)) {
+                result.level_ = level_;
+                to_bitField0_ |= 0x00000004;
+            }
+            if (((from_bitField0_ & 0x00000008) != 0)) {
+                result.exp_ = exp_;
+                to_bitField0_ |= 0x00000008;
+            }
+            if (((from_bitField0_ & 0x00000010) != 0)) {
+                result.attackPower_ = attackPower_;
+                to_bitField0_ |= 0x00000010;
+            }
+            if (((from_bitField0_ & 0x00000020) != 0)) {
+                result.attackPercent_ = attackPercent_;
+                to_bitField0_ |= 0x00000020;
+            }
+            if (((from_bitField0_ & 0x00000040) != 0)) {
+                result.magicPower_ = magicPower_;
+                to_bitField0_ |= 0x00000040;
+            }
+            if (((from_bitField0_ & 0x00000080) != 0)) {
+                result.magicPercent_ = magicPercent_;
+                to_bitField0_ |= 0x00000080;
+            }
+            if (((from_bitField0_ & 0x00000100) != 0)) {
+                result.criticalRate_ = criticalRate_;
+                to_bitField0_ |= 0x00000100;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) {
+                return mergeFrom((icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance other) {
+            if (other == icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance()) return this;
+            if (other.hasId()) {
+                id_ = other.id_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            if (other.hasClassId()) {
+                classId_ = other.classId_;
+                bitField0_ |= 0x00000002;
+                onChanged();
+            }
+            if (other.hasLevel()) {
+                setLevel(other.getLevel());
+            }
+            if (other.hasExp()) {
+                setExp(other.getExp());
+            }
+            if (other.hasAttackPower()) {
+                setAttackPower(other.getAttackPower());
+            }
+            if (other.hasAttackPercent()) {
+                setAttackPercent(other.getAttackPercent());
+            }
+            if (other.hasMagicPower()) {
+                setMagicPower(other.getMagicPower());
+            }
+            if (other.hasMagicPercent()) {
+                setMagicPercent(other.getMagicPercent());
+            }
+            if (other.hasCriticalRate()) {
+                setCriticalRate(other.getCriticalRate());
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            id_ = input.readStringRequireUtf8();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 18: {
+                            classId_ = input.readStringRequireUtf8();
+                            bitField0_ |= 0x00000002;
+                            break;
+                        } // case 18
+                        case 24: {
+                            level_ = input.readInt32();
+                            bitField0_ |= 0x00000004;
+                            break;
+                        } // case 24
+                        case 32: {
+                            exp_ = input.readInt32();
+                            bitField0_ |= 0x00000008;
+                            break;
+                        } // case 32
+                        case 45: {
+                            attackPower_ = input.readFloat();
+                            bitField0_ |= 0x00000010;
+                            break;
+                        } // case 45
+                        case 53: {
+                            attackPercent_ = input.readFloat();
+                            bitField0_ |= 0x00000020;
+                            break;
+                        } // case 53
+                        case 61: {
+                            magicPower_ = input.readFloat();
+                            bitField0_ |= 0x00000040;
+                            break;
+                        } // case 61
+                        case 69: {
+                            magicPercent_ = input.readFloat();
+                            bitField0_ |= 0x00000080;
+                            break;
+                        } // case 69
+                        case 77: {
+                            criticalRate_ = input.readFloat();
+                            bitField0_ |= 0x00000100;
+                            break;
+                        } // case 77
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 武器实例唯一标识
+         * </pre>
+         *
+         * <code>optional string id = 1 [json_name = "id"];</code>
+         *
+         * @return Whether the id field is set.
+         */
+        public boolean hasId() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <pre>
+         * 武器实例唯一标识
+         * </pre>
+         *
+         * <code>optional string id = 1 [json_name = "id"];</code>
+         *
+         * @return The id.
+         */
+        public java.lang.String getId() {
+            java.lang.Object ref = id_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                id_ = s;
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 武器实例唯一标识
+         * </pre>
+         *
+         * <code>optional string id = 1 [json_name = "id"];</code>
+         *
+         * @param value The id to set.
+         * @return This builder for chaining.
+         */
+        public Builder setId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            id_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 武器实例唯一标识
+         * </pre>
+         *
+         * <code>optional string id = 1 [json_name = "id"];</code>
+         *
+         * @return The bytes for id.
+         */
+        public com.google.protobuf.ByteString
+        getIdBytes() {
+            java.lang.Object ref = id_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                id_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 武器实例唯一标识
+         * </pre>
+         *
+         * <code>optional string id = 1 [json_name = "id"];</code>
+         *
+         * @param value The bytes for id to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            checkByteStringIsUtf8(value);
+            id_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 武器实例唯一标识
+         * </pre>
+         *
+         * <code>optional string id = 1 [json_name = "id"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearId() {
+            id_ = getDefaultInstance().getId();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 武器种类ID（用于关联静态配置表）
+         * </pre>
+         *
+         * <code>optional string class_id = 2 [json_name = "classId"];</code>
+         *
+         * @return Whether the classId field is set.
+         */
+        public boolean hasClassId() {
+            return ((bitField0_ & 0x00000002) != 0);
+        }
+
+        /**
+         * <pre>
+         * 武器种类ID（用于关联静态配置表）
+         * </pre>
+         *
+         * <code>optional string class_id = 2 [json_name = "classId"];</code>
+         *
+         * @return The classId.
+         */
+        public java.lang.String getClassId() {
+            java.lang.Object ref = classId_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                classId_ = s;
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 武器种类ID（用于关联静态配置表）
+         * </pre>
+         *
+         * <code>optional string class_id = 2 [json_name = "classId"];</code>
+         *
+         * @param value The classId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setClassId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            classId_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 武器种类ID（用于关联静态配置表）
+         * </pre>
+         *
+         * <code>optional string class_id = 2 [json_name = "classId"];</code>
+         *
+         * @return The bytes for classId.
+         */
+        public com.google.protobuf.ByteString
+        getClassIdBytes() {
+            java.lang.Object ref = classId_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                classId_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 武器种类ID（用于关联静态配置表）
+         * </pre>
+         *
+         * <code>optional string class_id = 2 [json_name = "classId"];</code>
+         *
+         * @param value The bytes for classId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setClassIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            checkByteStringIsUtf8(value);
+            classId_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 武器种类ID（用于关联静态配置表）
+         * </pre>
+         *
+         * <code>optional string class_id = 2 [json_name = "classId"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearClassId() {
+            classId_ = getDefaultInstance().getClassId();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 当前等级
+         * </pre>
+         *
+         * <code>optional int32 level = 3 [json_name = "level"];</code>
+         *
+         * @return Whether the level field is set.
+         */
+        @java.lang.Override
+        public boolean hasLevel() {
+            return ((bitField0_ & 0x00000004) != 0);
+        }
+
+        /**
+         * <pre>
+         * 当前等级
+         * </pre>
+         *
+         * <code>optional int32 level = 3 [json_name = "level"];</code>
+         *
+         * @return The level.
+         */
+        @java.lang.Override
+        public int getLevel() {
+            return level_;
+        }
+
+        /**
+         * <pre>
+         * 当前等级
+         * </pre>
+         *
+         * <code>optional int32 level = 3 [json_name = "level"];</code>
+         *
+         * @param value The level to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevel(int value) {
+
+            level_ = value;
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 当前等级
+         * </pre>
+         *
+         * <code>optional int32 level = 3 [json_name = "level"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearLevel() {
+            bitField0_ = (bitField0_ & ~0x00000004);
+            level_ = 0;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 当前经验值
+         * </pre>
+         *
+         * <code>optional int32 exp = 4 [json_name = "exp"];</code>
+         *
+         * @return Whether the exp field is set.
+         */
+        @java.lang.Override
+        public boolean hasExp() {
+            return ((bitField0_ & 0x00000008) != 0);
+        }
+
+        /**
+         * <pre>
+         * 当前经验值
+         * </pre>
+         *
+         * <code>optional int32 exp = 4 [json_name = "exp"];</code>
+         *
+         * @return The exp.
+         */
+        @java.lang.Override
+        public int getExp() {
+            return exp_;
+        }
+
+        /**
+         * <pre>
+         * 当前经验值
+         * </pre>
+         *
+         * <code>optional int32 exp = 4 [json_name = "exp"];</code>
+         *
+         * @param value The exp to set.
+         * @return This builder for chaining.
+         */
+        public Builder setExp(int value) {
+
+            exp_ = value;
+            bitField0_ |= 0x00000008;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 当前经验值
+         * </pre>
+         *
+         * <code>optional int32 exp = 4 [json_name = "exp"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearExp() {
+            bitField0_ = (bitField0_ & ~0x00000008);
+            exp_ = 0;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 基础攻击力
+         * </pre>
+         *
+         * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
+         *
+         * @return Whether the attackPower field is set.
+         */
+        @java.lang.Override
+        public boolean hasAttackPower() {
+            return ((bitField0_ & 0x00000010) != 0);
+        }
+
+        /**
+         * <pre>
+         * 基础攻击力
+         * </pre>
+         *
+         * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
+         *
+         * @return The attackPower.
+         */
+        @java.lang.Override
+        public float getAttackPower() {
+            return attackPower_;
+        }
+
+        /**
+         * <pre>
+         * 基础攻击力
+         * </pre>
+         *
+         * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
+         *
+         * @param value The attackPower to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAttackPower(float value) {
+
+            attackPower_ = value;
+            bitField0_ |= 0x00000010;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 基础攻击力
+         * </pre>
+         *
+         * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearAttackPower() {
+            bitField0_ = (bitField0_ & ~0x00000010);
+            attackPower_ = 0F;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 攻击力百分比加成
+         * </pre>
+         *
+         * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
+         *
+         * @return Whether the attackPercent field is set.
+         */
+        @java.lang.Override
+        public boolean hasAttackPercent() {
+            return ((bitField0_ & 0x00000020) != 0);
+        }
+
+        /**
+         * <pre>
+         * 攻击力百分比加成
+         * </pre>
+         *
+         * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
+         *
+         * @return The attackPercent.
+         */
+        @java.lang.Override
+        public float getAttackPercent() {
+            return attackPercent_;
+        }
+
+        /**
+         * <pre>
+         * 攻击力百分比加成
+         * </pre>
+         *
+         * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
+         *
+         * @param value The attackPercent to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAttackPercent(float value) {
+
+            attackPercent_ = value;
+            bitField0_ |= 0x00000020;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 攻击力百分比加成
+         * </pre>
+         *
+         * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearAttackPercent() {
+            bitField0_ = (bitField0_ & ~0x00000020);
+            attackPercent_ = 0F;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 基础魔法攻击力
+         * </pre>
+         *
+         * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
+         *
+         * @return Whether the magicPower field is set.
+         */
+        @java.lang.Override
+        public boolean hasMagicPower() {
+            return ((bitField0_ & 0x00000040) != 0);
+        }
+
+        /**
+         * <pre>
+         * 基础魔法攻击力
+         * </pre>
+         *
+         * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
+         *
+         * @return The magicPower.
+         */
+        @java.lang.Override
+        public float getMagicPower() {
+            return magicPower_;
+        }
+
+        /**
+         * <pre>
+         * 基础魔法攻击力
+         * </pre>
+         *
+         * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
+         *
+         * @param value The magicPower to set.
+         * @return This builder for chaining.
+         */
+        public Builder setMagicPower(float value) {
+
+            magicPower_ = value;
+            bitField0_ |= 0x00000040;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 基础魔法攻击力
+         * </pre>
+         *
+         * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearMagicPower() {
+            bitField0_ = (bitField0_ & ~0x00000040);
+            magicPower_ = 0F;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 魔法攻击力百分比加成
+         * </pre>
+         *
+         * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
+         *
+         * @return Whether the magicPercent field is set.
+         */
+        @java.lang.Override
+        public boolean hasMagicPercent() {
+            return ((bitField0_ & 0x00000080) != 0);
+        }
+
+        /**
+         * <pre>
+         * 魔法攻击力百分比加成
+         * </pre>
+         *
+         * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
+         *
+         * @return The magicPercent.
+         */
+        @java.lang.Override
+        public float getMagicPercent() {
+            return magicPercent_;
+        }
+
+        /**
+         * <pre>
+         * 魔法攻击力百分比加成
+         * </pre>
+         *
+         * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
+         *
+         * @param value The magicPercent to set.
+         * @return This builder for chaining.
+         */
+        public Builder setMagicPercent(float value) {
+
+            magicPercent_ = value;
+            bitField0_ |= 0x00000080;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 魔法攻击力百分比加成
+         * </pre>
+         *
+         * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearMagicPercent() {
+            bitField0_ = (bitField0_ & ~0x00000080);
+            magicPercent_ = 0F;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 暴击率加成
+         * </pre>
+         *
+         * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
+         *
+         * @return Whether the criticalRate field is set.
+         */
+        @java.lang.Override
+        public boolean hasCriticalRate() {
+            return ((bitField0_ & 0x00000100) != 0);
+        }
+
+        /**
+         * <pre>
+         * 暴击率加成
+         * </pre>
+         *
+         * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
+         *
+         * @return The criticalRate.
+         */
+        @java.lang.Override
+        public float getCriticalRate() {
+            return criticalRate_;
+        }
+
+        /**
+         * <pre>
+         * 暴击率加成
+         * </pre>
+         *
+         * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
+         *
+         * @param value The criticalRate to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCriticalRate(float value) {
+
+            criticalRate_ = value;
+            bitField0_ |= 0x00000100;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 暴击率加成
+         * </pre>
+         *
+         * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearCriticalRate() {
+            bitField0_ = (bitField0_ & ~0x00000100);
+            criticalRate_ = 0F;
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.model.item.v1.WeaponInstance)
+    }
 
 }
 

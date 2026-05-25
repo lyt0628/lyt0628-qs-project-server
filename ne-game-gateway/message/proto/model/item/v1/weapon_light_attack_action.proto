@@ -1,4 +1,3 @@
-
 package proto.model.item.v1;
 
 import "model/item/v1/use_weapon_skill_stage.proto";

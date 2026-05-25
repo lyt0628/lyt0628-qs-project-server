@@ -11,7 +11,7 @@ import top.kzre.neframework.core.Entity;
 import java.util.Objects;
 
 @Service
-public class PlayerStoryTriggerQuestServiceImpl implements PlayerStoryTriggerQuestService{
+public class PlayerStoryTriggerQuestServiceImpl implements PlayerStoryTriggerQuestService {
 
     private final QuestQueryService questQueryService;
     private final PlayerQuestLifecyclesService playerQuestLifecycleService;
@@ -27,8 +27,8 @@ public class PlayerStoryTriggerQuestServiceImpl implements PlayerStoryTriggerQue
     @Override
     public Mono<Void> onEventStarted(Entity client, String playerId, String eventId) {
         return questQueryService.getAllEventWatchQuests()
-                .filter(quest-> Objects.equals(quest.getStartEventId(), eventId))
-                .flatMap(quest->{
+                .filter(quest -> Objects.equals(quest.getStartEventId(), eventId))
+                .flatMap(quest -> {
                     String questId = quest.getId();
                     return playerQuestLifecycleService.triggerEventQuest(client, playerId, questId);
                 })
@@ -39,15 +39,15 @@ public class PlayerStoryTriggerQuestServiceImpl implements PlayerStoryTriggerQue
     public Mono<Void> onEventCompleted(Entity client, String playerId, String eventId) {
         // 完成的话，还包括 eventQuest和 ChapterQuest 的检查
         return questQueryService.getAllQuests()// TODO 索引方法
-                .flatMap(quest->{
+                .flatMap(quest -> {
                     String questId = quest.getId();
-                    if(quest instanceof EventWatchQuest eventWatchQuest){
-                        if(Objects.equals(eventWatchQuest.getEndEventId(), eventId)){
+                    if (quest instanceof EventWatchQuest eventWatchQuest) {
+                        if (Objects.equals(eventWatchQuest.getEndEventId(), eventId)) {
                             return playerQuestLifecycleService.completeEventQuest(client, playerId, questId);
                         }
                     } else if (quest instanceof AcceptableQuest acceptableQuest) {
-                        if(acceptableQuest.getImplementType() == AcceptableQuestImplementType.EVENT){
-                            if(Objects.equals(acceptableQuest.getRefId(), eventId)){
+                        if (acceptableQuest.getImplementType() == AcceptableQuestImplementType.EVENT) {
+                            if (Objects.equals(acceptableQuest.getRefId(), eventId)) {
                                 return playerQuestLifecycleService.completeEventQuest(client, playerId, questId);
                             }
 
@@ -60,15 +60,14 @@ public class PlayerStoryTriggerQuestServiceImpl implements PlayerStoryTriggerQue
     }
 
 
-
     @Override
     public Mono<Void> onChapterCompleted(Entity client, String playerId, String chapterId) {
         return questQueryService.getAllQuests()// TODO 索引方法
                 .flatMap(quest -> {
                     String questId = quest.getId();
                     if (quest instanceof AcceptableQuest acceptableQuest) {
-                        if(acceptableQuest.getImplementType() == AcceptableQuestImplementType.EVENT){
-                            if(Objects.equals(acceptableQuest.getRefId(), chapterId)){
+                        if (acceptableQuest.getImplementType() == AcceptableQuestImplementType.EVENT) {
+                            if (Objects.equals(acceptableQuest.getRefId(), chapterId)) {
                                 return playerQuestLifecycleService.completeEventQuest(client, playerId, questId);
                             }
 

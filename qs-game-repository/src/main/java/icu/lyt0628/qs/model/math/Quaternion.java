@@ -6,10 +6,9 @@ import lombok.Data;
 @Data
 @AllArgsConstructor
 public class Quaternion {
+    public static final Quaternion identity = new Quaternion(0, 0, 0, 1);
     private float x;
     private float y;
     private float z;
     private float w;
-
-    public static final Quaternion identity = new Quaternion(0, 0, 0, 1);
 }

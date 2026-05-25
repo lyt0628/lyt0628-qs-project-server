@@ -13,11 +13,16 @@ public interface PlayerEquipment {
     List<Weapon> getWeapons();
 
     List<Prop> getProps();
+
     void setPropSlot(int slot, Prop prop);
+
     Prop getProp(int slot);
+
     void setWeaponSlot(int slot, Weapon weapon);
+
     Weapon getWeapon(int slot);
 
     void switchWeapon();
+
     Weapon getCurrentWeapon();
 }

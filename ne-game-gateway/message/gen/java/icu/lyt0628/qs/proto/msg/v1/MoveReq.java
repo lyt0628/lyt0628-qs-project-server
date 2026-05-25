@@ -10,840 +10,896 @@ package icu.lyt0628.qs.proto.msg.v1;
  */
 @com.google.protobuf.Generated
 public final class MoveReq extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.MoveReq)
-    MoveReqOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "MoveReq");
-  }
-  // Use MoveReq.newBuilder() to construct.
-  private MoveReq(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private MoveReq() {
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.MoveReq)
+        MoveReqOrBuilder {
+    public static final int MOVE_DIR_FIELD_NUMBER = 1;
+    public static final int RUN_FIELD_NUMBER = 2;
+    public static final int JUMP_FIELD_NUMBER = 3;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.MoveReq)
+    private static final icu.lyt0628.qs.proto.msg.v1.MoveReq DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<MoveReq>
+            PARSER = new com.google.protobuf.AbstractParser<MoveReq>() {
+        @java.lang.Override
+        public MoveReq parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.MoveReq.class, icu.lyt0628.qs.proto.msg.v1.MoveReq.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int MOVE_DIR_FIELD_NUMBER = 1;
-  private icu.lyt0628.qs.proto.model.physics.v1.Vector2 moveDir_;
-  /**
-   * <pre>
-   * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-   * @return Whether the moveDir field is set.
-   */
-  @java.lang.Override
-  public boolean hasMoveDir() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <pre>
-   * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-   * @return The moveDir.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Vector2 getMoveDir() {
-    return moveDir_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance() : moveDir_;
-  }
-  /**
-   * <pre>
-   * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder getMoveDirOrBuilder() {
-    return moveDir_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance() : moveDir_;
-  }
-
-  public static final int RUN_FIELD_NUMBER = 2;
-  private boolean run_ = false;
-  /**
-   * <pre>
-   * 是否奔跑
-   * </pre>
-   *
-   * <code>optional bool run = 2 [json_name = "run"];</code>
-   * @return Whether the run field is set.
-   */
-  @java.lang.Override
-  public boolean hasRun() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <pre>
-   * 是否奔跑
-   * </pre>
-   *
-   * <code>optional bool run = 2 [json_name = "run"];</code>
-   * @return The run.
-   */
-  @java.lang.Override
-  public boolean getRun() {
-    return run_;
-  }
-
-  public static final int JUMP_FIELD_NUMBER = 3;
-  private boolean jump_ = false;
-  /**
-   * <pre>
-   * 是否跳跃
-   * </pre>
-   *
-   * <code>optional bool jump = 3 [json_name = "jump"];</code>
-   * @return Whether the jump field is set.
-   */
-  @java.lang.Override
-  public boolean hasJump() {
-    return ((bitField0_ & 0x00000004) != 0);
-  }
-  /**
-   * <pre>
-   * 是否跳跃
-   * </pre>
-   *
-   * <code>optional bool jump = 3 [json_name = "jump"];</code>
-   * @return The jump.
-   */
-  @java.lang.Override
-  public boolean getJump() {
-    return jump_;
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    if (hasMoveDir()) {
-      if (!getMoveDir().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "MoveReq");
     }
-    memoizedIsInitialized = 1;
-    return true;
-  }
 
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      output.writeMessage(1, getMoveDir());
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.MoveReq();
     }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      output.writeBool(2, run_);
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      output.writeBool(3, jump_);
-    }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
+    private int bitField0_;
+    private icu.lyt0628.qs.proto.model.physics.v1.Vector2 moveDir_;
+    private boolean run_ = false;
+    private boolean jump_ = false;
+    private byte memoizedIsInitialized = -1;
 
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getMoveDir());
+    // Use MoveReq.newBuilder() to construct.
+    private MoveReq(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeBoolSize(2, run_);
+    private MoveReq() {
     }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeBoolSize(3, jump_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.MoveReq)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.msg.v1.MoveReq other = (icu.lyt0628.qs.proto.msg.v1.MoveReq) obj;
-
-    if (hasMoveDir() != other.hasMoveDir()) return false;
-    if (hasMoveDir()) {
-      if (!getMoveDir()
-          .equals(other.getMoveDir())) return false;
-    }
-    if (hasRun() != other.hasRun()) return false;
-    if (hasRun()) {
-      if (getRun()
-          != other.getRun()) return false;
-    }
-    if (hasJump() != other.hasJump()) return false;
-    if (hasJump()) {
-      if (getJump()
-          != other.getJump()) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasMoveDir()) {
-      hash = (37 * hash) + MOVE_DIR_FIELD_NUMBER;
-      hash = (53 * hash) + getMoveDir().hashCode();
-    }
-    if (hasRun()) {
-      hash = (37 * hash) + RUN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getRun());
-    }
-    if (hasJump()) {
-      hash = (37 * hash) + JUMP_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJump());
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.MoveReq prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.msg.v1.MoveReq}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.MoveReq)
-      icu.lyt0628.qs.proto.msg.v1.MoveReqOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.MoveReq prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveReq getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<MoveReq> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.MoveReq.class, icu.lyt0628.qs.proto.msg.v1.MoveReq.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.MoveReq.class, icu.lyt0628.qs.proto.msg.v1.MoveReq.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.MoveReq.newBuilder()
-    private Builder() {
-      maybeForceBuilderInitialization();
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessage
-              .alwaysUseFieldBuilders) {
-        internalGetMoveDirFieldBuilder();
-      }
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      moveDir_ = null;
-      if (moveDirBuilder_ != null) {
-        moveDirBuilder_.dispose();
-        moveDirBuilder_ = null;
-      }
-      run_ = false;
-      jump_ = false;
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.MoveReq getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.MoveReq.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.MoveReq build() {
-      icu.lyt0628.qs.proto.msg.v1.MoveReq result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.MoveReq buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.MoveReq result = new icu.lyt0628.qs.proto.msg.v1.MoveReq(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.MoveReq result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.moveDir_ = moveDirBuilder_ == null
-            ? moveDir_
-            : moveDirBuilder_.build();
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.run_ = run_;
-        to_bitField0_ |= 0x00000002;
-      }
-      if (((from_bitField0_ & 0x00000004) != 0)) {
-        result.jump_ = jump_;
-        to_bitField0_ |= 0x00000004;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.MoveReq) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.MoveReq)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.MoveReq other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.MoveReq.getDefaultInstance()) return this;
-      if (other.hasMoveDir()) {
-        mergeMoveDir(other.getMoveDir());
-      }
-      if (other.hasRun()) {
-        setRun(other.getRun());
-      }
-      if (other.hasJump()) {
-        setJump(other.getJump());
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      if (hasMoveDir()) {
-        if (!getMoveDir().isInitialized()) {
-          return false;
-        }
-      }
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              input.readMessage(
-                  internalGetMoveDirFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 16: {
-              run_ = input.readBool();
-              bitField0_ |= 0x00000002;
-              break;
-            } // case 16
-            case 24: {
-              jump_ = input.readBool();
-              bitField0_ |= 0x00000004;
-              break;
-            } // case 24
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private icu.lyt0628.qs.proto.model.physics.v1.Vector2 moveDir_;
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Vector2, icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder> moveDirBuilder_;
     /**
      * <pre>
      * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
      * </pre>
      *
      * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+     *
      * @return Whether the moveDir field is set.
      */
+    @java.lang.Override
     public boolean hasMoveDir() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <pre>
-     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-     * @return The moveDir.
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector2 getMoveDir() {
-      if (moveDirBuilder_ == null) {
-        return moveDir_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance() : moveDir_;
-      } else {
-        return moveDirBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-     */
-    public Builder setMoveDir(icu.lyt0628.qs.proto.model.physics.v1.Vector2 value) {
-      if (moveDirBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        moveDir_ = value;
-      } else {
-        moveDirBuilder_.setMessage(value);
-      }
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-     */
-    public Builder setMoveDir(
-        icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder builderForValue) {
-      if (moveDirBuilder_ == null) {
-        moveDir_ = builderForValue.build();
-      } else {
-        moveDirBuilder_.setMessage(builderForValue.build());
-      }
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-     */
-    public Builder mergeMoveDir(icu.lyt0628.qs.proto.model.physics.v1.Vector2 value) {
-      if (moveDirBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0) &&
-          moveDir_ != null &&
-          moveDir_ != icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance()) {
-          getMoveDirBuilder().mergeFrom(value);
-        } else {
-          moveDir_ = value;
-        }
-      } else {
-        moveDirBuilder_.mergeFrom(value);
-      }
-      if (moveDir_ != null) {
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-     */
-    public Builder clearMoveDir() {
-      bitField0_ = (bitField0_ & ~0x00000001);
-      moveDir_ = null;
-      if (moveDirBuilder_ != null) {
-        moveDirBuilder_.dispose();
-        moveDirBuilder_ = null;
-      }
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder getMoveDirBuilder() {
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return internalGetMoveDirFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder getMoveDirOrBuilder() {
-      if (moveDirBuilder_ != null) {
-        return moveDirBuilder_.getMessageOrBuilder();
-      } else {
-        return moveDir_ == null ?
-            icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance() : moveDir_;
-      }
-    }
-    /**
-     * <pre>
-     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Vector2, icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder> 
-        internalGetMoveDirFieldBuilder() {
-      if (moveDirBuilder_ == null) {
-        moveDirBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.physics.v1.Vector2, icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder>(
-                getMoveDir(),
-                getParentForChildren(),
-                isClean());
-        moveDir_ = null;
-      }
-      return moveDirBuilder_;
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
-    private boolean run_ ;
+    /**
+     * <pre>
+     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+     *
+     * @return The moveDir.
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.physics.v1.Vector2 getMoveDir() {
+        return moveDir_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance() : moveDir_;
+    }
+
+    /**
+     * <pre>
+     * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder getMoveDirOrBuilder() {
+        return moveDir_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance() : moveDir_;
+    }
+
     /**
      * <pre>
      * 是否奔跑
      * </pre>
      *
      * <code>optional bool run = 2 [json_name = "run"];</code>
+     *
      * @return Whether the run field is set.
      */
     @java.lang.Override
     public boolean hasRun() {
-      return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
     }
+
     /**
      * <pre>
      * 是否奔跑
      * </pre>
      *
      * <code>optional bool run = 2 [json_name = "run"];</code>
+     *
      * @return The run.
      */
     @java.lang.Override
     public boolean getRun() {
-      return run_;
-    }
-    /**
-     * <pre>
-     * 是否奔跑
-     * </pre>
-     *
-     * <code>optional bool run = 2 [json_name = "run"];</code>
-     * @param value The run to set.
-     * @return This builder for chaining.
-     */
-    public Builder setRun(boolean value) {
-
-      run_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 是否奔跑
-     * </pre>
-     *
-     * <code>optional bool run = 2 [json_name = "run"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearRun() {
-      bitField0_ = (bitField0_ & ~0x00000002);
-      run_ = false;
-      onChanged();
-      return this;
+        return run_;
     }
 
-    private boolean jump_ ;
     /**
      * <pre>
      * 是否跳跃
      * </pre>
      *
      * <code>optional bool jump = 3 [json_name = "jump"];</code>
+     *
      * @return Whether the jump field is set.
      */
     @java.lang.Override
     public boolean hasJump() {
-      return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
     }
+
     /**
      * <pre>
      * 是否跳跃
      * </pre>
      *
      * <code>optional bool jump = 3 [json_name = "jump"];</code>
+     *
      * @return The jump.
      */
     @java.lang.Override
     public boolean getJump() {
-      return jump_;
-    }
-    /**
-     * <pre>
-     * 是否跳跃
-     * </pre>
-     *
-     * <code>optional bool jump = 3 [json_name = "jump"];</code>
-     * @param value The jump to set.
-     * @return This builder for chaining.
-     */
-    public Builder setJump(boolean value) {
-
-      jump_ = value;
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 是否跳跃
-     * </pre>
-     *
-     * <code>optional bool jump = 3 [json_name = "jump"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearJump() {
-      bitField0_ = (bitField0_ & ~0x00000004);
-      jump_ = false;
-      onChanged();
-      return this;
+        return jump_;
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.MoveReq)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.MoveReq)
-  private static final icu.lyt0628.qs.proto.msg.v1.MoveReq DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.MoveReq();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.MoveReq getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<MoveReq>
-      PARSER = new com.google.protobuf.AbstractParser<MoveReq>() {
     @java.lang.Override
-    public MoveReq parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        if (hasMoveDir()) {
+            if (!getMoveDir().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        memoizedIsInitialized = 1;
+        return true;
     }
-  };
 
-  public static com.google.protobuf.Parser<MoveReq> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            output.writeMessage(1, getMoveDir());
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            output.writeBool(2, run_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            output.writeBool(3, jump_);
+        }
+        getUnknownFields().writeTo(output);
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<MoveReq> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.MoveReq getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1, getMoveDir());
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeBoolSize(2, run_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeBoolSize(3, jump_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.MoveReq)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.MoveReq other = (icu.lyt0628.qs.proto.msg.v1.MoveReq) obj;
+
+        if (hasMoveDir() != other.hasMoveDir()) return false;
+        if (hasMoveDir()) {
+            if (!getMoveDir()
+                    .equals(other.getMoveDir())) return false;
+        }
+        if (hasRun() != other.hasRun()) return false;
+        if (hasRun()) {
+            if (getRun()
+                    != other.getRun()) return false;
+        }
+        if (hasJump() != other.hasJump()) return false;
+        if (hasJump()) {
+            if (getJump()
+                    != other.getJump()) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasMoveDir()) {
+            hash = (37 * hash) + MOVE_DIR_FIELD_NUMBER;
+            hash = (53 * hash) + getMoveDir().hashCode();
+        }
+        if (hasRun()) {
+            hash = (37 * hash) + RUN_FIELD_NUMBER;
+            hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+                    getRun());
+        }
+        if (hasJump()) {
+            hash = (37 * hash) + JUMP_FIELD_NUMBER;
+            hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+                    getJump());
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MoveReq> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.MoveReq getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * Protobuf type {@code proto.msg.v1.MoveReq}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.MoveReq)
+            icu.lyt0628.qs.proto.msg.v1.MoveReqOrBuilder {
+        private int bitField0_;
+        private icu.lyt0628.qs.proto.model.physics.v1.Vector2 moveDir_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Vector2, icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder> moveDirBuilder_;
+        private boolean run_;
+        private boolean jump_;
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.MoveReq.newBuilder()
+        private Builder() {
+            maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+            maybeForceBuilderInitialization();
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.MoveReq.class, icu.lyt0628.qs.proto.msg.v1.MoveReq.Builder.class);
+        }
+
+        private void maybeForceBuilderInitialization() {
+            if (com.google.protobuf.GeneratedMessage
+                    .alwaysUseFieldBuilders) {
+                internalGetMoveDirFieldBuilder();
+            }
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            moveDir_ = null;
+            if (moveDirBuilder_ != null) {
+                moveDirBuilder_.dispose();
+                moveDirBuilder_ = null;
+            }
+            run_ = false;
+            jump_ = false;
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.MoveReqProto.internal_static_proto_msg_v1_MoveReq_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.MoveReq getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.MoveReq.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.MoveReq build() {
+            icu.lyt0628.qs.proto.msg.v1.MoveReq result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.MoveReq buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.MoveReq result = new icu.lyt0628.qs.proto.msg.v1.MoveReq(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.MoveReq result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.moveDir_ = moveDirBuilder_ == null
+                        ? moveDir_
+                        : moveDirBuilder_.build();
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.run_ = run_;
+                to_bitField0_ |= 0x00000002;
+            }
+            if (((from_bitField0_ & 0x00000004) != 0)) {
+                result.jump_ = jump_;
+                to_bitField0_ |= 0x00000004;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.MoveReq) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.MoveReq) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.MoveReq other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.MoveReq.getDefaultInstance()) return this;
+            if (other.hasMoveDir()) {
+                mergeMoveDir(other.getMoveDir());
+            }
+            if (other.hasRun()) {
+                setRun(other.getRun());
+            }
+            if (other.hasJump()) {
+                setJump(other.getJump());
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            if (hasMoveDir()) {
+                if (!getMoveDir().isInitialized()) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            input.readMessage(
+                                    internalGetMoveDirFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 16: {
+                            run_ = input.readBool();
+                            bitField0_ |= 0x00000002;
+                            break;
+                        } // case 16
+                        case 24: {
+                            jump_ = input.readBool();
+                            bitField0_ |= 0x00000004;
+                            break;
+                        } // case 24
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+         *
+         * @return Whether the moveDir field is set.
+         */
+        public boolean hasMoveDir() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <pre>
+         * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+         *
+         * @return The moveDir.
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector2 getMoveDir() {
+            if (moveDirBuilder_ == null) {
+                return moveDir_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance() : moveDir_;
+            } else {
+                return moveDirBuilder_.getMessage();
+            }
+        }
+
+        /**
+         * <pre>
+         * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+         */
+        public Builder setMoveDir(icu.lyt0628.qs.proto.model.physics.v1.Vector2 value) {
+            if (moveDirBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                moveDir_ = value;
+            } else {
+                moveDirBuilder_.setMessage(value);
+            }
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+         */
+        public Builder setMoveDir(
+                icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder builderForValue) {
+            if (moveDirBuilder_ == null) {
+                moveDir_ = builderForValue.build();
+            } else {
+                moveDirBuilder_.setMessage(builderForValue.build());
+            }
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+         */
+        public Builder mergeMoveDir(icu.lyt0628.qs.proto.model.physics.v1.Vector2 value) {
+            if (moveDirBuilder_ == null) {
+                if (((bitField0_ & 0x00000001) != 0) &&
+                        moveDir_ != null &&
+                        moveDir_ != icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance()) {
+                    getMoveDirBuilder().mergeFrom(value);
+                } else {
+                    moveDir_ = value;
+                }
+            } else {
+                moveDirBuilder_.mergeFrom(value);
+            }
+            if (moveDir_ != null) {
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+         */
+        public Builder clearMoveDir() {
+            bitField0_ = (bitField0_ & ~0x00000001);
+            moveDir_ = null;
+            if (moveDirBuilder_ != null) {
+                moveDirBuilder_.dispose();
+                moveDirBuilder_ = null;
+            }
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder getMoveDirBuilder() {
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return internalGetMoveDirFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <pre>
+         * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder getMoveDirOrBuilder() {
+            if (moveDirBuilder_ != null) {
+                return moveDirBuilder_.getMessageOrBuilder();
+            } else {
+                return moveDir_ == null ?
+                        icu.lyt0628.qs.proto.model.physics.v1.Vector2.getDefaultInstance() : moveDir_;
+            }
+        }
+
+        /**
+         * <pre>
+         * 移动方向,注意是相对与相机移动的，因此上传前需要把相对相机的方向转移成世界坐标下
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector2 move_dir = 1 [json_name = "moveDir"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Vector2, icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder>
+        internalGetMoveDirFieldBuilder() {
+            if (moveDirBuilder_ == null) {
+                moveDirBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.physics.v1.Vector2, icu.lyt0628.qs.proto.model.physics.v1.Vector2.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector2OrBuilder>(
+                        getMoveDir(),
+                        getParentForChildren(),
+                        isClean());
+                moveDir_ = null;
+            }
+            return moveDirBuilder_;
+        }
+
+        /**
+         * <pre>
+         * 是否奔跑
+         * </pre>
+         *
+         * <code>optional bool run = 2 [json_name = "run"];</code>
+         *
+         * @return Whether the run field is set.
+         */
+        @java.lang.Override
+        public boolean hasRun() {
+            return ((bitField0_ & 0x00000002) != 0);
+        }
+
+        /**
+         * <pre>
+         * 是否奔跑
+         * </pre>
+         *
+         * <code>optional bool run = 2 [json_name = "run"];</code>
+         *
+         * @return The run.
+         */
+        @java.lang.Override
+        public boolean getRun() {
+            return run_;
+        }
+
+        /**
+         * <pre>
+         * 是否奔跑
+         * </pre>
+         *
+         * <code>optional bool run = 2 [json_name = "run"];</code>
+         *
+         * @param value The run to set.
+         * @return This builder for chaining.
+         */
+        public Builder setRun(boolean value) {
+
+            run_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 是否奔跑
+         * </pre>
+         *
+         * <code>optional bool run = 2 [json_name = "run"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearRun() {
+            bitField0_ = (bitField0_ & ~0x00000002);
+            run_ = false;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 是否跳跃
+         * </pre>
+         *
+         * <code>optional bool jump = 3 [json_name = "jump"];</code>
+         *
+         * @return Whether the jump field is set.
+         */
+        @java.lang.Override
+        public boolean hasJump() {
+            return ((bitField0_ & 0x00000004) != 0);
+        }
+
+        /**
+         * <pre>
+         * 是否跳跃
+         * </pre>
+         *
+         * <code>optional bool jump = 3 [json_name = "jump"];</code>
+         *
+         * @return The jump.
+         */
+        @java.lang.Override
+        public boolean getJump() {
+            return jump_;
+        }
+
+        /**
+         * <pre>
+         * 是否跳跃
+         * </pre>
+         *
+         * <code>optional bool jump = 3 [json_name = "jump"];</code>
+         *
+         * @param value The jump to set.
+         * @return This builder for chaining.
+         */
+        public Builder setJump(boolean value) {
+
+            jump_ = value;
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 是否跳跃
+         * </pre>
+         *
+         * <code>optional bool jump = 3 [json_name = "jump"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearJump() {
+            bitField0_ = (bitField0_ & ~0x00000004);
+            jump_ = false;
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.MoveReq)
+    }
 
 }
 

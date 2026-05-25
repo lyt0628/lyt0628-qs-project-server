@@ -33,7 +33,7 @@ enum PerformanceType {
     PERFORMANCE_TYPE_CINEMACHINE = 40;
     PERFORMANCE_TYPE_TEXT = 50;
     PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP = 60;
-}   
+}
 
 
 enum PerformancePosition {
@@ -57,7 +57,7 @@ message MountPointInstantiationPerformanceData {
     optional proto.model.physics.v1.Quaternion rotation = 4;
     optional bool auto_destroy = 5;
     optional float destroy_delay = 6;
-    optional bool instantiate_in_world = 7; 
+    optional bool instantiate_in_world = 7;
     optional bool init_enable = 8;
 }
 
@@ -76,7 +76,7 @@ message CinemachinePerformanceData {
     repeated ContextBinding context_bindings = 6;
     optional string follow = 10;
     optional string look_at = 11;
-}   
+}
 
 
 // Timeline GenericBinding 指向实体对象

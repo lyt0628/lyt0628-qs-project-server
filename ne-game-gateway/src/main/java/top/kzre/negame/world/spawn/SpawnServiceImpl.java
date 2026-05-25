@@ -1,8 +1,6 @@
 package top.kzre.negame.world.spawn;
 
 import icu.lyt0628.physics.api.math.Quaternion;
-import icu.lyt0628.physics.api.math.Quaternion;
-import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.constant.Messages;
 import icu.lyt0628.qs.core.ComponentBase;
@@ -42,26 +40,20 @@ import java.util.stream.Collectors;
 @Scope("prototype")
 public class SpawnServiceImpl extends ComponentBase implements SpawnService, EntityManager {
 
-    private GameSystemManager systemManager;
-
     private final HashSet<String> entityRids = new HashSet<>();
     private final ConcurrentHashMap<String, GameObject> entityMap = new ConcurrentHashMap<>();
-
     private final LayeredSpawnSource source = new LayeredSpawnSource();
-
+    private final ApplicationContext applicationContext;
+    private final EntityBuilderDispatcher entityBuilder;
+    private final FilteredEntitySpawnSource filteredEntitySpawnSource;
+    private GameSystemManager systemManager;
     @Setter
     private Vector3 concernPosition;
-
     // 使用 Netty EventLoop 调度
     private ScheduledFuture<?> spawnSyncFeature;
-
     private GameWorld world;
     private Entity client;
     private Messager messager;
-    private final ApplicationContext applicationContext;
-
-    private final EntityBuilderDispatcher entityBuilder;
-    private final FilteredEntitySpawnSource filteredEntitySpawnSource;
 
     public SpawnServiceImpl(SpawnConfigSpawnSource spawnConfigSpawnSource,
                             PlayerSpawnSource playerSpawnSource,

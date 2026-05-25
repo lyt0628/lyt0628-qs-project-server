@@ -9,7 +9,7 @@ import java.util.List;
 
 @EqualsAndHashCode(callSuper = true)
 @Data
-public class QueueAnimationClipPerformance extends Performance{
+public class QueueAnimationClipPerformance extends Performance {
     /**
      * 动画片段的资源路径
      */

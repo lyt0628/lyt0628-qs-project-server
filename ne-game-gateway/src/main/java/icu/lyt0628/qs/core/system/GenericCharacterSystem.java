@@ -19,5 +19,6 @@ public interface GenericCharacterSystem {
      * 比如果 playerEquipment
      */
     Mono<Void> unequipWeapon(Entity client, String entityId);
+
     Mono<Void> unequipWeapon(GameObject go);
 }

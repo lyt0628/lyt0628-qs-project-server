@@ -9,20 +9,20 @@ import java.util.HashMap;
 import java.util.Map;
 
 @Component
-public class StoryEntityExecutorDispatcher implements StoryEntityExecutor, StoryEntityExecutorRegistry{
+public class StoryEntityExecutorDispatcher implements StoryEntityExecutor, StoryEntityExecutorRegistry {
     private final Map<String, StoryEntityExecutor> executorMap = new HashMap<>();
 
     // 直接在构造器中注册
     public StoryEntityExecutorDispatcher(GenericCharacterStoryEntityExecutor genericCharacterStoryEntityExecutor,
-                                         PlayerCharacterStoryEntityExecutor playerCharacterStoryEntityExecutor){
+                                         PlayerCharacterStoryEntityExecutor playerCharacterStoryEntityExecutor) {
         register(EntityTypes.GENERIC_CHARACTER, genericCharacterStoryEntityExecutor);
         register(EntityTypes.PLAYER_CHARACTER, playerCharacterStoryEntityExecutor);
     }
 
-    private StoryEntityExecutor resolve(String entityType){
-        if(executorMap.containsKey(entityType)){
+    private StoryEntityExecutor resolve(String entityType) {
+        if (executorMap.containsKey(entityType)) {
             return executorMap.get(entityType);
-        }else {
+        } else {
             throw new NoSuchEntityExecutorException(entityType);
         }
     }

@@ -13,15 +13,15 @@ import top.kzre.negame.world.spawn.EntityManager;
 import java.util.Objects;
 
 @Component
-public class GenericCharacterFacadeImpl implements GenericCharacterFacade{
+public class GenericCharacterFacadeImpl implements GenericCharacterFacade {
     @Override
     public boolean isEquipWeapon(Entity client, String entityId, String weaponId) {
         EntityManager entityManager = client.requireComponent(EntityManager.class);
         GameObject go = entityManager.getEntityx(entityId);
-        if(go == null){
+        if (go == null) {
             return false;
         }
-        if(!go.containsComponent(GenericCharacter.class)){
+        if (!go.containsComponent(GenericCharacter.class)) {
             return false;
         }
 
@@ -29,7 +29,7 @@ public class GenericCharacterFacadeImpl implements GenericCharacterFacade{
         GenericCharacterModel model = character.getModel();
         GenericCharacterEquipment equipment = model.getEquipment();
         Weapon weapon = equipment.getWeapon();
-        if(weapon == null){
+        if (weapon == null) {
             return false;
         }
         return Objects.equals(weapon.getId(), weaponId);

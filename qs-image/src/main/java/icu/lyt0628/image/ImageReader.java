@@ -12,5 +12,6 @@ public interface ImageReader {
     Image read(InputStream is, int width, int height);
 
     Image read(String path, int width, int height);
+
     Image read(byte[] bytes, int width, int height);
 }

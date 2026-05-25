@@ -14,13 +14,9 @@ public class CombaterBehaviour extends ObjectBehaviourBase implements Combater {
 
     private GameObject go;
     private String entityId;
-
-    @Override
-    public void start() {
-        go = getGameObject();
-        GameEntity entity = go.requireComponent(GameEntity.class);
-        entityId = entity.getEntityId();
-    }
+    @Getter
+    private CombatDataModel baseCombatData;
+    private CombatData combatData;
 
     public CombaterBehaviour(CombatDataModel snap) {
         if (snap == null) {
@@ -30,9 +26,12 @@ public class CombaterBehaviour extends ObjectBehaviourBase implements Combater {
         this.combatData = snap.toCombatData();
     }
 
-    @Getter
-    private CombatDataModel baseCombatData;
-    private CombatData combatData;
+    @Override
+    public void start() {
+        go = getGameObject();
+        GameEntity entity = go.requireComponent(GameEntity.class);
+        entityId = entity.getEntityId();
+    }
 
     @Override
     public void setBaseCombatData(CombatDataModel combatDataModel) {

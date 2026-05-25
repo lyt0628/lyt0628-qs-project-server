@@ -10,7 +10,7 @@ import java.util.Map;
  * 流程是，
  * 应用层服务调用ddd服务，ddd服务计算出结果，修改了实时的domain
  * 应用层服务在把domain持久化到数据库中
- *
+ * <p>
  * 防具等级，调用防具的升级接口
  */
 public interface ArmorUpgradeDomainService {

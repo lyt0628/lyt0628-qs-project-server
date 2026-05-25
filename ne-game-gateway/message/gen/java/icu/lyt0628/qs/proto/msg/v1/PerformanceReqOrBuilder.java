@@ -7,23 +7,28 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface PerformanceReqOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.PerformanceReq)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.PerformanceReq)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required string perf_id = 1 [json_name = "perfId"];</code>
-   * @return Whether the perfId field is set.
-   */
-  boolean hasPerfId();
-  /**
-   * <code>required string perf_id = 1 [json_name = "perfId"];</code>
-   * @return The perfId.
-   */
-  java.lang.String getPerfId();
-  /**
-   * <code>required string perf_id = 1 [json_name = "perfId"];</code>
-   * @return The bytes for perfId.
-   */
-  com.google.protobuf.ByteString
-      getPerfIdBytes();
+    /**
+     * <code>required string perf_id = 1 [json_name = "perfId"];</code>
+     *
+     * @return Whether the perfId field is set.
+     */
+    boolean hasPerfId();
+
+    /**
+     * <code>required string perf_id = 1 [json_name = "perfId"];</code>
+     *
+     * @return The perfId.
+     */
+    java.lang.String getPerfId();
+
+    /**
+     * <code>required string perf_id = 1 [json_name = "perfId"];</code>
+     *
+     * @return The bytes for perfId.
+     */
+    com.google.protobuf.ByteString
+    getPerfIdBytes();
 }

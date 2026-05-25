@@ -11,16 +11,15 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Data
-public abstract class AbstractQuest implements Quest{
+public abstract class AbstractQuest implements Quest {
     protected final String id;
     protected final QuestCategory category;
     protected final List<QuestObjective> objectives;
     protected final List<Reward> rewards;
     protected final String[] prerequisiteQuests;
-
+    protected final List<QuestObjectiveProgress> progress = new ArrayList<>();
     protected QuestState state = QuestState.LOCKED;
     protected boolean isTracing = false;
-    protected final List<QuestObjectiveProgress> progress = new ArrayList<>();
 
     public AbstractQuest(String id, QuestCategory category, List<QuestObjective> objectives, List<Reward> rewards, String[] prerequisiteQuests) {
         this.id = id;

@@ -7,23 +7,28 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface DespawnSyncOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.DespawnSync)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.DespawnSync)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional string entry_id = 1 [json_name = "entryId"];</code>
-   * @return Whether the entryId field is set.
-   */
-  boolean hasEntryId();
-  /**
-   * <code>optional string entry_id = 1 [json_name = "entryId"];</code>
-   * @return The entryId.
-   */
-  java.lang.String getEntryId();
-  /**
-   * <code>optional string entry_id = 1 [json_name = "entryId"];</code>
-   * @return The bytes for entryId.
-   */
-  com.google.protobuf.ByteString
-      getEntryIdBytes();
+    /**
+     * <code>optional string entry_id = 1 [json_name = "entryId"];</code>
+     *
+     * @return Whether the entryId field is set.
+     */
+    boolean hasEntryId();
+
+    /**
+     * <code>optional string entry_id = 1 [json_name = "entryId"];</code>
+     *
+     * @return The entryId.
+     */
+    java.lang.String getEntryId();
+
+    /**
+     * <code>optional string entry_id = 1 [json_name = "entryId"];</code>
+     *
+     * @return The bytes for entryId.
+     */
+    com.google.protobuf.ByteString
+    getEntryIdBytes();
 }

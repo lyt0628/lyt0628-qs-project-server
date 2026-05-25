@@ -3,7 +3,6 @@ package top.kzre.negame.world.util;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.statemachine.StateContext;
 import org.springframework.statemachine.action.Action;
-import org.springframework.statemachine.config.configurers.StateConfigurer;
 import reactor.core.Disposable;
 import reactor.core.publisher.Flux;
 
@@ -74,7 +73,8 @@ public final class ContinuousActionUtils {
             log.info("[ContinuousTask] Starting continuous task for state: {}", stateId);
             Flux<?> flux = workFluxProvider.apply(context);
             Disposable disposable = flux.subscribe(
-                    v -> {},  // onNext 我们不需要
+                    v -> {
+                    },  // onNext 我们不需要
                     err -> log.error("[ContinuousTask] Flux error", err),
                     () -> log.info("[ContinuousTask] Flux completed unexpectedly")
             );

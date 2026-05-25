@@ -24,6 +24,7 @@ public class WorldServiceImpl extends WorldServiceGrpc.WorldServiceImplBase {
     private final WorldManager worldManager;
     private final PlayerSnapshotMessageClient messageClient;
     private final PlayerInputHandler playerInputHandler;
+
     public WorldServiceImpl(ApplicationEventPublisher publisher, WorldManager worldManager, PlayerSnapshotMessageClient messageClient, PlayerInputHandler playerInputHandler) {
         this.publisher = publisher;
         this.worldManager = worldManager;

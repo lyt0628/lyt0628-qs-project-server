@@ -14,12 +14,16 @@ public interface WeaponFactoryContext {
      * 获取武器等级
      */
     int getLevel();
+
     int getExp();
+
     WeaponImplementType getImplementType();
+
     /**
      * 武器的类别id
      */
     String getClassId();
+
     // 额外的武器类型信息
     WeaponModel getModel();
 
@@ -27,5 +31,6 @@ public interface WeaponFactoryContext {
      * 作为宿主角色的entity
      */
     GameObject getGameObject();
+
     String getModule();
 }

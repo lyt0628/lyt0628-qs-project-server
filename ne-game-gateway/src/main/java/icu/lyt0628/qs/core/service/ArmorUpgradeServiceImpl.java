@@ -17,7 +17,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 @Service
-public class ArmorUpgradeServiceImpl implements ArmorUpgradeService{
+public class ArmorUpgradeServiceImpl implements ArmorUpgradeService {
     private final PlayerInventoryRepo playerInventoryRepo;
     private final ArmorRepo armorRepo;
     private final ArmorModelRepo armorModelRepo;
@@ -39,8 +39,8 @@ public class ArmorUpgradeServiceImpl implements ArmorUpgradeService{
      * 是就获取它，否则构造一个来进行领域逻辑(这是候是获取领域接口，仅仅配合ddd服务使用)
      * 调用领域服务更新实际状态后，
      * 开启事务
-     *   将domain的状态池就化到数据库，
-     *   扣除代价
+     * 将domain的状态池就化到数据库，
+     * 扣除代价
      * 结束事务
      */
     @Override

@@ -54,14 +54,14 @@ enum RespType {
 
 message GameResp {
     message RespHeader {
-         string path = 1;
-         string tag = 2;
-         int64 timestamp = 3;
-         RespType type = 4;
-         bool end_of_stream = 5;
+        string path = 1;
+        string tag = 2;
+        int64 timestamp = 3;
+        RespType type = 4;
+        bool end_of_stream = 5;
     }
-     RespHeader header = 2;
-     string reference = 10;
+    RespHeader header = 2;
+    string reference = 10;
 
     oneof payload {
         proto.msg.v1.SpawnSync spawn = 16;
@@ -95,7 +95,7 @@ message GameResp {
         proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010;
         proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011;
 
-                proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000;
+        proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000;
         proto.msg.v1.SC_TransformSync sc_transform_sync = 3010;
 
         proto.model.player.v1.PlayerInventory player_inventory = 4000;

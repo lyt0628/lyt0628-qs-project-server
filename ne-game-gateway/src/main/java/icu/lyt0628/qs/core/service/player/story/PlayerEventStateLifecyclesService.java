@@ -11,12 +11,13 @@ public interface PlayerEventStateLifecyclesService {
 
 
     Mono<Void> startEventStoryPoint(Entity client, String eventId, String spId);
+
     Mono<Void> completeEventStoryPoint(Entity client, String eventId, String spId);
 
 
     Mono<Void> startEvent(Entity client, String eventId);
-    Mono<PlayerEventState> completeEvent(Entity client, String eventId);
 
+    Mono<PlayerEventState> completeEvent(Entity client, String eventId);
 
 
 }

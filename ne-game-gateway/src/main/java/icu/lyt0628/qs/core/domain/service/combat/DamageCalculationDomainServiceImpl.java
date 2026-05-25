@@ -47,6 +47,6 @@ public class DamageCalculationDomainServiceImpl implements DamageCalculationDoma
 
         var damageType = DamageType.CRITICAL;
         // 6. 返回结果
-        return new DamageCalculationResult((int) damageValue, damageType , isCritical, killed);
+        return new DamageCalculationResult((int) damageValue, damageType, isCritical, killed);
     }
 }

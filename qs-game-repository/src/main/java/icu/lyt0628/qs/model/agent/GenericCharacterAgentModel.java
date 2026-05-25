@@ -15,18 +15,16 @@ import java.util.Map;
 @Document
 @Data
 public class GenericCharacterAgentModel {
+    /**
+     * @see icu.lyt0628.qs.model.character.CharacterCombatData
+     */
+    LevelCombatData combatData;
     @Id
     private String id;
     /**
      * 控制脚本
      */
     private String script;
-
-    /**
-     * @see icu.lyt0628.qs.model.character.CharacterCombatData
-     */
-    LevelCombatData combatData;
-
     /**
      * 装备配置。初始化工厂做，如果要切换武器脚本自己协议好
      */

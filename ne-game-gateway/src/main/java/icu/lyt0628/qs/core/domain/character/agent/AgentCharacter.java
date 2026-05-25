@@ -13,7 +13,7 @@ import top.kzre.neframework.engine.ObjectBehaviourBase;
 public class AgentCharacter extends ObjectBehaviourBase implements Character, GameCharacter, Leveling {
     private AgentCharacterModel model;
 
-    public void construct(AgentCharacterModel model){
+    public void construct(AgentCharacterModel model) {
         this.model = model;
     }
 
@@ -49,7 +49,7 @@ public class AgentCharacter extends ObjectBehaviourBase implements Character, Ga
 
     @Override
     public String getCharacterId() {
-        if(model == null){
+        if (model == null) {
             throw new RuntimeException();
         }
         return model.getCharacterId();
@@ -57,7 +57,7 @@ public class AgentCharacter extends ObjectBehaviourBase implements Character, Ga
 
     @Override
     public int getLevel() {
-        if(model == null){
+        if (model == null) {
             throw new RuntimeException();
         }
         return model.getLevel();

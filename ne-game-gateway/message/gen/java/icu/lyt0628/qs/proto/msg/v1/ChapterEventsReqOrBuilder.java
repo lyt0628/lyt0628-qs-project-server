@@ -7,23 +7,28 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface ChapterEventsReqOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.ChapterEventsReq)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.ChapterEventsReq)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-   * @return Whether the chapterId field is set.
-   */
-  boolean hasChapterId();
-  /**
-   * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-   * @return The chapterId.
-   */
-  java.lang.String getChapterId();
-  /**
-   * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
-   * @return The bytes for chapterId.
-   */
-  com.google.protobuf.ByteString
-      getChapterIdBytes();
+    /**
+     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+     *
+     * @return Whether the chapterId field is set.
+     */
+    boolean hasChapterId();
+
+    /**
+     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+     *
+     * @return The chapterId.
+     */
+    java.lang.String getChapterId();
+
+    /**
+     * <code>required string chapter_id = 1 [json_name = "chapterId"];</code>
+     *
+     * @return The bytes for chapterId.
+     */
+    com.google.protobuf.ByteString
+    getChapterIdBytes();
 }

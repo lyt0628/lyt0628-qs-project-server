@@ -8,10 +8,6 @@ import lombok.*;
 @AllArgsConstructor
 @EqualsAndHashCode
 public final class Vector3 {
-    public float x;
-    public float y;
-    public float z;
-
     public static Vector3 up = new Vector3(0, 1, 0);
     public static Vector3 right = new Vector3(1, 0, 0);
     public static Vector3 forward = new Vector3(0, 0, 1);
@@ -20,7 +16,9 @@ public final class Vector3 {
     public static Vector3 back = new Vector3(0, 0, -1);
     public static Vector3 zero = new Vector3();
     public static Vector3 one = new Vector3(1, 1, 1);
-
+    public float x;
+    public float y;
+    public float z;
 
     public float distance(Vector3 other) {
         var fx = (x - other.getX());
@@ -61,13 +59,13 @@ public final class Vector3 {
 
         var x = getX();
         var y = getY();
-        var z =getZ();
-        float norm = (float)((double)1.0F / Math.sqrt((double)(x * x + y * y + z * z)));
+        var z = getZ();
+        float norm = (float) ((double) 1.0F / Math.sqrt((double) (x * x + y * y + z * z)));
         x *= norm;
         y *= norm;
         z *= norm;
 
-        return new Vector3(x, y ,z);
+        return new Vector3(x, y, z);
     }
 
 

@@ -28,7 +28,7 @@ public class AgentCharacterEntityBuilder implements EntityBuilder {
         return prefabEntityBuilder.createEntity(meta)
                 .flatMap(gameObject ->
                         agentCharacterInitializer.initialize(gameObject)
-                                .then(Mono.defer(()-> agentCharacterService.getAgentCharacterInstance(meta.getEntityRid())
+                                .then(Mono.defer(() -> agentCharacterService.getAgentCharacterInstance(meta.getEntityRid())
                                         .flatMap(agentCharacterInstance -> {
                                             // 角色属性
                                             String characterId = agentCharacterInstance.characterId();
@@ -39,7 +39,7 @@ public class AgentCharacterEntityBuilder implements EntityBuilder {
                                             String script = agentCharacterInstance.script();
 
                                             Optional<AgentCharacter> characterOptional = gameObject.findComponent(AgentCharacter.class);
-                                            if(characterOptional.isEmpty()){
+                                            if (characterOptional.isEmpty()) {
                                                 return Mono.error(new Exception());
                                             }
                                             AgentCharacter agentCharacter = characterOptional.get();

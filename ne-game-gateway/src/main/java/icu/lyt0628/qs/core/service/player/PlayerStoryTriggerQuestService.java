@@ -9,6 +9,8 @@ import top.kzre.neframework.core.Entity;
  */
 public interface PlayerStoryTriggerQuestService {
     Mono<Void> onEventStarted(Entity client, String playerId, String eventId);
+
     Mono<Void> onEventCompleted(Entity client, String playerId, String eventId);
+
     Mono<Void> onChapterCompleted(Entity client, String playerId, String chapterId);
 }

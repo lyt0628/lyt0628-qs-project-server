@@ -6,7 +6,7 @@ import top.kzre.negame.world.domain.model.WeaponClass;
 import top.kzre.negame.world.domain.model.WeaponInstance;
 
 @Component
-public class WeaponFactoryImpl implements WeaponFactory{
+public class WeaponFactoryImpl implements WeaponFactory {
     @Override
     public Weapon getWeapon(WeaponClass weaponClass, WeaponInstance instance) {
         return null;

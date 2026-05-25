@@ -7,57 +7,61 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class LoginRespProto extends com.google.protobuf.GeneratedFile {
-  private LoginRespProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "LoginRespProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_LoginResp_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_LoginResp_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_LoginResp_fieldAccessorTable;
+            internal_static_proto_msg_v1_LoginResp_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\027msg/v1/login_resp.proto\022\014proto.msg.v1\"" +
-      "\013\n\tLoginRespB\205\001\n\033icu.lyt0628.qs.proto.ms" +
-      "g.v1B\016LoginRespProtoP\001\242\002\003PMX\252\002\022QS.IO.Pro" +
-      "to.Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\" +
-      "GPBMetadata\352\002\016Proto::Msg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_msg_v1_LoginResp_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_LoginResp_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_LoginResp_descriptor,
-        new java.lang.String[] { });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "LoginRespProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\027msg/v1/login_resp.proto\022\014proto.msg.v1\"" +
+                        "\013\n\tLoginRespB\205\001\n\033icu.lyt0628.qs.proto.ms" +
+                        "g.v1B\016LoginRespProtoP\001\242\002\003PMX\252\002\022QS.IO.Pro" +
+                        "to.Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\" +
+                        "GPBMetadata\352\002\016Proto::Msg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_msg_v1_LoginResp_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_LoginResp_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_LoginResp_descriptor,
+                new java.lang.String[]{});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private LoginRespProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

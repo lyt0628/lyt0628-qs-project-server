@@ -5,8 +5,11 @@ package icu.lyt0628.qs.core.domain.item;
  */
 public interface PropModel {
     String getClassId();
+
     boolean isDepletable();
+
     boolean isHpEffectProp();
+
     HpEffectPropData getHpEffectPropData();
 
     float getCooldown();

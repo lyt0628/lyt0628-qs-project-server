@@ -12,9 +12,9 @@ class ThreeArgsMessageListener<T, R, U> implements MessageListener {
     @SuppressWarnings("unchecked")
     @Override
     public void onMessage(Message message) {
-        if(message instanceof ThreeArgsMessage<?, ?, ?> threeArgsMessage){
-            action.accept((T) threeArgsMessage.getFirst(), (R)threeArgsMessage.getSecond(), (U) threeArgsMessage.getThird());
-        }else {
+        if (message instanceof ThreeArgsMessage<?, ?, ?> threeArgsMessage) {
+            action.accept((T) threeArgsMessage.getFirst(), (R) threeArgsMessage.getSecond(), (U) threeArgsMessage.getThird());
+        } else {
             throw new MessageTypeMismatchException("expect TwoArgsMessage, but.");
         }
     }

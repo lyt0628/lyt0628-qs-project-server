@@ -8,7 +8,7 @@ import top.kzre.neframework.engine.GameObject;
 import top.kzre.negame.game.combat.service.CombatService;
 
 @Component
-public class HPEffectPropFactory implements PropFactory{
+public class HPEffectPropFactory implements PropFactory {
     private final CombatService combatService;
 
     public HPEffectPropFactory(CombatService combatService) {
@@ -17,7 +17,7 @@ public class HPEffectPropFactory implements PropFactory{
 
     @Override
     public Mono<Prop> getProp(PropFactoryContext context) {
-        return Mono.defer(()->{
+        return Mono.defer(() -> {
             GameObject go = context.getGameObject();
             BehaviourModuleProvider moduleProvider = go.requireComponent(BehaviourModuleProvider.class);
             BehaviourModuleSpec module = moduleProvider.getBehaviourModule(context.getModule());

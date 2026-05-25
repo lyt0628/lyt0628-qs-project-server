@@ -3,7 +3,9 @@ package top.kzre.negame.gateway.rpc;
 import net.devh.boot.grpc.client.inject.GrpcClient;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
-import top.kzre.negame.authgrpc.proto.*;
+import top.kzre.negame.authgrpc.proto.AuthServiceGrpc;
+import top.kzre.negame.authgrpc.proto.AuthenticateRequest;
+import top.kzre.negame.authgrpc.proto.AuthenticateResponse;
 import top.kzre.negame.gateway.util.GrpcReactorUtils;
 
 @Component

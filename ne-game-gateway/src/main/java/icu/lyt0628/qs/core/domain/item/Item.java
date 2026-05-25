@@ -11,10 +11,10 @@ import icu.lyt0628.qs.model.item.ItemType;
  * 要视觉小说ポイ.
  * 武器，上衣, 下衣，鞋子， 这些东西应该作为数据提供出来才行。装备的逻辑由 System 实现
  * 物品本身没有装备的概念，
- *
  */
 public interface Item extends Disposable {
     String getId();
+
     String getClassId();
 
     /**

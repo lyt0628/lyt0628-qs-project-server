@@ -1,8 +1,6 @@
 package top.kzre.negame.world.ecs;
 
 import java.util.BitSet;
-import java.util.Collections;
-import java.util.Objects;
 
 /**
  * 全局唯一的组件键，携带一个只有一位为 {@code true} 的 {@link BitSet}，
@@ -28,11 +26,18 @@ public final class ComponentKey<T extends EcsComponent> {
         return new ComponentKey<>(name, componentClass);
     }
 
-    public String name() { return name; }
-    public Class<T> componentClass() { return componentClass; }
+    public String name() {
+        return name;
+    }
+
+    public Class<T> componentClass() {
+        return componentClass;
+    }
 
     // 由 ComponentTypeRegistry 调用，分配位索引并创建 BitSet
-    void setMaskBits(BitSet maskBits) { this.maskBits = maskBits; }
+    void setMaskBits(BitSet maskBits) {
+        this.maskBits = maskBits;
+    }
 
     public BitSet maskBits() {
         return (BitSet) maskBits.clone();
@@ -46,8 +51,12 @@ public final class ComponentKey<T extends EcsComponent> {
     }
 
     @Override
-    public int hashCode() { return name.hashCode(); }
+    public int hashCode() {
+        return name.hashCode();
+    }
 
     @Override
-    public String toString() { return "ComponentKey(" + name + ")"; }
+    public String toString() {
+        return "ComponentKey(" + name + ")";
+    }
 }

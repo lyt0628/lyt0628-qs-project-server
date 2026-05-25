@@ -7,60 +7,64 @@ package icu.lyt0628.qs.proto.model.dialog.v1;
 
 @com.google.protobuf.Generated
 public final class DialogNpcProto extends com.google.protobuf.GeneratedFile {
-  private DialogNpcProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "DialogNpcProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_dialog_v1_DialogNPC_fieldAccessorTable;
+            internal_static_proto_model_dialog_v1_DialogNPC_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n model/dialog/v1/dialog_npc.proto\022\025prot" +
-      "o.model.dialog.v1\">\n\tDialogNPC\022\016\n\002id\030\001 \002" +
-      "(\tR\002id\022!\n\014display_name\030\002 \003(\tR\013displayNam" +
-      "eB\263\001\n$icu.lyt0628.qs.proto.model.dialog." +
-      "v1B\016DialogNpcProtoP\001\242\002\003PMD\252\002\033QS.IO.Proto" +
-      ".Model.Dialog.V1\312\002\025Proto\\Model\\Dialog\\V1" +
-      "\342\002!Proto\\Model\\Dialog\\V1\\GPBMetadata\352\002\030P" +
-      "roto::Model::Dialog::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_model_dialog_v1_DialogNPC_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_dialog_v1_DialogNPC_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_dialog_v1_DialogNPC_descriptor,
-        new java.lang.String[] { "Id", "DisplayName", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "DialogNpcProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n model/dialog/v1/dialog_npc.proto\022\025prot" +
+                        "o.model.dialog.v1\">\n\tDialogNPC\022\016\n\002id\030\001 \002" +
+                        "(\tR\002id\022!\n\014display_name\030\002 \003(\tR\013displayNam" +
+                        "eB\263\001\n$icu.lyt0628.qs.proto.model.dialog." +
+                        "v1B\016DialogNpcProtoP\001\242\002\003PMD\252\002\033QS.IO.Proto" +
+                        ".Model.Dialog.V1\312\002\025Proto\\Model\\Dialog\\V1" +
+                        "\342\002!Proto\\Model\\Dialog\\V1\\GPBMetadata\352\002\030P" +
+                        "roto::Model::Dialog::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_model_dialog_v1_DialogNPC_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_dialog_v1_DialogNPC_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_dialog_v1_DialogNPC_descriptor,
+                new java.lang.String[]{"Id", "DisplayName",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private DialogNpcProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

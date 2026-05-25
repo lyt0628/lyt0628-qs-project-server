@@ -8,4 +8,5 @@ public record DamageCalculationResult(
         DamageType type,            // 伤害类型
         boolean isCritical,         // 是否暴击
         boolean killed              // 是否导致目标死亡
-) { }
+) {
+}

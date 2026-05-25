@@ -10,7 +10,7 @@ import top.kzre.neframework.engine.KinematicCharacterController;
 import java.util.Optional;
 
 @Component
-public class GenericCharacterStoryEntityExecutor implements StoryEntityExecutor{
+public class GenericCharacterStoryEntityExecutor implements StoryEntityExecutor {
 
     @Override
     public void beginControl(GameObject go) {

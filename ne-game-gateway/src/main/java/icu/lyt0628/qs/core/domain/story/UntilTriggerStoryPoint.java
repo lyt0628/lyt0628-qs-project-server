@@ -8,7 +8,7 @@ import java.util.List;
 import java.util.Map;
 
 
-public class UntilTriggerStoryPoint extends AbstractStoryPoint{
+public class UntilTriggerStoryPoint extends AbstractStoryPoint {
 
 
     protected UntilTriggerStoryPoint(Map<String, Transform> initTransform, Map<String, Transform> finalTransform, List<String> controlEntities, PlayerEventStateLifecyclesService storySystem2) {

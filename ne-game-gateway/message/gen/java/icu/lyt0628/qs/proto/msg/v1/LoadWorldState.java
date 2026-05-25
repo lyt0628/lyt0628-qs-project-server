@@ -10,154 +10,160 @@ package icu.lyt0628.qs.proto.msg.v1;
  */
 @com.google.protobuf.Generated
 public enum LoadWorldState
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <pre>
-   * 未知状态
-   * </pre>
-   *
-   * <code>LOAD_WORLD_STATE_UNSPECIFIED = 0;</code>
-   */
-  LOAD_WORLD_STATE_UNSPECIFIED(0),
-  /**
-   * <pre>
-   * 正在加载世界
-   * </pre>
-   *
-   * <code>LOAD_WORLD_STATE_LOADING = 1;</code>
-   */
-  LOAD_WORLD_STATE_LOADING(1),
-  /**
-   * <pre>
-   * 世界加载完成
-   * </pre>
-   *
-   * <code>LOAD_WORLD_STATE_LOADED = 2;</code>
-   */
-  LOAD_WORLD_STATE_LOADED(2),
-  /**
-   * <pre>
-   * 世界加载失败
-   * </pre>
-   *
-   * <code>LOAD_WORLD_STATE_FAILED = 3;</code>
-   */
-  LOAD_WORLD_STATE_FAILED(3),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <pre>
+     * 未知状态
+     * </pre>
+     *
+     * <code>LOAD_WORLD_STATE_UNSPECIFIED = 0;</code>
+     */
+    LOAD_WORLD_STATE_UNSPECIFIED(0),
+    /**
+     * <pre>
+     * 正在加载世界
+     * </pre>
+     *
+     * <code>LOAD_WORLD_STATE_LOADING = 1;</code>
+     */
+    LOAD_WORLD_STATE_LOADING(1),
+    /**
+     * <pre>
+     * 世界加载完成
+     * </pre>
+     *
+     * <code>LOAD_WORLD_STATE_LOADED = 2;</code>
+     */
+    LOAD_WORLD_STATE_LOADED(2),
+    /**
+     * <pre>
+     * 世界加载失败
+     * </pre>
+     *
+     * <code>LOAD_WORLD_STATE_FAILED = 3;</code>
+     */
+    LOAD_WORLD_STATE_FAILED(3),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "LoadWorldState");
-  }
-  /**
-   * <pre>
-   * 未知状态
-   * </pre>
-   *
-   * <code>LOAD_WORLD_STATE_UNSPECIFIED = 0;</code>
-   */
-  public static final int LOAD_WORLD_STATE_UNSPECIFIED_VALUE = 0;
-  /**
-   * <pre>
-   * 正在加载世界
-   * </pre>
-   *
-   * <code>LOAD_WORLD_STATE_LOADING = 1;</code>
-   */
-  public static final int LOAD_WORLD_STATE_LOADING_VALUE = 1;
-  /**
-   * <pre>
-   * 世界加载完成
-   * </pre>
-   *
-   * <code>LOAD_WORLD_STATE_LOADED = 2;</code>
-   */
-  public static final int LOAD_WORLD_STATE_LOADED_VALUE = 2;
-  /**
-   * <pre>
-   * 世界加载失败
-   * </pre>
-   *
-   * <code>LOAD_WORLD_STATE_FAILED = 3;</code>
-   */
-  public static final int LOAD_WORLD_STATE_FAILED_VALUE = 3;
+    /**
+     * <pre>
+     * 未知状态
+     * </pre>
+     *
+     * <code>LOAD_WORLD_STATE_UNSPECIFIED = 0;</code>
+     */
+    public static final int LOAD_WORLD_STATE_UNSPECIFIED_VALUE = 0;
+    /**
+     * <pre>
+     * 正在加载世界
+     * </pre>
+     *
+     * <code>LOAD_WORLD_STATE_LOADING = 1;</code>
+     */
+    public static final int LOAD_WORLD_STATE_LOADING_VALUE = 1;
+    /**
+     * <pre>
+     * 世界加载完成
+     * </pre>
+     *
+     * <code>LOAD_WORLD_STATE_LOADED = 2;</code>
+     */
+    public static final int LOAD_WORLD_STATE_LOADED_VALUE = 2;
+    /**
+     * <pre>
+     * 世界加载失败
+     * </pre>
+     *
+     * <code>LOAD_WORLD_STATE_FAILED = 3;</code>
+     */
+    public static final int LOAD_WORLD_STATE_FAILED_VALUE = 3;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            LoadWorldState> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<LoadWorldState>() {
+                public LoadWorldState findValueByNumber(int number) {
+                    return LoadWorldState.forNumber(number);
+                }
+            };
+    private static final LoadWorldState[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static LoadWorldState valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static LoadWorldState forNumber(int value) {
-    switch (value) {
-      case 0: return LOAD_WORLD_STATE_UNSPECIFIED;
-      case 1: return LOAD_WORLD_STATE_LOADING;
-      case 2: return LOAD_WORLD_STATE_LOADED;
-      case 3: return LOAD_WORLD_STATE_FAILED;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "LoadWorldState");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<LoadWorldState>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      LoadWorldState> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<LoadWorldState>() {
-          public LoadWorldState findValueByNumber(int number) {
-            return LoadWorldState.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final LoadWorldState[] VALUES = values();
-
-  public static LoadWorldState valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private LoadWorldState(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static LoadWorldState valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private LoadWorldState(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static LoadWorldState forNumber(int value) {
+        switch (value) {
+            case 0:
+                return LOAD_WORLD_STATE_UNSPECIFIED;
+            case 1:
+                return LOAD_WORLD_STATE_LOADING;
+            case 2:
+                return LOAD_WORLD_STATE_LOADED;
+            case 3:
+                return LOAD_WORLD_STATE_FAILED;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.msg.v1.LoadWorldState)
+    public static com.google.protobuf.Internal.EnumLiteMap<LoadWorldState>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespProto.getDescriptor().getEnumType(0);
+    }
+
+    public static LoadWorldState valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.msg.v1.LoadWorldState)
 }
 

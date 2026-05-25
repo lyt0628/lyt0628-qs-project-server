@@ -1,4 +1,3 @@
-
 package proto.model.player.v1;
 
 import "model/item/v1/armor_slot.proto";

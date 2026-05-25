@@ -49,10 +49,10 @@ public class MessagePaths {
     public final static String CS_PROP = "CS_PROP";
     public final static String CS_PICKABLE_ITEM = "CS_PICKABLE_ITEM";
     public final static String CS_RESET_WORLD = "CS_RESET_WORLD";
-    public final static String CS_QUEST_LIST ="CS_QUEST_LIST";
+    public final static String CS_QUEST_LIST = "CS_QUEST_LIST";
     public final static String CS_PLAYER_QUEST_STATE_LIST = "CS_PLAYER_QUEST_STATE_LIST";
     public final static String CS_QUEST = "CS_QUEST";
-    public final static String CS_LEVEL_COMBAT_DATA ="CS_LEVEL_COMBAT_DATA";
+    public final static String CS_LEVEL_COMBAT_DATA = "CS_LEVEL_COMBAT_DATA";
     public final static String CS_AGENT_CHARACTER = "CS_AGENT_CHARACTER";
 
     public final static String SC_WEAPON_ACTION = "SC_WEAPON_ACTION";

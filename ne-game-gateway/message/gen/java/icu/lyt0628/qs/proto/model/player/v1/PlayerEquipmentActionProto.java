@@ -7,57 +7,62 @@ package icu.lyt0628.qs.proto.model.player.v1;
 
 @com.google.protobuf.Generated
 public final class PlayerEquipmentActionProto extends com.google.protobuf.GeneratedFile {
-  private PlayerEquipmentActionProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "PlayerEquipmentActionProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "PlayerEquipmentActionProto");
+    }
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n-model/player/v1/player_equipment_actio" +
-      "n.proto\022\025proto.model.player.v1*\353\002\n\025Playe" +
-      "rEquipmentAction\022\'\n#PLAYER_EQUIPMENT_ACT" +
-      "ION_UNSPECIFIED\020\000\022+\n\'PLAYER_EQUIPMENT_AC" +
-      "TION_SET_WEAPON_SLOT\020\001\022)\n%PLAYER_EQUIPME" +
-      "NT_ACTION_SET_PROP_SLOT\020\002\022*\n&PLAYER_EQUI" +
-      "PMENT_ACTION_SET_ARMOR_SLOT\020\003\022(\n$PLAYER_" +
-      "EQUIPMENT_ACTION_EQUIP_WEAPON\020\004\022*\n&PLAYE" +
-      "R_EQUIPMENT_ACTION_UNEQUIP_WEAPON\020\005\022)\n%P" +
-      "LAYER_EQUIPMENT_ACTION_SWITCH_WEAPON\020\006\022$" +
-      "\n PLAYER_EQUIPMENT_ACTION_USE_PROP\020\007B\277\001\n" +
-      "$icu.lyt0628.qs.proto.model.player.v1B\032P" +
-      "layerEquipmentActionProtoP\001\242\002\003PMP\252\002\033QS.I" +
-      "O.Proto.Model.Player.V1\312\002\025Proto\\Model\\Pl" +
-      "ayer\\V1\342\002!Proto\\Model\\Player\\V1\\GPBMetad" +
-      "ata\352\002\030Proto::Model::Player::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        java.lang.String[] descriptorData = {
+                "\n-model/player/v1/player_equipment_actio" +
+                        "n.proto\022\025proto.model.player.v1*\353\002\n\025Playe" +
+                        "rEquipmentAction\022\'\n#PLAYER_EQUIPMENT_ACT" +
+                        "ION_UNSPECIFIED\020\000\022+\n\'PLAYER_EQUIPMENT_AC" +
+                        "TION_SET_WEAPON_SLOT\020\001\022)\n%PLAYER_EQUIPME" +
+                        "NT_ACTION_SET_PROP_SLOT\020\002\022*\n&PLAYER_EQUI" +
+                        "PMENT_ACTION_SET_ARMOR_SLOT\020\003\022(\n$PLAYER_" +
+                        "EQUIPMENT_ACTION_EQUIP_WEAPON\020\004\022*\n&PLAYE" +
+                        "R_EQUIPMENT_ACTION_UNEQUIP_WEAPON\020\005\022)\n%P" +
+                        "LAYER_EQUIPMENT_ACTION_SWITCH_WEAPON\020\006\022$" +
+                        "\n PLAYER_EQUIPMENT_ACTION_USE_PROP\020\007B\277\001\n" +
+                        "$icu.lyt0628.qs.proto.model.player.v1B\032P" +
+                        "layerEquipmentActionProtoP\001\242\002\003PMP\252\002\033QS.I" +
+                        "O.Proto.Model.Player.V1\312\002\025Proto\\Model\\Pl" +
+                        "ayer\\V1\342\002!Proto\\Model\\Player\\V1\\GPBMetad" +
+                        "ata\352\002\030Proto::Model::Player::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        descriptor.resolveAllFeaturesImmutable();
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    private PlayerEquipmentActionProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

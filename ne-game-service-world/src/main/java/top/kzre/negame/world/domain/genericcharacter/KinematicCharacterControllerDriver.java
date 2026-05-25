@@ -5,6 +5,7 @@ import top.kzre.neframework.engine.ObjectBehaviourBase;
 
 public class KinematicCharacterControllerDriver extends ObjectBehaviourBase {
     private CharacterController characterController;
+
     @Override
     public void start() {
         findController();
@@ -12,14 +13,14 @@ public class KinematicCharacterControllerDriver extends ObjectBehaviourBase {
 
     private void findController() {
         getGameObject().findComponent(CharacterController.class)
-                .ifPresent(kcc->characterController = kcc);
+                .ifPresent(kcc -> characterController = kcc);
     }
 
     @Override
     public void update() {
-        if(characterController == null){
+        if (characterController == null) {
             findController();
-            if(characterController == null){
+            if (characterController == null) {
                 return;
             }
         }

@@ -7,31 +7,38 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface CS_GameStoryRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_GameStoryResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_GameStoryResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-   * @return A list containing the actIds.
-   */
-  java.util.List<java.lang.String>
-      getActIdsList();
-  /**
-   * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-   * @return The count of actIds.
-   */
-  int getActIdsCount();
-  /**
-   * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-   * @param index The index of the element to return.
-   * @return The actIds at the given index.
-   */
-  java.lang.String getActIds(int index);
-  /**
-   * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the actIds at the given index.
-   */
-  com.google.protobuf.ByteString
-      getActIdsBytes(int index);
+    /**
+     * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+     *
+     * @return A list containing the actIds.
+     */
+    java.util.List<java.lang.String>
+    getActIdsList();
+
+    /**
+     * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+     *
+     * @return The count of actIds.
+     */
+    int getActIdsCount();
+
+    /**
+     * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The actIds at the given index.
+     */
+    java.lang.String getActIds(int index);
+
+    /**
+     * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the actIds at the given index.
+     */
+    com.google.protobuf.ByteString
+    getActIdsBytes(int index);
 }

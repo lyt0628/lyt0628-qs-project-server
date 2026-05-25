@@ -7,7 +7,7 @@ managed:
       value: icu.lyt0628.qs
     - file_option: csharp_namespace_prefix
       value: QS.IO
-      
+
 plugins:
   - remote: buf.build/protocolbuffers/java
     out: gen/java

@@ -14,7 +14,7 @@ import top.kzre.neframework.engine.GameWorld;
 
 
 @Component
-public class PrefabEntityBuilder implements EntityBuilder{
+public class PrefabEntityBuilder implements EntityBuilder {
     private final PrefabRepo prefabRepo;
     private final PrefabUtils prefabUtils;
 

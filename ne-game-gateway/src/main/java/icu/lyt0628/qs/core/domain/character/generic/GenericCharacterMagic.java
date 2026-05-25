@@ -8,5 +8,6 @@ import icu.lyt0628.qs.core.domain.magic.Magic;
  */
 public interface GenericCharacterMagic {
     Magic getMagic1();
+
     Magic getMagic(String magicId);
 }

@@ -42,7 +42,7 @@ public class GenericAgentBehaviour extends ObjectBehaviourBase implements Generi
 
     @Override
     public void update() {
-        if(world == null){
+        if (world == null) {
             return;
         }
         GameEntity[] enemies = visionSensor.detect();

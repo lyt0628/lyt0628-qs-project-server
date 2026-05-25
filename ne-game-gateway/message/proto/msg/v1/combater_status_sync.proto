@@ -7,7 +7,7 @@ package proto.msg.v1;
 // CombaterSync 数值比较散，不适合直接使用 Model
 message CombaterStatusSync {
     optional float health = 1;
-    optional float mana =2;
+    optional float mana = 2;
     optional float attack_power = 3;
     optional float magic_power = 4;
     optional float defence = 5;

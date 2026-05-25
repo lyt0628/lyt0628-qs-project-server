@@ -3,7 +3,6 @@ package top.kzre.negame.world.system.debug;
 import lombok.extern.slf4j.Slf4j;
 import top.kzre.neframework.engine.GameObject;
 import top.kzre.neframework.engine.GameWorld;
-
 import top.kzre.negame.world.ecs.GameSystem;
 import top.kzre.negame.world.ecs.WorldSystemManager;
 import top.kzre.negame.world.entity.EntityManager;
@@ -61,7 +60,17 @@ public class DebugSystem implements GameSystem {
         }
     }
 
-    @Override public boolean isEnabled() { return enabled; }
-    @Override public void setEnabled(boolean enabled) { this.enabled = enabled; }
-    public void setTagPrintInterval(int interval) { this.tagPrintInterval = interval; }
+    @Override
+    public boolean isEnabled() {
+        return enabled;
+    }
+
+    @Override
+    public void setEnabled(boolean enabled) {
+        this.enabled = enabled;
+    }
+
+    public void setTagPrintInterval(int interval) {
+        this.tagPrintInterval = interval;
+    }
 }

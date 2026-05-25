@@ -4,7 +4,7 @@ import org.springframework.stereotype.Component;
 import top.kzre.neframework.engine.GameObject;
 
 @Component
-public class PlayerCharacterStoryEntityExecutor implements StoryEntityExecutor{
+public class PlayerCharacterStoryEntityExecutor implements StoryEntityExecutor {
 
     private final GenericCharacterStoryEntityExecutor genericCharacterStoryEntityExecutor;
 

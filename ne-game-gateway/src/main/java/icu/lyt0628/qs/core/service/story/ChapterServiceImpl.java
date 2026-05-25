@@ -8,7 +8,7 @@ import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
 @Service
-public class ChapterServiceImpl implements ChapterService{
+public class ChapterServiceImpl implements ChapterService {
     private final ChapterRepo chapterRepo;
 
     public ChapterServiceImpl(ChapterRepo chapterRepo, EventService eventService) {

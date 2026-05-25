@@ -10,6 +10,7 @@ import top.kzre.neframework.core.Entity;
  */
 public interface SpawnContext {
     Entity client();
+
     /**
      * 关注位置，即玩家的位置
      */

@@ -15,13 +15,12 @@ import java.util.concurrent.ConcurrentLinkedQueue;
 @Slf4j
 public class PlayerSpawnSource implements SpawnSource {
 
-    private final Queue<PlayerSpawnRequest> pending = new ConcurrentLinkedQueue<>();
-    private volatile boolean dirty;
-
     // 硬编码默认出生点
     private static final Vector3 DEFAULT_SPAWN_POS = new Vector3(5, 10, 5);
     private static final Quaternion DEFAULT_SPAWN_ROT = new Quaternion(0, 0, 0, 1);
     private static final String DEFAULT_PREFAB = "player_default";
+    private final Queue<PlayerSpawnRequest> pending = new ConcurrentLinkedQueue<>();
+    private volatile boolean dirty;
 
     /**
      * 添加待生成玩家（使用默认出生点）

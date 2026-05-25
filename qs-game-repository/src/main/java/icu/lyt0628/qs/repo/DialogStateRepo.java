@@ -5,5 +5,5 @@ import org.springframework.data.repository.reactive.ReactiveCrudRepository;
 
 
 public interface DialogStateRepo
-    extends ReactiveCrudRepository<DialogState, Long> {
+        extends ReactiveCrudRepository<DialogState, Long> {
 }

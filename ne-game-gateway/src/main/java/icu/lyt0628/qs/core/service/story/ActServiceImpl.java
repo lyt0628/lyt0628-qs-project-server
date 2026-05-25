@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
 @Service
-public class ActServiceImpl implements ActService{
+public class ActServiceImpl implements ActService {
     private final ActRepo actRepo;
     private final ChapterService chapterService;
 

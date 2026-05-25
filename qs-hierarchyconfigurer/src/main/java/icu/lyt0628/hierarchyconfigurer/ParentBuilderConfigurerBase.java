@@ -4,19 +4,18 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- *
  * @param <T> 构建目标
  * @param <U> 自身类型
  * @param <V> 自身类型的配置接口
  */
-public abstract class ParentBuilderConfigurerBase<T, U extends V, V> implements Builder<T>{
+public abstract class ParentBuilderConfigurerBase<T, U extends V, V> implements Builder<T> {
     private final List<StandaloneChildConfigurer<U, V>> childConfigurers = new ArrayList<>();
 
     @SuppressWarnings("unchecked")
-     public <R extends StandaloneChildConfigurer<U, V>> R apply(R configurer){
-         childConfigurers.add(configurer);
-         configurer.initSelf((U)this);
-         return configurer;
+    public <R extends StandaloneChildConfigurer<U, V>> R apply(R configurer) {
+        childConfigurers.add(configurer);
+        configurer.initSelf((U) this);
+        return configurer;
     }
 
     @SuppressWarnings("unchecked")

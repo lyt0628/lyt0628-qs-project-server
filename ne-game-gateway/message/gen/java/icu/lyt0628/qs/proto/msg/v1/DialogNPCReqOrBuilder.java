@@ -7,23 +7,28 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface DialogNPCReqOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.DialogNPCReq)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.DialogNPCReq)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required string npc_id = 1 [json_name = "npcId"];</code>
-   * @return Whether the npcId field is set.
-   */
-  boolean hasNpcId();
-  /**
-   * <code>required string npc_id = 1 [json_name = "npcId"];</code>
-   * @return The npcId.
-   */
-  java.lang.String getNpcId();
-  /**
-   * <code>required string npc_id = 1 [json_name = "npcId"];</code>
-   * @return The bytes for npcId.
-   */
-  com.google.protobuf.ByteString
-      getNpcIdBytes();
+    /**
+     * <code>required string npc_id = 1 [json_name = "npcId"];</code>
+     *
+     * @return Whether the npcId field is set.
+     */
+    boolean hasNpcId();
+
+    /**
+     * <code>required string npc_id = 1 [json_name = "npcId"];</code>
+     *
+     * @return The npcId.
+     */
+    java.lang.String getNpcId();
+
+    /**
+     * <code>required string npc_id = 1 [json_name = "npcId"];</code>
+     *
+     * @return The bytes for npcId.
+     */
+    com.google.protobuf.ByteString
+    getNpcIdBytes();
 }

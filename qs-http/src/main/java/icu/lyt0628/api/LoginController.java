@@ -10,8 +10,7 @@ import reactor.core.publisher.Mono;
 @RequestMapping(Constants.API_BASE)
 public class LoginController {
     @GetMapping("/login")
-    public Mono<String> login()
-    {
+    public Mono<String> login() {
         return Mono.just("123");
     }
 }

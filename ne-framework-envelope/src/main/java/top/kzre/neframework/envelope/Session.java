@@ -14,7 +14,7 @@ import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.function.Consumer;
 
 @Slf4j
-public class Session implements ISession{
+public class Session implements ISession {
     @Getter
     private final ChannelHandlerContext channelCtx;
     private final ChannelRequestSender channelRequestSender;
@@ -49,7 +49,7 @@ public class Session implements ISession{
 
     @Override
     public void addCloseListener(Consumer<ISession> callback) {
-        if(callback == null){
+        if (callback == null) {
             return;
         }
         closeListeners.add(callback);
@@ -57,13 +57,13 @@ public class Session implements ISession{
 
     @Override
     public void removeCloseListener(Consumer<ISession> callback) {
-        if(callback == null){
+        if (callback == null) {
             return;
         }
         closeListeners.remove(callback);
     }
 
-    void notifyChannelClose(){
+    void notifyChannelClose() {
         channelRequestSender.cancelAll(new RuntimeException("Connection closed"));
 
         for (Consumer<ISession> closeListener : closeListeners) {

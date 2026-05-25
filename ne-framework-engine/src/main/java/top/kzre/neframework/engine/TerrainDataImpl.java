@@ -8,7 +8,7 @@ import lombok.Data;
  */
 @AllArgsConstructor
 @Data
-public class TerrainDataImpl implements TerrainData{
+public class TerrainDataImpl implements TerrainData {
     /**
      * 高度图数据
      */

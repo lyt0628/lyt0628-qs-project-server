@@ -32,16 +32,14 @@ import java.util.Objects;
  * 一般移动状态。
  * 控制移动方向和朝向。
  * 支持锁定模式。
- *
+ * <p>
  * TODO 将死亡状态分离出来
  */
 @Slf4j
 @Component
 @Scope("prototype")
 public class CharacterLocomotionView extends ObjectBehaviourBase
-        implements BehaviourView, StateMachineListener<String, String>
-{
-    private static final float TURN_SPEED = 10f;
+        implements BehaviourView, StateMachineListener<String, String> {
     /**
      * 一般控制状态
      */
@@ -53,34 +51,25 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
     ///  FSM 事件
     public static final String EVENT_DIE = "EVENT_DIE";
     public static final String EVENT_RELIVE = "EVENT_RELIVE";
-
-    @Setter
-    @Getter
-    protected Vector2Interface moveVelocity;
+    private static final float TURN_SPEED = 10f;
     /**
      * 锁定目标
      */
     public Transform lockTarget;
-
-
+    @Setter
+    @Getter
+    protected Vector2Interface moveVelocity;
+    ///  States
+    private StateMachine<String, String> stateMachine;
+    private Transform transform;
+    private KinematicCharacterController characterController;
 
     /**
      * 是否正在锁定状态中
      */
-    public boolean isAimLocking(){
+    public boolean isAimLocking() {
         return lockTarget != null;
     }
-
-
-
-    ///  States
-    private StateMachine<String, String> stateMachine;
-
-    private Transform transform;
-
-
-    private KinematicCharacterController characterController;
-
 
     /// Component Lifecycles //////////////////////////////////////////////////////
     @Override
@@ -89,12 +78,12 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
         characterController = getGameObject().requireComponent(KinematicCharacterController.class);
     }
 
-    public void die(){
+    public void die() {
         stateMachine.sendEvent(Mono.just(MessageBuilder
                 .withPayload(CharacterLocomotionView.EVENT_DIE).build())).subscribe();
     }
 
-    public boolean isDead(){
+    public boolean isDead() {
         String s = stateMachine.getState().getId();
         return Objects.equals(s, CharacterLocomotionView.STATE_DEAD);
     }
@@ -102,7 +91,7 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
     @Override
     public void update() {
         // 检查状态
-        if(stateMachine == null || stateMachine.getState() == null || characterController == null){
+        if (stateMachine == null || stateMachine.getState() == null || characterController == null) {
             return;
         }
         var s = stateMachine.getState().getId();
@@ -114,7 +103,7 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
 
     private void handleLocomotionStateUpdate() {
         // 外部控制情况下不允许移动
-        if (moveVelocity != null ) {
+        if (moveVelocity != null) {
             GameWorld world = getGameObject().getWorld();
             float dt = world.getDeltaTime();
             // 移动控制
@@ -135,7 +124,7 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
     /**
      * 锁定状态下永远朝向目标
      */
-    private void updateRotationAimLock(){
+    private void updateRotationAimLock() {
         // TODO
     }
 
@@ -165,7 +154,6 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
 /// End Of Component Lifecycles //////////////////////////////////////////////////////
 
 
-
     /// StateMachine Lifecycles //////////////////////////////////////////////////////
 
     @Override
@@ -177,7 +165,7 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
     public void stateEntered(State<String, String> state) {
         String s = state.getId();
         log.info(s);
-        if(Objects.equals(s, STATE_DEAD)){
+        if (Objects.equals(s, STATE_DEAD)) {
             characterController.setMoveDirection(Vector3.zero);
         }
     }
@@ -241,8 +229,6 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
 /// End Of Generic Character Client //////////////////////////////////////////////////////
 
 
-
-
     /// End of Generic Character Context //////////////////////////////////////////////////////
 
     /// Module Behaviour ////////////////////////////////
@@ -255,7 +241,6 @@ public class CharacterLocomotionView extends ObjectBehaviourBase
      * 目的是为了无缝地创建不同的视图，多种视图同时工作，并且可以
      * 无缝切换，互不影响。比方说骑乘状态，从骑乘状态死亡
      * 单单从动画来讲就是不一样的，只需要指定始末状态，就能轻松在这些状态中拓展了
-     *
      */
     @Override
     public void onBuildCharacter(CharacterCreationContext context) throws Exception {

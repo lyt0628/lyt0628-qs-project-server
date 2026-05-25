@@ -1,6 +1,5 @@
 package top.kzre.negame.gateway.rpc;
 
-import com.google.protobuf.Empty;
 import icu.lyt0628.physics.api.math.Vector3;
 import net.devh.boot.grpc.client.inject.GrpcClient;
 import org.springframework.stereotype.Component;

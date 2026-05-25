@@ -7,30 +7,34 @@ package icu.lyt0628.qs.proto.model.interact.v1;
 
 @com.google.protobuf.Generated
 public interface InteractableNpcOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.interact.v1.InteractableNpc)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.interact.v1.InteractableNpc)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.model.interact.v1.Interaction> 
-      getInteractionsList();
-  /**
-   * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
-   */
-  icu.lyt0628.qs.proto.model.interact.v1.Interaction getInteractions(int index);
-  /**
-   * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
-   */
-  int getInteractionsCount();
-  /**
-   * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.model.interact.v1.InteractionOrBuilder> 
-      getInteractionsOrBuilderList();
-  /**
-   * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
-   */
-  icu.lyt0628.qs.proto.model.interact.v1.InteractionOrBuilder getInteractionsOrBuilder(
-      int index);
+    /**
+     * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.model.interact.v1.Interaction>
+    getInteractionsList();
+
+    /**
+     * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
+     */
+    icu.lyt0628.qs.proto.model.interact.v1.Interaction getInteractions(int index);
+
+    /**
+     * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
+     */
+    int getInteractionsCount();
+
+    /**
+     * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.model.interact.v1.InteractionOrBuilder>
+    getInteractionsOrBuilderList();
+
+    /**
+     * <code>repeated .proto.model.interact.v1.Interaction interactions = 5 [json_name = "interactions"];</code>
+     */
+    icu.lyt0628.qs.proto.model.interact.v1.InteractionOrBuilder getInteractionsOrBuilder(
+            int index);
 }

@@ -16,13 +16,13 @@ public class ClientManagerImpl implements ClientManager {
     @Override
     public void registerClient(Entity client) {
         client.start();
-        clientMap.put(client.getId(),  client);
+        clientMap.put(client.getId(), client);
     }
 
     @Override
     public void unregisterClient(String key) {
         var cli = clientMap.remove(key);
-        if(cli != null){
+        if (cli != null) {
             cli.destroy();
         }
     }
@@ -44,7 +44,7 @@ public class ClientManagerImpl implements ClientManager {
 
     @Override
     public Optional<Entity> findClient(String id) {
-        if(clientMap.containsKey(id)){
+        if (clientMap.containsKey(id)) {
             return Optional.of(clientMap.get(id));
         }
         return Optional.empty();

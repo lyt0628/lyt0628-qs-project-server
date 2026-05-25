@@ -15,17 +15,26 @@ public interface Quest {
     // 组织方式
 
     String getId();
+
     QuestCategory getCategory();
+
     List<QuestObjective> getObjectives();
+
     List<Reward> getRewards();
+
     String[] getPrerequisiteQuests();
+
     QuestState getState();
-    boolean isTracing();
+
     void setState(QuestState state);
+
+    boolean isTracing();
+
     void setTracing(boolean tracing);
 
     // 进度管理
     List<QuestObjectiveProgress> getProgress();
+
     void updateQuestObjective(String objectiveId, int delta);
 
     // 检查目标是否全部完成

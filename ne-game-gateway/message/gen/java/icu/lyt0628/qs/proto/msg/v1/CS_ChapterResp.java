@@ -10,884 +10,948 @@ package icu.lyt0628.qs.proto.msg.v1;
  */
 @com.google.protobuf.Generated
 public final class CS_ChapterResp extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_ChapterResp)
-    CS_ChapterRespOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CS_ChapterResp");
-  }
-  // Use CS_ChapterResp.newBuilder() to construct.
-  private CS_ChapterResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private CS_ChapterResp() {
-    root_ = "";
-    edges_ = java.util.Collections.emptyList();
-  }
-
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.class, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int ROOT_FIELD_NUMBER = 2;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object root_ = "";
-  /**
-   * <code>optional string root = 2 [json_name = "root"];</code>
-   * @return Whether the root field is set.
-   */
-  @java.lang.Override
-  public boolean hasRoot() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <code>optional string root = 2 [json_name = "root"];</code>
-   * @return The root.
-   */
-  @java.lang.Override
-  public java.lang.String getRoot() {
-    java.lang.Object ref = root_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        root_ = s;
-      }
-      return s;
-    }
-  }
-  /**
-   * <code>optional string root = 2 [json_name = "root"];</code>
-   * @return The bytes for root.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getRootBytes() {
-    java.lang.Object ref = root_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      root_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
-
-  public static final int EDGES_FIELD_NUMBER = 3;
-  @SuppressWarnings("serial")
-  private java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair> edges_;
-  /**
-   * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair> getEdgesList() {
-    return edges_;
-  }
-  /**
-   * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<? extends icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder> 
-      getEdgesOrBuilderList() {
-    return edges_;
-  }
-  /**
-   * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-   */
-  @java.lang.Override
-  public int getEdgesCount() {
-    return edges_.size();
-  }
-  /**
-   * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.v1.StrPair getEdges(int index) {
-    return edges_.get(index);
-  }
-  /**
-   * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder getEdgesOrBuilder(
-      int index) {
-    return edges_.get(index);
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 2, root_);
-    }
-    for (int i = 0; i < edges_.size(); i++) {
-      output.writeMessage(3, edges_.get(i));
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(2, root_);
-    }
-
-        {
-          final int count = edges_.size();
-          for (int i = 0; i < count; i++) {
-            size += com.google.protobuf.CodedOutputStream
-              .computeMessageSizeNoTag(edges_.get(i));
-          }
-          size += 1 * count;
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_ChapterResp)
+        CS_ChapterRespOrBuilder {
+    public static final int ROOT_FIELD_NUMBER = 2;
+    public static final int EDGES_FIELD_NUMBER = 3;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_ChapterResp)
+    private static final icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<CS_ChapterResp>
+            PARSER = new com.google.protobuf.AbstractParser<CS_ChapterResp>() {
+        @java.lang.Override
+        public CS_ChapterResp parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
         }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
+    };
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CS_ChapterResp");
     }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp)) {
-      return super.equals(obj);
+
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp();
     }
-    icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp other = (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) obj;
 
-    if (hasRoot() != other.hasRoot()) return false;
-    if (hasRoot()) {
-      if (!getRoot()
-          .equals(other.getRoot())) return false;
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object root_ = "";
+    @SuppressWarnings("serial")
+    private java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair> edges_;
+    private byte memoizedIsInitialized = -1;
+
+    // Use CS_ChapterResp.newBuilder() to construct.
+    private CS_ChapterResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    if (!getEdgesList()
-        .equals(other.getEdgesList())) return false;
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
 
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
+    private CS_ChapterResp() {
+        root_ = "";
+        edges_ = java.util.Collections.emptyList();
     }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasRoot()) {
-      hash = (37 * hash) + ROOT_FIELD_NUMBER;
-      hash = (53 * hash) + getRoot().hashCode();
-    }
-    if (getEdgesCount() > 0) {
-      hash = (37 * hash) + EDGES_FIELD_NUMBER;
-      hash = (53 * hash) + getEdgesList().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
 
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.msg.v1.CS_ChapterResp}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_ChapterResp)
-      icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<CS_ChapterResp> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.class, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.class, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
+    /**
+     * <code>optional string root = 2 [json_name = "root"];</code>
+     *
+     * @return Whether the root field is set.
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      root_ = "";
-      if (edgesBuilder_ == null) {
-        edges_ = java.util.Collections.emptyList();
-      } else {
-        edges_ = null;
-        edgesBuilder_.clear();
-      }
-      bitField0_ = (bitField0_ & ~0x00000002);
-      return this;
+    public boolean hasRoot() {
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
+    /**
+     * <code>optional string root = 2 [json_name = "root"];</code>
+     *
+     * @return The root.
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp build() {
-      icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp result = new icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp(this);
-      buildPartialRepeatedFields(result);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp result) {
-      if (edgesBuilder_ == null) {
-        if (((bitField0_ & 0x00000002) != 0)) {
-          edges_ = java.util.Collections.unmodifiableList(edges_);
-          bitField0_ = (bitField0_ & ~0x00000002);
+    public java.lang.String getRoot() {
+        java.lang.Object ref = root_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                root_ = s;
+            }
+            return s;
         }
-        result.edges_ = edges_;
-      } else {
-        result.edges_ = edgesBuilder_.build();
-      }
     }
 
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.root_ = root_;
-        to_bitField0_ |= 0x00000001;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
+    /**
+     * <code>optional string root = 2 [json_name = "root"];</code>
+     *
+     * @return The bytes for root.
+     */
     @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
+    public com.google.protobuf.ByteString
+    getRootBytes() {
+        java.lang.Object ref = root_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            root_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance()) return this;
-      if (other.hasRoot()) {
-        root_ = other.root_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      if (edgesBuilder_ == null) {
-        if (!other.edges_.isEmpty()) {
-          if (edges_.isEmpty()) {
-            edges_ = other.edges_;
-            bitField0_ = (bitField0_ & ~0x00000002);
-          } else {
-            ensureEdgesIsMutable();
-            edges_.addAll(other.edges_);
-          }
-          onChanged();
-        }
-      } else {
-        if (!other.edges_.isEmpty()) {
-          if (edgesBuilder_.isEmpty()) {
-            edgesBuilder_.dispose();
-            edgesBuilder_ = null;
-            edges_ = other.edges_;
-            bitField0_ = (bitField0_ & ~0x00000002);
-            edgesBuilder_ = 
-              com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                 internalGetEdgesFieldBuilder() : null;
-          } else {
-            edgesBuilder_.addAllMessages(other.edges_);
-          }
-        }
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    /**
+     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+     */
+    @java.lang.Override
+    public java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair> getEdgesList() {
+        return edges_;
+    }
+
+    /**
+     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder>
+    getEdgesOrBuilderList() {
+        return edges_;
+    }
+
+    /**
+     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+     */
+    @java.lang.Override
+    public int getEdgesCount() {
+        return edges_.size();
+    }
+
+    /**
+     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.v1.StrPair getEdges(int index) {
+        return edges_.get(index);
+    }
+
+    /**
+     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder getEdgesOrBuilder(
+            int index) {
+        return edges_.get(index);
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      return true;
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
 
     @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 18: {
-              root_ = input.readBytes();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 18
-            case 26: {
-              icu.lyt0628.qs.proto.model.v1.StrPair m =
-                  input.readMessage(
-                      icu.lyt0628.qs.proto.model.v1.StrPair.parser(),
-                      extensionRegistry);
-              if (edgesBuilder_ == null) {
-                ensureEdgesIsMutable();
-                edges_.add(m);
-              } else {
-                edgesBuilder_.addMessage(m);
-              }
-              break;
-            } // case 26
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object root_ = "";
-    /**
-     * <code>optional string root = 2 [json_name = "root"];</code>
-     * @return Whether the root field is set.
-     */
-    public boolean hasRoot() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>optional string root = 2 [json_name = "root"];</code>
-     * @return The root.
-     */
-    public java.lang.String getRoot() {
-      java.lang.Object ref = root_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          root_ = s;
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 2, root_);
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
+        for (int i = 0; i < edges_.size(); i++) {
+            output.writeMessage(3, edges_.get(i));
+        }
+        getUnknownFields().writeTo(output);
     }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(2, root_);
+        }
+
+        {
+            final int count = edges_.size();
+            for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                        .computeMessageSizeNoTag(edges_.get(i));
+            }
+            size += 1 * count;
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp other = (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) obj;
+
+        if (hasRoot() != other.hasRoot()) return false;
+        if (hasRoot()) {
+            if (!getRoot()
+                    .equals(other.getRoot())) return false;
+        }
+        if (!getEdgesList()
+                .equals(other.getEdgesList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasRoot()) {
+            hash = (37 * hash) + ROOT_FIELD_NUMBER;
+            hash = (53 * hash) + getRoot().hashCode();
+        }
+        if (getEdgesCount() > 0) {
+            hash = (37 * hash) + EDGES_FIELD_NUMBER;
+            hash = (53 * hash) + getEdgesList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CS_ChapterResp> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
     /**
-     * <code>optional string root = 2 [json_name = "root"];</code>
-     * @return The bytes for root.
+     * Protobuf type {@code proto.msg.v1.CS_ChapterResp}
      */
-    public com.google.protobuf.ByteString
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_ChapterResp)
+            icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder {
+        private int bitField0_;
+        private java.lang.Object root_ = "";
+        private java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair> edges_ =
+                java.util.Collections.emptyList();
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.model.v1.StrPair, icu.lyt0628.qs.proto.model.v1.StrPair.Builder, icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder> edgesBuilder_;
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.class, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            root_ = "";
+            if (edgesBuilder_ == null) {
+                edges_ = java.util.Collections.emptyList();
+            } else {
+                edges_ = null;
+                edgesBuilder_.clear();
+            }
+            bitField0_ = (bitField0_ & ~0x00000002);
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CsChapterRespProto.internal_static_proto_msg_v1_CS_ChapterResp_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp build() {
+            icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp result = new icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp(this);
+            buildPartialRepeatedFields(result);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp result) {
+            if (edgesBuilder_ == null) {
+                if (((bitField0_ & 0x00000002) != 0)) {
+                    edges_ = java.util.Collections.unmodifiableList(edges_);
+                    bitField0_ = (bitField0_ & ~0x00000002);
+                }
+                result.edges_ = edges_;
+            } else {
+                result.edges_ = edgesBuilder_.build();
+            }
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.root_ = root_;
+                to_bitField0_ |= 0x00000001;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance()) return this;
+            if (other.hasRoot()) {
+                root_ = other.root_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            if (edgesBuilder_ == null) {
+                if (!other.edges_.isEmpty()) {
+                    if (edges_.isEmpty()) {
+                        edges_ = other.edges_;
+                        bitField0_ = (bitField0_ & ~0x00000002);
+                    } else {
+                        ensureEdgesIsMutable();
+                        edges_.addAll(other.edges_);
+                    }
+                    onChanged();
+                }
+            } else {
+                if (!other.edges_.isEmpty()) {
+                    if (edgesBuilder_.isEmpty()) {
+                        edgesBuilder_.dispose();
+                        edgesBuilder_ = null;
+                        edges_ = other.edges_;
+                        bitField0_ = (bitField0_ & ~0x00000002);
+                        edgesBuilder_ =
+                                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                                        internalGetEdgesFieldBuilder() : null;
+                    } else {
+                        edgesBuilder_.addAllMessages(other.edges_);
+                    }
+                }
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 18: {
+                            root_ = input.readBytes();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 18
+                        case 26: {
+                            icu.lyt0628.qs.proto.model.v1.StrPair m =
+                                    input.readMessage(
+                                            icu.lyt0628.qs.proto.model.v1.StrPair.parser(),
+                                            extensionRegistry);
+                            if (edgesBuilder_ == null) {
+                                ensureEdgesIsMutable();
+                                edges_.add(m);
+                            } else {
+                                edgesBuilder_.addMessage(m);
+                            }
+                            break;
+                        } // case 26
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <code>optional string root = 2 [json_name = "root"];</code>
+         *
+         * @return Whether the root field is set.
+         */
+        public boolean hasRoot() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <code>optional string root = 2 [json_name = "root"];</code>
+         *
+         * @return The root.
+         */
+        public java.lang.String getRoot() {
+            java.lang.Object ref = root_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    root_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>optional string root = 2 [json_name = "root"];</code>
+         *
+         * @param value The root to set.
+         * @return This builder for chaining.
+         */
+        public Builder setRoot(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            root_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string root = 2 [json_name = "root"];</code>
+         *
+         * @return The bytes for root.
+         */
+        public com.google.protobuf.ByteString
         getRootBytes() {
-      java.lang.Object ref = root_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        root_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <code>optional string root = 2 [json_name = "root"];</code>
-     * @param value The root to set.
-     * @return This builder for chaining.
-     */
-    public Builder setRoot(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      root_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string root = 2 [json_name = "root"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearRoot() {
-      root_ = getDefaultInstance().getRoot();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string root = 2 [json_name = "root"];</code>
-     * @param value The bytes for root to set.
-     * @return This builder for chaining.
-     */
-    public Builder setRootBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      root_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-
-    private java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair> edges_ =
-      java.util.Collections.emptyList();
-    private void ensureEdgesIsMutable() {
-      if (!((bitField0_ & 0x00000002) != 0)) {
-        edges_ = new java.util.ArrayList<icu.lyt0628.qs.proto.model.v1.StrPair>(edges_);
-        bitField0_ |= 0x00000002;
-       }
-    }
-
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.model.v1.StrPair, icu.lyt0628.qs.proto.model.v1.StrPair.Builder, icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder> edgesBuilder_;
-
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair> getEdgesList() {
-      if (edgesBuilder_ == null) {
-        return java.util.Collections.unmodifiableList(edges_);
-      } else {
-        return edgesBuilder_.getMessageList();
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public int getEdgesCount() {
-      if (edgesBuilder_ == null) {
-        return edges_.size();
-      } else {
-        return edgesBuilder_.getCount();
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.StrPair getEdges(int index) {
-      if (edgesBuilder_ == null) {
-        return edges_.get(index);
-      } else {
-        return edgesBuilder_.getMessage(index);
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public Builder setEdges(
-        int index, icu.lyt0628.qs.proto.model.v1.StrPair value) {
-      if (edgesBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+            java.lang.Object ref = root_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                root_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
         }
-        ensureEdgesIsMutable();
-        edges_.set(index, value);
-        onChanged();
-      } else {
-        edgesBuilder_.setMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public Builder setEdges(
-        int index, icu.lyt0628.qs.proto.model.v1.StrPair.Builder builderForValue) {
-      if (edgesBuilder_ == null) {
-        ensureEdgesIsMutable();
-        edges_.set(index, builderForValue.build());
-        onChanged();
-      } else {
-        edgesBuilder_.setMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public Builder addEdges(icu.lyt0628.qs.proto.model.v1.StrPair value) {
-      if (edgesBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+
+        /**
+         * <code>optional string root = 2 [json_name = "root"];</code>
+         *
+         * @param value The bytes for root to set.
+         * @return This builder for chaining.
+         */
+        public Builder setRootBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            root_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
         }
-        ensureEdgesIsMutable();
-        edges_.add(value);
-        onChanged();
-      } else {
-        edgesBuilder_.addMessage(value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public Builder addEdges(
-        int index, icu.lyt0628.qs.proto.model.v1.StrPair value) {
-      if (edgesBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+
+        /**
+         * <code>optional string root = 2 [json_name = "root"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearRoot() {
+            root_ = getDefaultInstance().getRoot();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
         }
-        ensureEdgesIsMutable();
-        edges_.add(index, value);
-        onChanged();
-      } else {
-        edgesBuilder_.addMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public Builder addEdges(
-        icu.lyt0628.qs.proto.model.v1.StrPair.Builder builderForValue) {
-      if (edgesBuilder_ == null) {
-        ensureEdgesIsMutable();
-        edges_.add(builderForValue.build());
-        onChanged();
-      } else {
-        edgesBuilder_.addMessage(builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public Builder addEdges(
-        int index, icu.lyt0628.qs.proto.model.v1.StrPair.Builder builderForValue) {
-      if (edgesBuilder_ == null) {
-        ensureEdgesIsMutable();
-        edges_.add(index, builderForValue.build());
-        onChanged();
-      } else {
-        edgesBuilder_.addMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public Builder addAllEdges(
-        java.lang.Iterable<? extends icu.lyt0628.qs.proto.model.v1.StrPair> values) {
-      if (edgesBuilder_ == null) {
-        ensureEdgesIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, edges_);
-        onChanged();
-      } else {
-        edgesBuilder_.addAllMessages(values);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public Builder clearEdges() {
-      if (edgesBuilder_ == null) {
-        edges_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-      } else {
-        edgesBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public Builder removeEdges(int index) {
-      if (edgesBuilder_ == null) {
-        ensureEdgesIsMutable();
-        edges_.remove(index);
-        onChanged();
-      } else {
-        edgesBuilder_.remove(index);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.StrPair.Builder getEdgesBuilder(
-        int index) {
-      return internalGetEdgesFieldBuilder().getBuilder(index);
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder getEdgesOrBuilder(
-        int index) {
-      if (edgesBuilder_ == null) {
-        return edges_.get(index);  } else {
-        return edgesBuilder_.getMessageOrBuilder(index);
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public java.util.List<? extends icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder> 
-         getEdgesOrBuilderList() {
-      if (edgesBuilder_ != null) {
-        return edgesBuilder_.getMessageOrBuilderList();
-      } else {
-        return java.util.Collections.unmodifiableList(edges_);
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.StrPair.Builder addEdgesBuilder() {
-      return internalGetEdgesFieldBuilder().addBuilder(
-          icu.lyt0628.qs.proto.model.v1.StrPair.getDefaultInstance());
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.StrPair.Builder addEdgesBuilder(
-        int index) {
-      return internalGetEdgesFieldBuilder().addBuilder(
-          index, icu.lyt0628.qs.proto.model.v1.StrPair.getDefaultInstance());
-    }
-    /**
-     * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
-     */
-    public java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair.Builder> 
-         getEdgesBuilderList() {
-      return internalGetEdgesFieldBuilder().getBuilderList();
-    }
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.model.v1.StrPair, icu.lyt0628.qs.proto.model.v1.StrPair.Builder, icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder> 
+
+        private void ensureEdgesIsMutable() {
+            if (!((bitField0_ & 0x00000002) != 0)) {
+                edges_ = new java.util.ArrayList<icu.lyt0628.qs.proto.model.v1.StrPair>(edges_);
+                bitField0_ |= 0x00000002;
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair> getEdgesList() {
+            if (edgesBuilder_ == null) {
+                return java.util.Collections.unmodifiableList(edges_);
+            } else {
+                return edgesBuilder_.getMessageList();
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public int getEdgesCount() {
+            if (edgesBuilder_ == null) {
+                return edges_.size();
+            } else {
+                return edgesBuilder_.getCount();
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.StrPair getEdges(int index) {
+            if (edgesBuilder_ == null) {
+                return edges_.get(index);
+            } else {
+                return edgesBuilder_.getMessage(index);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public Builder setEdges(
+                int index, icu.lyt0628.qs.proto.model.v1.StrPair value) {
+            if (edgesBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensureEdgesIsMutable();
+                edges_.set(index, value);
+                onChanged();
+            } else {
+                edgesBuilder_.setMessage(index, value);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public Builder setEdges(
+                int index, icu.lyt0628.qs.proto.model.v1.StrPair.Builder builderForValue) {
+            if (edgesBuilder_ == null) {
+                ensureEdgesIsMutable();
+                edges_.set(index, builderForValue.build());
+                onChanged();
+            } else {
+                edgesBuilder_.setMessage(index, builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public Builder addEdges(icu.lyt0628.qs.proto.model.v1.StrPair value) {
+            if (edgesBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensureEdgesIsMutable();
+                edges_.add(value);
+                onChanged();
+            } else {
+                edgesBuilder_.addMessage(value);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public Builder addEdges(
+                int index, icu.lyt0628.qs.proto.model.v1.StrPair value) {
+            if (edgesBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensureEdgesIsMutable();
+                edges_.add(index, value);
+                onChanged();
+            } else {
+                edgesBuilder_.addMessage(index, value);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public Builder addEdges(
+                icu.lyt0628.qs.proto.model.v1.StrPair.Builder builderForValue) {
+            if (edgesBuilder_ == null) {
+                ensureEdgesIsMutable();
+                edges_.add(builderForValue.build());
+                onChanged();
+            } else {
+                edgesBuilder_.addMessage(builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public Builder addEdges(
+                int index, icu.lyt0628.qs.proto.model.v1.StrPair.Builder builderForValue) {
+            if (edgesBuilder_ == null) {
+                ensureEdgesIsMutable();
+                edges_.add(index, builderForValue.build());
+                onChanged();
+            } else {
+                edgesBuilder_.addMessage(index, builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public Builder addAllEdges(
+                java.lang.Iterable<? extends icu.lyt0628.qs.proto.model.v1.StrPair> values) {
+            if (edgesBuilder_ == null) {
+                ensureEdgesIsMutable();
+                com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                        values, edges_);
+                onChanged();
+            } else {
+                edgesBuilder_.addAllMessages(values);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public Builder clearEdges() {
+            if (edgesBuilder_ == null) {
+                edges_ = java.util.Collections.emptyList();
+                bitField0_ = (bitField0_ & ~0x00000002);
+                onChanged();
+            } else {
+                edgesBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public Builder removeEdges(int index) {
+            if (edgesBuilder_ == null) {
+                ensureEdgesIsMutable();
+                edges_.remove(index);
+                onChanged();
+            } else {
+                edgesBuilder_.remove(index);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.StrPair.Builder getEdgesBuilder(
+                int index) {
+            return internalGetEdgesFieldBuilder().getBuilder(index);
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder getEdgesOrBuilder(
+                int index) {
+            if (edgesBuilder_ == null) {
+                return edges_.get(index);
+            } else {
+                return edgesBuilder_.getMessageOrBuilder(index);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public java.util.List<? extends icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder>
+        getEdgesOrBuilderList() {
+            if (edgesBuilder_ != null) {
+                return edgesBuilder_.getMessageOrBuilderList();
+            } else {
+                return java.util.Collections.unmodifiableList(edges_);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.StrPair.Builder addEdgesBuilder() {
+            return internalGetEdgesFieldBuilder().addBuilder(
+                    icu.lyt0628.qs.proto.model.v1.StrPair.getDefaultInstance());
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.StrPair.Builder addEdgesBuilder(
+                int index) {
+            return internalGetEdgesFieldBuilder().addBuilder(
+                    index, icu.lyt0628.qs.proto.model.v1.StrPair.getDefaultInstance());
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.StrPair edges = 3 [json_name = "edges"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair.Builder>
+        getEdgesBuilderList() {
+            return internalGetEdgesFieldBuilder().getBuilderList();
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.model.v1.StrPair, icu.lyt0628.qs.proto.model.v1.StrPair.Builder, icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder>
         internalGetEdgesFieldBuilder() {
-      if (edgesBuilder_ == null) {
-        edgesBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-            icu.lyt0628.qs.proto.model.v1.StrPair, icu.lyt0628.qs.proto.model.v1.StrPair.Builder, icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder>(
-                edges_,
-                ((bitField0_ & 0x00000002) != 0),
-                getParentForChildren(),
-                isClean());
-        edges_ = null;
-      }
-      return edgesBuilder_;
+            if (edgesBuilder_ == null) {
+                edgesBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                        icu.lyt0628.qs.proto.model.v1.StrPair, icu.lyt0628.qs.proto.model.v1.StrPair.Builder, icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder>(
+                        edges_,
+                        ((bitField0_ & 0x00000002) != 0),
+                        getParentForChildren(),
+                        isClean());
+                edges_ = null;
+            }
+            return edgesBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_ChapterResp)
     }
-
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_ChapterResp)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_ChapterResp)
-  private static final icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<CS_ChapterResp>
-      PARSER = new com.google.protobuf.AbstractParser<CS_ChapterResp>() {
-    @java.lang.Override
-    public CS_ChapterResp parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
-    }
-  };
-
-  public static com.google.protobuf.Parser<CS_ChapterResp> parser() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Parser<CS_ChapterResp> getParserForType() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
 
 }
 

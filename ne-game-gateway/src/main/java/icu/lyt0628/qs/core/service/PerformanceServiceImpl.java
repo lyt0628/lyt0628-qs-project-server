@@ -28,9 +28,9 @@ public class PerformanceServiceImpl implements PerformanceService {
 
         return perfRepo.findById(perfId)
                 // 获取 parentId 引用子级
-                .expand(perf-> perfRepo.findAllByParentId(perf.getId()))
+                .expand(perf -> perfRepo.findAllByParentId(perf.getId()))
                 // 获取 嵌套文档引用的子级(内部嵌套的子级不允许从外部设置子级，所以把这个flatmap放后面)
-                .flatMap(perf-> Flux.concat(Mono.just(perf), Flux.fromIterable(perf.getChildren())));
+                .flatMap(perf -> Flux.concat(Mono.just(perf), Flux.fromIterable(perf.getChildren())));
 
     }
 }

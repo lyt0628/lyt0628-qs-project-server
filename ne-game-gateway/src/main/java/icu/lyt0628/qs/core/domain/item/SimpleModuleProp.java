@@ -25,7 +25,7 @@ public class SimpleModuleProp extends PropAdapter {
 
     @Override
     public void use() {
-       module.action1();
+        module.action1();
     }
 
     @Override

@@ -9,144 +9,149 @@ package icu.lyt0628.qs.proto.model.item.v1;
  * <pre>
  * 只有终端视图 *实体* 能触发行动
  * </pre>
- *
+ * <p>
  * Protobuf enum {@code proto.model.item.v1.WeaponAction}
  */
 @com.google.protobuf.Generated
 public enum WeaponAction
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <pre>
-   * &#47; 这种行动设计到上下文的资源管理，一般不会
-   * / 直接在武器上下文中进行
-   * </pre>
-   *
-   * <code>WEAPON_ACTION_EQUIP = 0;</code>
-   */
-  WEAPON_ACTION_EQUIP(0),
-  /**
-   * <pre>
-   * 卸下武器
-   * </pre>
-   *
-   * <code>WEAPON_ACTION_UNEQUIP = 1;</code>
-   */
-  WEAPON_ACTION_UNEQUIP(1),
-  /**
-   * <pre>
-   * 使用 使用轻攻击技能
-   * </pre>
-   *
-   * <code>WEAPON_ACTION_LIGHT_ATTACK = 10;</code>
-   */
-  WEAPON_ACTION_LIGHT_ATTACK(10),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <pre>
+     * &#47; 这种行动设计到上下文的资源管理，一般不会
+     * / 直接在武器上下文中进行
+     * </pre>
+     *
+     * <code>WEAPON_ACTION_EQUIP = 0;</code>
+     */
+    WEAPON_ACTION_EQUIP(0),
+    /**
+     * <pre>
+     * 卸下武器
+     * </pre>
+     *
+     * <code>WEAPON_ACTION_UNEQUIP = 1;</code>
+     */
+    WEAPON_ACTION_UNEQUIP(1),
+    /**
+     * <pre>
+     * 使用 使用轻攻击技能
+     * </pre>
+     *
+     * <code>WEAPON_ACTION_LIGHT_ATTACK = 10;</code>
+     */
+    WEAPON_ACTION_LIGHT_ATTACK(10),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "WeaponAction");
-  }
-  /**
-   * <pre>
-   * &#47; 这种行动设计到上下文的资源管理，一般不会
-   * / 直接在武器上下文中进行
-   * </pre>
-   *
-   * <code>WEAPON_ACTION_EQUIP = 0;</code>
-   */
-  public static final int WEAPON_ACTION_EQUIP_VALUE = 0;
-  /**
-   * <pre>
-   * 卸下武器
-   * </pre>
-   *
-   * <code>WEAPON_ACTION_UNEQUIP = 1;</code>
-   */
-  public static final int WEAPON_ACTION_UNEQUIP_VALUE = 1;
-  /**
-   * <pre>
-   * 使用 使用轻攻击技能
-   * </pre>
-   *
-   * <code>WEAPON_ACTION_LIGHT_ATTACK = 10;</code>
-   */
-  public static final int WEAPON_ACTION_LIGHT_ATTACK_VALUE = 10;
+    /**
+     * <pre>
+     * &#47; 这种行动设计到上下文的资源管理，一般不会
+     * / 直接在武器上下文中进行
+     * </pre>
+     *
+     * <code>WEAPON_ACTION_EQUIP = 0;</code>
+     */
+    public static final int WEAPON_ACTION_EQUIP_VALUE = 0;
+    /**
+     * <pre>
+     * 卸下武器
+     * </pre>
+     *
+     * <code>WEAPON_ACTION_UNEQUIP = 1;</code>
+     */
+    public static final int WEAPON_ACTION_UNEQUIP_VALUE = 1;
+    /**
+     * <pre>
+     * 使用 使用轻攻击技能
+     * </pre>
+     *
+     * <code>WEAPON_ACTION_LIGHT_ATTACK = 10;</code>
+     */
+    public static final int WEAPON_ACTION_LIGHT_ATTACK_VALUE = 10;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            WeaponAction> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<WeaponAction>() {
+                public WeaponAction findValueByNumber(int number) {
+                    return WeaponAction.forNumber(number);
+                }
+            };
+    private static final WeaponAction[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static WeaponAction valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static WeaponAction forNumber(int value) {
-    switch (value) {
-      case 0: return WEAPON_ACTION_EQUIP;
-      case 1: return WEAPON_ACTION_UNEQUIP;
-      case 10: return WEAPON_ACTION_LIGHT_ATTACK;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "WeaponAction");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<WeaponAction>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      WeaponAction> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<WeaponAction>() {
-          public WeaponAction findValueByNumber(int number) {
-            return WeaponAction.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.item.v1.WeaponActionProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final WeaponAction[] VALUES = values();
-
-  public static WeaponAction valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private WeaponAction(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static WeaponAction valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private WeaponAction(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static WeaponAction forNumber(int value) {
+        switch (value) {
+            case 0:
+                return WEAPON_ACTION_EQUIP;
+            case 1:
+                return WEAPON_ACTION_UNEQUIP;
+            case 10:
+                return WEAPON_ACTION_LIGHT_ATTACK;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.item.v1.WeaponAction)
+    public static com.google.protobuf.Internal.EnumLiteMap<WeaponAction>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.item.v1.WeaponActionProto.getDescriptor().getEnumType(0);
+    }
+
+    public static WeaponAction valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.item.v1.WeaponAction)
 }
 

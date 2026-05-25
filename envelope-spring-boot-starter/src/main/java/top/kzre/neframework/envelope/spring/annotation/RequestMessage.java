@@ -14,8 +14,13 @@ import java.lang.annotation.Target;
 @Retention(RetentionPolicy.RUNTIME)
 @Component
 public @interface RequestMessage {
-    /** 消息类型编号 */
+    /**
+     * 消息类型编号
+     */
     short messageType();
-    /** 是否为流式消息，默认否 */
+
+    /**
+     * 是否为流式消息，默认否
+     */
     boolean stream() default false;
 }

@@ -7,65 +7,69 @@ package icu.lyt0628.qs.proto.model.player.v1;
 
 @com.google.protobuf.Generated
 public final class PlayerInventoryProto extends com.google.protobuf.GeneratedFile {
-  private PlayerInventoryProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "PlayerInventoryProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_player_v1_PlayerInventory_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_player_v1_PlayerInventory_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_player_v1_PlayerInventory_fieldAccessorTable;
+            internal_static_proto_model_player_v1_PlayerInventory_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n&model/player/v1/player_inventory.proto" +
-      "\022\025proto.model.player.v1\032+model/player/v1" +
-      "/player_inventory_item.proto\"s\n\017PlayerIn" +
-      "ventory\022`\n\026player_inventory_items\030\001 \003(\0132" +
-      "*.proto.model.player.v1.PlayerInventoryI" +
-      "temR\024playerInventoryItemsB\271\001\n$icu.lyt062" +
-      "8.qs.proto.model.player.v1B\024PlayerInvent" +
-      "oryProtoP\001\242\002\003PMP\252\002\033QS.IO.Proto.Model.Pla" +
-      "yer.V1\312\002\025Proto\\Model\\Player\\V1\342\002!Proto\\M" +
-      "odel\\Player\\V1\\GPBMetadata\352\002\030Proto::Mode" +
-      "l::Player::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemProto.getDescriptor(),
-        });
-    internal_static_proto_model_player_v1_PlayerInventory_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_player_v1_PlayerInventory_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_player_v1_PlayerInventory_descriptor,
-        new java.lang.String[] { "PlayerInventoryItems", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "PlayerInventoryProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n&model/player/v1/player_inventory.proto" +
+                        "\022\025proto.model.player.v1\032+model/player/v1" +
+                        "/player_inventory_item.proto\"s\n\017PlayerIn" +
+                        "ventory\022`\n\026player_inventory_items\030\001 \003(\0132" +
+                        "*.proto.model.player.v1.PlayerInventoryI" +
+                        "temR\024playerInventoryItemsB\271\001\n$icu.lyt062" +
+                        "8.qs.proto.model.player.v1B\024PlayerInvent" +
+                        "oryProtoP\001\242\002\003PMP\252\002\033QS.IO.Proto.Model.Pla" +
+                        "yer.V1\312\002\025Proto\\Model\\Player\\V1\342\002!Proto\\M" +
+                        "odel\\Player\\V1\\GPBMetadata\352\002\030Proto::Mode" +
+                        "l::Player::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemProto.getDescriptor(),
+                        });
+        internal_static_proto_model_player_v1_PlayerInventory_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_player_v1_PlayerInventory_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_player_v1_PlayerInventory_descriptor,
+                new java.lang.String[]{"PlayerInventoryItems",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemProto.getDescriptor();
+    }
+    private PlayerInventoryProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

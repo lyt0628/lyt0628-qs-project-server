@@ -12,13 +12,12 @@ import icu.lyt0628.qs.core.domain.character.Leveling;
  * 既要修改角色的武器模型，也要等待实际角色装备和卸下武器，
  * 这种时候由 Controller主导
  * 有时候在背包等界面下操作是不需要表现的，需要额外准备一些消息
- *
+ * <p>
  * 视图类就是 support 中的表现类
- *
+ * <p>
  * GenericCharacter 是规定好领域模型的一类角色，实际中
  * 还可能产生其他角色模型，比如说为某些 BOSS 的角色模型。
  * GenericCharacter 基本上是为了玩家角色和简单角色准备的模型
- *
  */
 public interface GenericCharacterModel extends GameCharacter, Leveling {
     /// 角色的能力属性，现在的model 只包含数据属性
@@ -33,17 +32,19 @@ public interface GenericCharacterModel extends GameCharacter, Leveling {
     GenericCharacterMagic getMagic();
 
 
-
     // 运行时数据 TODO 死亡的同步移动到model
     boolean isDead();
+
     void setDead(boolean isDead);
 
     /**
      * 获取角色等级，根据 talent 计算 combater 的时候有用
      */
     int getLevel();
+
     void setLevel(int level);
 
     void addListener(GenericCharacterModelListener listener);
+
     void removeListener(GenericCharacterModelListener listener);
 }

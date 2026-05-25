@@ -7,23 +7,28 @@ package icu.lyt0628.qs.proto.model.v1;
 
 @com.google.protobuf.Generated
 public interface TextPerformanceDataOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.v1.TextPerformanceData)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.v1.TextPerformanceData)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional string text = 1 [json_name = "text"];</code>
-   * @return Whether the text field is set.
-   */
-  boolean hasText();
-  /**
-   * <code>optional string text = 1 [json_name = "text"];</code>
-   * @return The text.
-   */
-  java.lang.String getText();
-  /**
-   * <code>optional string text = 1 [json_name = "text"];</code>
-   * @return The bytes for text.
-   */
-  com.google.protobuf.ByteString
-      getTextBytes();
+    /**
+     * <code>optional string text = 1 [json_name = "text"];</code>
+     *
+     * @return Whether the text field is set.
+     */
+    boolean hasText();
+
+    /**
+     * <code>optional string text = 1 [json_name = "text"];</code>
+     *
+     * @return The text.
+     */
+    java.lang.String getText();
+
+    /**
+     * <code>optional string text = 1 [json_name = "text"];</code>
+     *
+     * @return The bytes for text.
+     */
+    com.google.protobuf.ByteString
+    getTextBytes();
 }

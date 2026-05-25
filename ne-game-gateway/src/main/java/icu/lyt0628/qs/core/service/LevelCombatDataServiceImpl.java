@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
 @Service
-public class LevelCombatDataServiceImpl implements LevelCombatDataService{
+public class LevelCombatDataServiceImpl implements LevelCombatDataService {
     private final LevelCombatDataRepo levelCombatDataRepo;
 
     public LevelCombatDataServiceImpl(LevelCombatDataRepo levelCombatDataRepo) {

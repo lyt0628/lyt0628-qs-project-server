@@ -9,1010 +9,1096 @@ package icu.lyt0628.qs.proto.msg.v1;
  * <pre>
  * 因为是根据id获取子级数据，所以本身的id早就被知道了，无需返回
  * </pre>
- *
+ * <p>
  * Protobuf type {@code proto.msg.v1.CS_ActResp}
  */
 @com.google.protobuf.Generated
 public final class CS_ActResp extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_ActResp)
-    CS_ActRespOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CS_ActResp");
-  }
-  // Use CS_ActResp.newBuilder() to construct.
-  private CS_ActResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private CS_ActResp() {
-    chapterGraphs_ = java.util.Collections.emptyList();
-    chapters_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-  }
-
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.CS_ActResp.class, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int CHAPTER_GRAPHS_FIELD_NUMBER = 2;
-  @SuppressWarnings("serial")
-  private java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph> chapterGraphs_;
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph> getChapterGraphsList() {
-    return chapterGraphs_;
-  }
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<? extends icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder> 
-      getChapterGraphsOrBuilderList() {
-    return chapterGraphs_;
-  }
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  @java.lang.Override
-  public int getChapterGraphsCount() {
-    return chapterGraphs_.size();
-  }
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.ChapterGraph getChapterGraphs(int index) {
-    return chapterGraphs_.get(index);
-  }
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder getChapterGraphsOrBuilder(
-      int index) {
-    return chapterGraphs_.get(index);
-  }
-
-  public static final int CHAPTERS_FIELD_NUMBER = 3;
-  @SuppressWarnings("serial")
-  private com.google.protobuf.LazyStringArrayList chapters_ =
-      com.google.protobuf.LazyStringArrayList.emptyList();
-  /**
-   * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-   * @return A list containing the chapters.
-   */
-  public com.google.protobuf.ProtocolStringList
-      getChaptersList() {
-    return chapters_;
-  }
-  /**
-   * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-   * @return The count of chapters.
-   */
-  public int getChaptersCount() {
-    return chapters_.size();
-  }
-  /**
-   * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-   * @param index The index of the element to return.
-   * @return The chapters at the given index.
-   */
-  public java.lang.String getChapters(int index) {
-    return chapters_.get(index);
-  }
-  /**
-   * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the chapters at the given index.
-   */
-  public com.google.protobuf.ByteString
-      getChaptersBytes(int index) {
-    return chapters_.getByteString(index);
-  }
-
-  public static final int IS_END_FIELD_NUMBER = 4;
-  private boolean isEnd_ = false;
-  /**
-   * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
-   * @return Whether the isEnd field is set.
-   */
-  @java.lang.Override
-  public boolean hasIsEnd() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
-   * @return The isEnd.
-   */
-  @java.lang.Override
-  public boolean getIsEnd() {
-    return isEnd_;
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    for (int i = 0; i < chapterGraphs_.size(); i++) {
-      output.writeMessage(2, chapterGraphs_.get(i));
-    }
-    for (int i = 0; i < chapters_.size(); i++) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 3, chapters_.getRaw(i));
-    }
-    if (((bitField0_ & 0x00000001) != 0)) {
-      output.writeBool(4, isEnd_);
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-
-        {
-          final int count = chapterGraphs_.size();
-          for (int i = 0; i < count; i++) {
-            size += com.google.protobuf.CodedOutputStream
-              .computeMessageSizeNoTag(chapterGraphs_.get(i));
-          }
-          size += 1 * count;
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_ActResp)
+        CS_ActRespOrBuilder {
+    public static final int CHAPTER_GRAPHS_FIELD_NUMBER = 2;
+    public static final int CHAPTERS_FIELD_NUMBER = 3;
+    public static final int IS_END_FIELD_NUMBER = 4;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_ActResp)
+    private static final icu.lyt0628.qs.proto.msg.v1.CS_ActResp DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<CS_ActResp>
+            PARSER = new com.google.protobuf.AbstractParser<CS_ActResp>() {
+        @java.lang.Override
+        public CS_ActResp parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
         }
-    {
-      int dataSize = 0;
-      for (int i = 0; i < chapters_.size(); i++) {
-        dataSize += computeStringSizeNoTag(chapters_.getRaw(i));
-      }
-      size += dataSize;
-      size += 1 * getChaptersList().size();
-    }
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeBoolSize(4, isEnd_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
+    };
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CS_ActResp");
     }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_ActResp)) {
-      return super.equals(obj);
+
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_ActResp();
     }
-    icu.lyt0628.qs.proto.msg.v1.CS_ActResp other = (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) obj;
 
-    if (!getChapterGraphsList()
-        .equals(other.getChapterGraphsList())) return false;
-    if (!getChaptersList()
-        .equals(other.getChaptersList())) return false;
-    if (hasIsEnd() != other.hasIsEnd()) return false;
-    if (hasIsEnd()) {
-      if (getIsEnd()
-          != other.getIsEnd()) return false;
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph> chapterGraphs_;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList chapters_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+    private boolean isEnd_ = false;
+    private byte memoizedIsInitialized = -1;
+
+    // Use CS_ActResp.newBuilder() to construct.
+    private CS_ActResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
 
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
+    private CS_ActResp() {
+        chapterGraphs_ = java.util.Collections.emptyList();
+        chapters_ =
+                com.google.protobuf.LazyStringArrayList.emptyList();
     }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (getChapterGraphsCount() > 0) {
-      hash = (37 * hash) + CHAPTER_GRAPHS_FIELD_NUMBER;
-      hash = (53 * hash) + getChapterGraphsList().hashCode();
-    }
-    if (getChaptersCount() > 0) {
-      hash = (37 * hash) + CHAPTERS_FIELD_NUMBER;
-      hash = (53 * hash) + getChaptersList().hashCode();
-    }
-    if (hasIsEnd()) {
-      hash = (37 * hash) + IS_END_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsEnd());
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
 
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_ActResp prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * <pre>
-   * 因为是根据id获取子级数据，所以本身的id早就被知道了，无需返回
-   * </pre>
-   *
-   * Protobuf type {@code proto.msg.v1.CS_ActResp}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_ActResp)
-      icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_ActResp prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<CS_ActResp> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.CS_ActResp.class, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.CS_ActResp.class, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder.class);
     }
-
-    // Construct using icu.lyt0628.qs.proto.msg.v1.CS_ActResp.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      if (chapterGraphsBuilder_ == null) {
-        chapterGraphs_ = java.util.Collections.emptyList();
-      } else {
-        chapterGraphs_ = null;
-        chapterGraphsBuilder_.clear();
-      }
-      bitField0_ = (bitField0_ & ~0x00000001);
-      chapters_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      isEnd_ = false;
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_ActResp getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_ActResp build() {
-      icu.lyt0628.qs.proto.msg.v1.CS_ActResp result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_ActResp buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.CS_ActResp result = new icu.lyt0628.qs.proto.msg.v1.CS_ActResp(this);
-      buildPartialRepeatedFields(result);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.msg.v1.CS_ActResp result) {
-      if (chapterGraphsBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0)) {
-          chapterGraphs_ = java.util.Collections.unmodifiableList(chapterGraphs_);
-          bitField0_ = (bitField0_ & ~0x00000001);
-        }
-        result.chapterGraphs_ = chapterGraphs_;
-      } else {
-        result.chapterGraphs_ = chapterGraphsBuilder_.build();
-      }
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_ActResp result) {
-      int from_bitField0_ = bitField0_;
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        chapters_.makeImmutable();
-        result.chapters_ = chapters_;
-      }
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000004) != 0)) {
-        result.isEnd_ = isEnd_;
-        to_bitField0_ |= 0x00000001;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_ActResp) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_ActResp)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_ActResp other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance()) return this;
-      if (chapterGraphsBuilder_ == null) {
-        if (!other.chapterGraphs_.isEmpty()) {
-          if (chapterGraphs_.isEmpty()) {
-            chapterGraphs_ = other.chapterGraphs_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-          } else {
-            ensureChapterGraphsIsMutable();
-            chapterGraphs_.addAll(other.chapterGraphs_);
-          }
-          onChanged();
-        }
-      } else {
-        if (!other.chapterGraphs_.isEmpty()) {
-          if (chapterGraphsBuilder_.isEmpty()) {
-            chapterGraphsBuilder_.dispose();
-            chapterGraphsBuilder_ = null;
-            chapterGraphs_ = other.chapterGraphs_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-            chapterGraphsBuilder_ = 
-              com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                 internalGetChapterGraphsFieldBuilder() : null;
-          } else {
-            chapterGraphsBuilder_.addAllMessages(other.chapterGraphs_);
-          }
-        }
-      }
-      if (!other.chapters_.isEmpty()) {
-        if (chapters_.isEmpty()) {
-          chapters_ = other.chapters_;
-          bitField0_ |= 0x00000002;
-        } else {
-          ensureChaptersIsMutable();
-          chapters_.addAll(other.chapters_);
-        }
-        onChanged();
-      }
-      if (other.hasIsEnd()) {
-        setIsEnd(other.getIsEnd());
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 18: {
-              icu.lyt0628.qs.proto.msg.v1.ChapterGraph m =
-                  input.readMessage(
-                      icu.lyt0628.qs.proto.msg.v1.ChapterGraph.parser(),
-                      extensionRegistry);
-              if (chapterGraphsBuilder_ == null) {
-                ensureChapterGraphsIsMutable();
-                chapterGraphs_.add(m);
-              } else {
-                chapterGraphsBuilder_.addMessage(m);
-              }
-              break;
-            } // case 18
-            case 26: {
-              com.google.protobuf.ByteString bs = input.readBytes();
-              ensureChaptersIsMutable();
-              chapters_.add(bs);
-              break;
-            } // case 26
-            case 32: {
-              isEnd_ = input.readBool();
-              bitField0_ |= 0x00000004;
-              break;
-            } // case 32
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph> chapterGraphs_ =
-      java.util.Collections.emptyList();
-    private void ensureChapterGraphsIsMutable() {
-      if (!((bitField0_ & 0x00000001) != 0)) {
-        chapterGraphs_ = new java.util.ArrayList<icu.lyt0628.qs.proto.msg.v1.ChapterGraph>(chapterGraphs_);
-        bitField0_ |= 0x00000001;
-       }
-    }
-
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.ChapterGraph, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder> chapterGraphsBuilder_;
 
     /**
      * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
      */
+    @java.lang.Override
     public java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph> getChapterGraphsList() {
-      if (chapterGraphsBuilder_ == null) {
-        return java.util.Collections.unmodifiableList(chapterGraphs_);
-      } else {
-        return chapterGraphsBuilder_.getMessageList();
-      }
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public int getChapterGraphsCount() {
-      if (chapterGraphsBuilder_ == null) {
-        return chapterGraphs_.size();
-      } else {
-        return chapterGraphsBuilder_.getCount();
-      }
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.ChapterGraph getChapterGraphs(int index) {
-      if (chapterGraphsBuilder_ == null) {
-        return chapterGraphs_.get(index);
-      } else {
-        return chapterGraphsBuilder_.getMessage(index);
-      }
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public Builder setChapterGraphs(
-        int index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph value) {
-      if (chapterGraphsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ensureChapterGraphsIsMutable();
-        chapterGraphs_.set(index, value);
-        onChanged();
-      } else {
-        chapterGraphsBuilder_.setMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public Builder setChapterGraphs(
-        int index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder builderForValue) {
-      if (chapterGraphsBuilder_ == null) {
-        ensureChapterGraphsIsMutable();
-        chapterGraphs_.set(index, builderForValue.build());
-        onChanged();
-      } else {
-        chapterGraphsBuilder_.setMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public Builder addChapterGraphs(icu.lyt0628.qs.proto.msg.v1.ChapterGraph value) {
-      if (chapterGraphsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ensureChapterGraphsIsMutable();
-        chapterGraphs_.add(value);
-        onChanged();
-      } else {
-        chapterGraphsBuilder_.addMessage(value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public Builder addChapterGraphs(
-        int index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph value) {
-      if (chapterGraphsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        ensureChapterGraphsIsMutable();
-        chapterGraphs_.add(index, value);
-        onChanged();
-      } else {
-        chapterGraphsBuilder_.addMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public Builder addChapterGraphs(
-        icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder builderForValue) {
-      if (chapterGraphsBuilder_ == null) {
-        ensureChapterGraphsIsMutable();
-        chapterGraphs_.add(builderForValue.build());
-        onChanged();
-      } else {
-        chapterGraphsBuilder_.addMessage(builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public Builder addChapterGraphs(
-        int index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder builderForValue) {
-      if (chapterGraphsBuilder_ == null) {
-        ensureChapterGraphsIsMutable();
-        chapterGraphs_.add(index, builderForValue.build());
-        onChanged();
-      } else {
-        chapterGraphsBuilder_.addMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public Builder addAllChapterGraphs(
-        java.lang.Iterable<? extends icu.lyt0628.qs.proto.msg.v1.ChapterGraph> values) {
-      if (chapterGraphsBuilder_ == null) {
-        ensureChapterGraphsIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, chapterGraphs_);
-        onChanged();
-      } else {
-        chapterGraphsBuilder_.addAllMessages(values);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public Builder clearChapterGraphs() {
-      if (chapterGraphsBuilder_ == null) {
-        chapterGraphs_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-      } else {
-        chapterGraphsBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public Builder removeChapterGraphs(int index) {
-      if (chapterGraphsBuilder_ == null) {
-        ensureChapterGraphsIsMutable();
-        chapterGraphs_.remove(index);
-        onChanged();
-      } else {
-        chapterGraphsBuilder_.remove(index);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder getChapterGraphsBuilder(
-        int index) {
-      return internalGetChapterGraphsFieldBuilder().getBuilder(index);
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder getChapterGraphsOrBuilder(
-        int index) {
-      if (chapterGraphsBuilder_ == null) {
-        return chapterGraphs_.get(index);  } else {
-        return chapterGraphsBuilder_.getMessageOrBuilder(index);
-      }
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public java.util.List<? extends icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder> 
-         getChapterGraphsOrBuilderList() {
-      if (chapterGraphsBuilder_ != null) {
-        return chapterGraphsBuilder_.getMessageOrBuilderList();
-      } else {
-        return java.util.Collections.unmodifiableList(chapterGraphs_);
-      }
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder addChapterGraphsBuilder() {
-      return internalGetChapterGraphsFieldBuilder().addBuilder(
-          icu.lyt0628.qs.proto.msg.v1.ChapterGraph.getDefaultInstance());
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder addChapterGraphsBuilder(
-        int index) {
-      return internalGetChapterGraphsFieldBuilder().addBuilder(
-          index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.getDefaultInstance());
-    }
-    /**
-     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-     */
-    public java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder> 
-         getChapterGraphsBuilderList() {
-      return internalGetChapterGraphsFieldBuilder().getBuilderList();
-    }
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.ChapterGraph, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder> 
-        internalGetChapterGraphsFieldBuilder() {
-      if (chapterGraphsBuilder_ == null) {
-        chapterGraphsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.ChapterGraph, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder>(
-                chapterGraphs_,
-                ((bitField0_ & 0x00000001) != 0),
-                getParentForChildren(),
-                isClean());
-        chapterGraphs_ = null;
-      }
-      return chapterGraphsBuilder_;
+        return chapterGraphs_;
     }
 
-    private com.google.protobuf.LazyStringArrayList chapters_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    private void ensureChaptersIsMutable() {
-      if (!chapters_.isModifiable()) {
-        chapters_ = new com.google.protobuf.LazyStringArrayList(chapters_);
-      }
-      bitField0_ |= 0x00000002;
+    /**
+     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder>
+    getChapterGraphsOrBuilderList() {
+        return chapterGraphs_;
     }
+
+    /**
+     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+     */
+    @java.lang.Override
+    public int getChapterGraphsCount() {
+        return chapterGraphs_.size();
+    }
+
+    /**
+     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.ChapterGraph getChapterGraphs(int index) {
+        return chapterGraphs_.get(index);
+    }
+
+    /**
+     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder getChapterGraphsOrBuilder(
+            int index) {
+        return chapterGraphs_.get(index);
+    }
+
     /**
      * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+     *
      * @return A list containing the chapters.
      */
     public com.google.protobuf.ProtocolStringList
-        getChaptersList() {
-      chapters_.makeImmutable();
-      return chapters_;
+    getChaptersList() {
+        return chapters_;
     }
+
     /**
      * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+     *
      * @return The count of chapters.
      */
     public int getChaptersCount() {
-      return chapters_.size();
+        return chapters_.size();
     }
+
     /**
      * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+     *
      * @param index The index of the element to return.
      * @return The chapters at the given index.
      */
     public java.lang.String getChapters(int index) {
-      return chapters_.get(index);
+        return chapters_.get(index);
     }
+
     /**
      * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+     *
      * @param index The index of the value to return.
      * @return The bytes of the chapters at the given index.
      */
     public com.google.protobuf.ByteString
-        getChaptersBytes(int index) {
-      return chapters_.getByteString(index);
-    }
-    /**
-     * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-     * @param index The index to set the value at.
-     * @param value The chapters to set.
-     * @return This builder for chaining.
-     */
-    public Builder setChapters(
-        int index, java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureChaptersIsMutable();
-      chapters_.set(index, value);
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-     * @param value The chapters to add.
-     * @return This builder for chaining.
-     */
-    public Builder addChapters(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureChaptersIsMutable();
-      chapters_.add(value);
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-     * @param values The chapters to add.
-     * @return This builder for chaining.
-     */
-    public Builder addAllChapters(
-        java.lang.Iterable<java.lang.String> values) {
-      ensureChaptersIsMutable();
-      com.google.protobuf.AbstractMessageLite.Builder.addAll(
-          values, chapters_);
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearChapters() {
-      chapters_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-      bitField0_ = (bitField0_ & ~0x00000002);;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-     * @param value The bytes of the chapters to add.
-     * @return This builder for chaining.
-     */
-    public Builder addChaptersBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureChaptersIsMutable();
-      chapters_.add(value);
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
+    getChaptersBytes(int index) {
+        return chapters_.getByteString(index);
     }
 
-    private boolean isEnd_ ;
     /**
      * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
+     *
      * @return Whether the isEnd field is set.
      */
     @java.lang.Override
     public boolean hasIsEnd() {
-      return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
     }
+
     /**
      * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
+     *
      * @return The isEnd.
      */
     @java.lang.Override
     public boolean getIsEnd() {
-      return isEnd_;
-    }
-    /**
-     * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
-     * @param value The isEnd to set.
-     * @return This builder for chaining.
-     */
-    public Builder setIsEnd(boolean value) {
-
-      isEnd_ = value;
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearIsEnd() {
-      bitField0_ = (bitField0_ & ~0x00000004);
-      isEnd_ = false;
-      onChanged();
-      return this;
+        return isEnd_;
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_ActResp)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_ActResp)
-  private static final icu.lyt0628.qs.proto.msg.v1.CS_ActResp DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_ActResp();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_ActResp getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<CS_ActResp>
-      PARSER = new com.google.protobuf.AbstractParser<CS_ActResp>() {
     @java.lang.Override
-    public CS_ActResp parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
-  };
 
-  public static com.google.protobuf.Parser<CS_ActResp> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        for (int i = 0; i < chapterGraphs_.size(); i++) {
+            output.writeMessage(2, chapterGraphs_.get(i));
+        }
+        for (int i = 0; i < chapters_.size(); i++) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 3, chapters_.getRaw(i));
+        }
+        if (((bitField0_ & 0x00000001) != 0)) {
+            output.writeBool(4, isEnd_);
+        }
+        getUnknownFields().writeTo(output);
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<CS_ActResp> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_ActResp getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        size = 0;
+
+        {
+            final int count = chapterGraphs_.size();
+            for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                        .computeMessageSizeNoTag(chapterGraphs_.get(i));
+            }
+            size += 1 * count;
+        }
+        {
+            int dataSize = 0;
+            for (int i = 0; i < chapters_.size(); i++) {
+                dataSize += computeStringSizeNoTag(chapters_.getRaw(i));
+            }
+            size += dataSize;
+            size += 1 * getChaptersList().size();
+        }
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeBoolSize(4, isEnd_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_ActResp)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.CS_ActResp other = (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) obj;
+
+        if (!getChapterGraphsList()
+                .equals(other.getChapterGraphsList())) return false;
+        if (!getChaptersList()
+                .equals(other.getChaptersList())) return false;
+        if (hasIsEnd() != other.hasIsEnd()) return false;
+        if (hasIsEnd()) {
+            if (getIsEnd()
+                    != other.getIsEnd()) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getChapterGraphsCount() > 0) {
+            hash = (37 * hash) + CHAPTER_GRAPHS_FIELD_NUMBER;
+            hash = (53 * hash) + getChapterGraphsList().hashCode();
+        }
+        if (getChaptersCount() > 0) {
+            hash = (37 * hash) + CHAPTERS_FIELD_NUMBER;
+            hash = (53 * hash) + getChaptersList().hashCode();
+        }
+        if (hasIsEnd()) {
+            hash = (37 * hash) + IS_END_FIELD_NUMBER;
+            hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+                    getIsEnd());
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CS_ActResp> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.CS_ActResp getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * <pre>
+     * 因为是根据id获取子级数据，所以本身的id早就被知道了，无需返回
+     * </pre>
+     * <p>
+     * Protobuf type {@code proto.msg.v1.CS_ActResp}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_ActResp)
+            icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder {
+        private int bitField0_;
+        private java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph> chapterGraphs_ =
+                java.util.Collections.emptyList();
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.ChapterGraph, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder> chapterGraphsBuilder_;
+        private com.google.protobuf.LazyStringArrayList chapters_ =
+                com.google.protobuf.LazyStringArrayList.emptyList();
+        private boolean isEnd_;
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.CS_ActResp.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.CS_ActResp.class, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            if (chapterGraphsBuilder_ == null) {
+                chapterGraphs_ = java.util.Collections.emptyList();
+            } else {
+                chapterGraphs_ = null;
+                chapterGraphsBuilder_.clear();
+            }
+            bitField0_ = (bitField0_ & ~0x00000001);
+            chapters_ =
+                    com.google.protobuf.LazyStringArrayList.emptyList();
+            isEnd_ = false;
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CsActRespProto.internal_static_proto_msg_v1_CS_ActResp_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ActResp getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ActResp build() {
+            icu.lyt0628.qs.proto.msg.v1.CS_ActResp result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ActResp buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.CS_ActResp result = new icu.lyt0628.qs.proto.msg.v1.CS_ActResp(this);
+            buildPartialRepeatedFields(result);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.msg.v1.CS_ActResp result) {
+            if (chapterGraphsBuilder_ == null) {
+                if (((bitField0_ & 0x00000001) != 0)) {
+                    chapterGraphs_ = java.util.Collections.unmodifiableList(chapterGraphs_);
+                    bitField0_ = (bitField0_ & ~0x00000001);
+                }
+                result.chapterGraphs_ = chapterGraphs_;
+            } else {
+                result.chapterGraphs_ = chapterGraphsBuilder_.build();
+            }
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_ActResp result) {
+            int from_bitField0_ = bitField0_;
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                chapters_.makeImmutable();
+                result.chapters_ = chapters_;
+            }
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000004) != 0)) {
+                result.isEnd_ = isEnd_;
+                to_bitField0_ |= 0x00000001;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_ActResp) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_ActResp) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_ActResp other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance()) return this;
+            if (chapterGraphsBuilder_ == null) {
+                if (!other.chapterGraphs_.isEmpty()) {
+                    if (chapterGraphs_.isEmpty()) {
+                        chapterGraphs_ = other.chapterGraphs_;
+                        bitField0_ = (bitField0_ & ~0x00000001);
+                    } else {
+                        ensureChapterGraphsIsMutable();
+                        chapterGraphs_.addAll(other.chapterGraphs_);
+                    }
+                    onChanged();
+                }
+            } else {
+                if (!other.chapterGraphs_.isEmpty()) {
+                    if (chapterGraphsBuilder_.isEmpty()) {
+                        chapterGraphsBuilder_.dispose();
+                        chapterGraphsBuilder_ = null;
+                        chapterGraphs_ = other.chapterGraphs_;
+                        bitField0_ = (bitField0_ & ~0x00000001);
+                        chapterGraphsBuilder_ =
+                                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                                        internalGetChapterGraphsFieldBuilder() : null;
+                    } else {
+                        chapterGraphsBuilder_.addAllMessages(other.chapterGraphs_);
+                    }
+                }
+            }
+            if (!other.chapters_.isEmpty()) {
+                if (chapters_.isEmpty()) {
+                    chapters_ = other.chapters_;
+                    bitField0_ |= 0x00000002;
+                } else {
+                    ensureChaptersIsMutable();
+                    chapters_.addAll(other.chapters_);
+                }
+                onChanged();
+            }
+            if (other.hasIsEnd()) {
+                setIsEnd(other.getIsEnd());
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 18: {
+                            icu.lyt0628.qs.proto.msg.v1.ChapterGraph m =
+                                    input.readMessage(
+                                            icu.lyt0628.qs.proto.msg.v1.ChapterGraph.parser(),
+                                            extensionRegistry);
+                            if (chapterGraphsBuilder_ == null) {
+                                ensureChapterGraphsIsMutable();
+                                chapterGraphs_.add(m);
+                            } else {
+                                chapterGraphsBuilder_.addMessage(m);
+                            }
+                            break;
+                        } // case 18
+                        case 26: {
+                            com.google.protobuf.ByteString bs = input.readBytes();
+                            ensureChaptersIsMutable();
+                            chapters_.add(bs);
+                            break;
+                        } // case 26
+                        case 32: {
+                            isEnd_ = input.readBool();
+                            bitField0_ |= 0x00000004;
+                            break;
+                        } // case 32
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        private void ensureChapterGraphsIsMutable() {
+            if (!((bitField0_ & 0x00000001) != 0)) {
+                chapterGraphs_ = new java.util.ArrayList<icu.lyt0628.qs.proto.msg.v1.ChapterGraph>(chapterGraphs_);
+                bitField0_ |= 0x00000001;
+            }
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph> getChapterGraphsList() {
+            if (chapterGraphsBuilder_ == null) {
+                return java.util.Collections.unmodifiableList(chapterGraphs_);
+            } else {
+                return chapterGraphsBuilder_.getMessageList();
+            }
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public int getChapterGraphsCount() {
+            if (chapterGraphsBuilder_ == null) {
+                return chapterGraphs_.size();
+            } else {
+                return chapterGraphsBuilder_.getCount();
+            }
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.ChapterGraph getChapterGraphs(int index) {
+            if (chapterGraphsBuilder_ == null) {
+                return chapterGraphs_.get(index);
+            } else {
+                return chapterGraphsBuilder_.getMessage(index);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public Builder setChapterGraphs(
+                int index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph value) {
+            if (chapterGraphsBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensureChapterGraphsIsMutable();
+                chapterGraphs_.set(index, value);
+                onChanged();
+            } else {
+                chapterGraphsBuilder_.setMessage(index, value);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public Builder setChapterGraphs(
+                int index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder builderForValue) {
+            if (chapterGraphsBuilder_ == null) {
+                ensureChapterGraphsIsMutable();
+                chapterGraphs_.set(index, builderForValue.build());
+                onChanged();
+            } else {
+                chapterGraphsBuilder_.setMessage(index, builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public Builder addChapterGraphs(icu.lyt0628.qs.proto.msg.v1.ChapterGraph value) {
+            if (chapterGraphsBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensureChapterGraphsIsMutable();
+                chapterGraphs_.add(value);
+                onChanged();
+            } else {
+                chapterGraphsBuilder_.addMessage(value);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public Builder addChapterGraphs(
+                int index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph value) {
+            if (chapterGraphsBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensureChapterGraphsIsMutable();
+                chapterGraphs_.add(index, value);
+                onChanged();
+            } else {
+                chapterGraphsBuilder_.addMessage(index, value);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public Builder addChapterGraphs(
+                icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder builderForValue) {
+            if (chapterGraphsBuilder_ == null) {
+                ensureChapterGraphsIsMutable();
+                chapterGraphs_.add(builderForValue.build());
+                onChanged();
+            } else {
+                chapterGraphsBuilder_.addMessage(builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public Builder addChapterGraphs(
+                int index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder builderForValue) {
+            if (chapterGraphsBuilder_ == null) {
+                ensureChapterGraphsIsMutable();
+                chapterGraphs_.add(index, builderForValue.build());
+                onChanged();
+            } else {
+                chapterGraphsBuilder_.addMessage(index, builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public Builder addAllChapterGraphs(
+                java.lang.Iterable<? extends icu.lyt0628.qs.proto.msg.v1.ChapterGraph> values) {
+            if (chapterGraphsBuilder_ == null) {
+                ensureChapterGraphsIsMutable();
+                com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                        values, chapterGraphs_);
+                onChanged();
+            } else {
+                chapterGraphsBuilder_.addAllMessages(values);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public Builder clearChapterGraphs() {
+            if (chapterGraphsBuilder_ == null) {
+                chapterGraphs_ = java.util.Collections.emptyList();
+                bitField0_ = (bitField0_ & ~0x00000001);
+                onChanged();
+            } else {
+                chapterGraphsBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public Builder removeChapterGraphs(int index) {
+            if (chapterGraphsBuilder_ == null) {
+                ensureChapterGraphsIsMutable();
+                chapterGraphs_.remove(index);
+                onChanged();
+            } else {
+                chapterGraphsBuilder_.remove(index);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder getChapterGraphsBuilder(
+                int index) {
+            return internalGetChapterGraphsFieldBuilder().getBuilder(index);
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder getChapterGraphsOrBuilder(
+                int index) {
+            if (chapterGraphsBuilder_ == null) {
+                return chapterGraphs_.get(index);
+            } else {
+                return chapterGraphsBuilder_.getMessageOrBuilder(index);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public java.util.List<? extends icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder>
+        getChapterGraphsOrBuilderList() {
+            if (chapterGraphsBuilder_ != null) {
+                return chapterGraphsBuilder_.getMessageOrBuilderList();
+            } else {
+                return java.util.Collections.unmodifiableList(chapterGraphs_);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder addChapterGraphsBuilder() {
+            return internalGetChapterGraphsFieldBuilder().addBuilder(
+                    icu.lyt0628.qs.proto.msg.v1.ChapterGraph.getDefaultInstance());
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder addChapterGraphsBuilder(
+                int index) {
+            return internalGetChapterGraphsFieldBuilder().addBuilder(
+                    index, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.getDefaultInstance());
+        }
+
+        /**
+         * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder>
+        getChapterGraphsBuilderList() {
+            return internalGetChapterGraphsFieldBuilder().getBuilderList();
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.ChapterGraph, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder>
+        internalGetChapterGraphsFieldBuilder() {
+            if (chapterGraphsBuilder_ == null) {
+                chapterGraphsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.ChapterGraph, icu.lyt0628.qs.proto.msg.v1.ChapterGraph.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder>(
+                        chapterGraphs_,
+                        ((bitField0_ & 0x00000001) != 0),
+                        getParentForChildren(),
+                        isClean());
+                chapterGraphs_ = null;
+            }
+            return chapterGraphsBuilder_;
+        }
+
+        private void ensureChaptersIsMutable() {
+            if (!chapters_.isModifiable()) {
+                chapters_ = new com.google.protobuf.LazyStringArrayList(chapters_);
+            }
+            bitField0_ |= 0x00000002;
+        }
+
+        /**
+         * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+         *
+         * @return A list containing the chapters.
+         */
+        public com.google.protobuf.ProtocolStringList
+        getChaptersList() {
+            chapters_.makeImmutable();
+            return chapters_;
+        }
+
+        /**
+         * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+         *
+         * @return The count of chapters.
+         */
+        public int getChaptersCount() {
+            return chapters_.size();
+        }
+
+        /**
+         * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+         *
+         * @param index The index of the element to return.
+         * @return The chapters at the given index.
+         */
+        public java.lang.String getChapters(int index) {
+            return chapters_.get(index);
+        }
+
+        /**
+         * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+         *
+         * @param index The index of the value to return.
+         * @return The bytes of the chapters at the given index.
+         */
+        public com.google.protobuf.ByteString
+        getChaptersBytes(int index) {
+            return chapters_.getByteString(index);
+        }
+
+        /**
+         * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+         *
+         * @param index The index to set the value at.
+         * @param value The chapters to set.
+         * @return This builder for chaining.
+         */
+        public Builder setChapters(
+                int index, java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureChaptersIsMutable();
+            chapters_.set(index, value);
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+         *
+         * @param value The chapters to add.
+         * @return This builder for chaining.
+         */
+        public Builder addChapters(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureChaptersIsMutable();
+            chapters_.add(value);
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+         *
+         * @param values The chapters to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllChapters(
+                java.lang.Iterable<java.lang.String> values) {
+            ensureChaptersIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                    values, chapters_);
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearChapters() {
+            chapters_ =
+                    com.google.protobuf.LazyStringArrayList.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            ;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+         *
+         * @param value The bytes of the chapters to add.
+         * @return This builder for chaining.
+         */
+        public Builder addChaptersBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureChaptersIsMutable();
+            chapters_.add(value);
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
+         *
+         * @return Whether the isEnd field is set.
+         */
+        @java.lang.Override
+        public boolean hasIsEnd() {
+            return ((bitField0_ & 0x00000004) != 0);
+        }
+
+        /**
+         * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
+         *
+         * @return The isEnd.
+         */
+        @java.lang.Override
+        public boolean getIsEnd() {
+            return isEnd_;
+        }
+
+        /**
+         * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
+         *
+         * @param value The isEnd to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsEnd(boolean value) {
+
+            isEnd_ = value;
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearIsEnd() {
+            bitField0_ = (bitField0_ & ~0x00000004);
+            isEnd_ = false;
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_ActResp)
+    }
 
 }
 

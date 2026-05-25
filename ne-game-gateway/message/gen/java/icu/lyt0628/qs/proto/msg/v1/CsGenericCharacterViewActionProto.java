@@ -7,70 +7,74 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class CsGenericCharacterViewActionProto extends com.google.protobuf.GeneratedFile {
-  private CsGenericCharacterViewActionProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CsGenericCharacterViewActionProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_CS_GenericCharacterViewAction_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_CS_GenericCharacterViewAction_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_CS_GenericCharacterViewAction_fieldAccessorTable;
+            internal_static_proto_msg_v1_CS_GenericCharacterViewAction_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n-msg/v1/cs_generic_character_view_actio" +
-      "n.proto\022\014proto.msg.v1\0326model/character/v" +
-      "1/generic_character_view_action.proto\032\036m" +
-      "odel/physics/v1/vector2.proto\"\337\001\n\035CS_Gen" +
-      "ericCharacterViewAction\022\033\n\tentity_id\030\001 \001" +
-      "(\tR\010entityId\022L\n\006action\030\002 \001(\01624.proto.mod" +
-      "el.character.v1.GenericCharacterViewActi" +
-      "onR\006action\022H\n\016move_direction\030\036 \001(\0132\037.pro" +
-      "to.model.physics.v1.Vector2H\000R\rmoveDirec" +
-      "tionB\t\n\007payloadB\230\001\n\033icu.lyt0628.qs.proto" +
-      ".msg.v1B!CsGenericCharacterViewActionPro" +
-      "toP\001\242\002\003PMX\252\002\022QS.IO.Proto.Msg.V1\312\002\014Proto\\" +
-      "Msg\\V1\342\002\030Proto\\Msg\\V1\\GPBMetadata\352\002\016Prot" +
-      "o::Msg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewActionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.physics.v1.Vector2Proto.getDescriptor(),
-        });
-    internal_static_proto_msg_v1_CS_GenericCharacterViewAction_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_CS_GenericCharacterViewAction_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_CS_GenericCharacterViewAction_descriptor,
-        new java.lang.String[] { "EntityId", "Action", "MoveDirection", "Payload", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewActionProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.physics.v1.Vector2Proto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CsGenericCharacterViewActionProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n-msg/v1/cs_generic_character_view_actio" +
+                        "n.proto\022\014proto.msg.v1\0326model/character/v" +
+                        "1/generic_character_view_action.proto\032\036m" +
+                        "odel/physics/v1/vector2.proto\"\337\001\n\035CS_Gen" +
+                        "ericCharacterViewAction\022\033\n\tentity_id\030\001 \001" +
+                        "(\tR\010entityId\022L\n\006action\030\002 \001(\01624.proto.mod" +
+                        "el.character.v1.GenericCharacterViewActi" +
+                        "onR\006action\022H\n\016move_direction\030\036 \001(\0132\037.pro" +
+                        "to.model.physics.v1.Vector2H\000R\rmoveDirec" +
+                        "tionB\t\n\007payloadB\230\001\n\033icu.lyt0628.qs.proto" +
+                        ".msg.v1B!CsGenericCharacterViewActionPro" +
+                        "toP\001\242\002\003PMX\252\002\022QS.IO.Proto.Msg.V1\312\002\014Proto\\" +
+                        "Msg\\V1\342\002\030Proto\\Msg\\V1\\GPBMetadata\352\002\016Prot" +
+                        "o::Msg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewActionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.physics.v1.Vector2Proto.getDescriptor(),
+                        });
+        internal_static_proto_msg_v1_CS_GenericCharacterViewAction_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_CS_GenericCharacterViewAction_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_CS_GenericCharacterViewAction_descriptor,
+                new java.lang.String[]{"EntityId", "Action", "MoveDirection", "Payload",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewActionProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.physics.v1.Vector2Proto.getDescriptor();
+    }
+    private CsGenericCharacterViewActionProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

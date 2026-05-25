@@ -6,12 +6,12 @@ import org.junit.jupiter.api.Test;
 class TerrainTest {
 
     @BeforeEach
-    void setup(){
+    void setup() {
 
     }
 
     @Test
-    void Test(){
+    void Test() {
 
     }
 }

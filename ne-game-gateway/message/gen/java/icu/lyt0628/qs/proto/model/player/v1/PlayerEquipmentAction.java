@@ -10,214 +10,224 @@ package icu.lyt0628.qs.proto.model.player.v1;
  */
 @com.google.protobuf.Generated
 public enum PlayerEquipmentAction
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <code>PLAYER_EQUIPMENT_ACTION_UNSPECIFIED = 0;</code>
-   */
-  PLAYER_EQUIPMENT_ACTION_UNSPECIFIED(0),
-  /**
-   * <pre>
-   * 设置武器槽位
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT = 1;</code>
-   */
-  PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT(1),
-  /**
-   * <pre>
-   * 设置道具槽位
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT = 2;</code>
-   */
-  PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT(2),
-  /**
-   * <pre>
-   * 设置防具槽位
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT = 3;</code>
-   */
-  PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT(3),
-  /**
-   * <pre>
-   * 装备武器
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON = 4;</code>
-   */
-  PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON(4),
-  /**
-   * <pre>
-   * 卸装武器
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON = 5;</code>
-   */
-  PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON(5),
-  /**
-   * <pre>
-   * 武器切换
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON = 6;</code>
-   */
-  PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON(6),
-  /**
-   * <pre>
-   * 使用道具
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_USE_PROP = 7;</code>
-   */
-  PLAYER_EQUIPMENT_ACTION_USE_PROP(7),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>PLAYER_EQUIPMENT_ACTION_UNSPECIFIED = 0;</code>
+     */
+    PLAYER_EQUIPMENT_ACTION_UNSPECIFIED(0),
+    /**
+     * <pre>
+     * 设置武器槽位
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT = 1;</code>
+     */
+    PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT(1),
+    /**
+     * <pre>
+     * 设置道具槽位
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT = 2;</code>
+     */
+    PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT(2),
+    /**
+     * <pre>
+     * 设置防具槽位
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT = 3;</code>
+     */
+    PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT(3),
+    /**
+     * <pre>
+     * 装备武器
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON = 4;</code>
+     */
+    PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON(4),
+    /**
+     * <pre>
+     * 卸装武器
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON = 5;</code>
+     */
+    PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON(5),
+    /**
+     * <pre>
+     * 武器切换
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON = 6;</code>
+     */
+    PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON(6),
+    /**
+     * <pre>
+     * 使用道具
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_USE_PROP = 7;</code>
+     */
+    PLAYER_EQUIPMENT_ACTION_USE_PROP(7),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "PlayerEquipmentAction");
-  }
-  /**
-   * <code>PLAYER_EQUIPMENT_ACTION_UNSPECIFIED = 0;</code>
-   */
-  public static final int PLAYER_EQUIPMENT_ACTION_UNSPECIFIED_VALUE = 0;
-  /**
-   * <pre>
-   * 设置武器槽位
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT = 1;</code>
-   */
-  public static final int PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT_VALUE = 1;
-  /**
-   * <pre>
-   * 设置道具槽位
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT = 2;</code>
-   */
-  public static final int PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT_VALUE = 2;
-  /**
-   * <pre>
-   * 设置防具槽位
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT = 3;</code>
-   */
-  public static final int PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT_VALUE = 3;
-  /**
-   * <pre>
-   * 装备武器
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON = 4;</code>
-   */
-  public static final int PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON_VALUE = 4;
-  /**
-   * <pre>
-   * 卸装武器
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON = 5;</code>
-   */
-  public static final int PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON_VALUE = 5;
-  /**
-   * <pre>
-   * 武器切换
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON = 6;</code>
-   */
-  public static final int PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON_VALUE = 6;
-  /**
-   * <pre>
-   * 使用道具
-   * </pre>
-   *
-   * <code>PLAYER_EQUIPMENT_ACTION_USE_PROP = 7;</code>
-   */
-  public static final int PLAYER_EQUIPMENT_ACTION_USE_PROP_VALUE = 7;
+    /**
+     * <code>PLAYER_EQUIPMENT_ACTION_UNSPECIFIED = 0;</code>
+     */
+    public static final int PLAYER_EQUIPMENT_ACTION_UNSPECIFIED_VALUE = 0;
+    /**
+     * <pre>
+     * 设置武器槽位
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT = 1;</code>
+     */
+    public static final int PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT_VALUE = 1;
+    /**
+     * <pre>
+     * 设置道具槽位
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT = 2;</code>
+     */
+    public static final int PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT_VALUE = 2;
+    /**
+     * <pre>
+     * 设置防具槽位
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT = 3;</code>
+     */
+    public static final int PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT_VALUE = 3;
+    /**
+     * <pre>
+     * 装备武器
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON = 4;</code>
+     */
+    public static final int PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON_VALUE = 4;
+    /**
+     * <pre>
+     * 卸装武器
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON = 5;</code>
+     */
+    public static final int PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON_VALUE = 5;
+    /**
+     * <pre>
+     * 武器切换
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON = 6;</code>
+     */
+    public static final int PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON_VALUE = 6;
+    /**
+     * <pre>
+     * 使用道具
+     * </pre>
+     *
+     * <code>PLAYER_EQUIPMENT_ACTION_USE_PROP = 7;</code>
+     */
+    public static final int PLAYER_EQUIPMENT_ACTION_USE_PROP_VALUE = 7;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            PlayerEquipmentAction> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<PlayerEquipmentAction>() {
+                public PlayerEquipmentAction findValueByNumber(int number) {
+                    return PlayerEquipmentAction.forNumber(number);
+                }
+            };
+    private static final PlayerEquipmentAction[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static PlayerEquipmentAction valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static PlayerEquipmentAction forNumber(int value) {
-    switch (value) {
-      case 0: return PLAYER_EQUIPMENT_ACTION_UNSPECIFIED;
-      case 1: return PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT;
-      case 2: return PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT;
-      case 3: return PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT;
-      case 4: return PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON;
-      case 5: return PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON;
-      case 6: return PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON;
-      case 7: return PLAYER_EQUIPMENT_ACTION_USE_PROP;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "PlayerEquipmentAction");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<PlayerEquipmentAction>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      PlayerEquipmentAction> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<PlayerEquipmentAction>() {
-          public PlayerEquipmentAction findValueByNumber(int number) {
-            return PlayerEquipmentAction.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerEquipmentActionProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final PlayerEquipmentAction[] VALUES = values();
-
-  public static PlayerEquipmentAction valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private PlayerEquipmentAction(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static PlayerEquipmentAction valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private PlayerEquipmentAction(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static PlayerEquipmentAction forNumber(int value) {
+        switch (value) {
+            case 0:
+                return PLAYER_EQUIPMENT_ACTION_UNSPECIFIED;
+            case 1:
+                return PLAYER_EQUIPMENT_ACTION_SET_WEAPON_SLOT;
+            case 2:
+                return PLAYER_EQUIPMENT_ACTION_SET_PROP_SLOT;
+            case 3:
+                return PLAYER_EQUIPMENT_ACTION_SET_ARMOR_SLOT;
+            case 4:
+                return PLAYER_EQUIPMENT_ACTION_EQUIP_WEAPON;
+            case 5:
+                return PLAYER_EQUIPMENT_ACTION_UNEQUIP_WEAPON;
+            case 6:
+                return PLAYER_EQUIPMENT_ACTION_SWITCH_WEAPON;
+            case 7:
+                return PLAYER_EQUIPMENT_ACTION_USE_PROP;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.player.v1.PlayerEquipmentAction)
+    public static com.google.protobuf.Internal.EnumLiteMap<PlayerEquipmentAction>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.player.v1.PlayerEquipmentActionProto.getDescriptor().getEnumType(0);
+    }
+
+    public static PlayerEquipmentAction valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.player.v1.PlayerEquipmentAction)
 }
 

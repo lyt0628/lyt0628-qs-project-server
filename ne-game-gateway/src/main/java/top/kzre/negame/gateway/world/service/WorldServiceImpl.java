@@ -12,12 +12,12 @@ import top.kzre.negame.gateway.util.GameStateMachineHolder;
 import java.util.Objects;
 
 @Service
-public class WorldServiceImpl implements WorldService{
+public class WorldServiceImpl implements WorldService {
 
     @Override
     public Mono<Void> enterWorld(Entity client) {
         Objects.requireNonNull(client, "client cannot be null.");
-        return Mono.defer(()->{
+        return Mono.defer(() -> {
             GameStateMachineHolder stateMachineHolder = client.requireComponent(GameStateMachineHolder.class);
             StateMachine<ClientState, ClientEvent> stateMachine = stateMachineHolder.getStateMachine();
 

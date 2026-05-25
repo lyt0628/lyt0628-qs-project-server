@@ -12,7 +12,7 @@ import org.springframework.stereotype.Component;
 @Slf4j
 @Component
 @Scope("prototype")
-public class CharacterLocomotionAnimationOnlyView implements BehaviourView{
+public class CharacterLocomotionAnimationOnlyView implements BehaviourView {
     @Override
     public void onBuildCharacter(CharacterCreationContext ctx) throws Exception {
 

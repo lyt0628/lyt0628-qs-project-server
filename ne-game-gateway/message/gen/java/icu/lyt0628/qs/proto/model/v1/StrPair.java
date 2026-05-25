@@ -10,685 +10,747 @@ package icu.lyt0628.qs.proto.model.v1;
  */
 @com.google.protobuf.Generated
 public final class StrPair extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.model.v1.StrPair)
-    StrPairOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "StrPair");
-  }
-  // Use StrPair.newBuilder() to construct.
-  private StrPair(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private StrPair() {
-    first_ = "";
-    second_ = "";
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.model.v1.StrPair)
+        StrPairOrBuilder {
+    public static final int FIRST_FIELD_NUMBER = 1;
+    public static final int SECOND_FIELD_NUMBER = 2;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.model.v1.StrPair)
+    private static final icu.lyt0628.qs.proto.model.v1.StrPair DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<StrPair>
+            PARSER = new com.google.protobuf.AbstractParser<StrPair>() {
+        @java.lang.Override
+        public StrPair parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.model.v1.StrPair.class, icu.lyt0628.qs.proto.model.v1.StrPair.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int FIRST_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object first_ = "";
-  /**
-   * <code>optional string first = 1 [json_name = "first"];</code>
-   * @return Whether the first field is set.
-   */
-  @java.lang.Override
-  public boolean hasFirst() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <code>optional string first = 1 [json_name = "first"];</code>
-   * @return The first.
-   */
-  @java.lang.Override
-  public java.lang.String getFirst() {
-    java.lang.Object ref = first_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        first_ = s;
-      }
-      return s;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "StrPair");
     }
-  }
-  /**
-   * <code>optional string first = 1 [json_name = "first"];</code>
-   * @return The bytes for first.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getFirstBytes() {
-    java.lang.Object ref = first_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      first_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
 
-  public static final int SECOND_FIELD_NUMBER = 2;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object second_ = "";
-  /**
-   * <code>optional string second = 2 [json_name = "second"];</code>
-   * @return Whether the second field is set.
-   */
-  @java.lang.Override
-  public boolean hasSecond() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <code>optional string second = 2 [json_name = "second"];</code>
-   * @return The second.
-   */
-  @java.lang.Override
-  public java.lang.String getSecond() {
-    java.lang.Object ref = second_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        second_ = s;
-      }
-      return s;
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.v1.StrPair();
     }
-  }
-  /**
-   * <code>optional string second = 2 [json_name = "second"];</code>
-   * @return The bytes for second.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getSecondBytes() {
-    java.lang.Object ref = second_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      second_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
+
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object first_ = "";
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object second_ = "";
+    private byte memoizedIsInitialized = -1;
+
+    // Use StrPair.newBuilder() to construct.
+    private StrPair(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-  }
 
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, first_);
+    private StrPair() {
+        first_ = "";
+        second_ = "";
     }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 2, second_);
-    }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(1, first_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(2, second_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.model.v1.StrPair)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.model.v1.StrPair other = (icu.lyt0628.qs.proto.model.v1.StrPair) obj;
-
-    if (hasFirst() != other.hasFirst()) return false;
-    if (hasFirst()) {
-      if (!getFirst()
-          .equals(other.getFirst())) return false;
-    }
-    if (hasSecond() != other.hasSecond()) return false;
-    if (hasSecond()) {
-      if (!getSecond()
-          .equals(other.getSecond())) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasFirst()) {
-      hash = (37 * hash) + FIRST_FIELD_NUMBER;
-      hash = (53 * hash) + getFirst().hashCode();
-    }
-    if (hasSecond()) {
-      hash = (37 * hash) + SECOND_FIELD_NUMBER;
-      hash = (53 * hash) + getSecond().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.model.v1.StrPair prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.model.v1.StrPair}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.model.v1.StrPair)
-      icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.model.v1.StrPair prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.model.v1.StrPair getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<StrPair> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.model.v1.StrPair.class, icu.lyt0628.qs.proto.model.v1.StrPair.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.model.v1.StrPair.class, icu.lyt0628.qs.proto.model.v1.StrPair.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.model.v1.StrPair.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
+    /**
+     * <code>optional string first = 1 [json_name = "first"];</code>
+     *
+     * @return Whether the first field is set.
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      first_ = "";
-      second_ = "";
-      return this;
+    public boolean hasFirst() {
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
+    /**
+     * <code>optional string first = 1 [json_name = "first"];</code>
+     *
+     * @return The first.
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_descriptor;
+    public java.lang.String getFirst() {
+        java.lang.Object ref = first_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                first_ = s;
+            }
+            return s;
+        }
     }
 
+    /**
+     * <code>optional string first = 1 [json_name = "first"];</code>
+     *
+     * @return The bytes for first.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.model.v1.StrPair getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.model.v1.StrPair.getDefaultInstance();
+    public com.google.protobuf.ByteString
+    getFirstBytes() {
+        java.lang.Object ref = first_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            first_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
+    /**
+     * <code>optional string second = 2 [json_name = "second"];</code>
+     *
+     * @return Whether the second field is set.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.model.v1.StrPair build() {
-      icu.lyt0628.qs.proto.model.v1.StrPair result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
+    public boolean hasSecond() {
+        return ((bitField0_ & 0x00000002) != 0);
     }
 
+    /**
+     * <code>optional string second = 2 [json_name = "second"];</code>
+     *
+     * @return The second.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.model.v1.StrPair buildPartial() {
-      icu.lyt0628.qs.proto.model.v1.StrPair result = new icu.lyt0628.qs.proto.model.v1.StrPair(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
+    public java.lang.String getSecond() {
+        java.lang.Object ref = second_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                second_ = s;
+            }
+            return s;
+        }
     }
 
-    private void buildPartial0(icu.lyt0628.qs.proto.model.v1.StrPair result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.first_ = first_;
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.second_ = second_;
-        to_bitField0_ |= 0x00000002;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
+    /**
+     * <code>optional string second = 2 [json_name = "second"];</code>
+     *
+     * @return The bytes for second.
+     */
     @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.model.v1.StrPair) {
-        return mergeFrom((icu.lyt0628.qs.proto.model.v1.StrPair)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.model.v1.StrPair other) {
-      if (other == icu.lyt0628.qs.proto.model.v1.StrPair.getDefaultInstance()) return this;
-      if (other.hasFirst()) {
-        first_ = other.first_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      if (other.hasSecond()) {
-        second_ = other.second_;
-        bitField0_ |= 0x00000002;
-        onChanged();
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    public com.google.protobuf.ByteString
+    getSecondBytes() {
+        java.lang.Object ref = second_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            second_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      return true;
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
 
     @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              first_ = input.readBytes();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 18: {
-              second_ = input.readBytes();
-              bitField0_ |= 0x00000002;
-              break;
-            } // case 18
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object first_ = "";
-    /**
-     * <code>optional string first = 1 [json_name = "first"];</code>
-     * @return Whether the first field is set.
-     */
-    public boolean hasFirst() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>optional string first = 1 [json_name = "first"];</code>
-     * @return The first.
-     */
-    public java.lang.String getFirst() {
-      java.lang.Object ref = first_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          first_ = s;
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, first_);
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 2, second_);
+        }
+        getUnknownFields().writeTo(output);
     }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(1, first_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(2, second_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.model.v1.StrPair)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.model.v1.StrPair other = (icu.lyt0628.qs.proto.model.v1.StrPair) obj;
+
+        if (hasFirst() != other.hasFirst()) return false;
+        if (hasFirst()) {
+            if (!getFirst()
+                    .equals(other.getFirst())) return false;
+        }
+        if (hasSecond() != other.hasSecond()) return false;
+        if (hasSecond()) {
+            if (!getSecond()
+                    .equals(other.getSecond())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasFirst()) {
+            hash = (37 * hash) + FIRST_FIELD_NUMBER;
+            hash = (53 * hash) + getFirst().hashCode();
+        }
+        if (hasSecond()) {
+            hash = (37 * hash) + SECOND_FIELD_NUMBER;
+            hash = (53 * hash) + getSecond().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<StrPair> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.v1.StrPair getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
     /**
-     * <code>optional string first = 1 [json_name = "first"];</code>
-     * @return The bytes for first.
+     * Protobuf type {@code proto.model.v1.StrPair}
      */
-    public com.google.protobuf.ByteString
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.model.v1.StrPair)
+            icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder {
+        private int bitField0_;
+        private java.lang.Object first_ = "";
+        private java.lang.Object second_ = "";
+
+        // Construct using icu.lyt0628.qs.proto.model.v1.StrPair.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.model.v1.StrPair.class, icu.lyt0628.qs.proto.model.v1.StrPair.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            first_ = "";
+            second_ = "";
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.model.v1.UtilProto.internal_static_proto_model_v1_StrPair_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.v1.StrPair getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.model.v1.StrPair.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.v1.StrPair build() {
+            icu.lyt0628.qs.proto.model.v1.StrPair result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.v1.StrPair buildPartial() {
+            icu.lyt0628.qs.proto.model.v1.StrPair result = new icu.lyt0628.qs.proto.model.v1.StrPair(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.model.v1.StrPair result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.first_ = first_;
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.second_ = second_;
+                to_bitField0_ |= 0x00000002;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.model.v1.StrPair) {
+                return mergeFrom((icu.lyt0628.qs.proto.model.v1.StrPair) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.model.v1.StrPair other) {
+            if (other == icu.lyt0628.qs.proto.model.v1.StrPair.getDefaultInstance()) return this;
+            if (other.hasFirst()) {
+                first_ = other.first_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            if (other.hasSecond()) {
+                second_ = other.second_;
+                bitField0_ |= 0x00000002;
+                onChanged();
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            first_ = input.readBytes();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 18: {
+                            second_ = input.readBytes();
+                            bitField0_ |= 0x00000002;
+                            break;
+                        } // case 18
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <code>optional string first = 1 [json_name = "first"];</code>
+         *
+         * @return Whether the first field is set.
+         */
+        public boolean hasFirst() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <code>optional string first = 1 [json_name = "first"];</code>
+         *
+         * @return The first.
+         */
+        public java.lang.String getFirst() {
+            java.lang.Object ref = first_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    first_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>optional string first = 1 [json_name = "first"];</code>
+         *
+         * @param value The first to set.
+         * @return This builder for chaining.
+         */
+        public Builder setFirst(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            first_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string first = 1 [json_name = "first"];</code>
+         *
+         * @return The bytes for first.
+         */
+        public com.google.protobuf.ByteString
         getFirstBytes() {
-      java.lang.Object ref = first_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        first_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <code>optional string first = 1 [json_name = "first"];</code>
-     * @param value The first to set.
-     * @return This builder for chaining.
-     */
-    public Builder setFirst(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      first_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string first = 1 [json_name = "first"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearFirst() {
-      first_ = getDefaultInstance().getFirst();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string first = 1 [json_name = "first"];</code>
-     * @param value The bytes for first to set.
-     * @return This builder for chaining.
-     */
-    public Builder setFirstBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      first_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-
-    private java.lang.Object second_ = "";
-    /**
-     * <code>optional string second = 2 [json_name = "second"];</code>
-     * @return Whether the second field is set.
-     */
-    public boolean hasSecond() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>optional string second = 2 [json_name = "second"];</code>
-     * @return The second.
-     */
-    public java.lang.String getSecond() {
-      java.lang.Object ref = second_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          second_ = s;
+            java.lang.Object ref = first_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                first_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <code>optional string second = 2 [json_name = "second"];</code>
-     * @return The bytes for second.
-     */
-    public com.google.protobuf.ByteString
+
+        /**
+         * <code>optional string first = 1 [json_name = "first"];</code>
+         *
+         * @param value The bytes for first to set.
+         * @return This builder for chaining.
+         */
+        public Builder setFirstBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            first_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string first = 1 [json_name = "first"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearFirst() {
+            first_ = getDefaultInstance().getFirst();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string second = 2 [json_name = "second"];</code>
+         *
+         * @return Whether the second field is set.
+         */
+        public boolean hasSecond() {
+            return ((bitField0_ & 0x00000002) != 0);
+        }
+
+        /**
+         * <code>optional string second = 2 [json_name = "second"];</code>
+         *
+         * @return The second.
+         */
+        public java.lang.String getSecond() {
+            java.lang.Object ref = second_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    second_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>optional string second = 2 [json_name = "second"];</code>
+         *
+         * @param value The second to set.
+         * @return This builder for chaining.
+         */
+        public Builder setSecond(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            second_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string second = 2 [json_name = "second"];</code>
+         *
+         * @return The bytes for second.
+         */
+        public com.google.protobuf.ByteString
         getSecondBytes() {
-      java.lang.Object ref = second_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        second_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+            java.lang.Object ref = second_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                second_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <code>optional string second = 2 [json_name = "second"];</code>
+         *
+         * @param value The bytes for second to set.
+         * @return This builder for chaining.
+         */
+        public Builder setSecondBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            second_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string second = 2 [json_name = "second"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearSecond() {
+            second_ = getDefaultInstance().getSecond();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.model.v1.StrPair)
     }
-    /**
-     * <code>optional string second = 2 [json_name = "second"];</code>
-     * @param value The second to set.
-     * @return This builder for chaining.
-     */
-    public Builder setSecond(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      second_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string second = 2 [json_name = "second"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearSecond() {
-      second_ = getDefaultInstance().getSecond();
-      bitField0_ = (bitField0_ & ~0x00000002);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string second = 2 [json_name = "second"];</code>
-     * @param value The bytes for second to set.
-     * @return This builder for chaining.
-     */
-    public Builder setSecondBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      second_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-
-    // @@protoc_insertion_point(builder_scope:proto.model.v1.StrPair)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.model.v1.StrPair)
-  private static final icu.lyt0628.qs.proto.model.v1.StrPair DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.v1.StrPair();
-  }
-
-  public static icu.lyt0628.qs.proto.model.v1.StrPair getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<StrPair>
-      PARSER = new com.google.protobuf.AbstractParser<StrPair>() {
-    @java.lang.Override
-    public StrPair parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
-    }
-  };
-
-  public static com.google.protobuf.Parser<StrPair> parser() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Parser<StrPair> getParserForType() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.v1.StrPair getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
 
 }
 

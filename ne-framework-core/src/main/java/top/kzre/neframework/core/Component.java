@@ -4,9 +4,13 @@ public interface Component {
     Entity getEntity();
 
     void onStart();
+
     void onEnable();
+
     void onDisable();
+
     void onDestroy();
+
     boolean isActive();
 
     /**

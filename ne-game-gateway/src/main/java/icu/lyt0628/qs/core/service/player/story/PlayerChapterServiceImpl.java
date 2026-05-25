@@ -12,6 +12,7 @@ import java.util.Objects;
 public class PlayerChapterServiceImpl implements PlayerChapterService {
     private final PlayerChapterStateRepo playerChapterStateRepo;
     private final ChapterRepo chapterRepo;
+
     public PlayerChapterServiceImpl(PlayerChapterStateRepo playerChapterStateRepo, ChapterRepo chapterRepo) {
         this.playerChapterStateRepo = playerChapterStateRepo;
         this.chapterRepo = chapterRepo;
@@ -62,11 +63,11 @@ public class PlayerChapterServiceImpl implements PlayerChapterService {
     }
 
 
-    private Mono<PlayerChapterState> createChapterState(PlayerChapterState state){
+    private Mono<PlayerChapterState> createChapterState(PlayerChapterState state) {
         return playerChapterStateRepo.save(state);
     }
 
-    private PlayerChapterState emptyState(String chapterId, String playerId){
+    private PlayerChapterState emptyState(String chapterId, String playerId) {
         PlayerChapterState state = new PlayerChapterState();
         state.setChapterId(chapterId);
         state.setPlayerId(playerId);

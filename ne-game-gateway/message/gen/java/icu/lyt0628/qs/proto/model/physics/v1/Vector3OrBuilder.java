@@ -7,39 +7,48 @@ package icu.lyt0628.qs.proto.model.physics.v1;
 
 @com.google.protobuf.Generated
 public interface Vector3OrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.physics.v1.Vector3)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.physics.v1.Vector3)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required float x = 1 [json_name = "x"];</code>
-   * @return Whether the x field is set.
-   */
-  boolean hasX();
-  /**
-   * <code>required float x = 1 [json_name = "x"];</code>
-   * @return The x.
-   */
-  float getX();
+    /**
+     * <code>required float x = 1 [json_name = "x"];</code>
+     *
+     * @return Whether the x field is set.
+     */
+    boolean hasX();
 
-  /**
-   * <code>required float y = 2 [json_name = "y"];</code>
-   * @return Whether the y field is set.
-   */
-  boolean hasY();
-  /**
-   * <code>required float y = 2 [json_name = "y"];</code>
-   * @return The y.
-   */
-  float getY();
+    /**
+     * <code>required float x = 1 [json_name = "x"];</code>
+     *
+     * @return The x.
+     */
+    float getX();
 
-  /**
-   * <code>required float z = 3 [json_name = "z"];</code>
-   * @return Whether the z field is set.
-   */
-  boolean hasZ();
-  /**
-   * <code>required float z = 3 [json_name = "z"];</code>
-   * @return The z.
-   */
-  float getZ();
+    /**
+     * <code>required float y = 2 [json_name = "y"];</code>
+     *
+     * @return Whether the y field is set.
+     */
+    boolean hasY();
+
+    /**
+     * <code>required float y = 2 [json_name = "y"];</code>
+     *
+     * @return The y.
+     */
+    float getY();
+
+    /**
+     * <code>required float z = 3 [json_name = "z"];</code>
+     *
+     * @return Whether the z field is set.
+     */
+    boolean hasZ();
+
+    /**
+     * <code>required float z = 3 [json_name = "z"];</code>
+     *
+     * @return The z.
+     */
+    float getZ();
 }

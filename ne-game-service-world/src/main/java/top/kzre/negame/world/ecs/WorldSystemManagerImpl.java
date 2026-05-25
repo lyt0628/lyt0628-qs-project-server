@@ -1,11 +1,7 @@
 package top.kzre.negame.world.ecs;
 
 import lombok.extern.slf4j.Slf4j;
-import top.kzre.neframework.engine.GameObject;
 import top.kzre.neframework.engine.GameWorld;
-
-import top.kzre.negame.world.entity.EntityManager;
-import top.kzre.negame.world.entity.WorldAttributes;
 
 import java.util.List;
 import java.util.Optional;

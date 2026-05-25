@@ -50,118 +50,11 @@ public class PrefabUtils {
         this.applicationContext = applicationContext;
     }
 
-
-    /**
-     * 实例化预制体
-     */
-    public Mono<GameObject> instantiate(Prefab prefab, GameWorld world){
-        return Mono.defer(()->{
-            GameObject go = world.createGameObject();
-            return applyPrefab(go, prefab)
-                    .thenMany(Flux.fromIterable(prefab.getChildren())
-                            .map(childPrefab->Pair.of(childPrefab, go)))
-                    .expand(pair ->{
-                        GameObject parentGo = pair.getSecond();
-
-                        Prefab childPrefab = pair.getFirst();
-                        GameObject childGo = world.createGameObject();
-
-                        childGo.getTransform().setParent(parentGo.getTransform());
-                        return applyPrefab(childGo, childPrefab)
-                                .thenMany(Flux.fromIterable(childPrefab.getChildren())
-                                        .map(grandChildPrefab->Pair.of(grandChildPrefab, go)));
-                    })
-                    .then(Mono.just(go));
-
-        });
-    }
-
-
-    private Mono<GameObject> applyPrefab(GameObject go, Prefab prefab) {
-        // TODO 预制体层级，递归下降处理
-        return Flux.fromIterable(prefab.getComponents())
-                .flatMap(behaviourModel -> {
-                    // 应用组件
-                    switch (behaviourModel.getType()) {
-                        case TRANSFORM -> { // 变换组件
-                            // 放弃使用变换组件， 相比变换组件预制体，优先使用实体的变换信息
-//                            Transform t = (Transform) behaviourModel;
-//                            handleTransform(go, t);
-                        }
-                        case CAPSULE_COLLIDER -> { // 胶囊体碰撞体组件
-                            CapsuleCollider c = (CapsuleCollider) behaviourModel;
-                            handleCapsuleCollider(go, c);
-                        }
-                        case MESH_HOLDER -> {
-                            MeshHolder meshHolder = (MeshHolder) behaviourModel;
-                            return handleMeshHolder(go, meshHolder);
-                        }
-                        case MESH_COLLIDER -> {
-                            MeshCollider c = applicationContext.getBean(MeshCollider.class);
-                            go.addComponent(c);
-                        }
-                        case MOVE_SYNCHRONIZER ->{ // 移动同步组件
-                            MoveSyncSender moveSyncSender = applicationContext.getBean(MoveSyncSender.class);
-                            go.addComponent(moveSyncSender);
-                        }
-//                        case SAMURAI_AGENT_CONTROLLER -> {
-//                            SamuraiAgentController agentController = applicationContext.getBean(SamuraiAgentController.class);
-//                            go.addComponent(agentController);
-//                        }
-                        case KINEMATIC_CHARACTER_CONTROLLER -> {
-                            KinematicCharacterController kinematicCharacterController = applicationContext.getBean(KinematicCharacterController.class);
-                            go.addComponent(kinematicCharacterController);
-                        }
-                        case COMBATER -> {
-                            Combater c = (Combater) behaviourModel;
-                            handleCombater(go, c);
-                        }
-                        case GENERIC_AGENT -> {
-                            GenericAgentBehaviour agent = new GenericAgentBehaviour();
-                            go.addComponent(agent);
-                        }
-                        case PICKABLE_ITEM -> {
-                            icu.lyt0628.qs.model.prefab.PickableItem item = (icu.lyt0628.qs.model.prefab.PickableItem) behaviourModel;
-                            PickableItem pickableItem = new PickableItem();
-                            pickableItem.setItemId(item.getItemId());
-                            pickableItem.setItemClassId(item.getItemClassId());
-                            pickableItem.setItemType(item.getItemType());
-                            go.addComponent(pickableItem);
-                        }
-                        case TERRAIN -> {
-                            Terrain terrain = (Terrain) behaviourModel;
-
-//                            return resourceManager.load(terrain.getHeightMap(), Image.class)
-//                                    .doOnNext(image->{
-//                                        float[] mapData = new float[image.pixels().length];
-//                                        for (int i = 0; i < image.pixels().length; i++) {
-//                                            mapData[i] = image.pixels()[i].r(); // 每个通道都一样，任意取一个就好
-//                                        }
-//
-//                                        HeightMapImpl heightMap = new HeightMapImpl(image.width(), mapData);
-//                                        TerrainDataImpl terrainData = new TerrainDataImpl(heightMap, terrain.getTerrainWidth(), terrain.getTerrainLength(), terrain.getTerrainHeight(), terrain.getMeshResolution());
-//
-//                                        icu.lyt0628.qs.core.Terrain terrainComp = applicationContext.getBean(icu.lyt0628.qs.core.Terrain.class);
-//                                        terrainComp.setTerrainData(terrainData);
-//                                        go.addComponent(terrainComp);
-//
-//                                    });
-
-                        }
-                        case null, default -> {
-                            log.error("unknown component");
-                        }
-                    }
-
-                    return Mono.empty();
-                })
-                .then(Mono.just(go));
-    }
-
     /**
      * 从模型中获取的层次中间无法运用预制体
      * 1. 把层次导数数据库，记录引用具体模型位置
      * 2. 记录的层次往mesh加载后的内部添加组件（对）
+     *
      * @param go
      * @param meshHolder
      */
@@ -173,21 +66,6 @@ public class PrefabUtils {
                     doHandleMeshHolder(fbxFile, go);
                 }).then();
     }
-
-    private void handleCombater(GameObject go, Combater c) {
-        CombaterBehaviour combaterHolder = new CombaterBehaviour(new CombatDataModel(c.getHealth(), c.getMana(), c.getAttackPower(), c.getMagicPower(),
-                c.getDefence(), c.getMagicDefence(), 0f));
-        go.addComponent(combaterHolder);
-    }
-
-    private void handleCapsuleCollider(GameObject go, CapsuleCollider c) {
-        var capsuleCollider = applicationContext.getBean(top.kzre.neframework.engine.CapsuleCollider.class);
-        capsuleCollider.setHeight(c.getHeight());
-        capsuleCollider.setRadius(c.getRadius());
-        capsuleCollider.setCenter(ModelUtils.convert(c.getCenter()));
-        go.addComponent(capsuleCollider);
-    }
-
 
     /// FBX 文件
     private static void doHandleMeshHolder(FBXFile fbxFile, GameObject rootGameObject) {
@@ -405,15 +283,15 @@ public class PrefabUtils {
                 String propName = props.get(0).getData().toString();
                 String propType = props.get(1).getData().toString();
                 if (("Lcl Translation".equals(propName) || "Translation".equals(propName))) {
-                    if("Lcl Translation".equals(propType)){
+                    if ("Lcl Translation".equals(propType)) {
                         Double x = (Double) props.get(4).getData();
                         Double y = (Double) props.get(5).getData();
                         Double z = (Double) props.get(6).getData();
                         position = new Vector3(x.floatValue(), y.floatValue(), z.floatValue());
-                    }else {
+                    } else {
                         throw new NotImplementedException("Unsupported data type for lcl translation: " + propType);
                     }
-                } else if (("Lcl Rotation".equals(propName) || "Rotation".equals(propName)) ) {
+                } else if (("Lcl Rotation".equals(propName) || "Rotation".equals(propName))) {
                     if (props.size() >= 5) {
                         Double x = (Double) props.get(4).getData();
                         Double y = (Double) props.get(5).getData();
@@ -609,10 +487,22 @@ public class PrefabUtils {
         // 构建旋转矩阵：将 FBX 坐标系下的点转换到 Unity 坐标系
         // 矩阵的列就是 FBX 基向量在 Unity 中的坐标
         float[][] m = new float[4][4];
-        m[0][0] = fbxX.getX(); m[1][0] = fbxX.getY(); m[2][0] = fbxX.getZ();m[3][0] = 0;
-        m[0][1] = fbxY.getX(); m[1][1] = fbxY.getY(); m[2][1] = fbxY.getZ();m[3][1] = 0;
-        m[0][2] = fbxZ.getX(); m[1][2] = fbxZ.getY(); m[2][2] = fbxZ.getZ();m[3][2] = 0;
-        m[0][3] = 0;m[1][3] = 0;m[2][3] = 0;m[3][3] = 1;
+        m[0][0] = fbxX.getX();
+        m[1][0] = fbxX.getY();
+        m[2][0] = fbxX.getZ();
+        m[3][0] = 0;
+        m[0][1] = fbxY.getX();
+        m[1][1] = fbxY.getY();
+        m[2][1] = fbxY.getZ();
+        m[3][1] = 0;
+        m[0][2] = fbxZ.getX();
+        m[1][2] = fbxZ.getY();
+        m[2][2] = fbxZ.getZ();
+        m[3][2] = 0;
+        m[0][3] = 0;
+        m[1][3] = 0;
+        m[2][3] = 0;
+        m[3][3] = 1;
 
         Vector3 cross = fbxX.cross(fbxY);
         float dotWithZ = cross.dot(fbxZ);
@@ -643,5 +533,125 @@ public class PrefabUtils {
                 yield new Vector3(0, 1, 0);
             }
         };
+    }
+
+    /**
+     * 实例化预制体
+     */
+    public Mono<GameObject> instantiate(Prefab prefab, GameWorld world) {
+        return Mono.defer(() -> {
+            GameObject go = world.createGameObject();
+            return applyPrefab(go, prefab)
+                    .thenMany(Flux.fromIterable(prefab.getChildren())
+                            .map(childPrefab -> Pair.of(childPrefab, go)))
+                    .expand(pair -> {
+                        GameObject parentGo = pair.getSecond();
+
+                        Prefab childPrefab = pair.getFirst();
+                        GameObject childGo = world.createGameObject();
+
+                        childGo.getTransform().setParent(parentGo.getTransform());
+                        return applyPrefab(childGo, childPrefab)
+                                .thenMany(Flux.fromIterable(childPrefab.getChildren())
+                                        .map(grandChildPrefab -> Pair.of(grandChildPrefab, go)));
+                    })
+                    .then(Mono.just(go));
+
+        });
+    }
+
+    private Mono<GameObject> applyPrefab(GameObject go, Prefab prefab) {
+        // TODO 预制体层级，递归下降处理
+        return Flux.fromIterable(prefab.getComponents())
+                .flatMap(behaviourModel -> {
+                    // 应用组件
+                    switch (behaviourModel.getType()) {
+                        case TRANSFORM -> { // 变换组件
+                            // 放弃使用变换组件， 相比变换组件预制体，优先使用实体的变换信息
+//                            Transform t = (Transform) behaviourModel;
+//                            handleTransform(go, t);
+                        }
+                        case CAPSULE_COLLIDER -> { // 胶囊体碰撞体组件
+                            CapsuleCollider c = (CapsuleCollider) behaviourModel;
+                            handleCapsuleCollider(go, c);
+                        }
+                        case MESH_HOLDER -> {
+                            MeshHolder meshHolder = (MeshHolder) behaviourModel;
+                            return handleMeshHolder(go, meshHolder);
+                        }
+                        case MESH_COLLIDER -> {
+                            MeshCollider c = applicationContext.getBean(MeshCollider.class);
+                            go.addComponent(c);
+                        }
+                        case MOVE_SYNCHRONIZER -> { // 移动同步组件
+                            MoveSyncSender moveSyncSender = applicationContext.getBean(MoveSyncSender.class);
+                            go.addComponent(moveSyncSender);
+                        }
+//                        case SAMURAI_AGENT_CONTROLLER -> {
+//                            SamuraiAgentController agentController = applicationContext.getBean(SamuraiAgentController.class);
+//                            go.addComponent(agentController);
+//                        }
+                        case KINEMATIC_CHARACTER_CONTROLLER -> {
+                            KinematicCharacterController kinematicCharacterController = applicationContext.getBean(KinematicCharacterController.class);
+                            go.addComponent(kinematicCharacterController);
+                        }
+                        case COMBATER -> {
+                            Combater c = (Combater) behaviourModel;
+                            handleCombater(go, c);
+                        }
+                        case GENERIC_AGENT -> {
+                            GenericAgentBehaviour agent = new GenericAgentBehaviour();
+                            go.addComponent(agent);
+                        }
+                        case PICKABLE_ITEM -> {
+                            icu.lyt0628.qs.model.prefab.PickableItem item = (icu.lyt0628.qs.model.prefab.PickableItem) behaviourModel;
+                            PickableItem pickableItem = new PickableItem();
+                            pickableItem.setItemId(item.getItemId());
+                            pickableItem.setItemClassId(item.getItemClassId());
+                            pickableItem.setItemType(item.getItemType());
+                            go.addComponent(pickableItem);
+                        }
+                        case TERRAIN -> {
+                            Terrain terrain = (Terrain) behaviourModel;
+
+//                            return resourceManager.load(terrain.getHeightMap(), Image.class)
+//                                    .doOnNext(image->{
+//                                        float[] mapData = new float[image.pixels().length];
+//                                        for (int i = 0; i < image.pixels().length; i++) {
+//                                            mapData[i] = image.pixels()[i].r(); // 每个通道都一样，任意取一个就好
+//                                        }
+//
+//                                        HeightMapImpl heightMap = new HeightMapImpl(image.width(), mapData);
+//                                        TerrainDataImpl terrainData = new TerrainDataImpl(heightMap, terrain.getTerrainWidth(), terrain.getTerrainLength(), terrain.getTerrainHeight(), terrain.getMeshResolution());
+//
+//                                        icu.lyt0628.qs.core.Terrain terrainComp = applicationContext.getBean(icu.lyt0628.qs.core.Terrain.class);
+//                                        terrainComp.setTerrainData(terrainData);
+//                                        go.addComponent(terrainComp);
+//
+//                                    });
+
+                        }
+                        case null, default -> {
+                            log.error("unknown component");
+                        }
+                    }
+
+                    return Mono.empty();
+                })
+                .then(Mono.just(go));
+    }
+
+    private void handleCombater(GameObject go, Combater c) {
+        CombaterBehaviour combaterHolder = new CombaterBehaviour(new CombatDataModel(c.getHealth(), c.getMana(), c.getAttackPower(), c.getMagicPower(),
+                c.getDefence(), c.getMagicDefence(), 0f));
+        go.addComponent(combaterHolder);
+    }
+
+    private void handleCapsuleCollider(GameObject go, CapsuleCollider c) {
+        var capsuleCollider = applicationContext.getBean(top.kzre.neframework.engine.CapsuleCollider.class);
+        capsuleCollider.setHeight(c.getHeight());
+        capsuleCollider.setRadius(c.getRadius());
+        capsuleCollider.setCenter(ModelUtils.convert(c.getCenter()));
+        go.addComponent(capsuleCollider);
     }
 }

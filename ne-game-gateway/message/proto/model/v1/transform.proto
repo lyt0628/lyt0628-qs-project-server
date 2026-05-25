@@ -1,5 +1,3 @@
-
-
 package proto.model.v1;
 
 import "model/physics/v1/quaternion.proto";

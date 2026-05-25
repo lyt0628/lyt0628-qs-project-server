@@ -7,25 +7,28 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface GenericCharacterCommandResultOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.GenericCharacterCommandResult)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.GenericCharacterCommandResult)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 结果
-   * </pre>
-   *
-   * <code>optional .proto.msg.v1.GenericCharacterCommandResultType result = 5 [json_name = "result"];</code>
-   * @return Whether the result field is set.
-   */
-  boolean hasResult();
-  /**
-   * <pre>
-   * 结果
-   * </pre>
-   *
-   * <code>optional .proto.msg.v1.GenericCharacterCommandResultType result = 5 [json_name = "result"];</code>
-   * @return The result.
-   */
-  icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultType getResult();
+    /**
+     * <pre>
+     * 结果
+     * </pre>
+     *
+     * <code>optional .proto.msg.v1.GenericCharacterCommandResultType result = 5 [json_name = "result"];</code>
+     *
+     * @return Whether the result field is set.
+     */
+    boolean hasResult();
+
+    /**
+     * <pre>
+     * 结果
+     * </pre>
+     *
+     * <code>optional .proto.msg.v1.GenericCharacterCommandResultType result = 5 [json_name = "result"];</code>
+     *
+     * @return The result.
+     */
+    icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultType getResult();
 }

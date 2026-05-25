@@ -8,6 +8,8 @@ import java.util.Optional;
 
 public interface PlayerEntityManager {
     void updateEntityId(String playerId, String newEntityId);
+
     Optional<String> getPlayerEntityId(String playerId);
+
     Map<String, Vector3> getPlayerPositions(EntityManager entityManager);
 }

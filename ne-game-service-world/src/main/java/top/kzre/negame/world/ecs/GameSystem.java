@@ -13,13 +13,16 @@ public interface GameSystem {
 
     /**
      * 系统初始化，在注册到 WorldSystemManager 后立即调用。
+     *
      * @param manager 系统管理器，提供查询、组件操作等功能
      * @param world   所属游戏世界
      */
-    default void init(WorldSystemManager manager, GameWorld world) {}
+    default void init(WorldSystemManager manager, GameWorld world) {
+    }
 
     /**
      * 每帧更新，在主线程中调用。
+     *
      * @param deltaTime 距离上一帧的时间（秒）
      */
     void update(float deltaTime);
@@ -27,7 +30,8 @@ public interface GameSystem {
     /**
      * 系统销毁前调用，用于清理资源。
      */
-    default void destroy() {}
+    default void destroy() {
+    }
 
     /**
      * 是否启用该系统。未启用的系统不会被更新。

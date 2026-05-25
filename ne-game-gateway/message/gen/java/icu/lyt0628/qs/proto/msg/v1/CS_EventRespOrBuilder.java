@@ -7,30 +7,34 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface CS_EventRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_EventResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_EventResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint> 
-      getStoryPointsList();
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  icu.lyt0628.qs.proto.model.story.v1.StoryPoint getStoryPoints(int index);
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  int getStoryPointsCount();
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder> 
-      getStoryPointsOrBuilderList();
-  /**
-   * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
-   */
-  icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder getStoryPointsOrBuilder(
-      int index);
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.model.story.v1.StoryPoint>
+    getStoryPointsList();
+
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
+    icu.lyt0628.qs.proto.model.story.v1.StoryPoint getStoryPoints(int index);
+
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
+    int getStoryPointsCount();
+
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder>
+    getStoryPointsOrBuilderList();
+
+    /**
+     * <code>repeated .proto.model.story.v1.StoryPoint story_points = 1 [json_name = "storyPoints"];</code>
+     */
+    icu.lyt0628.qs.proto.model.story.v1.StoryPointOrBuilder getStoryPointsOrBuilder(
+            int index);
 }

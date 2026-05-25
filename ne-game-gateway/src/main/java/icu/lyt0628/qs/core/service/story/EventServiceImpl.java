@@ -11,7 +11,7 @@ import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
 @Service
-public class EventServiceImpl implements EventService{
+public class EventServiceImpl implements EventService {
     private final EventRepo eventRepo;
     private final StoryPointRepo storyPointRepo;
     private final StoryPointService storyPointService;
@@ -32,7 +32,7 @@ public class EventServiceImpl implements EventService{
     @Override
     public Flux<Pair<String, String>> getEdgesBySourceId(String eventId) {
         return getAllBySourceId(eventId).flatMap(event -> Flux.fromStream(event.getAdjacentIds().stream()
-                .map(target->Pair.of(event.getId(), target))));
+                .map(target -> Pair.of(event.getId(), target))));
     }
 
     @Override
@@ -57,6 +57,6 @@ public class EventServiceImpl implements EventService{
     @Override
     public Mono<Boolean> isFinalEvent(String id) {
         return getById(id)
-                .map(e->e.getAdjacentIds().isEmpty());
+                .map(e -> e.getAdjacentIds().isEmpty());
     }
 }

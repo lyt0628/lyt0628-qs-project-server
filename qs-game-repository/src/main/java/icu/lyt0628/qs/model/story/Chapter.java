@@ -14,12 +14,12 @@ import java.util.List;
 /**
  * 章节，三层故事结构的第二层，由一系列事件组成。
  * 章节还是没有简单DAG
- *
+ * <p>
  * 章节是一个比较合适的故事设计关注点，主线任务的一环，一个支线任务。
  * 事件的组织是简单 DAG， 是按路径遍历的情况。
- *
+ * <p>
  * 依赖型的故事组织，使用 Guard 表示，而不是构建图来表示，这样子更好维护。也更灵活
- *
+ * <p>
  * 章节完成的条件是沿着所有根出发，都能所有到结束，而不是在中途
  * 被 Guard 或者是遇到正在进行的节点
  * TODO 修改章节，使其维持简单的单个 DAG， 把幕层级改成 Chapter 的 DAG
@@ -29,7 +29,7 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 @Document
-public class Chapter extends PersistStoryLayer{
+public class Chapter extends PersistStoryLayer {
     @Id
     private String id;
 

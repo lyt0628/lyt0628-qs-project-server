@@ -10,865 +10,243 @@ package icu.lyt0628.qs.proto.msg.v1;
  */
 @com.google.protobuf.Generated
 public final class GenericCharacterViewActionSync extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.GenericCharacterViewActionSync)
-    GenericCharacterViewActionSyncOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GenericCharacterViewActionSync");
-  }
-  // Use GenericCharacterViewActionSync.newBuilder() to construct.
-  private GenericCharacterViewActionSync(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private GenericCharacterViewActionSync() {
-    type_ = 0;
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.GenericCharacterViewActionSync)
+        GenericCharacterViewActionSyncOrBuilder {
+    public static final int TYPE_FIELD_NUMBER = 1;
+    public static final int MOVE_COMMAND_FIELD_NUMBER = 20;
+    public static final int USE_WEAPON_SKILL_A_FIELD_NUMBER = 30;
+    public static final int SET_DEAD_ACTION_FIELD_NUMBER = 40;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.GenericCharacterViewActionSync)
+    private static final icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<GenericCharacterViewActionSync>
+            PARSER = new com.google.protobuf.AbstractParser<GenericCharacterViewActionSync>() {
+        @java.lang.Override
+        public GenericCharacterViewActionSync parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.class, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder.class);
-  }
-
-  private int bitField0_;
-  private int payloadCase_ = 0;
-  @SuppressWarnings("serial")
-  private java.lang.Object payload_;
-  public enum PayloadCase
-      implements com.google.protobuf.Internal.EnumLite,
-          com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-    MOVE_COMMAND(20),
-    USE_WEAPON_SKILL_A(30),
-    SET_DEAD_ACTION(40),
-    PAYLOAD_NOT_SET(0);
-    private final int value;
-    private PayloadCase(int value) {
-      this.value = value;
-    }
-    /**
-     * @param value The number of the enum to look for.
-     * @return The enum associated with the given number.
-     * @deprecated Use {@link #forNumber(int)} instead.
-     */
-    @java.lang.Deprecated
-    public static PayloadCase valueOf(int value) {
-      return forNumber(value);
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GenericCharacterViewActionSync");
     }
 
-    public static PayloadCase forNumber(int value) {
-      switch (value) {
-        case 20: return MOVE_COMMAND;
-        case 30: return USE_WEAPON_SKILL_A;
-        case 40: return SET_DEAD_ACTION;
-        case 0: return PAYLOAD_NOT_SET;
-        default: return null;
-      }
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync();
     }
-    public int getNumber() {
-      return this.value;
-    }
-  };
 
-  public PayloadCase
-  getPayloadCase() {
-    return PayloadCase.forNumber(
-        payloadCase_);
-  }
+    private int bitField0_;
+    private int payloadCase_ = 0;
 
-  public static final int TYPE_FIELD_NUMBER = 1;
-  private int type_ = 0;
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
-   * @return Whether the type field is set.
-   */
-  @java.lang.Override public boolean hasType() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
-   * @return The type.
-   */
-  @java.lang.Override public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction getType() {
-    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction result = icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.forNumber(type_);
-    return result == null ? icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN : result;
-  }
+    ;
+    @SuppressWarnings("serial")
+    private java.lang.Object payload_;
+    private int type_ = 0;
+    private byte memoizedIsInitialized = -1;
 
-  public static final int MOVE_COMMAND_FIELD_NUMBER = 20;
-  /**
-   * <pre>
-   * 移动指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-   * @return Whether the moveCommand field is set.
-   */
-  @java.lang.Override
-  public boolean hasMoveCommand() {
-    return payloadCase_ == 20;
-  }
-  /**
-   * <pre>
-   * 移动指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-   * @return The moveCommand.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.character.v1.MoveCommand getMoveCommand() {
-    if (payloadCase_ == 20) {
-       return (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_;
+    // Use GenericCharacterViewActionSync.newBuilder() to construct.
+    private GenericCharacterViewActionSync(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    return icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
-  }
-  /**
-   * <pre>
-   * 移动指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder getMoveCommandOrBuilder() {
-    if (payloadCase_ == 20) {
-       return (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
-  }
 
-  public static final int USE_WEAPON_SKILL_A_FIELD_NUMBER = 30;
-  /**
-   * <pre>
-   * 使用武器技能指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-   * @return Whether the useWeaponSkillA field is set.
-   */
-  @java.lang.Override
-  public boolean hasUseWeaponSkillA() {
-    return payloadCase_ == 30;
-  }
-  /**
-   * <pre>
-   * 使用武器技能指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-   * @return The useWeaponSkillA.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand getUseWeaponSkillA() {
-    if (payloadCase_ == 30) {
-       return (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_;
+    private GenericCharacterViewActionSync() {
+        type_ = 0;
     }
-    return icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
-  }
-  /**
-   * <pre>
-   * 使用武器技能指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder getUseWeaponSkillAOrBuilder() {
-    if (payloadCase_ == 30) {
-       return (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
-  }
 
-  public static final int SET_DEAD_ACTION_FIELD_NUMBER = 40;
-  /**
-   * <pre>
-   * 死亡或者是复活消息
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-   * @return Whether the setDeadAction field is set.
-   */
-  @java.lang.Override
-  public boolean hasSetDeadAction() {
-    return payloadCase_ == 40;
-  }
-  /**
-   * <pre>
-   * 死亡或者是复活消息
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-   * @return The setDeadAction.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction getSetDeadAction() {
-    if (payloadCase_ == 40) {
-       return (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
-  }
-  /**
-   * <pre>
-   * 死亡或者是复活消息
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder getSetDeadActionOrBuilder() {
-    if (payloadCase_ == 40) {
-       return (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    if (hasMoveCommand()) {
-      if (!getMoveCommand().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      output.writeEnum(1, type_);
-    }
-    if (payloadCase_ == 20) {
-      output.writeMessage(20, (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_);
-    }
-    if (payloadCase_ == 30) {
-      output.writeMessage(30, (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_);
-    }
-    if (payloadCase_ == 40) {
-      output.writeMessage(40, (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_);
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeEnumSize(1, type_);
-    }
-    if (payloadCase_ == 20) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(20, (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_);
-    }
-    if (payloadCase_ == 30) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(30, (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_);
-    }
-    if (payloadCase_ == 40) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(40, (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync other = (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) obj;
-
-    if (hasType() != other.hasType()) return false;
-    if (hasType()) {
-      if (type_ != other.type_) return false;
-    }
-    if (!getPayloadCase().equals(other.getPayloadCase())) return false;
-    switch (payloadCase_) {
-      case 20:
-        if (!getMoveCommand()
-            .equals(other.getMoveCommand())) return false;
-        break;
-      case 30:
-        if (!getUseWeaponSkillA()
-            .equals(other.getUseWeaponSkillA())) return false;
-        break;
-      case 40:
-        if (!getSetDeadAction()
-            .equals(other.getSetDeadAction())) return false;
-        break;
-      case 0:
-      default:
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasType()) {
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + type_;
-    }
-    switch (payloadCase_) {
-      case 20:
-        hash = (37 * hash) + MOVE_COMMAND_FIELD_NUMBER;
-        hash = (53 * hash) + getMoveCommand().hashCode();
-        break;
-      case 30:
-        hash = (37 * hash) + USE_WEAPON_SKILL_A_FIELD_NUMBER;
-        hash = (53 * hash) + getUseWeaponSkillA().hashCode();
-        break;
-      case 40:
-        hash = (37 * hash) + SET_DEAD_ACTION_FIELD_NUMBER;
-        hash = (53 * hash) + getSetDeadAction().hashCode();
-        break;
-      case 0:
-      default:
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.msg.v1.GenericCharacterViewActionSync}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.GenericCharacterViewActionSync)
-      icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<GenericCharacterViewActionSync> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.class, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.class, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      type_ = 0;
-      if (moveCommandBuilder_ != null) {
-        moveCommandBuilder_.clear();
-      }
-      if (useWeaponSkillABuilder_ != null) {
-        useWeaponSkillABuilder_.clear();
-      }
-      if (setDeadActionBuilder_ != null) {
-        setDeadActionBuilder_.clear();
-      }
-      payloadCase_ = 0;
-      payload_ = null;
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync build() {
-      icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync result = new icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      buildPartialOneofs(result);
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.type_ = type_;
-        to_bitField0_ |= 0x00000001;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    private void buildPartialOneofs(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync result) {
-      result.payloadCase_ = payloadCase_;
-      result.payload_ = this.payload_;
-      if (payloadCase_ == 20 &&
-          moveCommandBuilder_ != null) {
-        result.payload_ = moveCommandBuilder_.build();
-      }
-      if (payloadCase_ == 30 &&
-          useWeaponSkillABuilder_ != null) {
-        result.payload_ = useWeaponSkillABuilder_.build();
-      }
-      if (payloadCase_ == 40 &&
-          setDeadActionBuilder_ != null) {
-        result.payload_ = setDeadActionBuilder_.build();
-      }
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance()) return this;
-      if (other.hasType()) {
-        setType(other.getType());
-      }
-      switch (other.getPayloadCase()) {
-        case MOVE_COMMAND: {
-          mergeMoveCommand(other.getMoveCommand());
-          break;
-        }
-        case USE_WEAPON_SKILL_A: {
-          mergeUseWeaponSkillA(other.getUseWeaponSkillA());
-          break;
-        }
-        case SET_DEAD_ACTION: {
-          mergeSetDeadAction(other.getSetDeadAction());
-          break;
-        }
-        case PAYLOAD_NOT_SET: {
-          break;
-        }
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      if (hasMoveCommand()) {
-        if (!getMoveCommand().isInitialized()) {
-          return false;
-        }
-      }
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 8: {
-              int tmpRaw = input.readEnum();
-              icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction tmpValue =
-                  icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.forNumber(tmpRaw);
-              if (tmpValue == null) {
-                mergeUnknownVarintField(1, tmpRaw);
-              } else {
-                type_ = tmpRaw;
-                bitField0_ |= 0x00000001;
-              }
-              break;
-            } // case 8
-            case 162: {
-              input.readMessage(
-                  internalGetMoveCommandFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 20;
-              break;
-            } // case 162
-            case 242: {
-              input.readMessage(
-                  internalGetUseWeaponSkillAFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 30;
-              break;
-            } // case 242
-            case 322: {
-              input.readMessage(
-                  internalGetSetDeadActionFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 40;
-              break;
-            } // case 322
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int payloadCase_ = 0;
-    private java.lang.Object payload_;
     public PayloadCase
-        getPayloadCase() {
-      return PayloadCase.forNumber(
-          payloadCase_);
+    getPayloadCase() {
+        return PayloadCase.forNumber(
+                payloadCase_);
     }
 
-    public Builder clearPayload() {
-      payloadCase_ = 0;
-      payload_ = null;
-      onChanged();
-      return this;
-    }
-
-    private int bitField0_;
-
-    private int type_ = 0;
     /**
      * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
+     *
      * @return Whether the type field is set.
      */
-    @java.lang.Override public boolean hasType() {
-      return ((bitField0_ & 0x00000001) != 0);
+    @java.lang.Override
+    public boolean hasType() {
+        return ((bitField0_ & 0x00000001) != 0);
     }
+
     /**
      * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
+     *
      * @return The type.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction getType() {
-      icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction result = icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.forNumber(type_);
-      return result == null ? icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN : result;
-    }
-    /**
-     * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
-     * @param value The type to set.
-     * @return This builder for chaining.
-     */
-    public Builder setType(icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction value) {
-      if (value == null) { throw new NullPointerException(); }
-      bitField0_ |= 0x00000001;
-      type_ = value.getNumber();
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearType() {
-      bitField0_ = (bitField0_ & ~0x00000001);
-      type_ = 0;
-      onChanged();
-      return this;
+        icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction result = icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.forNumber(type_);
+        return result == null ? icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN : result;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.character.v1.MoveCommand, icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder> moveCommandBuilder_;
     /**
      * <pre>
      * 移动指令
      * </pre>
      *
      * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+     *
      * @return Whether the moveCommand field is set.
      */
     @java.lang.Override
     public boolean hasMoveCommand() {
-      return payloadCase_ == 20;
+        return payloadCase_ == 20;
     }
+
     /**
      * <pre>
      * 移动指令
      * </pre>
      *
      * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+     *
      * @return The moveCommand.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.character.v1.MoveCommand getMoveCommand() {
-      if (moveCommandBuilder_ == null) {
         if (payloadCase_ == 20) {
-          return (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_;
+            return (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_;
         }
         return icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 20) {
-          return moveCommandBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
-      }
     }
-    /**
-     * <pre>
-     * 移动指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-     */
-    public Builder setMoveCommand(icu.lyt0628.qs.proto.model.character.v1.MoveCommand value) {
-      if (moveCommandBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        moveCommandBuilder_.setMessage(value);
-      }
-      payloadCase_ = 20;
-      return this;
-    }
-    /**
-     * <pre>
-     * 移动指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-     */
-    public Builder setMoveCommand(
-        icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder builderForValue) {
-      if (moveCommandBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        moveCommandBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 20;
-      return this;
-    }
-    /**
-     * <pre>
-     * 移动指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-     */
-    public Builder mergeMoveCommand(icu.lyt0628.qs.proto.model.character.v1.MoveCommand value) {
-      if (moveCommandBuilder_ == null) {
-        if (payloadCase_ == 20 &&
-            payload_ != icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.character.v1.MoveCommand.newBuilder((icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 20) {
-          moveCommandBuilder_.mergeFrom(value);
-        } else {
-          moveCommandBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 20;
-      return this;
-    }
-    /**
-     * <pre>
-     * 移动指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-     */
-    public Builder clearMoveCommand() {
-      if (moveCommandBuilder_ == null) {
-        if (payloadCase_ == 20) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 20) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        moveCommandBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 移动指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder getMoveCommandBuilder() {
-      return internalGetMoveCommandFieldBuilder().getBuilder();
-    }
+
     /**
      * <pre>
      * 移动指令
@@ -878,175 +256,43 @@ private static final long serialVersionUID = 0L;
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder getMoveCommandOrBuilder() {
-      if ((payloadCase_ == 20) && (moveCommandBuilder_ != null)) {
-        return moveCommandBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 20) {
-          return (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_;
+            return (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_;
         }
         return icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
-      }
-    }
-    /**
-     * <pre>
-     * 移动指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.character.v1.MoveCommand, icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder> 
-        internalGetMoveCommandFieldBuilder() {
-      if (moveCommandBuilder_ == null) {
-        if (!(payloadCase_ == 20)) {
-          payload_ = icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
-        }
-        moveCommandBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.character.v1.MoveCommand, icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder>(
-                (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 20;
-      onChanged();
-      return moveCommandBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder> useWeaponSkillABuilder_;
     /**
      * <pre>
      * 使用武器技能指令
      * </pre>
      *
      * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+     *
      * @return Whether the useWeaponSkillA field is set.
      */
     @java.lang.Override
     public boolean hasUseWeaponSkillA() {
-      return payloadCase_ == 30;
+        return payloadCase_ == 30;
     }
+
     /**
      * <pre>
      * 使用武器技能指令
      * </pre>
      *
      * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+     *
      * @return The useWeaponSkillA.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand getUseWeaponSkillA() {
-      if (useWeaponSkillABuilder_ == null) {
         if (payloadCase_ == 30) {
-          return (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_;
+            return (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_;
         }
         return icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 30) {
-          return useWeaponSkillABuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
-      }
     }
-    /**
-     * <pre>
-     * 使用武器技能指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-     */
-    public Builder setUseWeaponSkillA(icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand value) {
-      if (useWeaponSkillABuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        useWeaponSkillABuilder_.setMessage(value);
-      }
-      payloadCase_ = 30;
-      return this;
-    }
-    /**
-     * <pre>
-     * 使用武器技能指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-     */
-    public Builder setUseWeaponSkillA(
-        icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder builderForValue) {
-      if (useWeaponSkillABuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        useWeaponSkillABuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 30;
-      return this;
-    }
-    /**
-     * <pre>
-     * 使用武器技能指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-     */
-    public Builder mergeUseWeaponSkillA(icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand value) {
-      if (useWeaponSkillABuilder_ == null) {
-        if (payloadCase_ == 30 &&
-            payload_ != icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.newBuilder((icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 30) {
-          useWeaponSkillABuilder_.mergeFrom(value);
-        } else {
-          useWeaponSkillABuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 30;
-      return this;
-    }
-    /**
-     * <pre>
-     * 使用武器技能指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-     */
-    public Builder clearUseWeaponSkillA() {
-      if (useWeaponSkillABuilder_ == null) {
-        if (payloadCase_ == 30) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 30) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        useWeaponSkillABuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 使用武器技能指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder getUseWeaponSkillABuilder() {
-      return internalGetUseWeaponSkillAFieldBuilder().getBuilder();
-    }
+
     /**
      * <pre>
      * 使用武器技能指令
@@ -1056,175 +302,43 @@ private static final long serialVersionUID = 0L;
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder getUseWeaponSkillAOrBuilder() {
-      if ((payloadCase_ == 30) && (useWeaponSkillABuilder_ != null)) {
-        return useWeaponSkillABuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 30) {
-          return (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_;
+            return (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_;
         }
         return icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
-      }
-    }
-    /**
-     * <pre>
-     * 使用武器技能指令
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder> 
-        internalGetUseWeaponSkillAFieldBuilder() {
-      if (useWeaponSkillABuilder_ == null) {
-        if (!(payloadCase_ == 30)) {
-          payload_ = icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
-        }
-        useWeaponSkillABuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder>(
-                (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 30;
-      onChanged();
-      return useWeaponSkillABuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder> setDeadActionBuilder_;
     /**
      * <pre>
      * 死亡或者是复活消息
      * </pre>
      *
      * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+     *
      * @return Whether the setDeadAction field is set.
      */
     @java.lang.Override
     public boolean hasSetDeadAction() {
-      return payloadCase_ == 40;
+        return payloadCase_ == 40;
     }
+
     /**
      * <pre>
      * 死亡或者是复活消息
      * </pre>
      *
      * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+     *
      * @return The setDeadAction.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction getSetDeadAction() {
-      if (setDeadActionBuilder_ == null) {
         if (payloadCase_ == 40) {
-          return (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_;
+            return (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_;
         }
         return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 40) {
-          return setDeadActionBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
-      }
     }
-    /**
-     * <pre>
-     * 死亡或者是复活消息
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-     */
-    public Builder setSetDeadAction(icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction value) {
-      if (setDeadActionBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        setDeadActionBuilder_.setMessage(value);
-      }
-      payloadCase_ = 40;
-      return this;
-    }
-    /**
-     * <pre>
-     * 死亡或者是复活消息
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-     */
-    public Builder setSetDeadAction(
-        icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder builderForValue) {
-      if (setDeadActionBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        setDeadActionBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 40;
-      return this;
-    }
-    /**
-     * <pre>
-     * 死亡或者是复活消息
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-     */
-    public Builder mergeSetDeadAction(icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction value) {
-      if (setDeadActionBuilder_ == null) {
-        if (payloadCase_ == 40 &&
-            payload_ != icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.newBuilder((icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 40) {
-          setDeadActionBuilder_.mergeFrom(value);
-        } else {
-          setDeadActionBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 40;
-      return this;
-    }
-    /**
-     * <pre>
-     * 死亡或者是复活消息
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-     */
-    public Builder clearSetDeadAction() {
-      if (setDeadActionBuilder_ == null) {
-        if (payloadCase_ == 40) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 40) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        setDeadActionBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 死亡或者是复活消息
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder getSetDeadActionBuilder() {
-      return internalGetSetDeadActionFieldBuilder().getBuilder();
-    }
+
     /**
      * <pre>
      * 死亡或者是复活消息
@@ -1234,89 +348,1064 @@ private static final long serialVersionUID = 0L;
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder getSetDeadActionOrBuilder() {
-      if ((payloadCase_ == 40) && (setDeadActionBuilder_ != null)) {
-        return setDeadActionBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 40) {
-          return (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_;
+            return (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_;
         }
         return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
-      }
-    }
-    /**
-     * <pre>
-     * 死亡或者是复活消息
-     * </pre>
-     *
-     * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder> 
-        internalGetSetDeadActionFieldBuilder() {
-      if (setDeadActionBuilder_ == null) {
-        if (!(payloadCase_ == 40)) {
-          payload_ = icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
-        }
-        setDeadActionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder>(
-                (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 40;
-      onChanged();
-      return setDeadActionBuilder_;
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.GenericCharacterViewActionSync)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.GenericCharacterViewActionSync)
-  private static final icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<GenericCharacterViewActionSync>
-      PARSER = new com.google.protobuf.AbstractParser<GenericCharacterViewActionSync>() {
     @java.lang.Override
-    public GenericCharacterViewActionSync parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        if (hasMoveCommand()) {
+            if (!getMoveCommand().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        memoizedIsInitialized = 1;
+        return true;
     }
-  };
 
-  public static com.google.protobuf.Parser<GenericCharacterViewActionSync> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            output.writeEnum(1, type_);
+        }
+        if (payloadCase_ == 20) {
+            output.writeMessage(20, (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_);
+        }
+        if (payloadCase_ == 30) {
+            output.writeMessage(30, (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_);
+        }
+        if (payloadCase_ == 40) {
+            output.writeMessage(40, (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_);
+        }
+        getUnknownFields().writeTo(output);
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<GenericCharacterViewActionSync> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeEnumSize(1, type_);
+        }
+        if (payloadCase_ == 20) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(20, (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_);
+        }
+        if (payloadCase_ == 30) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(30, (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_);
+        }
+        if (payloadCase_ == 40) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(40, (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync other = (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) obj;
+
+        if (hasType() != other.hasType()) return false;
+        if (hasType()) {
+            if (type_ != other.type_) return false;
+        }
+        if (!getPayloadCase().equals(other.getPayloadCase())) return false;
+        switch (payloadCase_) {
+            case 20:
+                if (!getMoveCommand()
+                        .equals(other.getMoveCommand())) return false;
+                break;
+            case 30:
+                if (!getUseWeaponSkillA()
+                        .equals(other.getUseWeaponSkillA())) return false;
+                break;
+            case 40:
+                if (!getSetDeadAction()
+                        .equals(other.getSetDeadAction())) return false;
+                break;
+            case 0:
+            default:
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasType()) {
+            hash = (37 * hash) + TYPE_FIELD_NUMBER;
+            hash = (53 * hash) + type_;
+        }
+        switch (payloadCase_) {
+            case 20:
+                hash = (37 * hash) + MOVE_COMMAND_FIELD_NUMBER;
+                hash = (53 * hash) + getMoveCommand().hashCode();
+                break;
+            case 30:
+                hash = (37 * hash) + USE_WEAPON_SKILL_A_FIELD_NUMBER;
+                hash = (53 * hash) + getUseWeaponSkillA().hashCode();
+                break;
+            case 40:
+                hash = (37 * hash) + SET_DEAD_ACTION_FIELD_NUMBER;
+                hash = (53 * hash) + getSetDeadAction().hashCode();
+                break;
+            case 0:
+            default:
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GenericCharacterViewActionSync> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public enum PayloadCase
+            implements com.google.protobuf.Internal.EnumLite,
+            com.google.protobuf.AbstractMessage.InternalOneOfEnum {
+        MOVE_COMMAND(20),
+        USE_WEAPON_SKILL_A(30),
+        SET_DEAD_ACTION(40),
+        PAYLOAD_NOT_SET(0);
+        private final int value;
+
+        private PayloadCase(int value) {
+            this.value = value;
+        }
+
+        /**
+         * @param value The number of the enum to look for.
+         * @return The enum associated with the given number.
+         * @deprecated Use {@link #forNumber(int)} instead.
+         */
+        @java.lang.Deprecated
+        public static PayloadCase valueOf(int value) {
+            return forNumber(value);
+        }
+
+        public static PayloadCase forNumber(int value) {
+            switch (value) {
+                case 20:
+                    return MOVE_COMMAND;
+                case 30:
+                    return USE_WEAPON_SKILL_A;
+                case 40:
+                    return SET_DEAD_ACTION;
+                case 0:
+                    return PAYLOAD_NOT_SET;
+                default:
+                    return null;
+            }
+        }
+
+        public int getNumber() {
+            return this.value;
+        }
+    }
+
+    /**
+     * Protobuf type {@code proto.msg.v1.GenericCharacterViewActionSync}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.GenericCharacterViewActionSync)
+            icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder {
+        private int payloadCase_ = 0;
+        private java.lang.Object payload_;
+        private int bitField0_;
+        private int type_ = 0;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.character.v1.MoveCommand, icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder> moveCommandBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder> useWeaponSkillABuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder> setDeadActionBuilder_;
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.class, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            type_ = 0;
+            if (moveCommandBuilder_ != null) {
+                moveCommandBuilder_.clear();
+            }
+            if (useWeaponSkillABuilder_ != null) {
+                useWeaponSkillABuilder_.clear();
+            }
+            if (setDeadActionBuilder_ != null) {
+                setDeadActionBuilder_.clear();
+            }
+            payloadCase_ = 0;
+            payload_ = null;
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncProto.internal_static_proto_msg_v1_GenericCharacterViewActionSync_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync build() {
+            icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync result = new icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            buildPartialOneofs(result);
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.type_ = type_;
+                to_bitField0_ |= 0x00000001;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        private void buildPartialOneofs(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync result) {
+            result.payloadCase_ = payloadCase_;
+            result.payload_ = this.payload_;
+            if (payloadCase_ == 20 &&
+                    moveCommandBuilder_ != null) {
+                result.payload_ = moveCommandBuilder_.build();
+            }
+            if (payloadCase_ == 30 &&
+                    useWeaponSkillABuilder_ != null) {
+                result.payload_ = useWeaponSkillABuilder_.build();
+            }
+            if (payloadCase_ == 40 &&
+                    setDeadActionBuilder_ != null) {
+                result.payload_ = setDeadActionBuilder_.build();
+            }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance()) return this;
+            if (other.hasType()) {
+                setType(other.getType());
+            }
+            switch (other.getPayloadCase()) {
+                case MOVE_COMMAND: {
+                    mergeMoveCommand(other.getMoveCommand());
+                    break;
+                }
+                case USE_WEAPON_SKILL_A: {
+                    mergeUseWeaponSkillA(other.getUseWeaponSkillA());
+                    break;
+                }
+                case SET_DEAD_ACTION: {
+                    mergeSetDeadAction(other.getSetDeadAction());
+                    break;
+                }
+                case PAYLOAD_NOT_SET: {
+                    break;
+                }
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            if (hasMoveCommand()) {
+                if (!getMoveCommand().isInitialized()) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 8: {
+                            int tmpRaw = input.readEnum();
+                            icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction tmpValue =
+                                    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.forNumber(tmpRaw);
+                            if (tmpValue == null) {
+                                mergeUnknownVarintField(1, tmpRaw);
+                            } else {
+                                type_ = tmpRaw;
+                                bitField0_ |= 0x00000001;
+                            }
+                            break;
+                        } // case 8
+                        case 162: {
+                            input.readMessage(
+                                    internalGetMoveCommandFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 20;
+                            break;
+                        } // case 162
+                        case 242: {
+                            input.readMessage(
+                                    internalGetUseWeaponSkillAFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 30;
+                            break;
+                        } // case 242
+                        case 322: {
+                            input.readMessage(
+                                    internalGetSetDeadActionFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 40;
+                            break;
+                        } // case 322
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        public PayloadCase
+        getPayloadCase() {
+            return PayloadCase.forNumber(
+                    payloadCase_);
+        }
+
+        public Builder clearPayload() {
+            payloadCase_ = 0;
+            payload_ = null;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
+         *
+         * @return Whether the type field is set.
+         */
+        @java.lang.Override
+        public boolean hasType() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
+         *
+         * @return The type.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction getType() {
+            icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction result = icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.forNumber(type_);
+            return result == null ? icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction.GENERIC_CHARACTER_VIEW_ACTION_UNKNOWN : result;
+        }
+
+        /**
+         * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
+         *
+         * @param value The type to set.
+         * @return This builder for chaining.
+         */
+        public Builder setType(icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            bitField0_ |= 0x00000001;
+            type_ = value.getNumber();
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearType() {
+            bitField0_ = (bitField0_ & ~0x00000001);
+            type_ = 0;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+         *
+         * @return Whether the moveCommand field is set.
+         */
+        @java.lang.Override
+        public boolean hasMoveCommand() {
+            return payloadCase_ == 20;
+        }
+
+        /**
+         * <pre>
+         * 移动指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+         *
+         * @return The moveCommand.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.MoveCommand getMoveCommand() {
+            if (moveCommandBuilder_ == null) {
+                if (payloadCase_ == 20) {
+                    return (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 20) {
+                    return moveCommandBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <pre>
+         * 移动指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+         */
+        public Builder setMoveCommand(icu.lyt0628.qs.proto.model.character.v1.MoveCommand value) {
+            if (moveCommandBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                moveCommandBuilder_.setMessage(value);
+            }
+            payloadCase_ = 20;
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+         */
+        public Builder setMoveCommand(
+                icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder builderForValue) {
+            if (moveCommandBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                moveCommandBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 20;
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+         */
+        public Builder mergeMoveCommand(icu.lyt0628.qs.proto.model.character.v1.MoveCommand value) {
+            if (moveCommandBuilder_ == null) {
+                if (payloadCase_ == 20 &&
+                        payload_ != icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.character.v1.MoveCommand.newBuilder((icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 20) {
+                    moveCommandBuilder_.mergeFrom(value);
+                } else {
+                    moveCommandBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 20;
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+         */
+        public Builder clearMoveCommand() {
+            if (moveCommandBuilder_ == null) {
+                if (payloadCase_ == 20) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 20) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                moveCommandBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 移动指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder getMoveCommandBuilder() {
+            return internalGetMoveCommandFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <pre>
+         * 移动指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder getMoveCommandOrBuilder() {
+            if ((payloadCase_ == 20) && (moveCommandBuilder_ != null)) {
+                return moveCommandBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 20) {
+                    return (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <pre>
+         * 移动指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.character.v1.MoveCommand, icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder>
+        internalGetMoveCommandFieldBuilder() {
+            if (moveCommandBuilder_ == null) {
+                if (!(payloadCase_ == 20)) {
+                    payload_ = icu.lyt0628.qs.proto.model.character.v1.MoveCommand.getDefaultInstance();
+                }
+                moveCommandBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.character.v1.MoveCommand, icu.lyt0628.qs.proto.model.character.v1.MoveCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.character.v1.MoveCommand) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 20;
+            onChanged();
+            return moveCommandBuilder_;
+        }
+
+        /**
+         * <pre>
+         * 使用武器技能指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+         *
+         * @return Whether the useWeaponSkillA field is set.
+         */
+        @java.lang.Override
+        public boolean hasUseWeaponSkillA() {
+            return payloadCase_ == 30;
+        }
+
+        /**
+         * <pre>
+         * 使用武器技能指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+         *
+         * @return The useWeaponSkillA.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand getUseWeaponSkillA() {
+            if (useWeaponSkillABuilder_ == null) {
+                if (payloadCase_ == 30) {
+                    return (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 30) {
+                    return useWeaponSkillABuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <pre>
+         * 使用武器技能指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+         */
+        public Builder setUseWeaponSkillA(icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand value) {
+            if (useWeaponSkillABuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                useWeaponSkillABuilder_.setMessage(value);
+            }
+            payloadCase_ = 30;
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 使用武器技能指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+         */
+        public Builder setUseWeaponSkillA(
+                icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder builderForValue) {
+            if (useWeaponSkillABuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                useWeaponSkillABuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 30;
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 使用武器技能指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+         */
+        public Builder mergeUseWeaponSkillA(icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand value) {
+            if (useWeaponSkillABuilder_ == null) {
+                if (payloadCase_ == 30 &&
+                        payload_ != icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.newBuilder((icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 30) {
+                    useWeaponSkillABuilder_.mergeFrom(value);
+                } else {
+                    useWeaponSkillABuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 30;
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 使用武器技能指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+         */
+        public Builder clearUseWeaponSkillA() {
+            if (useWeaponSkillABuilder_ == null) {
+                if (payloadCase_ == 30) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 30) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                useWeaponSkillABuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 使用武器技能指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder getUseWeaponSkillABuilder() {
+            return internalGetUseWeaponSkillAFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <pre>
+         * 使用武器技能指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder getUseWeaponSkillAOrBuilder() {
+            if ((payloadCase_ == 30) && (useWeaponSkillABuilder_ != null)) {
+                return useWeaponSkillABuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 30) {
+                    return (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <pre>
+         * 使用武器技能指令
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder>
+        internalGetUseWeaponSkillAFieldBuilder() {
+            if (useWeaponSkillABuilder_ == null) {
+                if (!(payloadCase_ == 30)) {
+                    payload_ = icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.getDefaultInstance();
+                }
+                useWeaponSkillABuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand.Builder, icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 30;
+            onChanged();
+            return useWeaponSkillABuilder_;
+        }
+
+        /**
+         * <pre>
+         * 死亡或者是复活消息
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+         *
+         * @return Whether the setDeadAction field is set.
+         */
+        @java.lang.Override
+        public boolean hasSetDeadAction() {
+            return payloadCase_ == 40;
+        }
+
+        /**
+         * <pre>
+         * 死亡或者是复活消息
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+         *
+         * @return The setDeadAction.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction getSetDeadAction() {
+            if (setDeadActionBuilder_ == null) {
+                if (payloadCase_ == 40) {
+                    return (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 40) {
+                    return setDeadActionBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <pre>
+         * 死亡或者是复活消息
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+         */
+        public Builder setSetDeadAction(icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction value) {
+            if (setDeadActionBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                setDeadActionBuilder_.setMessage(value);
+            }
+            payloadCase_ = 40;
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 死亡或者是复活消息
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+         */
+        public Builder setSetDeadAction(
+                icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder builderForValue) {
+            if (setDeadActionBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                setDeadActionBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 40;
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 死亡或者是复活消息
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+         */
+        public Builder mergeSetDeadAction(icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction value) {
+            if (setDeadActionBuilder_ == null) {
+                if (payloadCase_ == 40 &&
+                        payload_ != icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.newBuilder((icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 40) {
+                    setDeadActionBuilder_.mergeFrom(value);
+                } else {
+                    setDeadActionBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 40;
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 死亡或者是复活消息
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+         */
+        public Builder clearSetDeadAction() {
+            if (setDeadActionBuilder_ == null) {
+                if (payloadCase_ == 40) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 40) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                setDeadActionBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 死亡或者是复活消息
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder getSetDeadActionBuilder() {
+            return internalGetSetDeadActionFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <pre>
+         * 死亡或者是复活消息
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder getSetDeadActionOrBuilder() {
+            if ((payloadCase_ == 40) && (setDeadActionBuilder_ != null)) {
+                return setDeadActionBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 40) {
+                    return (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <pre>
+         * 死亡或者是复活消息
+         * </pre>
+         *
+         * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder>
+        internalGetSetDeadActionFieldBuilder() {
+            if (setDeadActionBuilder_ == null) {
+                if (!(payloadCase_ == 40)) {
+                    payload_ = icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.getDefaultInstance();
+                }
+                setDeadActionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction.Builder, icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 40;
+            onChanged();
+            return setDeadActionBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.GenericCharacterViewActionSync)
+    }
 
 }
 

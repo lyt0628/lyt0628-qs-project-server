@@ -10,1102 +10,1166 @@ package icu.lyt0628.qs.proto.msg.v1;
  */
 @com.google.protobuf.Generated
 public final class MoveSync extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.MoveSync)
-    MoveSyncOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "MoveSync");
-  }
-  // Use MoveSync.newBuilder() to construct.
-  private MoveSync(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private MoveSync() {
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.MoveSync)
+        MoveSyncOrBuilder {
+    public static final int POSITION_FIELD_NUMBER = 1;
+    public static final int ROTATION_FIELD_NUMBER = 2;
+    public static final int VELOCITY_FIELD_NUMBER = 3;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.MoveSync)
+    private static final icu.lyt0628.qs.proto.msg.v1.MoveSync DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<MoveSync>
+            PARSER = new com.google.protobuf.AbstractParser<MoveSync>() {
+        @java.lang.Override
+        public MoveSync parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.MoveSync.class, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int POSITION_FIELD_NUMBER = 1;
-  private icu.lyt0628.qs.proto.model.physics.v1.Vector3 position_;
-  /**
-   * <pre>
-   * 角色位置
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   * @return Whether the position field is set.
-   */
-  @java.lang.Override
-  public boolean hasPosition() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <pre>
-   * 角色位置
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   * @return The position.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition() {
-    return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
-  }
-  /**
-   * <pre>
-   * 角色位置
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder() {
-    return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
-  }
-
-  public static final int ROTATION_FIELD_NUMBER = 2;
-  private icu.lyt0628.qs.proto.model.physics.v1.Quaternion rotation_;
-  /**
-   * <pre>
-   * 角色朝向
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-   * @return Whether the rotation field is set.
-   */
-  @java.lang.Override
-  public boolean hasRotation() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <pre>
-   * 角色朝向
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-   * @return The rotation.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation() {
-    return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
-  }
-  /**
-   * <pre>
-   * 角色朝向
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder() {
-    return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
-  }
-
-  public static final int VELOCITY_FIELD_NUMBER = 3;
-  private icu.lyt0628.qs.proto.model.physics.v1.Vector3 velocity_;
-  /**
-   * <pre>
-   * 角色速度
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-   * @return Whether the velocity field is set.
-   */
-  @java.lang.Override
-  public boolean hasVelocity() {
-    return ((bitField0_ & 0x00000004) != 0);
-  }
-  /**
-   * <pre>
-   * 角色速度
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-   * @return The velocity.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getVelocity() {
-    return velocity_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : velocity_;
-  }
-  /**
-   * <pre>
-   * 角色速度
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getVelocityOrBuilder() {
-    return velocity_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : velocity_;
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    if (hasPosition()) {
-      if (!getPosition().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "MoveSync");
     }
-    if (hasRotation()) {
-      if (!getRotation().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasVelocity()) {
-      if (!getVelocity().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    memoizedIsInitialized = 1;
-    return true;
-  }
 
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      output.writeMessage(1, getPosition());
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.MoveSync();
     }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      output.writeMessage(2, getRotation());
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      output.writeMessage(3, getVelocity());
-    }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
+    private int bitField0_;
+    private icu.lyt0628.qs.proto.model.physics.v1.Vector3 position_;
+    private icu.lyt0628.qs.proto.model.physics.v1.Quaternion rotation_;
+    private icu.lyt0628.qs.proto.model.physics.v1.Vector3 velocity_;
+    private byte memoizedIsInitialized = -1;
 
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getPosition());
+    // Use MoveSync.newBuilder() to construct.
+    private MoveSync(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getRotation());
+    private MoveSync() {
     }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getVelocity());
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.MoveSync)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.msg.v1.MoveSync other = (icu.lyt0628.qs.proto.msg.v1.MoveSync) obj;
-
-    if (hasPosition() != other.hasPosition()) return false;
-    if (hasPosition()) {
-      if (!getPosition()
-          .equals(other.getPosition())) return false;
-    }
-    if (hasRotation() != other.hasRotation()) return false;
-    if (hasRotation()) {
-      if (!getRotation()
-          .equals(other.getRotation())) return false;
-    }
-    if (hasVelocity() != other.hasVelocity()) return false;
-    if (hasVelocity()) {
-      if (!getVelocity()
-          .equals(other.getVelocity())) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasPosition()) {
-      hash = (37 * hash) + POSITION_FIELD_NUMBER;
-      hash = (53 * hash) + getPosition().hashCode();
-    }
-    if (hasRotation()) {
-      hash = (37 * hash) + ROTATION_FIELD_NUMBER;
-      hash = (53 * hash) + getRotation().hashCode();
-    }
-    if (hasVelocity()) {
-      hash = (37 * hash) + VELOCITY_FIELD_NUMBER;
-      hash = (53 * hash) + getVelocity().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.MoveSync prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.msg.v1.MoveSync}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.MoveSync)
-      icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.MoveSync prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.MoveSync getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<MoveSync> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.MoveSync.class, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.MoveSync.class, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.MoveSync.newBuilder()
-    private Builder() {
-      maybeForceBuilderInitialization();
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessage
-              .alwaysUseFieldBuilders) {
-        internalGetPositionFieldBuilder();
-        internalGetRotationFieldBuilder();
-        internalGetVelocityFieldBuilder();
-      }
-    }
+    /**
+     * <pre>
+     * 角色位置
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     *
+     * @return Whether the position field is set.
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      position_ = null;
-      if (positionBuilder_ != null) {
-        positionBuilder_.dispose();
-        positionBuilder_ = null;
-      }
-      rotation_ = null;
-      if (rotationBuilder_ != null) {
-        rotationBuilder_.dispose();
-        rotationBuilder_ = null;
-      }
-      velocity_ = null;
-      if (velocityBuilder_ != null) {
-        velocityBuilder_.dispose();
-        velocityBuilder_ = null;
-      }
-      return this;
+    public boolean hasPosition() {
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
+    /**
+     * <pre>
+     * 角色位置
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     *
+     * @return The position.
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_descriptor;
+    public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition() {
+        return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
     }
 
+    /**
+     * <pre>
+     * 角色位置
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.MoveSync getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
+    public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder() {
+        return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
     }
 
+    /**
+     * <pre>
+     * 角色朝向
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+     *
+     * @return Whether the rotation field is set.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.MoveSync build() {
-      icu.lyt0628.qs.proto.msg.v1.MoveSync result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
+    public boolean hasRotation() {
+        return ((bitField0_ & 0x00000002) != 0);
     }
 
+    /**
+     * <pre>
+     * 角色朝向
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+     *
+     * @return The rotation.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.MoveSync buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.MoveSync result = new icu.lyt0628.qs.proto.msg.v1.MoveSync(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
+    public icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation() {
+        return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
     }
 
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.MoveSync result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.position_ = positionBuilder_ == null
-            ? position_
-            : positionBuilder_.build();
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.rotation_ = rotationBuilder_ == null
-            ? rotation_
-            : rotationBuilder_.build();
-        to_bitField0_ |= 0x00000002;
-      }
-      if (((from_bitField0_ & 0x00000004) != 0)) {
-        result.velocity_ = velocityBuilder_ == null
-            ? velocity_
-            : velocityBuilder_.build();
-        to_bitField0_ |= 0x00000004;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
+    /**
+     * <pre>
+     * 角色朝向
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+     */
     @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.MoveSync) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.MoveSync)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
+    public icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder() {
+        return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
     }
 
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.MoveSync other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance()) return this;
-      if (other.hasPosition()) {
-        mergePosition(other.getPosition());
-      }
-      if (other.hasRotation()) {
-        mergeRotation(other.getRotation());
-      }
-      if (other.hasVelocity()) {
-        mergeVelocity(other.getVelocity());
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    /**
+     * <pre>
+     * 角色速度
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+     *
+     * @return Whether the velocity field is set.
+     */
+    @java.lang.Override
+    public boolean hasVelocity() {
+        return ((bitField0_ & 0x00000004) != 0);
+    }
+
+    /**
+     * <pre>
+     * 角色速度
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+     *
+     * @return The velocity.
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getVelocity() {
+        return velocity_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : velocity_;
+    }
+
+    /**
+     * <pre>
+     * 角色速度
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getVelocityOrBuilder() {
+        return velocity_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : velocity_;
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      if (hasPosition()) {
-        if (!getPosition().isInitialized()) {
-          return false;
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        if (hasPosition()) {
+            if (!getPosition().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
         }
-      }
-      if (hasRotation()) {
-        if (!getRotation().isInitialized()) {
-          return false;
+        if (hasRotation()) {
+            if (!getRotation().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
         }
-      }
-      if (hasVelocity()) {
-        if (!getVelocity().isInitialized()) {
-          return false;
+        if (hasVelocity()) {
+            if (!getVelocity().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
         }
-      }
-      return true;
+        memoizedIsInitialized = 1;
+        return true;
     }
 
     @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              input.readMessage(
-                  internalGetPositionFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 18: {
-              input.readMessage(
-                  internalGetRotationFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              bitField0_ |= 0x00000002;
-              break;
-            } // case 18
-            case 26: {
-              input.readMessage(
-                  internalGetVelocityFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              bitField0_ |= 0x00000004;
-              break;
-            } // case 26
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            output.writeMessage(1, getPosition());
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            output.writeMessage(2, getRotation());
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            output.writeMessage(3, getVelocity());
+        }
+        getUnknownFields().writeTo(output);
     }
-    private int bitField0_;
 
-    private icu.lyt0628.qs.proto.model.physics.v1.Vector3 position_;
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder> positionBuilder_;
-    /**
-     * <pre>
-     * 角色位置
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-     * @return Whether the position field is set.
-     */
-    public boolean hasPosition() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <pre>
-     * 角色位置
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-     * @return The position.
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition() {
-      if (positionBuilder_ == null) {
-        return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
-      } else {
-        return positionBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * 角色位置
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-     */
-    public Builder setPosition(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
-      if (positionBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1, getPosition());
         }
-        position_ = value;
-      } else {
-        positionBuilder_.setMessage(value);
-      }
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色位置
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-     */
-    public Builder setPosition(
-        icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder builderForValue) {
-      if (positionBuilder_ == null) {
-        position_ = builderForValue.build();
-      } else {
-        positionBuilder_.setMessage(builderForValue.build());
-      }
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色位置
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-     */
-    public Builder mergePosition(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
-      if (positionBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0) &&
-          position_ != null &&
-          position_ != icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance()) {
-          getPositionBuilder().mergeFrom(value);
-        } else {
-          position_ = value;
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(2, getRotation());
         }
-      } else {
-        positionBuilder_.mergeFrom(value);
-      }
-      if (position_ != null) {
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      return this;
+        if (((bitField0_ & 0x00000004) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(3, getVelocity());
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
     }
-    /**
-     * <pre>
-     * 角色位置
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-     */
-    public Builder clearPosition() {
-      bitField0_ = (bitField0_ & ~0x00000001);
-      position_ = null;
-      if (positionBuilder_ != null) {
-        positionBuilder_.dispose();
-        positionBuilder_ = null;
-      }
-      onChanged();
-      return this;
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.MoveSync)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.MoveSync other = (icu.lyt0628.qs.proto.msg.v1.MoveSync) obj;
+
+        if (hasPosition() != other.hasPosition()) return false;
+        if (hasPosition()) {
+            if (!getPosition()
+                    .equals(other.getPosition())) return false;
+        }
+        if (hasRotation() != other.hasRotation()) return false;
+        if (hasRotation()) {
+            if (!getRotation()
+                    .equals(other.getRotation())) return false;
+        }
+        if (hasVelocity() != other.hasVelocity()) return false;
+        if (hasVelocity()) {
+            if (!getVelocity()
+                    .equals(other.getVelocity())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
     }
-    /**
-     * <pre>
-     * 角色位置
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder getPositionBuilder() {
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return internalGetPositionFieldBuilder().getBuilder();
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasPosition()) {
+            hash = (37 * hash) + POSITION_FIELD_NUMBER;
+            hash = (53 * hash) + getPosition().hashCode();
+        }
+        if (hasRotation()) {
+            hash = (37 * hash) + ROTATION_FIELD_NUMBER;
+            hash = (53 * hash) + getRotation().hashCode();
+        }
+        if (hasVelocity()) {
+            hash = (37 * hash) + VELOCITY_FIELD_NUMBER;
+            hash = (53 * hash) + getVelocity().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
     }
-    /**
-     * <pre>
-     * 角色位置
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder() {
-      if (positionBuilder_ != null) {
-        return positionBuilder_.getMessageOrBuilder();
-      } else {
-        return position_ == null ?
-            icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
-      }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
     }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MoveSync> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.MoveSync getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
     /**
-     * <pre>
-     * 角色位置
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     * Protobuf type {@code proto.msg.v1.MoveSync}
      */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder> 
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.MoveSync)
+            icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder {
+        private int bitField0_;
+        private icu.lyt0628.qs.proto.model.physics.v1.Vector3 position_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder> positionBuilder_;
+        private icu.lyt0628.qs.proto.model.physics.v1.Quaternion rotation_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder> rotationBuilder_;
+        private icu.lyt0628.qs.proto.model.physics.v1.Vector3 velocity_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder> velocityBuilder_;
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.MoveSync.newBuilder()
+        private Builder() {
+            maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+            maybeForceBuilderInitialization();
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.MoveSync.class, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder.class);
+        }
+
+        private void maybeForceBuilderInitialization() {
+            if (com.google.protobuf.GeneratedMessage
+                    .alwaysUseFieldBuilders) {
+                internalGetPositionFieldBuilder();
+                internalGetRotationFieldBuilder();
+                internalGetVelocityFieldBuilder();
+            }
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            position_ = null;
+            if (positionBuilder_ != null) {
+                positionBuilder_.dispose();
+                positionBuilder_ = null;
+            }
+            rotation_ = null;
+            if (rotationBuilder_ != null) {
+                rotationBuilder_.dispose();
+                rotationBuilder_ = null;
+            }
+            velocity_ = null;
+            if (velocityBuilder_ != null) {
+                velocityBuilder_.dispose();
+                velocityBuilder_ = null;
+            }
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.MoveSyncProto.internal_static_proto_msg_v1_MoveSync_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.MoveSync getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.MoveSync build() {
+            icu.lyt0628.qs.proto.msg.v1.MoveSync result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.MoveSync buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.MoveSync result = new icu.lyt0628.qs.proto.msg.v1.MoveSync(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.MoveSync result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.position_ = positionBuilder_ == null
+                        ? position_
+                        : positionBuilder_.build();
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.rotation_ = rotationBuilder_ == null
+                        ? rotation_
+                        : rotationBuilder_.build();
+                to_bitField0_ |= 0x00000002;
+            }
+            if (((from_bitField0_ & 0x00000004) != 0)) {
+                result.velocity_ = velocityBuilder_ == null
+                        ? velocity_
+                        : velocityBuilder_.build();
+                to_bitField0_ |= 0x00000004;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.MoveSync) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.MoveSync) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.MoveSync other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance()) return this;
+            if (other.hasPosition()) {
+                mergePosition(other.getPosition());
+            }
+            if (other.hasRotation()) {
+                mergeRotation(other.getRotation());
+            }
+            if (other.hasVelocity()) {
+                mergeVelocity(other.getVelocity());
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            if (hasPosition()) {
+                if (!getPosition().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasRotation()) {
+                if (!getRotation().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasVelocity()) {
+                if (!getVelocity().isInitialized()) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            input.readMessage(
+                                    internalGetPositionFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 18: {
+                            input.readMessage(
+                                    internalGetRotationFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            bitField0_ |= 0x00000002;
+                            break;
+                        } // case 18
+                        case 26: {
+                            input.readMessage(
+                                    internalGetVelocityFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            bitField0_ |= 0x00000004;
+                            break;
+                        } // case 26
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色位置
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+         *
+         * @return Whether the position field is set.
+         */
+        public boolean hasPosition() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <pre>
+         * 角色位置
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+         *
+         * @return The position.
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition() {
+            if (positionBuilder_ == null) {
+                return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
+            } else {
+                return positionBuilder_.getMessage();
+            }
+        }
+
+        /**
+         * <pre>
+         * 角色位置
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+         */
+        public Builder setPosition(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
+            if (positionBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                position_ = value;
+            } else {
+                positionBuilder_.setMessage(value);
+            }
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色位置
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+         */
+        public Builder setPosition(
+                icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder builderForValue) {
+            if (positionBuilder_ == null) {
+                position_ = builderForValue.build();
+            } else {
+                positionBuilder_.setMessage(builderForValue.build());
+            }
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色位置
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+         */
+        public Builder mergePosition(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
+            if (positionBuilder_ == null) {
+                if (((bitField0_ & 0x00000001) != 0) &&
+                        position_ != null &&
+                        position_ != icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance()) {
+                    getPositionBuilder().mergeFrom(value);
+                } else {
+                    position_ = value;
+                }
+            } else {
+                positionBuilder_.mergeFrom(value);
+            }
+            if (position_ != null) {
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色位置
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+         */
+        public Builder clearPosition() {
+            bitField0_ = (bitField0_ & ~0x00000001);
+            position_ = null;
+            if (positionBuilder_ != null) {
+                positionBuilder_.dispose();
+                positionBuilder_ = null;
+            }
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色位置
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder getPositionBuilder() {
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return internalGetPositionFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <pre>
+         * 角色位置
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder() {
+            if (positionBuilder_ != null) {
+                return positionBuilder_.getMessageOrBuilder();
+            } else {
+                return position_ == null ?
+                        icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
+            }
+        }
+
+        /**
+         * <pre>
+         * 角色位置
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder>
         internalGetPositionFieldBuilder() {
-      if (positionBuilder_ == null) {
-        positionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder>(
-                getPosition(),
-                getParentForChildren(),
-                isClean());
-        position_ = null;
-      }
-      return positionBuilder_;
-    }
+            if (positionBuilder_ == null) {
+                positionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder>(
+                        getPosition(),
+                        getParentForChildren(),
+                        isClean());
+                position_ = null;
+            }
+            return positionBuilder_;
+        }
 
-    private icu.lyt0628.qs.proto.model.physics.v1.Quaternion rotation_;
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder> rotationBuilder_;
-    /**
-     * <pre>
-     * 角色朝向
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-     * @return Whether the rotation field is set.
-     */
-    public boolean hasRotation() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <pre>
-     * 角色朝向
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-     * @return The rotation.
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation() {
-      if (rotationBuilder_ == null) {
-        return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
-      } else {
-        return rotationBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * 角色朝向
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-     */
-    public Builder setRotation(icu.lyt0628.qs.proto.model.physics.v1.Quaternion value) {
-      if (rotationBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+        /**
+         * <pre>
+         * 角色朝向
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+         *
+         * @return Whether the rotation field is set.
+         */
+        public boolean hasRotation() {
+            return ((bitField0_ & 0x00000002) != 0);
         }
-        rotation_ = value;
-      } else {
-        rotationBuilder_.setMessage(value);
-      }
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色朝向
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-     */
-    public Builder setRotation(
-        icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder builderForValue) {
-      if (rotationBuilder_ == null) {
-        rotation_ = builderForValue.build();
-      } else {
-        rotationBuilder_.setMessage(builderForValue.build());
-      }
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色朝向
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-     */
-    public Builder mergeRotation(icu.lyt0628.qs.proto.model.physics.v1.Quaternion value) {
-      if (rotationBuilder_ == null) {
-        if (((bitField0_ & 0x00000002) != 0) &&
-          rotation_ != null &&
-          rotation_ != icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance()) {
-          getRotationBuilder().mergeFrom(value);
-        } else {
-          rotation_ = value;
+
+        /**
+         * <pre>
+         * 角色朝向
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+         *
+         * @return The rotation.
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation() {
+            if (rotationBuilder_ == null) {
+                return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
+            } else {
+                return rotationBuilder_.getMessage();
+            }
         }
-      } else {
-        rotationBuilder_.mergeFrom(value);
-      }
-      if (rotation_ != null) {
-        bitField0_ |= 0x00000002;
-        onChanged();
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色朝向
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-     */
-    public Builder clearRotation() {
-      bitField0_ = (bitField0_ & ~0x00000002);
-      rotation_ = null;
-      if (rotationBuilder_ != null) {
-        rotationBuilder_.dispose();
-        rotationBuilder_ = null;
-      }
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色朝向
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder getRotationBuilder() {
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return internalGetRotationFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * 角色朝向
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder() {
-      if (rotationBuilder_ != null) {
-        return rotationBuilder_.getMessageOrBuilder();
-      } else {
-        return rotation_ == null ?
-            icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
-      }
-    }
-    /**
-     * <pre>
-     * 角色朝向
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder> 
+
+        /**
+         * <pre>
+         * 角色朝向
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+         */
+        public Builder setRotation(icu.lyt0628.qs.proto.model.physics.v1.Quaternion value) {
+            if (rotationBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                rotation_ = value;
+            } else {
+                rotationBuilder_.setMessage(value);
+            }
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色朝向
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+         */
+        public Builder setRotation(
+                icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder builderForValue) {
+            if (rotationBuilder_ == null) {
+                rotation_ = builderForValue.build();
+            } else {
+                rotationBuilder_.setMessage(builderForValue.build());
+            }
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色朝向
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+         */
+        public Builder mergeRotation(icu.lyt0628.qs.proto.model.physics.v1.Quaternion value) {
+            if (rotationBuilder_ == null) {
+                if (((bitField0_ & 0x00000002) != 0) &&
+                        rotation_ != null &&
+                        rotation_ != icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance()) {
+                    getRotationBuilder().mergeFrom(value);
+                } else {
+                    rotation_ = value;
+                }
+            } else {
+                rotationBuilder_.mergeFrom(value);
+            }
+            if (rotation_ != null) {
+                bitField0_ |= 0x00000002;
+                onChanged();
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色朝向
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+         */
+        public Builder clearRotation() {
+            bitField0_ = (bitField0_ & ~0x00000002);
+            rotation_ = null;
+            if (rotationBuilder_ != null) {
+                rotationBuilder_.dispose();
+                rotationBuilder_ = null;
+            }
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色朝向
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder getRotationBuilder() {
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return internalGetRotationFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <pre>
+         * 角色朝向
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder() {
+            if (rotationBuilder_ != null) {
+                return rotationBuilder_.getMessageOrBuilder();
+            } else {
+                return rotation_ == null ?
+                        icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
+            }
+        }
+
+        /**
+         * <pre>
+         * 角色朝向
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder>
         internalGetRotationFieldBuilder() {
-      if (rotationBuilder_ == null) {
-        rotationBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder>(
-                getRotation(),
-                getParentForChildren(),
-                isClean());
-        rotation_ = null;
-      }
-      return rotationBuilder_;
-    }
+            if (rotationBuilder_ == null) {
+                rotationBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder>(
+                        getRotation(),
+                        getParentForChildren(),
+                        isClean());
+                rotation_ = null;
+            }
+            return rotationBuilder_;
+        }
 
-    private icu.lyt0628.qs.proto.model.physics.v1.Vector3 velocity_;
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder> velocityBuilder_;
-    /**
-     * <pre>
-     * 角色速度
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-     * @return Whether the velocity field is set.
-     */
-    public boolean hasVelocity() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <pre>
-     * 角色速度
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-     * @return The velocity.
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getVelocity() {
-      if (velocityBuilder_ == null) {
-        return velocity_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : velocity_;
-      } else {
-        return velocityBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * 角色速度
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-     */
-    public Builder setVelocity(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
-      if (velocityBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+        /**
+         * <pre>
+         * 角色速度
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+         *
+         * @return Whether the velocity field is set.
+         */
+        public boolean hasVelocity() {
+            return ((bitField0_ & 0x00000004) != 0);
         }
-        velocity_ = value;
-      } else {
-        velocityBuilder_.setMessage(value);
-      }
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色速度
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-     */
-    public Builder setVelocity(
-        icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder builderForValue) {
-      if (velocityBuilder_ == null) {
-        velocity_ = builderForValue.build();
-      } else {
-        velocityBuilder_.setMessage(builderForValue.build());
-      }
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色速度
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-     */
-    public Builder mergeVelocity(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
-      if (velocityBuilder_ == null) {
-        if (((bitField0_ & 0x00000004) != 0) &&
-          velocity_ != null &&
-          velocity_ != icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance()) {
-          getVelocityBuilder().mergeFrom(value);
-        } else {
-          velocity_ = value;
+
+        /**
+         * <pre>
+         * 角色速度
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+         *
+         * @return The velocity.
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getVelocity() {
+            if (velocityBuilder_ == null) {
+                return velocity_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : velocity_;
+            } else {
+                return velocityBuilder_.getMessage();
+            }
         }
-      } else {
-        velocityBuilder_.mergeFrom(value);
-      }
-      if (velocity_ != null) {
-        bitField0_ |= 0x00000004;
-        onChanged();
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色速度
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-     */
-    public Builder clearVelocity() {
-      bitField0_ = (bitField0_ & ~0x00000004);
-      velocity_ = null;
-      if (velocityBuilder_ != null) {
-        velocityBuilder_.dispose();
-        velocityBuilder_ = null;
-      }
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色速度
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder getVelocityBuilder() {
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return internalGetVelocityFieldBuilder().getBuilder();
-    }
-    /**
-     * <pre>
-     * 角色速度
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getVelocityOrBuilder() {
-      if (velocityBuilder_ != null) {
-        return velocityBuilder_.getMessageOrBuilder();
-      } else {
-        return velocity_ == null ?
-            icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : velocity_;
-      }
-    }
-    /**
-     * <pre>
-     * 角色速度
-     * </pre>
-     *
-     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder> 
+
+        /**
+         * <pre>
+         * 角色速度
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+         */
+        public Builder setVelocity(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
+            if (velocityBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                velocity_ = value;
+            } else {
+                velocityBuilder_.setMessage(value);
+            }
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色速度
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+         */
+        public Builder setVelocity(
+                icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder builderForValue) {
+            if (velocityBuilder_ == null) {
+                velocity_ = builderForValue.build();
+            } else {
+                velocityBuilder_.setMessage(builderForValue.build());
+            }
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色速度
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+         */
+        public Builder mergeVelocity(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
+            if (velocityBuilder_ == null) {
+                if (((bitField0_ & 0x00000004) != 0) &&
+                        velocity_ != null &&
+                        velocity_ != icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance()) {
+                    getVelocityBuilder().mergeFrom(value);
+                } else {
+                    velocity_ = value;
+                }
+            } else {
+                velocityBuilder_.mergeFrom(value);
+            }
+            if (velocity_ != null) {
+                bitField0_ |= 0x00000004;
+                onChanged();
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色速度
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+         */
+        public Builder clearVelocity() {
+            bitField0_ = (bitField0_ & ~0x00000004);
+            velocity_ = null;
+            if (velocityBuilder_ != null) {
+                velocityBuilder_.dispose();
+                velocityBuilder_ = null;
+            }
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色速度
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder getVelocityBuilder() {
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return internalGetVelocityFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <pre>
+         * 角色速度
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getVelocityOrBuilder() {
+            if (velocityBuilder_ != null) {
+                return velocityBuilder_.getMessageOrBuilder();
+            } else {
+                return velocity_ == null ?
+                        icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : velocity_;
+            }
+        }
+
+        /**
+         * <pre>
+         * 角色速度
+         * </pre>
+         *
+         * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder>
         internalGetVelocityFieldBuilder() {
-      if (velocityBuilder_ == null) {
-        velocityBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder>(
-                getVelocity(),
-                getParentForChildren(),
-                isClean());
-        velocity_ = null;
-      }
-      return velocityBuilder_;
+            if (velocityBuilder_ == null) {
+                velocityBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder>(
+                        getVelocity(),
+                        getParentForChildren(),
+                        isClean());
+                velocity_ = null;
+            }
+            return velocityBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.MoveSync)
     }
-
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.MoveSync)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.MoveSync)
-  private static final icu.lyt0628.qs.proto.msg.v1.MoveSync DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.MoveSync();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.MoveSync getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<MoveSync>
-      PARSER = new com.google.protobuf.AbstractParser<MoveSync>() {
-    @java.lang.Override
-    public MoveSync parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
-    }
-  };
-
-  public static com.google.protobuf.Parser<MoveSync> parser() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Parser<MoveSync> getParserForType() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.MoveSync getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
 
 }
 

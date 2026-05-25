@@ -21,16 +21,16 @@ public abstract class WeaponBase implements Weapon {
      * 更换物理模型。当武器升级什么的时候使用。
      * TODO 这个 model 要提取到 接口，完成 mvc 模式。
      */
-    public void setModel(WeaponModel model){
-        if(model == null){
+    public void setModel(WeaponModel model) {
+        if (model == null) {
             throw new IllegalArgumentException();
         }
-        if(this.model == null){
+        if (this.model == null) {
             this.model = model;
             return;
         }
         // 一个武器模型，从头到尾，id和 classId 不能发生改变
-        if(!Objects.equals(this.model.classId(), model.classId())){
+        if (!Objects.equals(this.model.classId(), model.classId())) {
             throw new IllegalArgumentException("WeaponAdapter");
         }
         this.model = model;
@@ -125,7 +125,7 @@ public abstract class WeaponBase implements Weapon {
 
     @Override
     public int getLevel() {
-        if(this.model == null){
+        if (this.model == null) {
             return 1; // TODO 实际上需要报错的
         }
         return this.model.level();
@@ -133,7 +133,7 @@ public abstract class WeaponBase implements Weapon {
 
     @Override
     public int getExp() {
-        if(this.model == null){
+        if (this.model == null) {
             return 0;
         }
         return this.model.exp();
@@ -141,7 +141,7 @@ public abstract class WeaponBase implements Weapon {
 
     @Override
     public float getAttackPower() {
-        if(this.model == null){
+        if (this.model == null) {
             return 0;
         }
         return this.model.attackPower();
@@ -149,7 +149,7 @@ public abstract class WeaponBase implements Weapon {
 
     @Override
     public float getAttackPercent() {
-        if(this.model == null){
+        if (this.model == null) {
             return 0;
         }
         return this.model.attackPercent();
@@ -157,7 +157,7 @@ public abstract class WeaponBase implements Weapon {
 
     @Override
     public float getMagicPower() {
-        if(this.model == null){
+        if (this.model == null) {
             return 0;
         }
         return this.model.magicPower();
@@ -165,7 +165,7 @@ public abstract class WeaponBase implements Weapon {
 
     @Override
     public float getMagicPercent() {
-        if(this.model == null){
+        if (this.model == null) {
             return 0;
         }
         return this.model.magicPercent();
@@ -174,7 +174,7 @@ public abstract class WeaponBase implements Weapon {
 
     @Override
     public float getCriticalRate() {
-        if(this.model == null){
+        if (this.model == null) {
             return 0;
         }
         return this.model.criticalRate();

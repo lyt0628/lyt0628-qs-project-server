@@ -7,5 +7,6 @@ import icu.lyt0628.physics.api.math.Vector3;
  */
 public interface MeshModel extends CollisionShapeModel {
     Vector3[] getVertices();
-    int[] getIndices ();
+
+    int[] getIndices();
 }

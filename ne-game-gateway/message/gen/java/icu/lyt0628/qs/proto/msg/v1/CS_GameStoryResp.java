@@ -10,550 +10,603 @@ package icu.lyt0628.qs.proto.msg.v1;
  */
 @com.google.protobuf.Generated
 public final class CS_GameStoryResp extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_GameStoryResp)
-    CS_GameStoryRespOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CS_GameStoryResp");
-  }
-  // Use CS_GameStoryResp.newBuilder() to construct.
-  private CS_GameStoryResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private CS_GameStoryResp() {
-    actIds_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_GameStoryResp)
+        CS_GameStoryRespOrBuilder {
+    public static final int ACT_IDS_FIELD_NUMBER = 1;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_GameStoryResp)
+    private static final icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<CS_GameStoryResp>
+            PARSER = new com.google.protobuf.AbstractParser<CS_GameStoryResp>() {
+        @java.lang.Override
+        public CS_GameStoryResp parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.class, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder.class);
-  }
-
-  public static final int ACT_IDS_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private com.google.protobuf.LazyStringArrayList actIds_ =
-      com.google.protobuf.LazyStringArrayList.emptyList();
-  /**
-   * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-   * @return A list containing the actIds.
-   */
-  public com.google.protobuf.ProtocolStringList
-      getActIdsList() {
-    return actIds_;
-  }
-  /**
-   * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-   * @return The count of actIds.
-   */
-  public int getActIdsCount() {
-    return actIds_.size();
-  }
-  /**
-   * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-   * @param index The index of the element to return.
-   * @return The actIds at the given index.
-   */
-  public java.lang.String getActIds(int index) {
-    return actIds_.get(index);
-  }
-  /**
-   * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the actIds at the given index.
-   */
-  public com.google.protobuf.ByteString
-      getActIdsBytes(int index) {
-    return actIds_.getByteString(index);
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    for (int i = 0; i < actIds_.size(); i++) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, actIds_.getRaw(i));
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CS_GameStoryResp");
     }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    {
-      int dataSize = 0;
-      for (int i = 0; i < actIds_.size(); i++) {
-        dataSize += computeStringSizeNoTag(actIds_.getRaw(i));
-      }
-      size += dataSize;
-      size += 1 * getActIdsList().size();
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp();
     }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList actIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+    private byte memoizedIsInitialized = -1;
+    // Use CS_GameStoryResp.newBuilder() to construct.
+    private CS_GameStoryResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp)) {
-      return super.equals(obj);
+
+    private CS_GameStoryResp() {
+        actIds_ =
+                com.google.protobuf.LazyStringArrayList.emptyList();
     }
-    icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp other = (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) obj;
 
-    if (!getActIdsList()
-        .equals(other.getActIdsList())) return false;
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (getActIdsCount() > 0) {
-      hash = (37 * hash) + ACT_IDS_FIELD_NUMBER;
-      hash = (53 * hash) + getActIdsList().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.msg.v1.CS_GameStoryResp}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_GameStoryResp)
-      icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<CS_GameStoryResp> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.class, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.class, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      actIds_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp build() {
-      icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp result = new icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp result) {
-      int from_bitField0_ = bitField0_;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        actIds_.makeImmutable();
-        result.actIds_ = actIds_;
-      }
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance()) return this;
-      if (!other.actIds_.isEmpty()) {
-        if (actIds_.isEmpty()) {
-          actIds_ = other.actIds_;
-          bitField0_ |= 0x00000001;
-        } else {
-          ensureActIdsIsMutable();
-          actIds_.addAll(other.actIds_);
-        }
-        onChanged();
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              com.google.protobuf.ByteString bs = input.readBytes();
-              ensureActIdsIsMutable();
-              actIds_.add(bs);
-              break;
-            } // case 10
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private com.google.protobuf.LazyStringArrayList actIds_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    private void ensureActIdsIsMutable() {
-      if (!actIds_.isModifiable()) {
-        actIds_ = new com.google.protobuf.LazyStringArrayList(actIds_);
-      }
-      bitField0_ |= 0x00000001;
-    }
     /**
      * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+     *
      * @return A list containing the actIds.
      */
     public com.google.protobuf.ProtocolStringList
-        getActIdsList() {
-      actIds_.makeImmutable();
-      return actIds_;
+    getActIdsList() {
+        return actIds_;
     }
+
     /**
      * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+     *
      * @return The count of actIds.
      */
     public int getActIdsCount() {
-      return actIds_.size();
+        return actIds_.size();
     }
+
     /**
      * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+     *
      * @param index The index of the element to return.
      * @return The actIds at the given index.
      */
     public java.lang.String getActIds(int index) {
-      return actIds_.get(index);
+        return actIds_.get(index);
     }
+
     /**
      * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+     *
      * @param index The index of the value to return.
      * @return The bytes of the actIds at the given index.
      */
     public com.google.protobuf.ByteString
-        getActIdsBytes(int index) {
-      return actIds_.getByteString(index);
-    }
-    /**
-     * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-     * @param index The index to set the value at.
-     * @param value The actIds to set.
-     * @return This builder for chaining.
-     */
-    public Builder setActIds(
-        int index, java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureActIdsIsMutable();
-      actIds_.set(index, value);
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-     * @param value The actIds to add.
-     * @return This builder for chaining.
-     */
-    public Builder addActIds(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureActIdsIsMutable();
-      actIds_.add(value);
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-     * @param values The actIds to add.
-     * @return This builder for chaining.
-     */
-    public Builder addAllActIds(
-        java.lang.Iterable<java.lang.String> values) {
-      ensureActIdsIsMutable();
-      com.google.protobuf.AbstractMessageLite.Builder.addAll(
-          values, actIds_);
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearActIds() {
-      actIds_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-      bitField0_ = (bitField0_ & ~0x00000001);;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
-     * @param value The bytes of the actIds to add.
-     * @return This builder for chaining.
-     */
-    public Builder addActIdsBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureActIdsIsMutable();
-      actIds_.add(value);
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
+    getActIdsBytes(int index) {
+        return actIds_.getByteString(index);
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_GameStoryResp)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_GameStoryResp)
-  private static final icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<CS_GameStoryResp>
-      PARSER = new com.google.protobuf.AbstractParser<CS_GameStoryResp>() {
     @java.lang.Override
-    public CS_GameStoryResp parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
-  };
 
-  public static com.google.protobuf.Parser<CS_GameStoryResp> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        for (int i = 0; i < actIds_.size(); i++) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, actIds_.getRaw(i));
+        }
+        getUnknownFields().writeTo(output);
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<CS_GameStoryResp> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        size = 0;
+        {
+            int dataSize = 0;
+            for (int i = 0; i < actIds_.size(); i++) {
+                dataSize += computeStringSizeNoTag(actIds_.getRaw(i));
+            }
+            size += dataSize;
+            size += 1 * getActIdsList().size();
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp other = (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) obj;
+
+        if (!getActIdsList()
+                .equals(other.getActIdsList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getActIdsCount() > 0) {
+            hash = (37 * hash) + ACT_IDS_FIELD_NUMBER;
+            hash = (53 * hash) + getActIdsList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CS_GameStoryResp> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * Protobuf type {@code proto.msg.v1.CS_GameStoryResp}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_GameStoryResp)
+            icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder {
+        private int bitField0_;
+        private com.google.protobuf.LazyStringArrayList actIds_ =
+                com.google.protobuf.LazyStringArrayList.emptyList();
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.class, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            actIds_ =
+                    com.google.protobuf.LazyStringArrayList.emptyList();
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CsGameStoryRespProto.internal_static_proto_msg_v1_CS_GameStoryResp_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp build() {
+            icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp result = new icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp result) {
+            int from_bitField0_ = bitField0_;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                actIds_.makeImmutable();
+                result.actIds_ = actIds_;
+            }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance()) return this;
+            if (!other.actIds_.isEmpty()) {
+                if (actIds_.isEmpty()) {
+                    actIds_ = other.actIds_;
+                    bitField0_ |= 0x00000001;
+                } else {
+                    ensureActIdsIsMutable();
+                    actIds_.addAll(other.actIds_);
+                }
+                onChanged();
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            com.google.protobuf.ByteString bs = input.readBytes();
+                            ensureActIdsIsMutable();
+                            actIds_.add(bs);
+                            break;
+                        } // case 10
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        private void ensureActIdsIsMutable() {
+            if (!actIds_.isModifiable()) {
+                actIds_ = new com.google.protobuf.LazyStringArrayList(actIds_);
+            }
+            bitField0_ |= 0x00000001;
+        }
+
+        /**
+         * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+         *
+         * @return A list containing the actIds.
+         */
+        public com.google.protobuf.ProtocolStringList
+        getActIdsList() {
+            actIds_.makeImmutable();
+            return actIds_;
+        }
+
+        /**
+         * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+         *
+         * @return The count of actIds.
+         */
+        public int getActIdsCount() {
+            return actIds_.size();
+        }
+
+        /**
+         * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+         *
+         * @param index The index of the element to return.
+         * @return The actIds at the given index.
+         */
+        public java.lang.String getActIds(int index) {
+            return actIds_.get(index);
+        }
+
+        /**
+         * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+         *
+         * @param index The index of the value to return.
+         * @return The bytes of the actIds at the given index.
+         */
+        public com.google.protobuf.ByteString
+        getActIdsBytes(int index) {
+            return actIds_.getByteString(index);
+        }
+
+        /**
+         * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+         *
+         * @param index The index to set the value at.
+         * @param value The actIds to set.
+         * @return This builder for chaining.
+         */
+        public Builder setActIds(
+                int index, java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureActIdsIsMutable();
+            actIds_.set(index, value);
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+         *
+         * @param value The actIds to add.
+         * @return This builder for chaining.
+         */
+        public Builder addActIds(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureActIdsIsMutable();
+            actIds_.add(value);
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+         *
+         * @param values The actIds to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllActIds(
+                java.lang.Iterable<java.lang.String> values) {
+            ensureActIdsIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                    values, actIds_);
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearActIds() {
+            actIds_ =
+                    com.google.protobuf.LazyStringArrayList.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            ;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string act_ids = 1 [json_name = "actIds"];</code>
+         *
+         * @param value The bytes of the actIds to add.
+         * @return This builder for chaining.
+         */
+        public Builder addActIdsBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureActIdsIsMutable();
+            actIds_.add(value);
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_GameStoryResp)
+    }
 
 }
 

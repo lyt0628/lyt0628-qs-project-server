@@ -14,5 +14,6 @@ public interface WeaponSkillContext {
      * 客户端检测到的目标对象
      */
     List<GameEntity> getTargets();
+
     UseWeaponSkillStage getStage();
 }

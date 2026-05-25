@@ -6,9 +6,10 @@ import top.kzre.neframework.engine.GameObject;
 import top.kzre.negame.game.entity.config.EntityMapping;
 
 @EntityMapping(EntityTypes.GENERIC_CHARACTER_AGENT)
-public class GenericCharacterAgentLevelCombatDataEntityBuilder implements EntityBuilder{
+public class GenericCharacterAgentLevelCombatDataEntityBuilder implements EntityBuilder {
     private final GenericCharacterAgentEntityBuilder genericCharacterAgentEntityBuilder;
     private final LevelCombatDataCharacterInitializer levelCombatDataCharacterInitializer;
+
     public GenericCharacterAgentLevelCombatDataEntityBuilder(GenericCharacterAgentEntityBuilder genericCharacterAgentEntityBuilder, LevelCombatDataCharacterInitializer levelCombatDataCharacterInitializer) {
         this.genericCharacterAgentEntityBuilder = genericCharacterAgentEntityBuilder;
         this.levelCombatDataCharacterInitializer = levelCombatDataCharacterInitializer;

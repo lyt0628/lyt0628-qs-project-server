@@ -6,7 +6,7 @@ import icu.lyt0628.qs.model.reward.Reward;
 
 import java.util.List;
 
-public class DefaultQuest extends AbstractQuest{
+public class DefaultQuest extends AbstractQuest {
     public DefaultQuest(String id, QuestCategory category, List<QuestObjective> objectives, List<Reward> rewards, String[] prerequisiteQuests) {
         super(id, category, objectives, rewards, prerequisiteQuests);
     }

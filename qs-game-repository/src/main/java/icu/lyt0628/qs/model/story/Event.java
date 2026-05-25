@@ -12,13 +12,13 @@ import java.util.List;
 /**
  * 事件，三层故事点结构的最底层，也是原子单元。由一系列故事点组成
  * 故事点组织成 DAG 结构
- *
+ * <p>
  * 事件是单入口的 DAG，完成条件是从入口可以遍历到结束
  */
 @EqualsAndHashCode(callSuper = true)
 @Data
 @Document
-public class Event extends PersistStoryLayer{
+public class Event extends PersistStoryLayer {
     @Id
     private String id;
 

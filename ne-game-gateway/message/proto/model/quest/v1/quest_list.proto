@@ -1,4 +1,3 @@
-
 package proto.model.quest.v1;
 
 import "model/quest/v1/quest_v1.proto";

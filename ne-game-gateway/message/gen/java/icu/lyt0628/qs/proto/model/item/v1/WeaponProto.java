@@ -7,71 +7,75 @@ package icu.lyt0628.qs.proto.model.item.v1;
 
 @com.google.protobuf.Generated
 public final class WeaponProto extends com.google.protobuf.GeneratedFile {
-  private WeaponProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "WeaponProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_item_v1_Weapon_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_item_v1_Weapon_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_item_v1_Weapon_fieldAccessorTable;
+            internal_static_proto_model_item_v1_Weapon_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\032model/item/v1/weapon.proto\022\023proto.mode" +
-      "l.item.v1\032)model/item/v1/weapon_implemen" +
-      "t_type.proto\032\037model/item/v1/weapon_type." +
-      "proto\"\221\002\n\006Weapon\022\031\n\010class_id\030\001 \001(\tR\007clas" +
-      "sId\022 \n\013description\030\n \001(\tR\013description\022\024\n" +
-      "\005image\030\024 \001(\tR\005image\022\026\n\006prefab\030\036 \001(\tR\006pre" +
-      "fab\0223\n\004type\030( \001(\0162\037.proto.model.item.v1." +
-      "WeaponTypeR\004type\022O\n\016implement_type\0302 \001(\016" +
-      "2(.proto.model.item.v1.WeaponImplementTy" +
-      "peR\rimplementType\022\026\n\006module\030< \001(\tR\006modul" +
-      "eB\246\001\n\"icu.lyt0628.qs.proto.model.item.v1" +
-      "B\013WeaponProtoP\001\242\002\003PMI\252\002\031QS.IO.Proto.Mode" +
-      "l.Item.V1\312\002\023Proto\\Model\\Item\\V1\342\002\037Proto\\" +
-      "Model\\Item\\V1\\GPBMetadata\352\002\026Proto::Model" +
-      "::Item::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.item.v1.WeaponImplementTypeProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.item.v1.WeaponTypeProto.getDescriptor(),
-        });
-    internal_static_proto_model_item_v1_Weapon_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_item_v1_Weapon_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_item_v1_Weapon_descriptor,
-        new java.lang.String[] { "ClassId", "Description", "Image", "Prefab", "Type", "ImplementType", "Module", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.item.v1.WeaponImplementTypeProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.item.v1.WeaponTypeProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "WeaponProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\032model/item/v1/weapon.proto\022\023proto.mode" +
+                        "l.item.v1\032)model/item/v1/weapon_implemen" +
+                        "t_type.proto\032\037model/item/v1/weapon_type." +
+                        "proto\"\221\002\n\006Weapon\022\031\n\010class_id\030\001 \001(\tR\007clas" +
+                        "sId\022 \n\013description\030\n \001(\tR\013description\022\024\n" +
+                        "\005image\030\024 \001(\tR\005image\022\026\n\006prefab\030\036 \001(\tR\006pre" +
+                        "fab\0223\n\004type\030( \001(\0162\037.proto.model.item.v1." +
+                        "WeaponTypeR\004type\022O\n\016implement_type\0302 \001(\016" +
+                        "2(.proto.model.item.v1.WeaponImplementTy" +
+                        "peR\rimplementType\022\026\n\006module\030< \001(\tR\006modul" +
+                        "eB\246\001\n\"icu.lyt0628.qs.proto.model.item.v1" +
+                        "B\013WeaponProtoP\001\242\002\003PMI\252\002\031QS.IO.Proto.Mode" +
+                        "l.Item.V1\312\002\023Proto\\Model\\Item\\V1\342\002\037Proto\\" +
+                        "Model\\Item\\V1\\GPBMetadata\352\002\026Proto::Model" +
+                        "::Item::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.item.v1.WeaponImplementTypeProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.item.v1.WeaponTypeProto.getDescriptor(),
+                        });
+        internal_static_proto_model_item_v1_Weapon_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_item_v1_Weapon_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_item_v1_Weapon_descriptor,
+                new java.lang.String[]{"ClassId", "Description", "Image", "Prefab", "Type", "ImplementType", "Module",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.item.v1.WeaponImplementTypeProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.item.v1.WeaponTypeProto.getDescriptor();
+    }
+    private WeaponProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

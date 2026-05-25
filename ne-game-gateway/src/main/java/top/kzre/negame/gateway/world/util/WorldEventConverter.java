@@ -18,7 +18,7 @@ public final class WorldEventConverter {
     /**
      * 将服务端 gRPC 事件转换为客户端 WorldEvent，并标记是否为当前玩家自身。
      *
-     * @param grpcEvent  世界服务推送的事件
+     * @param grpcEvent    世界服务推送的事件
      * @param selfPlayerId 当前玩家的业务ID，用于判断 is_self
      * @return 客户端 WorldEvent
      */

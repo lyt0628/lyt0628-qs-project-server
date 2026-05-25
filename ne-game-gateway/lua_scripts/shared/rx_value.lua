@@ -126,7 +126,9 @@ function M.computed(getter)
     local function setupDeps()
         local prevEffect = activeEffect
         local effectObj = {
-            run = function() self:notifyDirty() end,
+            run = function()
+                self:notifyDirty()
+            end,
             addDep = function(_, dep)
                 dep:addDep(effectObj)
             end
@@ -227,7 +229,9 @@ function M.watch(source, callback, options)
     if type(source) == "function" then
         getter = source
     elseif M.isRef(source) then
-        getter = function() return source:get() end
+        getter = function()
+            return source:get()
+        end
     elseif type(source) == "table" then
         getter = function()
             local res = {}
@@ -346,7 +350,9 @@ local function createReactive(target, onChange)
                 else
                     refs[key] = newVal
                     target[key] = value
-                    if onChange then onChange() end
+                    if onChange then
+                        onChange()
+                    end
                 end
             else
                 local r = M.ref(newVal)
@@ -358,7 +364,9 @@ local function createReactive(target, onChange)
                         onChange()
                     end)
                 end
-                if onChange then onChange() end
+                if onChange then
+                    onChange()
+                end
             end
         end,
         __pairs = function()
@@ -371,7 +379,7 @@ local function createReactive(target, onChange)
             end
         end,
         __len = function()
-           return #target
+            return #target
         end,
     }
     setmetatable(proxy, mt)

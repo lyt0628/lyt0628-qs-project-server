@@ -21,11 +21,14 @@ public interface GameWorld {
 
 
     float getTime();
+
     long getTimeMillis();
+
     float getDeltaTime();
 
     // 钩子注册
     void addListener(GameWorldListener listener);
+
     void removeListener(GameWorldListener listener);
 
     <T> Attribute<T> attr(AttributeKey<T> key);

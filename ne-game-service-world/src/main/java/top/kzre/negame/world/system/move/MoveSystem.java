@@ -1,13 +1,14 @@
 package top.kzre.negame.world.system.move;
 
 import lombok.extern.slf4j.Slf4j;
-import top.kzre.neframework.engine.*;
+import top.kzre.neframework.engine.GameObject;
+import top.kzre.neframework.engine.GameWorld;
+import top.kzre.neframework.engine.KinematicCharacterController;
 import top.kzre.negame.world.constant.EcsComponentKeys;
 import top.kzre.negame.world.ecs.GameSystem;
 import top.kzre.negame.world.ecs.WorldSystemManager;
 import top.kzre.negame.world.entity.EntityManager;
 import top.kzre.negame.world.entity.WorldAttributes;
-import icu.lyt0628.physics.api.math.Vector3;
 
 import java.util.List;
 
@@ -41,11 +42,11 @@ public class MoveSystem implements GameSystem {
                                 KinematicCharacterController::new);
                 if (controller != null) {
                     // 设置移动方向（输入已归一化）
-                    if(input.getDirection() != null){
-                        if(input.isRun()){
+                    if (input.getDirection() != null) {
+                        if (input.isRun()) {
                             controller.setMoveDirection(input.getDirection()
                                     .scale(deltaTime * 5.7f));
-                        }else {
+                        } else {
                             controller.setMoveDirection(input.getDirection()
                                     .scale(deltaTime * 2.7f));
                         }
@@ -63,7 +64,12 @@ public class MoveSystem implements GameSystem {
     }
 
     @Override
-    public boolean isEnabled() { return enabled; }
+    public boolean isEnabled() {
+        return enabled;
+    }
+
     @Override
-    public void setEnabled(boolean enabled) { this.enabled = enabled; }
+    public void setEnabled(boolean enabled) {
+        this.enabled = enabled;
+    }
 }

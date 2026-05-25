@@ -6,7 +6,6 @@ import reactor.core.publisher.Mono;
 public interface PlayerActService {
     /**
      * 获取玩家幕进度信息
-
      */
     Mono<PlayerActState> getActState(String actId, String playerId);
 

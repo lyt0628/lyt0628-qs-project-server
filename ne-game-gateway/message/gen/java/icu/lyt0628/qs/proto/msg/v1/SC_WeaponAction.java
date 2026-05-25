@@ -9,688 +9,745 @@ package icu.lyt0628.qs.proto.msg.v1;
  * <pre>
  * 服务器到客户端的武器行动同步
  * </pre>
- *
+ * <p>
  * Protobuf type {@code proto.msg.v1.SC_WeaponAction}
  */
 @com.google.protobuf.Generated
 public final class SC_WeaponAction extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.SC_WeaponAction)
-    SC_WeaponActionOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "SC_WeaponAction");
-  }
-  // Use SC_WeaponAction.newBuilder() to construct.
-  private SC_WeaponAction(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private SC_WeaponAction() {
-    entityId_ = "";
-    action_ = 0;
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.SC_WeaponAction)
+        SC_WeaponActionOrBuilder {
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
+    public static final int ACTION_FIELD_NUMBER = 2;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.SC_WeaponAction)
+    private static final icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<SC_WeaponAction>
+            PARSER = new com.google.protobuf.AbstractParser<SC_WeaponAction>() {
+        @java.lang.Override
+        public SC_WeaponAction parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.class, icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int ENTITY_ID_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object entityId_ = "";
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return Whether the entityId field is set.
-   */
-  @java.lang.Override
-  public boolean hasEntityId() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The entityId.
-   */
-  @java.lang.Override
-  public java.lang.String getEntityId() {
-    java.lang.Object ref = entityId_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        entityId_ = s;
-      }
-      return s;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "SC_WeaponAction");
     }
-  }
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The bytes for entityId.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getEntityIdBytes() {
-    java.lang.Object ref = entityId_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      entityId_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
+
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction();
     }
-  }
 
-  public static final int ACTION_FIELD_NUMBER = 2;
-  private int action_ = 0;
-  /**
-   * <pre>
-   * 武器行动类型
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
-   * @return Whether the action field is set.
-   */
-  @java.lang.Override public boolean hasAction() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <pre>
-   * 武器行动类型
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
-   * @return The action.
-   */
-  @java.lang.Override public icu.lyt0628.qs.proto.model.item.v1.WeaponAction getAction() {
-    icu.lyt0628.qs.proto.model.item.v1.WeaponAction result = icu.lyt0628.qs.proto.model.item.v1.WeaponAction.forNumber(action_);
-    return result == null ? icu.lyt0628.qs.proto.model.item.v1.WeaponAction.WEAPON_ACTION_EQUIP : result;
-  }
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object entityId_ = "";
+    private int action_ = 0;
+    private byte memoizedIsInitialized = -1;
 
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, entityId_);
+    // Use SC_WeaponAction.newBuilder() to construct.
+    private SC_WeaponAction(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      output.writeEnum(2, action_);
-    }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(1, entityId_);
+    private SC_WeaponAction() {
+        entityId_ = "";
+        action_ = 0;
     }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeEnumSize(2, action_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction other = (icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction) obj;
-
-    if (hasEntityId() != other.hasEntityId()) return false;
-    if (hasEntityId()) {
-      if (!getEntityId()
-          .equals(other.getEntityId())) return false;
-    }
-    if (hasAction() != other.hasAction()) return false;
-    if (hasAction()) {
-      if (action_ != other.action_) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasEntityId()) {
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId().hashCode();
-    }
-    if (hasAction()) {
-      hash = (37 * hash) + ACTION_FIELD_NUMBER;
-      hash = (53 * hash) + action_;
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * <pre>
-   * 服务器到客户端的武器行动同步
-   * </pre>
-   *
-   * Protobuf type {@code proto.msg.v1.SC_WeaponAction}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.SC_WeaponAction)
-      icu.lyt0628.qs.proto.msg.v1.SC_WeaponActionOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<SC_WeaponAction> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.class, icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.class, icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      entityId_ = "";
-      action_ = 0;
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction build() {
-      icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction result = new icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.entityId_ = entityId_;
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.action_ = action_;
-        to_bitField0_ |= 0x00000002;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.getDefaultInstance()) return this;
-      if (other.hasEntityId()) {
-        entityId_ = other.entityId_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      if (other.hasAction()) {
-        setAction(other.getAction());
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              entityId_ = input.readBytes();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 16: {
-              int tmpRaw = input.readEnum();
-              icu.lyt0628.qs.proto.model.item.v1.WeaponAction tmpValue =
-                  icu.lyt0628.qs.proto.model.item.v1.WeaponAction.forNumber(tmpRaw);
-              if (tmpValue == null) {
-                mergeUnknownVarintField(2, tmpRaw);
-              } else {
-                action_ = tmpRaw;
-                bitField0_ |= 0x00000002;
-              }
-              break;
-            } // case 16
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object entityId_ = "";
     /**
      * <pre>
      * 实体ID
      * </pre>
      *
      * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
      * @return Whether the entityId field is set.
      */
+    @java.lang.Override
     public boolean hasEntityId() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <pre>
-     * 实体ID
-     * </pre>
-     *
-     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-     * @return The entityId.
-     */
-    public java.lang.String getEntityId() {
-      java.lang.Object ref = entityId_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          entityId_ = s;
-        }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 实体ID
-     * </pre>
-     *
-     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-     * @return The bytes for entityId.
-     */
-    public com.google.protobuf.ByteString
-        getEntityIdBytes() {
-      java.lang.Object ref = entityId_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        entityId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 实体ID
-     * </pre>
-     *
-     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-     * @param value The entityId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setEntityId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      entityId_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 实体ID
-     * </pre>
-     *
-     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearEntityId() {
-      entityId_ = getDefaultInstance().getEntityId();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 实体ID
-     * </pre>
-     *
-     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-     * @param value The bytes for entityId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setEntityIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      entityId_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
-    private int action_ = 0;
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public java.lang.String getEntityId() {
+        java.lang.Object ref = entityId_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                entityId_ = s;
+            }
+            return s;
+        }
+    }
+
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The bytes for entityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+    getEntityIdBytes() {
+        java.lang.Object ref = entityId_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            entityId_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
+    }
+
     /**
      * <pre>
      * 武器行动类型
      * </pre>
      *
      * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
+     *
      * @return Whether the action field is set.
      */
-    @java.lang.Override public boolean hasAction() {
-      return ((bitField0_ & 0x00000002) != 0);
+    @java.lang.Override
+    public boolean hasAction() {
+        return ((bitField0_ & 0x00000002) != 0);
     }
+
     /**
      * <pre>
      * 武器行动类型
      * </pre>
      *
      * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
+     *
      * @return The action.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.WeaponAction getAction() {
-      icu.lyt0628.qs.proto.model.item.v1.WeaponAction result = icu.lyt0628.qs.proto.model.item.v1.WeaponAction.forNumber(action_);
-      return result == null ? icu.lyt0628.qs.proto.model.item.v1.WeaponAction.WEAPON_ACTION_EQUIP : result;
-    }
-    /**
-     * <pre>
-     * 武器行动类型
-     * </pre>
-     *
-     * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
-     * @param value The action to set.
-     * @return This builder for chaining.
-     */
-    public Builder setAction(icu.lyt0628.qs.proto.model.item.v1.WeaponAction value) {
-      if (value == null) { throw new NullPointerException(); }
-      bitField0_ |= 0x00000002;
-      action_ = value.getNumber();
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 武器行动类型
-     * </pre>
-     *
-     * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearAction() {
-      bitField0_ = (bitField0_ & ~0x00000002);
-      action_ = 0;
-      onChanged();
-      return this;
+        icu.lyt0628.qs.proto.model.item.v1.WeaponAction result = icu.lyt0628.qs.proto.model.item.v1.WeaponAction.forNumber(action_);
+        return result == null ? icu.lyt0628.qs.proto.model.item.v1.WeaponAction.WEAPON_ACTION_EQUIP : result;
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.SC_WeaponAction)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.SC_WeaponAction)
-  private static final icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<SC_WeaponAction>
-      PARSER = new com.google.protobuf.AbstractParser<SC_WeaponAction>() {
     @java.lang.Override
-    public SC_WeaponAction parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
-  };
 
-  public static com.google.protobuf.Parser<SC_WeaponAction> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, entityId_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            output.writeEnum(2, action_);
+        }
+        getUnknownFields().writeTo(output);
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<SC_WeaponAction> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(1, entityId_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeEnumSize(2, action_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction other = (icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction) obj;
+
+        if (hasEntityId() != other.hasEntityId()) return false;
+        if (hasEntityId()) {
+            if (!getEntityId()
+                    .equals(other.getEntityId())) return false;
+        }
+        if (hasAction() != other.hasAction()) return false;
+        if (hasAction()) {
+            if (action_ != other.action_) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasEntityId()) {
+            hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+            hash = (53 * hash) + getEntityId().hashCode();
+        }
+        if (hasAction()) {
+            hash = (37 * hash) + ACTION_FIELD_NUMBER;
+            hash = (53 * hash) + action_;
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SC_WeaponAction> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * <pre>
+     * 服务器到客户端的武器行动同步
+     * </pre>
+     * <p>
+     * Protobuf type {@code proto.msg.v1.SC_WeaponAction}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.SC_WeaponAction)
+            icu.lyt0628.qs.proto.msg.v1.SC_WeaponActionOrBuilder {
+        private int bitField0_;
+        private java.lang.Object entityId_ = "";
+        private int action_ = 0;
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.class, icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            entityId_ = "";
+            action_ = 0;
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.ScWeaponActionProto.internal_static_proto_msg_v1_SC_WeaponAction_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction build() {
+            icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction result = new icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.entityId_ = entityId_;
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.action_ = action_;
+                to_bitField0_ |= 0x00000002;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.SC_WeaponAction.getDefaultInstance()) return this;
+            if (other.hasEntityId()) {
+                entityId_ = other.entityId_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            if (other.hasAction()) {
+                setAction(other.getAction());
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            entityId_ = input.readBytes();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 16: {
+                            int tmpRaw = input.readEnum();
+                            icu.lyt0628.qs.proto.model.item.v1.WeaponAction tmpValue =
+                                    icu.lyt0628.qs.proto.model.item.v1.WeaponAction.forNumber(tmpRaw);
+                            if (tmpValue == null) {
+                                mergeUnknownVarintField(2, tmpRaw);
+                            } else {
+                                action_ = tmpRaw;
+                                bitField0_ |= 0x00000002;
+                            }
+                            break;
+                        } // case 16
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 实体ID
+         * </pre>
+         *
+         * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+         *
+         * @return Whether the entityId field is set.
+         */
+        public boolean hasEntityId() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <pre>
+         * 实体ID
+         * </pre>
+         *
+         * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+         *
+         * @return The entityId.
+         */
+        public java.lang.String getEntityId() {
+            java.lang.Object ref = entityId_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    entityId_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 实体ID
+         * </pre>
+         *
+         * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+         *
+         * @param value The entityId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setEntityId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            entityId_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 实体ID
+         * </pre>
+         *
+         * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+         *
+         * @return The bytes for entityId.
+         */
+        public com.google.protobuf.ByteString
+        getEntityIdBytes() {
+            java.lang.Object ref = entityId_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                entityId_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 实体ID
+         * </pre>
+         *
+         * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+         *
+         * @param value The bytes for entityId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setEntityIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            entityId_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 实体ID
+         * </pre>
+         *
+         * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearEntityId() {
+            entityId_ = getDefaultInstance().getEntityId();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 武器行动类型
+         * </pre>
+         *
+         * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
+         *
+         * @return Whether the action field is set.
+         */
+        @java.lang.Override
+        public boolean hasAction() {
+            return ((bitField0_ & 0x00000002) != 0);
+        }
+
+        /**
+         * <pre>
+         * 武器行动类型
+         * </pre>
+         *
+         * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
+         *
+         * @return The action.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.WeaponAction getAction() {
+            icu.lyt0628.qs.proto.model.item.v1.WeaponAction result = icu.lyt0628.qs.proto.model.item.v1.WeaponAction.forNumber(action_);
+            return result == null ? icu.lyt0628.qs.proto.model.item.v1.WeaponAction.WEAPON_ACTION_EQUIP : result;
+        }
+
+        /**
+         * <pre>
+         * 武器行动类型
+         * </pre>
+         *
+         * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
+         *
+         * @param value The action to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAction(icu.lyt0628.qs.proto.model.item.v1.WeaponAction value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            bitField0_ |= 0x00000002;
+            action_ = value.getNumber();
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 武器行动类型
+         * </pre>
+         *
+         * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearAction() {
+            bitField0_ = (bitField0_ & ~0x00000002);
+            action_ = 0;
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.SC_WeaponAction)
+    }
 
 }
 

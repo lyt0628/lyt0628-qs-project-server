@@ -23,22 +23,22 @@ public class PickableItemSystemImpl implements PickableItemSystem {
 
     @Override
     public Mono<Void> pickup(Entity client, String entityId) {
-        return Mono.defer(()->{
+        return Mono.defer(() -> {
             EntityManager entityManager = client.requireComponent(EntityManager.class);
-            if(entityManager.existsEntity(entityId)){
+            if (entityManager.existsEntity(entityId)) {
                 GameEntity itemEntity = entityManager.getGameEntity(entityId);
                 GameObject go = itemEntity.getGameObject();
-                if(go.containsComponent(PickableItem.class)){
+                if (go.containsComponent(PickableItem.class)) {
                     PickableItem item = go.requireComponent(PickableItem.class);
-                    if(!item.isPicked()){
+                    if (!item.isPicked()) {
                         item.setPicked(true); // 实体的销毁等待spawns通知,标识拾取防止重入
 
                         String itemId = item.getItemId();
                         ItemType itemType = item.getItemType();
 
                         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-                        if(playerOpt.isEmpty()){
-                            return Mono.error(new IllegalStateException()   );
+                        if (playerOpt.isEmpty()) {
+                            return Mono.error(new IllegalStateException());
                         }
                         String playerId = playerOpt.get();
                         return playerInventoryService.addNewItem(playerId, itemId, itemType);

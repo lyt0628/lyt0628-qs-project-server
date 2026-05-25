@@ -7,40 +7,50 @@ package icu.lyt0628.qs.proto.model.v1;
 
 @com.google.protobuf.Generated
 public interface EntityBindingOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.v1.EntityBinding)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.v1.EntityBinding)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-   * @return Whether the trackName field is set.
-   */
-  boolean hasTrackName();
-  /**
-   * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-   * @return The trackName.
-   */
-  java.lang.String getTrackName();
-  /**
-   * <code>optional string track_name = 1 [json_name = "trackName"];</code>
-   * @return The bytes for trackName.
-   */
-  com.google.protobuf.ByteString
-      getTrackNameBytes();
+    /**
+     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+     *
+     * @return Whether the trackName field is set.
+     */
+    boolean hasTrackName();
 
-  /**
-   * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-   * @return Whether the entityId field is set.
-   */
-  boolean hasEntityId();
-  /**
-   * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-   * @return The entityId.
-   */
-  java.lang.String getEntityId();
-  /**
-   * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
-   * @return The bytes for entityId.
-   */
-  com.google.protobuf.ByteString
-      getEntityIdBytes();
+    /**
+     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+     *
+     * @return The trackName.
+     */
+    java.lang.String getTrackName();
+
+    /**
+     * <code>optional string track_name = 1 [json_name = "trackName"];</code>
+     *
+     * @return The bytes for trackName.
+     */
+    com.google.protobuf.ByteString
+    getTrackNameBytes();
+
+    /**
+     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+     *
+     * @return Whether the entityId field is set.
+     */
+    boolean hasEntityId();
+
+    /**
+     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+     *
+     * @return The entityId.
+     */
+    java.lang.String getEntityId();
+
+    /**
+     * <code>optional string entity_id = 2 [json_name = "entityId"];</code>
+     *
+     * @return The bytes for entityId.
+     */
+    com.google.protobuf.ByteString
+    getEntityIdBytes();
 }

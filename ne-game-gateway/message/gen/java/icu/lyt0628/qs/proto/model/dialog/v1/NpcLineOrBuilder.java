@@ -7,64 +7,74 @@ package icu.lyt0628.qs.proto.model.dialog.v1;
 
 @com.google.protobuf.Generated
 public interface NpcLineOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.dialog.v1.NpcLine)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.dialog.v1.NpcLine)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 对话行的唯一标识
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  boolean hasId();
-  /**
-   * <pre>
-   * 对话行的唯一标识
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The id.
-   */
-  java.lang.String getId();
-  /**
-   * <pre>
-   * 对话行的唯一标识
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  com.google.protobuf.ByteString
-      getIdBytes();
+    /**
+     * <pre>
+     * 对话行的唯一标识
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return Whether the id field is set.
+     */
+    boolean hasId();
 
-  /**
-   * <pre>
-   * 对话行的文本内容
-   * </pre>
-   *
-   * <code>optional string text = 2 [json_name = "text"];</code>
-   * @return Whether the text field is set.
-   */
-  boolean hasText();
-  /**
-   * <pre>
-   * 对话行的文本内容
-   * </pre>
-   *
-   * <code>optional string text = 2 [json_name = "text"];</code>
-   * @return The text.
-   */
-  java.lang.String getText();
-  /**
-   * <pre>
-   * 对话行的文本内容
-   * </pre>
-   *
-   * <code>optional string text = 2 [json_name = "text"];</code>
-   * @return The bytes for text.
-   */
-  com.google.protobuf.ByteString
-      getTextBytes();
+    /**
+     * <pre>
+     * 对话行的唯一标识
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return The id.
+     */
+    java.lang.String getId();
+
+    /**
+     * <pre>
+     * 对话行的唯一标识
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+    getIdBytes();
+
+    /**
+     * <pre>
+     * 对话行的文本内容
+     * </pre>
+     *
+     * <code>optional string text = 2 [json_name = "text"];</code>
+     *
+     * @return Whether the text field is set.
+     */
+    boolean hasText();
+
+    /**
+     * <pre>
+     * 对话行的文本内容
+     * </pre>
+     *
+     * <code>optional string text = 2 [json_name = "text"];</code>
+     *
+     * @return The text.
+     */
+    java.lang.String getText();
+
+    /**
+     * <pre>
+     * 对话行的文本内容
+     * </pre>
+     *
+     * <code>optional string text = 2 [json_name = "text"];</code>
+     *
+     * @return The bytes for text.
+     */
+    com.google.protobuf.ByteString
+    getTextBytes();
 }

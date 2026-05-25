@@ -28,7 +28,6 @@ public class EntityImpl implements Entity {
     }
 
 
-
     @Override
     public <T> Mono<T> getComponentReactively(Class<T> clz) {
         return Flux.fromIterable(components)
@@ -49,7 +48,7 @@ public class EntityImpl implements Entity {
     @Override
     public <T> T requireComponent(Class<T> clz) {
         Optional<T> optional = findComponent(clz);
-        return optional.orElseThrow(()->new IllegalStateException("No such component:" + clz.getName()));
+        return optional.orElseThrow(() -> new IllegalStateException("No such component:" + clz.getName()));
     }
 
     @Override
@@ -143,10 +142,9 @@ public class EntityImpl implements Entity {
     }
 
 
-
     @Override
     public void destroy() {
-        if(started.get()){
+        if (started.get()) {
             disable(); // 因该不会有人做，在disable里面调用destroy这种蠢事吧
         } else {
             log.warn("Entry {} already destroyed", id);

@@ -28,14 +28,30 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
 
     // ────────── 公开参数 ──────────
     public Vector3 upAxis = Vector3.up;
-    @Getter @Setter public float margin = 0.02f;
-    @Getter @Setter public float gravity = 9.8f;
-    @Getter @Setter public float jumpSpeed = 10.0f;
-    @Getter @Setter public float initFallSpeed = 1f;
-    @Getter @Setter public float fallSpeed = 55.0f;
-    @Getter @Setter public float stepHeight = 0.2f;
-    @Getter @Setter public float height = 2f;     // 圆柱部分高度
-    @Getter @Setter public float radius = 0.5f;
+    @Getter
+    @Setter
+    public float margin = 0.02f;
+    @Getter
+    @Setter
+    public float gravity = 9.8f;
+    @Getter
+    @Setter
+    public float jumpSpeed = 10.0f;
+    @Getter
+    @Setter
+    public float initFallSpeed = 1f;
+    @Getter
+    @Setter
+    public float fallSpeed = 55.0f;
+    @Getter
+    @Setter
+    public float stepHeight = 0.2f;
+    @Getter
+    @Setter
+    public float height = 2f;     // 圆柱部分高度
+    @Getter
+    @Setter
+    public float radius = 0.5f;
 
     // ────────── 内部状态 ──────────
     private boolean useMoveDirection = true;
@@ -68,6 +84,10 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
         currentStepOffset = 0f;
     }
 
+    private static Vector3 parallelComponent(Vector3 hitNormal, Vector3 reflectDir) {
+        return hitNormal.scale(hitNormal.dot(reflectDir));
+    }
+
     // ────────── 公共控制接口 ──────────
     public void setMoveDirection(Vector3 walkDirection) {
         useMoveDirection = true;
@@ -94,9 +114,9 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
     @Override
     public top.kzre.neframework.engine.Transform getGroundTransform() {
         Object userData = groundRigidBody.getUserData();
-        if(userData instanceof GameObject goundedGameObject){
+        if (userData instanceof GameObject goundedGameObject) {
             return goundedGameObject.getTransform();
-        }else {
+        } else {
             log.error("find object excluded from system object.");
         }
         return null;
@@ -106,6 +126,12 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
         verticalSpeed = jumpSpeed;
         log.debug("[KCC] jump triggered, verticalSpeed={}", verticalSpeed);
     }
+
+//    @Override
+//    public void update() {
+//        float dt =  getGameObject().getWorld().getDeltaTime();
+//        simulate(dt);
+//    }
 
     // ────────── 生命周期 ──────────
     @Override
@@ -125,12 +151,6 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
         targetPosition = currentPosition;
         log.info("[KCC] start: gameObjectId={}, pos={}", getGameObject().getId(), currentPosition);
     }
-
-//    @Override
-//    public void update() {
-//        float dt =  getGameObject().getWorld().getDeltaTime();
-//        simulate(dt);
-//    }
 
     public void simulate(float dt) {
         if (rigidBody == null) return;
@@ -184,7 +204,8 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
         else verticalSpeed -= gravity * dt;  // 注意 C# 这里上升和下落都减 gravity * dt
         if (verticalSpeed > 0f && verticalSpeed > jumpSpeed) verticalSpeed = jumpSpeed;
         if (verticalSpeed < 0.0f && Math.abs(verticalSpeed) > Math.abs(fallSpeed)) verticalSpeed = -Math.abs(fallSpeed);
-        if (verticalSpeed < 0f && Math.abs(verticalSpeed) < Math.abs(initFallSpeed)) verticalSpeed = -Math.abs(initFallSpeed);
+        if (verticalSpeed < 0f && Math.abs(verticalSpeed) < Math.abs(initFallSpeed))
+            verticalSpeed = -Math.abs(initFallSpeed);
 
         verticalDelta = verticalSpeed * dt;
 
@@ -203,12 +224,12 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
         applyCurrentPosition();
     }
 
+    // ────────── 三个独立的扫描方法 ──────────
+
     private void applyCurrentPosition() {
         getGameObject().getTransform().setPosition(currentPosition);
         rigidBody.setTransform(rigidBody.getTransform().withPosition(currentPosition.add(upAxis.scale(0.5f * height))));
     }
-
-    // ────────── 三个独立的扫描方法 ──────────
 
     /**
      * 向上扫描（StepUp 专用，start 已包含 margin 偏移）。
@@ -276,20 +297,6 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
             return new SweepResult(true, fraction, closest.getNormal(), closest);
         }
         return new SweepResult(false, 1f, upAxis, null);
-    }
-
-    // 扫描结果包装类
-    private static class SweepResult {
-        boolean hit;
-        float fraction;
-        Vector3 normal;
-        RaycastResult hitInfo;
-        SweepResult(boolean hit, float fraction, Vector3 normal, RaycastResult hitInfo) {
-            this.hit = hit;
-            this.fraction = fraction;
-            this.normal = normal;
-            this.hitInfo = hitInfo;
-        }
     }
 
     // ────────── 移动步骤实现 ──────────
@@ -373,10 +380,6 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
         return direction.sub(normal.scale(2.0f * direction.dot(normal)));
     }
 
-    private static Vector3 parallelComponent(Vector3 hitNormal, Vector3 reflectDir) {
-        return hitNormal.scale(hitNormal.dot(reflectDir));
-    }
-
     private Vector3 perpindicularComponent(Vector3 direction, Vector3 normal) {
         Vector3 para = parallelComponent(normal, direction);
         return direction.sub(para);
@@ -389,6 +392,21 @@ public class KinematicCharacterController extends ObjectBehaviourBase implements
         if (physicWorld != null && rigidBody != null) {
             physicWorld.removeRigidBody(rigidBody);
             log.info("[KCC] destroyed, rigidBody removed");
+        }
+    }
+
+    // 扫描结果包装类
+    private static class SweepResult {
+        boolean hit;
+        float fraction;
+        Vector3 normal;
+        RaycastResult hitInfo;
+
+        SweepResult(boolean hit, float fraction, Vector3 normal, RaycastResult hitInfo) {
+            this.hit = hit;
+            this.fraction = fraction;
+            this.normal = normal;
+            this.hitInfo = hitInfo;
         }
     }
 }

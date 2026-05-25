@@ -14,8 +14,11 @@ public interface EventService {
      * 获取Event的meta信息
      */
     Mono<Event> getById(String id);
+
     Flux<Pair<String, String>> getEdgesBySourceId(String eventId);
+
     Flux<Event> getAllBySourceId(String eventId);
+
     Mono<String> getRootStoryPointIdByEventId(String eventId);
 
     /**

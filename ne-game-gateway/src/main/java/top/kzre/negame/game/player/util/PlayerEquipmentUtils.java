@@ -11,7 +11,8 @@ import top.kzre.neframework.core.Entity;
 @Slf4j
 public final class PlayerEquipmentUtils {
 
-    private PlayerEquipmentUtils() {}
+    private PlayerEquipmentUtils() {
+    }
 
     public static boolean equipWeapon(Entity client, Weapon weapon) {
         var result = PlayerCharacterUtils.getCurrentCharacter(client)

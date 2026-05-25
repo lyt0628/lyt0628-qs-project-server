@@ -80,7 +80,8 @@ public class WorldThreadScheduler implements Scheduler {
     @Override
     public Disposable schedule(Runnable task) {
         writeQueueRef.get().add(task);
-        return () -> {};
+        return () -> {
+        };
     }
 
     @Override
@@ -127,7 +128,8 @@ public class WorldThreadScheduler implements Scheduler {
         public Disposable schedule(Runnable task) {
             if (disposed.get()) return Disposables.disposed();
             writeQueueRef.get().add(task);
-            return () -> {};
+            return () -> {
+            };
         }
 
         @Override
@@ -136,7 +138,8 @@ public class WorldThreadScheduler implements Scheduler {
             Schedulers.parallel().schedule(() -> {
                 if (!disposed.get()) writeQueueRef.get().add(task);
             }, delay, unit);
-            return () -> {};
+            return () -> {
+            };
         }
 
         @Override
@@ -145,7 +148,8 @@ public class WorldThreadScheduler implements Scheduler {
             Schedulers.parallel().schedulePeriodically(() -> {
                 if (!disposed.get()) writeQueueRef.get().add(task);
             }, initialDelay, period, unit);
-            return () -> {};
+            return () -> {
+            };
         }
 
         @Override

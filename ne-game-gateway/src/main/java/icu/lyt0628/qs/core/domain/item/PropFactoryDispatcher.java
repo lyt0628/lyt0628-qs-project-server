@@ -8,12 +8,12 @@ import java.util.HashMap;
 
 @Component
 public class PropFactoryDispatcher
-    implements PropFactory, PropFactoryRegistry{
+        implements PropFactory, PropFactoryRegistry {
     private final HashMap<PropImplementType, PropFactory> implementFactoryMap = new HashMap<>();
     private final HashMap<String, PropFactory> classFactoryMap = new HashMap<>();
 
-    public  PropFactoryDispatcher(SimpleModulePropFactory simpleModulePropFactory,
-                                  HPEffectPropFactory hpEffectPropFactory){
+    public PropFactoryDispatcher(SimpleModulePropFactory simpleModulePropFactory,
+                                 HPEffectPropFactory hpEffectPropFactory) {
 
         registerByImplementType(PropImplementType.SIMPLE_MODULE_PROP, simpleModulePropFactory);
         registerByImplementType(PropImplementType.HP_EFFECT_PROP, hpEffectPropFactory);
@@ -30,9 +30,9 @@ public class PropFactoryDispatcher
         String propId = context.getPropId();
         PropImplementType implementType = context.getImplementType();
 
-        if(classFactoryMap.containsKey(propId)){
+        if (classFactoryMap.containsKey(propId)) {
             return classFactoryMap.get(context.getPropId());
-        }else {
+        } else {
             return implementFactoryMap.get(implementType);
         }
 

@@ -36,6 +36,7 @@ public class LoginRequestHandler implements IServerRequestHandler<LoginRequest, 
     private final AuthService authService;
     private final StateMachineFactory<ClientState, ClientEvent> stateMachineFactory;
     private final ClientManager clientManager;
+
     public LoginRequestHandler(InternalRequestRegistry requestRegistry, AuthService authService, StateMachineFactory<ClientState, ClientEvent> stateMachineFactory, ClientManager clientManager) {
         this.requestRegistry = requestRegistry;
         this.authService = authService;
@@ -79,6 +80,44 @@ public class LoginRequestHandler implements IServerRequestHandler<LoginRequest, 
                 .then(Mono.just(LoginResponse.newBuilder().setSuccess(true).build()));
     }
 
+    /**
+     * 清理连接资源
+     */
+    private void onSessionClose(ISession session) {
+        log.info("session closed.");
+        Optional<Entity> opt = session.attr(SessionAttrKeys.CLIENT).get();
+        opt.ifPresentOrElse(client -> {
+            client.findComponent(GameStateMachineHolder.class)
+                    .ifPresentOrElse(holder -> {
+                        StateMachine<ClientState, ClientEvent> sm = holder.getStateMachine();
+                        if (sm != null) {
+                            sm.sendEvent(Mono.just(MessageBuilder
+                                            .withPayload(ClientEvent.DISCONNECT).build()))
+                                    .subscribe(
+                                            x -> {
+                                                // 处理成功直接注销
+                                                if (x.getResultType() != StateMachineEventResult.ResultType.ACCEPTED) {
+                                                    log.warn("disconnect message failed.");
+                                                } else {
+                                                    log.info("disconnect message{}", x.getResultType());
+                                                }
+                                                // 不管有没有处理成功都要取消注册
+                                                clientManager.unregisterClient(client);
+                                            }
+                                    );
+                        } else {
+                            log.warn("state machine absent.");
+                            clientManager.unregisterClient(client);
+                        }
+                    }, () -> { // 状态机不存在，直接取消注册
+                        log.warn("state machine holder absent.");
+                        clientManager.unregisterClient(client);
+                    });
+
+        }, () -> {
+            log.warn("client absent when session closed.");
+        });
+    }
 
     public static class MessageMapper implements IMessageMapper<LoginResponse, LoginRequest> {
 
@@ -95,44 +134,5 @@ public class LoginRequestHandler implements IServerRequestHandler<LoginRequest, 
                 throw new RuntimeException("Failed to parse LoginRequest", e);
             }
         }
-    }
-
-    /**
-     * 清理连接资源
-     */
-    private void onSessionClose(ISession session){
-        log.info("session closed.");
-        Optional<Entity> opt = session.attr(SessionAttrKeys.CLIENT).get();
-        opt.ifPresentOrElse(client -> {
-            client.findComponent(GameStateMachineHolder.class)
-                            .ifPresentOrElse(holder->{
-                                StateMachine<ClientState, ClientEvent> sm = holder.getStateMachine();
-                                if(sm != null){
-                                    sm.sendEvent(Mono.just(MessageBuilder
-                                            .withPayload(ClientEvent.DISCONNECT).build()))
-                                            .subscribe(
-                                                    x->{
-                                                        // 处理成功直接注销
-                                                        if (x.getResultType() != StateMachineEventResult.ResultType.ACCEPTED) {
-                                                            log.warn("disconnect message failed.");
-                                                        }else {
-                                                            log.info("disconnect message{}", x.getResultType());
-                                                        }
-                                                        // 不管有没有处理成功都要取消注册
-                                                        clientManager.unregisterClient(client);
-                                                    }
-                                            );
-                                }else {
-                                    log.warn("state machine absent.");
-                                    clientManager.unregisterClient(client);
-                                }
-                            },()->{ // 状态机不存在，直接取消注册
-                                log.warn("state machine holder absent.");
-                                clientManager.unregisterClient(client);
-                            });
-
-        },()->{
-            log.warn("client absent when session closed.");
-        });
     }
 }

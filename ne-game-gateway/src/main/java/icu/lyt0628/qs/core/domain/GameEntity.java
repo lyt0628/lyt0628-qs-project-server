@@ -13,7 +13,7 @@ import top.kzre.neframework.engine.ObjectBehaviourBase;
 @AllArgsConstructor
 @EqualsAndHashCode(callSuper = true)
 @Data
-public class GameEntity extends ObjectBehaviourBase  {
+public class GameEntity extends ObjectBehaviourBase {
     private String entityId;
     private String entityRid;
     private String entityType;

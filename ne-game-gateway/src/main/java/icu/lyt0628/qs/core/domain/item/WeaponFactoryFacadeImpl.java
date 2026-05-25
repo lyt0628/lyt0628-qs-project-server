@@ -22,12 +22,12 @@ public class WeaponFactoryFacadeImpl implements WeaponFactoryFacade {
     public Mono<Weapon> getWeaponInstance(String weaponId, GameObject go) {
         // 先查找实例数据
         return weaponRepo.findById(weaponId)
-                .flatMap(instance->{
+                .flatMap(instance -> {
                     String classId = instance.getClassId();
                     int level = instance.getLevel();
                     int exp = instance.getExp();
                     return weaponModelRepo.findById(classId)
-                            .map(model->{
+                            .map(model -> {
                                 WeaponFactoryContextImpl factoryContext = new WeaponFactoryContextImpl(
                                         weaponId, level, exp, classId, model, model.getImplementType(), go, model.getModule()
                                 );

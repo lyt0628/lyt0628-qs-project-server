@@ -34,7 +34,7 @@ public class PlayerSpawnSource implements SpawnSource {
                             EntityTypes.PLAYER_CHARACTER);
                     return List.of(task);
                 })
-                .map(tasks -> (SpawnResult)new SpawnResult(tasks, List.of()))
+                .map(tasks -> (SpawnResult) new SpawnResult(tasks, List.of()))
                 .defaultIfEmpty(new SpawnResult(List.of(), List.of()));
     }
 

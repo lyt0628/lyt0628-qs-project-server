@@ -7,417 +7,493 @@ package icu.lyt0628.qs.proto;
 
 @com.google.protobuf.Generated
 public interface GameReqOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.GameReq)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.GameReq)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 请求头部
-   * </pre>
-   *
-   * <code>optional .proto.GameReq.ReqHeader header = 2 [json_name = "header"];</code>
-   * @return Whether the header field is set.
-   */
-  boolean hasHeader();
-  /**
-   * <pre>
-   * 请求头部
-   * </pre>
-   *
-   * <code>optional .proto.GameReq.ReqHeader header = 2 [json_name = "header"];</code>
-   * @return The header.
-   */
-  icu.lyt0628.qs.proto.GameReq.ReqHeader getHeader();
-  /**
-   * <pre>
-   * 请求头部
-   * </pre>
-   *
-   * <code>optional .proto.GameReq.ReqHeader header = 2 [json_name = "header"];</code>
-   */
-  icu.lyt0628.qs.proto.GameReq.ReqHeaderOrBuilder getHeaderOrBuilder();
+    /**
+     * <pre>
+     * 请求头部
+     * </pre>
+     *
+     * <code>optional .proto.GameReq.ReqHeader header = 2 [json_name = "header"];</code>
+     *
+     * @return Whether the header field is set.
+     */
+    boolean hasHeader();
 
-  /**
-   * <pre>
-   * 对于简单的 引用形式的请求，指向被引用的资源id
-   * </pre>
-   *
-   * <code>optional string reference = 10 [json_name = "reference"];</code>
-   * @return Whether the reference field is set.
-   */
-  boolean hasReference();
-  /**
-   * <pre>
-   * 对于简单的 引用形式的请求，指向被引用的资源id
-   * </pre>
-   *
-   * <code>optional string reference = 10 [json_name = "reference"];</code>
-   * @return The reference.
-   */
-  java.lang.String getReference();
-  /**
-   * <pre>
-   * 对于简单的 引用形式的请求，指向被引用的资源id
-   * </pre>
-   *
-   * <code>optional string reference = 10 [json_name = "reference"];</code>
-   * @return The bytes for reference.
-   */
-  com.google.protobuf.ByteString
-      getReferenceBytes();
+    /**
+     * <pre>
+     * 请求头部
+     * </pre>
+     *
+     * <code>optional .proto.GameReq.ReqHeader header = 2 [json_name = "header"];</code>
+     *
+     * @return The header.
+     */
+    icu.lyt0628.qs.proto.GameReq.ReqHeader getHeader();
 
-  /**
-   * <pre>
-   * 对于同类引用形式的array 请求
-   * </pre>
-   *
-   * <code>repeated string references = 20 [json_name = "references"];</code>
-   * @return A list containing the references.
-   */
-  java.util.List<java.lang.String>
-      getReferencesList();
-  /**
-   * <pre>
-   * 对于同类引用形式的array 请求
-   * </pre>
-   *
-   * <code>repeated string references = 20 [json_name = "references"];</code>
-   * @return The count of references.
-   */
-  int getReferencesCount();
-  /**
-   * <pre>
-   * 对于同类引用形式的array 请求
-   * </pre>
-   *
-   * <code>repeated string references = 20 [json_name = "references"];</code>
-   * @param index The index of the element to return.
-   * @return The references at the given index.
-   */
-  java.lang.String getReferences(int index);
-  /**
-   * <pre>
-   * 对于同类引用形式的array 请求
-   * </pre>
-   *
-   * <code>repeated string references = 20 [json_name = "references"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the references at the given index.
-   */
-  com.google.protobuf.ByteString
-      getReferencesBytes(int index);
+    /**
+     * <pre>
+     * 请求头部
+     * </pre>
+     *
+     * <code>optional .proto.GameReq.ReqHeader header = 2 [json_name = "header"];</code>
+     */
+    icu.lyt0628.qs.proto.GameReq.ReqHeaderOrBuilder getHeaderOrBuilder();
 
-  /**
-   * <pre>
-   * 玩家移动指令通知
-   * </pre>
-   *
-   * <code>.proto.msg.v1.MoveReq move = 50 [json_name = "move"];</code>
-   * @return Whether the move field is set.
-   */
-  boolean hasMove();
-  /**
-   * <pre>
-   * 玩家移动指令通知
-   * </pre>
-   *
-   * <code>.proto.msg.v1.MoveReq move = 50 [json_name = "move"];</code>
-   * @return The move.
-   */
-  icu.lyt0628.qs.proto.msg.v1.MoveReq getMove();
-  /**
-   * <pre>
-   * 玩家移动指令通知
-   * </pre>
-   *
-   * <code>.proto.msg.v1.MoveReq move = 50 [json_name = "move"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.MoveReqOrBuilder getMoveOrBuilder();
+    /**
+     * <pre>
+     * 对于简单的 引用形式的请求，指向被引用的资源id
+     * </pre>
+     *
+     * <code>optional string reference = 10 [json_name = "reference"];</code>
+     *
+     * @return Whether the reference field is set.
+     */
+    boolean hasReference();
 
-  /**
-   * <pre>
-   * &#47; 1000-1200
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_PlayerEquipmentAction cs_player_equipment_action = 1000 [json_name = "csPlayerEquipmentAction"];</code>
-   * @return Whether the csPlayerEquipmentAction field is set.
-   */
-  boolean hasCsPlayerEquipmentAction();
-  /**
-   * <pre>
-   * &#47; 1000-1200
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_PlayerEquipmentAction cs_player_equipment_action = 1000 [json_name = "csPlayerEquipmentAction"];</code>
-   * @return The csPlayerEquipmentAction.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_PlayerEquipmentAction getCsPlayerEquipmentAction();
-  /**
-   * <pre>
-   * &#47; 1000-1200
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_PlayerEquipmentAction cs_player_equipment_action = 1000 [json_name = "csPlayerEquipmentAction"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_PlayerEquipmentActionOrBuilder getCsPlayerEquipmentActionOrBuilder();
+    /**
+     * <pre>
+     * 对于简单的 引用形式的请求，指向被引用的资源id
+     * </pre>
+     *
+     * <code>optional string reference = 10 [json_name = "reference"];</code>
+     *
+     * @return The reference.
+     */
+    java.lang.String getReference();
 
-  /**
-   * <code>.proto.msg.v1.CsPlayerInventoryAction cs_player_inventory_action = 1001 [json_name = "csPlayerInventoryAction"];</code>
-   * @return Whether the csPlayerInventoryAction field is set.
-   */
-  boolean hasCsPlayerInventoryAction();
-  /**
-   * <code>.proto.msg.v1.CsPlayerInventoryAction cs_player_inventory_action = 1001 [json_name = "csPlayerInventoryAction"];</code>
-   * @return The csPlayerInventoryAction.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CsPlayerInventoryAction getCsPlayerInventoryAction();
-  /**
-   * <code>.proto.msg.v1.CsPlayerInventoryAction cs_player_inventory_action = 1001 [json_name = "csPlayerInventoryAction"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CsPlayerInventoryActionOrBuilder getCsPlayerInventoryActionOrBuilder();
+    /**
+     * <pre>
+     * 对于简单的 引用形式的请求，指向被引用的资源id
+     * </pre>
+     *
+     * <code>optional string reference = 10 [json_name = "reference"];</code>
+     *
+     * @return The bytes for reference.
+     */
+    com.google.protobuf.ByteString
+    getReferenceBytes();
 
-  /**
-   * <pre>
-   * 通用角色动作请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_GenericCharacterViewAction cs_generic_character_view_action = 1010 [json_name = "csGenericCharacterViewAction"];</code>
-   * @return Whether the csGenericCharacterViewAction field is set.
-   */
-  boolean hasCsGenericCharacterViewAction();
-  /**
-   * <pre>
-   * 通用角色动作请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_GenericCharacterViewAction cs_generic_character_view_action = 1010 [json_name = "csGenericCharacterViewAction"];</code>
-   * @return The csGenericCharacterViewAction.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterViewAction getCsGenericCharacterViewAction();
-  /**
-   * <pre>
-   * 通用角色动作请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_GenericCharacterViewAction cs_generic_character_view_action = 1010 [json_name = "csGenericCharacterViewAction"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterViewActionOrBuilder getCsGenericCharacterViewActionOrBuilder();
+    /**
+     * <pre>
+     * 对于同类引用形式的array 请求
+     * </pre>
+     *
+     * <code>repeated string references = 20 [json_name = "references"];</code>
+     *
+     * @return A list containing the references.
+     */
+    java.util.List<java.lang.String>
+    getReferencesList();
 
-  /**
-   * <pre>
-   * GenericCharacter行动请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_GenericCharacterAction cs_generic_character_action = 1020 [json_name = "csGenericCharacterAction"];</code>
-   * @return Whether the csGenericCharacterAction field is set.
-   */
-  boolean hasCsGenericCharacterAction();
-  /**
-   * <pre>
-   * GenericCharacter行动请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_GenericCharacterAction cs_generic_character_action = 1020 [json_name = "csGenericCharacterAction"];</code>
-   * @return The csGenericCharacterAction.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterAction getCsGenericCharacterAction();
-  /**
-   * <pre>
-   * GenericCharacter行动请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_GenericCharacterAction cs_generic_character_action = 1020 [json_name = "csGenericCharacterAction"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterActionOrBuilder getCsGenericCharacterActionOrBuilder();
+    /**
+     * <pre>
+     * 对于同类引用形式的array 请求
+     * </pre>
+     *
+     * <code>repeated string references = 20 [json_name = "references"];</code>
+     *
+     * @return The count of references.
+     */
+    int getReferencesCount();
 
-  /**
-   * <pre>
-   * 故事发展动作请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_StoryAction cs_story_action = 1030 [json_name = "csStoryAction"];</code>
-   * @return Whether the csStoryAction field is set.
-   */
-  boolean hasCsStoryAction();
-  /**
-   * <pre>
-   * 故事发展动作请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_StoryAction cs_story_action = 1030 [json_name = "csStoryAction"];</code>
-   * @return The csStoryAction.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_StoryAction getCsStoryAction();
-  /**
-   * <pre>
-   * 故事发展动作请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.CS_StoryAction cs_story_action = 1030 [json_name = "csStoryAction"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_StoryActionOrBuilder getCsStoryActionOrBuilder();
+    /**
+     * <pre>
+     * 对于同类引用形式的array 请求
+     * </pre>
+     *
+     * <code>repeated string references = 20 [json_name = "references"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The references at the given index.
+     */
+    java.lang.String getReferences(int index);
 
-  /**
-   * <code>.proto.msg.v1.CsPlayerQuestAction cs_player_quest_action = 1031 [json_name = "csPlayerQuestAction"];</code>
-   * @return Whether the csPlayerQuestAction field is set.
-   */
-  boolean hasCsPlayerQuestAction();
-  /**
-   * <code>.proto.msg.v1.CsPlayerQuestAction cs_player_quest_action = 1031 [json_name = "csPlayerQuestAction"];</code>
-   * @return The csPlayerQuestAction.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CsPlayerQuestAction getCsPlayerQuestAction();
-  /**
-   * <code>.proto.msg.v1.CsPlayerQuestAction cs_player_quest_action = 1031 [json_name = "csPlayerQuestAction"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CsPlayerQuestActionOrBuilder getCsPlayerQuestActionOrBuilder();
+    /**
+     * <pre>
+     * 对于同类引用形式的array 请求
+     * </pre>
+     *
+     * <code>repeated string references = 20 [json_name = "references"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the references at the given index.
+     */
+    com.google.protobuf.ByteString
+    getReferencesBytes(int index);
 
-  /**
-   * <pre>
-   * 当玩家不动时等大部分时候无需更新的消息放到 500+
-   * TODO, 简单的引用ACK直接使用reference
-   * </pre>
-   *
-   * <code>.proto.msg.v1.SpawnConfirmReq spawn_confirm_req = 50010 [json_name = "spawnConfirmReq"];</code>
-   * @return Whether the spawnConfirmReq field is set.
-   */
-  boolean hasSpawnConfirmReq();
-  /**
-   * <pre>
-   * 当玩家不动时等大部分时候无需更新的消息放到 500+
-   * TODO, 简单的引用ACK直接使用reference
-   * </pre>
-   *
-   * <code>.proto.msg.v1.SpawnConfirmReq spawn_confirm_req = 50010 [json_name = "spawnConfirmReq"];</code>
-   * @return The spawnConfirmReq.
-   */
-  icu.lyt0628.qs.proto.msg.v1.SpawnConfirmReq getSpawnConfirmReq();
-  /**
-   * <pre>
-   * 当玩家不动时等大部分时候无需更新的消息放到 500+
-   * TODO, 简单的引用ACK直接使用reference
-   * </pre>
-   *
-   * <code>.proto.msg.v1.SpawnConfirmReq spawn_confirm_req = 50010 [json_name = "spawnConfirmReq"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.SpawnConfirmReqOrBuilder getSpawnConfirmReqOrBuilder();
+    /**
+     * <pre>
+     * 玩家移动指令通知
+     * </pre>
+     *
+     * <code>.proto.msg.v1.MoveReq move = 50 [json_name = "move"];</code>
+     *
+     * @return Whether the move field is set.
+     */
+    boolean hasMove();
 
-  /**
-   * <code>.proto.msg.v1.EventStoryPointsReq event_story_points_req = 50030 [json_name = "eventStoryPointsReq"];</code>
-   * @return Whether the eventStoryPointsReq field is set.
-   */
-  boolean hasEventStoryPointsReq();
-  /**
-   * <code>.proto.msg.v1.EventStoryPointsReq event_story_points_req = 50030 [json_name = "eventStoryPointsReq"];</code>
-   * @return The eventStoryPointsReq.
-   */
-  icu.lyt0628.qs.proto.msg.v1.EventStoryPointsReq getEventStoryPointsReq();
-  /**
-   * <code>.proto.msg.v1.EventStoryPointsReq event_story_points_req = 50030 [json_name = "eventStoryPointsReq"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.EventStoryPointsReqOrBuilder getEventStoryPointsReqOrBuilder();
+    /**
+     * <pre>
+     * 玩家移动指令通知
+     * </pre>
+     *
+     * <code>.proto.msg.v1.MoveReq move = 50 [json_name = "move"];</code>
+     *
+     * @return The move.
+     */
+    icu.lyt0628.qs.proto.msg.v1.MoveReq getMove();
 
-  /**
-   * <code>.proto.msg.v1.PerformanceReq performance_req = 50040 [json_name = "performanceReq"];</code>
-   * @return Whether the performanceReq field is set.
-   */
-  boolean hasPerformanceReq();
-  /**
-   * <code>.proto.msg.v1.PerformanceReq performance_req = 50040 [json_name = "performanceReq"];</code>
-   * @return The performanceReq.
-   */
-  icu.lyt0628.qs.proto.msg.v1.PerformanceReq getPerformanceReq();
-  /**
-   * <code>.proto.msg.v1.PerformanceReq performance_req = 50040 [json_name = "performanceReq"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.PerformanceReqOrBuilder getPerformanceReqOrBuilder();
+    /**
+     * <pre>
+     * 玩家移动指令通知
+     * </pre>
+     *
+     * <code>.proto.msg.v1.MoveReq move = 50 [json_name = "move"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.MoveReqOrBuilder getMoveOrBuilder();
 
-  /**
-   * <code>.proto.msg.v1.ChapterEventsReq chapter_events_req = 50050 [json_name = "chapterEventsReq"];</code>
-   * @return Whether the chapterEventsReq field is set.
-   */
-  boolean hasChapterEventsReq();
-  /**
-   * <code>.proto.msg.v1.ChapterEventsReq chapter_events_req = 50050 [json_name = "chapterEventsReq"];</code>
-   * @return The chapterEventsReq.
-   */
-  icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq getChapterEventsReq();
-  /**
-   * <code>.proto.msg.v1.ChapterEventsReq chapter_events_req = 50050 [json_name = "chapterEventsReq"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqOrBuilder getChapterEventsReqOrBuilder();
+    /**
+     * <pre>
+     * &#47; 1000-1200
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_PlayerEquipmentAction cs_player_equipment_action = 1000 [json_name = "csPlayerEquipmentAction"];</code>
+     *
+     * @return Whether the csPlayerEquipmentAction field is set.
+     */
+    boolean hasCsPlayerEquipmentAction();
 
-  /**
-   * <code>.proto.msg.v1.DialogReq dialog_req = 50060 [json_name = "dialogReq"];</code>
-   * @return Whether the dialogReq field is set.
-   */
-  boolean hasDialogReq();
-  /**
-   * <code>.proto.msg.v1.DialogReq dialog_req = 50060 [json_name = "dialogReq"];</code>
-   * @return The dialogReq.
-   */
-  icu.lyt0628.qs.proto.msg.v1.DialogReq getDialogReq();
-  /**
-   * <code>.proto.msg.v1.DialogReq dialog_req = 50060 [json_name = "dialogReq"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.DialogReqOrBuilder getDialogReqOrBuilder();
+    /**
+     * <pre>
+     * &#47; 1000-1200
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_PlayerEquipmentAction cs_player_equipment_action = 1000 [json_name = "csPlayerEquipmentAction"];</code>
+     *
+     * @return The csPlayerEquipmentAction.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_PlayerEquipmentAction getCsPlayerEquipmentAction();
 
-  /**
-   * <code>.proto.model.character.v1.LevelCharacterKey level_character_key = 50061 [json_name = "levelCharacterKey"];</code>
-   * @return Whether the levelCharacterKey field is set.
-   */
-  boolean hasLevelCharacterKey();
-  /**
-   * <code>.proto.model.character.v1.LevelCharacterKey level_character_key = 50061 [json_name = "levelCharacterKey"];</code>
-   * @return The levelCharacterKey.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.LevelCharacterKey getLevelCharacterKey();
-  /**
-   * <code>.proto.model.character.v1.LevelCharacterKey level_character_key = 50061 [json_name = "levelCharacterKey"];</code>
-   */
-  icu.lyt0628.qs.proto.model.character.v1.LevelCharacterKeyOrBuilder getLevelCharacterKeyOrBuilder();
+    /**
+     * <pre>
+     * &#47; 1000-1200
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_PlayerEquipmentAction cs_player_equipment_action = 1000 [json_name = "csPlayerEquipmentAction"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_PlayerEquipmentActionOrBuilder getCsPlayerEquipmentActionOrBuilder();
 
-  /**
-   * <pre>
-   * 玩家登录请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.LoginReq certificate = 100010 [json_name = "certificate"];</code>
-   * @return Whether the certificate field is set.
-   */
-  boolean hasCertificate();
-  /**
-   * <pre>
-   * 玩家登录请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.LoginReq certificate = 100010 [json_name = "certificate"];</code>
-   * @return The certificate.
-   */
-  icu.lyt0628.qs.proto.msg.v1.LoginReq getCertificate();
-  /**
-   * <pre>
-   * 玩家登录请求
-   * </pre>
-   *
-   * <code>.proto.msg.v1.LoginReq certificate = 100010 [json_name = "certificate"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.LoginReqOrBuilder getCertificateOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CsPlayerInventoryAction cs_player_inventory_action = 1001 [json_name = "csPlayerInventoryAction"];</code>
+     *
+     * @return Whether the csPlayerInventoryAction field is set.
+     */
+    boolean hasCsPlayerInventoryAction();
 
-  /**
-   * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-   * @return Whether the envelope field is set.
-   */
-  boolean hasEnvelope();
-  /**
-   * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-   * @return The envelope.
-   */
-  icu.lyt0628.qs.proto.msg.v1.Envelope getEnvelope();
-  /**
-   * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder getEnvelopeOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CsPlayerInventoryAction cs_player_inventory_action = 1001 [json_name = "csPlayerInventoryAction"];</code>
+     *
+     * @return The csPlayerInventoryAction.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CsPlayerInventoryAction getCsPlayerInventoryAction();
 
-  icu.lyt0628.qs.proto.GameReq.PayloadCase getPayloadCase();
+    /**
+     * <code>.proto.msg.v1.CsPlayerInventoryAction cs_player_inventory_action = 1001 [json_name = "csPlayerInventoryAction"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CsPlayerInventoryActionOrBuilder getCsPlayerInventoryActionOrBuilder();
+
+    /**
+     * <pre>
+     * 通用角色动作请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_GenericCharacterViewAction cs_generic_character_view_action = 1010 [json_name = "csGenericCharacterViewAction"];</code>
+     *
+     * @return Whether the csGenericCharacterViewAction field is set.
+     */
+    boolean hasCsGenericCharacterViewAction();
+
+    /**
+     * <pre>
+     * 通用角色动作请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_GenericCharacterViewAction cs_generic_character_view_action = 1010 [json_name = "csGenericCharacterViewAction"];</code>
+     *
+     * @return The csGenericCharacterViewAction.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterViewAction getCsGenericCharacterViewAction();
+
+    /**
+     * <pre>
+     * 通用角色动作请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_GenericCharacterViewAction cs_generic_character_view_action = 1010 [json_name = "csGenericCharacterViewAction"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterViewActionOrBuilder getCsGenericCharacterViewActionOrBuilder();
+
+    /**
+     * <pre>
+     * GenericCharacter行动请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_GenericCharacterAction cs_generic_character_action = 1020 [json_name = "csGenericCharacterAction"];</code>
+     *
+     * @return Whether the csGenericCharacterAction field is set.
+     */
+    boolean hasCsGenericCharacterAction();
+
+    /**
+     * <pre>
+     * GenericCharacter行动请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_GenericCharacterAction cs_generic_character_action = 1020 [json_name = "csGenericCharacterAction"];</code>
+     *
+     * @return The csGenericCharacterAction.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterAction getCsGenericCharacterAction();
+
+    /**
+     * <pre>
+     * GenericCharacter行动请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_GenericCharacterAction cs_generic_character_action = 1020 [json_name = "csGenericCharacterAction"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_GenericCharacterActionOrBuilder getCsGenericCharacterActionOrBuilder();
+
+    /**
+     * <pre>
+     * 故事发展动作请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_StoryAction cs_story_action = 1030 [json_name = "csStoryAction"];</code>
+     *
+     * @return Whether the csStoryAction field is set.
+     */
+    boolean hasCsStoryAction();
+
+    /**
+     * <pre>
+     * 故事发展动作请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_StoryAction cs_story_action = 1030 [json_name = "csStoryAction"];</code>
+     *
+     * @return The csStoryAction.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_StoryAction getCsStoryAction();
+
+    /**
+     * <pre>
+     * 故事发展动作请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.CS_StoryAction cs_story_action = 1030 [json_name = "csStoryAction"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_StoryActionOrBuilder getCsStoryActionOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.CsPlayerQuestAction cs_player_quest_action = 1031 [json_name = "csPlayerQuestAction"];</code>
+     *
+     * @return Whether the csPlayerQuestAction field is set.
+     */
+    boolean hasCsPlayerQuestAction();
+
+    /**
+     * <code>.proto.msg.v1.CsPlayerQuestAction cs_player_quest_action = 1031 [json_name = "csPlayerQuestAction"];</code>
+     *
+     * @return The csPlayerQuestAction.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CsPlayerQuestAction getCsPlayerQuestAction();
+
+    /**
+     * <code>.proto.msg.v1.CsPlayerQuestAction cs_player_quest_action = 1031 [json_name = "csPlayerQuestAction"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CsPlayerQuestActionOrBuilder getCsPlayerQuestActionOrBuilder();
+
+    /**
+     * <pre>
+     * 当玩家不动时等大部分时候无需更新的消息放到 500+
+     * TODO, 简单的引用ACK直接使用reference
+     * </pre>
+     *
+     * <code>.proto.msg.v1.SpawnConfirmReq spawn_confirm_req = 50010 [json_name = "spawnConfirmReq"];</code>
+     *
+     * @return Whether the spawnConfirmReq field is set.
+     */
+    boolean hasSpawnConfirmReq();
+
+    /**
+     * <pre>
+     * 当玩家不动时等大部分时候无需更新的消息放到 500+
+     * TODO, 简单的引用ACK直接使用reference
+     * </pre>
+     *
+     * <code>.proto.msg.v1.SpawnConfirmReq spawn_confirm_req = 50010 [json_name = "spawnConfirmReq"];</code>
+     *
+     * @return The spawnConfirmReq.
+     */
+    icu.lyt0628.qs.proto.msg.v1.SpawnConfirmReq getSpawnConfirmReq();
+
+    /**
+     * <pre>
+     * 当玩家不动时等大部分时候无需更新的消息放到 500+
+     * TODO, 简单的引用ACK直接使用reference
+     * </pre>
+     *
+     * <code>.proto.msg.v1.SpawnConfirmReq spawn_confirm_req = 50010 [json_name = "spawnConfirmReq"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.SpawnConfirmReqOrBuilder getSpawnConfirmReqOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.EventStoryPointsReq event_story_points_req = 50030 [json_name = "eventStoryPointsReq"];</code>
+     *
+     * @return Whether the eventStoryPointsReq field is set.
+     */
+    boolean hasEventStoryPointsReq();
+
+    /**
+     * <code>.proto.msg.v1.EventStoryPointsReq event_story_points_req = 50030 [json_name = "eventStoryPointsReq"];</code>
+     *
+     * @return The eventStoryPointsReq.
+     */
+    icu.lyt0628.qs.proto.msg.v1.EventStoryPointsReq getEventStoryPointsReq();
+
+    /**
+     * <code>.proto.msg.v1.EventStoryPointsReq event_story_points_req = 50030 [json_name = "eventStoryPointsReq"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.EventStoryPointsReqOrBuilder getEventStoryPointsReqOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.PerformanceReq performance_req = 50040 [json_name = "performanceReq"];</code>
+     *
+     * @return Whether the performanceReq field is set.
+     */
+    boolean hasPerformanceReq();
+
+    /**
+     * <code>.proto.msg.v1.PerformanceReq performance_req = 50040 [json_name = "performanceReq"];</code>
+     *
+     * @return The performanceReq.
+     */
+    icu.lyt0628.qs.proto.msg.v1.PerformanceReq getPerformanceReq();
+
+    /**
+     * <code>.proto.msg.v1.PerformanceReq performance_req = 50040 [json_name = "performanceReq"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.PerformanceReqOrBuilder getPerformanceReqOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.ChapterEventsReq chapter_events_req = 50050 [json_name = "chapterEventsReq"];</code>
+     *
+     * @return Whether the chapterEventsReq field is set.
+     */
+    boolean hasChapterEventsReq();
+
+    /**
+     * <code>.proto.msg.v1.ChapterEventsReq chapter_events_req = 50050 [json_name = "chapterEventsReq"];</code>
+     *
+     * @return The chapterEventsReq.
+     */
+    icu.lyt0628.qs.proto.msg.v1.ChapterEventsReq getChapterEventsReq();
+
+    /**
+     * <code>.proto.msg.v1.ChapterEventsReq chapter_events_req = 50050 [json_name = "chapterEventsReq"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqOrBuilder getChapterEventsReqOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.DialogReq dialog_req = 50060 [json_name = "dialogReq"];</code>
+     *
+     * @return Whether the dialogReq field is set.
+     */
+    boolean hasDialogReq();
+
+    /**
+     * <code>.proto.msg.v1.DialogReq dialog_req = 50060 [json_name = "dialogReq"];</code>
+     *
+     * @return The dialogReq.
+     */
+    icu.lyt0628.qs.proto.msg.v1.DialogReq getDialogReq();
+
+    /**
+     * <code>.proto.msg.v1.DialogReq dialog_req = 50060 [json_name = "dialogReq"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.DialogReqOrBuilder getDialogReqOrBuilder();
+
+    /**
+     * <code>.proto.model.character.v1.LevelCharacterKey level_character_key = 50061 [json_name = "levelCharacterKey"];</code>
+     *
+     * @return Whether the levelCharacterKey field is set.
+     */
+    boolean hasLevelCharacterKey();
+
+    /**
+     * <code>.proto.model.character.v1.LevelCharacterKey level_character_key = 50061 [json_name = "levelCharacterKey"];</code>
+     *
+     * @return The levelCharacterKey.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.LevelCharacterKey getLevelCharacterKey();
+
+    /**
+     * <code>.proto.model.character.v1.LevelCharacterKey level_character_key = 50061 [json_name = "levelCharacterKey"];</code>
+     */
+    icu.lyt0628.qs.proto.model.character.v1.LevelCharacterKeyOrBuilder getLevelCharacterKeyOrBuilder();
+
+    /**
+     * <pre>
+     * 玩家登录请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.LoginReq certificate = 100010 [json_name = "certificate"];</code>
+     *
+     * @return Whether the certificate field is set.
+     */
+    boolean hasCertificate();
+
+    /**
+     * <pre>
+     * 玩家登录请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.LoginReq certificate = 100010 [json_name = "certificate"];</code>
+     *
+     * @return The certificate.
+     */
+    icu.lyt0628.qs.proto.msg.v1.LoginReq getCertificate();
+
+    /**
+     * <pre>
+     * 玩家登录请求
+     * </pre>
+     *
+     * <code>.proto.msg.v1.LoginReq certificate = 100010 [json_name = "certificate"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.LoginReqOrBuilder getCertificateOrBuilder();
+
+    /**
+     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+     *
+     * @return Whether the envelope field is set.
+     */
+    boolean hasEnvelope();
+
+    /**
+     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+     *
+     * @return The envelope.
+     */
+    icu.lyt0628.qs.proto.msg.v1.Envelope getEnvelope();
+
+    /**
+     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder getEnvelopeOrBuilder();
+
+    icu.lyt0628.qs.proto.GameReq.PayloadCase getPayloadCase();
 }

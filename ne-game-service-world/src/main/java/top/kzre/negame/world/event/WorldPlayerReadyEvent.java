@@ -4,6 +4,7 @@ package top.kzre.negame.world.event;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+
 /**
  * 世界玩家就绪事件。
  * 在玩家进入世界后，初始生成流程完成时发布，

@@ -29,8 +29,9 @@ public class GameStory extends PersistStoryLayer {
 
     @Transient
     private transient List<Act> acts = new ArrayList<>();
-    public void addAct(Act act){
-        if(Strings.isBlank(act.getId())){
+
+    public void addAct(Act act) {
+        if (Strings.isBlank(act.getId())) {
             throw new IllegalArgumentException("act id cannot be blank");
         }
 

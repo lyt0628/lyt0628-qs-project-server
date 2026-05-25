@@ -10,104 +10,108 @@ package icu.lyt0628.qs.proto.model.v1;
  */
 @com.google.protobuf.Generated
 public enum PerformancePosition
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <code>PERFORMANCE_POSITION_START = 0;</code>
-   */
-  PERFORMANCE_POSITION_START(0),
-  /**
-   * <code>PERFORMANCE_POSITION_END = 1;</code>
-   */
-  PERFORMANCE_POSITION_END(1),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>PERFORMANCE_POSITION_START = 0;</code>
+     */
+    PERFORMANCE_POSITION_START(0),
+    /**
+     * <code>PERFORMANCE_POSITION_END = 1;</code>
+     */
+    PERFORMANCE_POSITION_END(1),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "PerformancePosition");
-  }
-  /**
-   * <code>PERFORMANCE_POSITION_START = 0;</code>
-   */
-  public static final int PERFORMANCE_POSITION_START_VALUE = 0;
-  /**
-   * <code>PERFORMANCE_POSITION_END = 1;</code>
-   */
-  public static final int PERFORMANCE_POSITION_END_VALUE = 1;
+    /**
+     * <code>PERFORMANCE_POSITION_START = 0;</code>
+     */
+    public static final int PERFORMANCE_POSITION_START_VALUE = 0;
+    /**
+     * <code>PERFORMANCE_POSITION_END = 1;</code>
+     */
+    public static final int PERFORMANCE_POSITION_END_VALUE = 1;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            PerformancePosition> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<PerformancePosition>() {
+                public PerformancePosition findValueByNumber(int number) {
+                    return PerformancePosition.forNumber(number);
+                }
+            };
+    private static final PerformancePosition[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static PerformancePosition valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static PerformancePosition forNumber(int value) {
-    switch (value) {
-      case 0: return PERFORMANCE_POSITION_START;
-      case 1: return PERFORMANCE_POSITION_END;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "PerformancePosition");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<PerformancePosition>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      PerformancePosition> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<PerformancePosition>() {
-          public PerformancePosition findValueByNumber(int number) {
-            return PerformancePosition.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.v1.PerformanceProto.getDescriptor().getEnumType(1);
-  }
-
-  private static final PerformancePosition[] VALUES = values();
-
-  public static PerformancePosition valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private PerformancePosition(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static PerformancePosition valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private PerformancePosition(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static PerformancePosition forNumber(int value) {
+        switch (value) {
+            case 0:
+                return PERFORMANCE_POSITION_START;
+            case 1:
+                return PERFORMANCE_POSITION_END;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.v1.PerformancePosition)
+    public static com.google.protobuf.Internal.EnumLiteMap<PerformancePosition>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.v1.PerformanceProto.getDescriptor().getEnumType(1);
+    }
+
+    public static PerformancePosition valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.v1.PerformancePosition)
 }
 

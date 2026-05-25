@@ -7,189 +7,220 @@ package icu.lyt0628.qs.proto.model.ui.item.v1;
 
 @com.google.protobuf.Generated
 public interface UiItemOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.ui.item.v1.UiItem)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.ui.item.v1.UiItem)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 物品名称，现在先当成是完整文本，后面在去查翻译表
-   * </pre>
-   *
-   * <code>optional string name = 1 [json_name = "name"];</code>
-   * @return Whether the name field is set.
-   */
-  boolean hasName();
-  /**
-   * <pre>
-   * 物品名称，现在先当成是完整文本，后面在去查翻译表
-   * </pre>
-   *
-   * <code>optional string name = 1 [json_name = "name"];</code>
-   * @return The name.
-   */
-  java.lang.String getName();
-  /**
-   * <pre>
-   * 物品名称，现在先当成是完整文本，后面在去查翻译表
-   * </pre>
-   *
-   * <code>optional string name = 1 [json_name = "name"];</code>
-   * @return The bytes for name.
-   */
-  com.google.protobuf.ByteString
-      getNameBytes();
+    /**
+     * <pre>
+     * 物品名称，现在先当成是完整文本，后面在去查翻译表
+     * </pre>
+     *
+     * <code>optional string name = 1 [json_name = "name"];</code>
+     *
+     * @return Whether the name field is set.
+     */
+    boolean hasName();
 
-  /**
-   * <pre>
-   * 物品描述
-   * </pre>
-   *
-   * <code>optional string description = 10 [json_name = "description"];</code>
-   * @return Whether the description field is set.
-   */
-  boolean hasDescription();
-  /**
-   * <pre>
-   * 物品描述
-   * </pre>
-   *
-   * <code>optional string description = 10 [json_name = "description"];</code>
-   * @return The description.
-   */
-  java.lang.String getDescription();
-  /**
-   * <pre>
-   * 物品描述
-   * </pre>
-   *
-   * <code>optional string description = 10 [json_name = "description"];</code>
-   * @return The bytes for description.
-   */
-  com.google.protobuf.ByteString
-      getDescriptionBytes();
+    /**
+     * <pre>
+     * 物品名称，现在先当成是完整文本，后面在去查翻译表
+     * </pre>
+     *
+     * <code>optional string name = 1 [json_name = "name"];</code>
+     *
+     * @return The name.
+     */
+    java.lang.String getName();
 
-  /**
-   * <pre>
-   * 物品图片路径
-   * </pre>
-   *
-   * <code>optional string image = 20 [json_name = "image"];</code>
-   * @return Whether the image field is set.
-   */
-  boolean hasImage();
-  /**
-   * <pre>
-   * 物品图片路径
-   * </pre>
-   *
-   * <code>optional string image = 20 [json_name = "image"];</code>
-   * @return The image.
-   */
-  java.lang.String getImage();
-  /**
-   * <pre>
-   * 物品图片路径
-   * </pre>
-   *
-   * <code>optional string image = 20 [json_name = "image"];</code>
-   * @return The bytes for image.
-   */
-  com.google.protobuf.ByteString
-      getImageBytes();
+    /**
+     * <pre>
+     * 物品名称，现在先当成是完整文本，后面在去查翻译表
+     * </pre>
+     *
+     * <code>optional string name = 1 [json_name = "name"];</code>
+     *
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+    getNameBytes();
 
-  /**
-   * <pre>
-   * 物品类型
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
-   * @return Whether the type field is set.
-   */
-  boolean hasType();
-  /**
-   * <pre>
-   * 物品类型
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
-   * @return The type.
-   */
-  icu.lyt0628.qs.proto.model.item.v1.ItemType getType();
+    /**
+     * <pre>
+     * 物品描述
+     * </pre>
+     *
+     * <code>optional string description = 10 [json_name = "description"];</code>
+     *
+     * @return Whether the description field is set.
+     */
+    boolean hasDescription();
 
-  /**
-   * <pre>
-   * 物品数量
-   * </pre>
-   *
-   * <code>optional int32 count = 40 [json_name = "count"];</code>
-   * @return Whether the count field is set.
-   */
-  boolean hasCount();
-  /**
-   * <pre>
-   * 物品数量
-   * </pre>
-   *
-   * <code>optional int32 count = 40 [json_name = "count"];</code>
-   * @return The count.
-   */
-  int getCount();
+    /**
+     * <pre>
+     * 物品描述
+     * </pre>
+     *
+     * <code>optional string description = 10 [json_name = "description"];</code>
+     *
+     * @return The description.
+     */
+    java.lang.String getDescription();
 
-  /**
-   * <pre>
-   * 物品id，如果不是实例物体就等于classid
-   * </pre>
-   *
-   * <code>optional string id = 50 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  boolean hasId();
-  /**
-   * <pre>
-   * 物品id，如果不是实例物体就等于classid
-   * </pre>
-   *
-   * <code>optional string id = 50 [json_name = "id"];</code>
-   * @return The id.
-   */
-  java.lang.String getId();
-  /**
-   * <pre>
-   * 物品id，如果不是实例物体就等于classid
-   * </pre>
-   *
-   * <code>optional string id = 50 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  com.google.protobuf.ByteString
-      getIdBytes();
+    /**
+     * <pre>
+     * 物品描述
+     * </pre>
+     *
+     * <code>optional string description = 10 [json_name = "description"];</code>
+     *
+     * @return The bytes for description.
+     */
+    com.google.protobuf.ByteString
+    getDescriptionBytes();
 
-  /**
-   * <pre>
-   * 物品类型id
-   * </pre>
-   *
-   * <code>optional string classId = 60 [json_name = "classId"];</code>
-   * @return Whether the classId field is set.
-   */
-  boolean hasClassId();
-  /**
-   * <pre>
-   * 物品类型id
-   * </pre>
-   *
-   * <code>optional string classId = 60 [json_name = "classId"];</code>
-   * @return The classId.
-   */
-  java.lang.String getClassId();
-  /**
-   * <pre>
-   * 物品类型id
-   * </pre>
-   *
-   * <code>optional string classId = 60 [json_name = "classId"];</code>
-   * @return The bytes for classId.
-   */
-  com.google.protobuf.ByteString
-      getClassIdBytes();
+    /**
+     * <pre>
+     * 物品图片路径
+     * </pre>
+     *
+     * <code>optional string image = 20 [json_name = "image"];</code>
+     *
+     * @return Whether the image field is set.
+     */
+    boolean hasImage();
+
+    /**
+     * <pre>
+     * 物品图片路径
+     * </pre>
+     *
+     * <code>optional string image = 20 [json_name = "image"];</code>
+     *
+     * @return The image.
+     */
+    java.lang.String getImage();
+
+    /**
+     * <pre>
+     * 物品图片路径
+     * </pre>
+     *
+     * <code>optional string image = 20 [json_name = "image"];</code>
+     *
+     * @return The bytes for image.
+     */
+    com.google.protobuf.ByteString
+    getImageBytes();
+
+    /**
+     * <pre>
+     * 物品类型
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
+     *
+     * @return Whether the type field is set.
+     */
+    boolean hasType();
+
+    /**
+     * <pre>
+     * 物品类型
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
+     *
+     * @return The type.
+     */
+    icu.lyt0628.qs.proto.model.item.v1.ItemType getType();
+
+    /**
+     * <pre>
+     * 物品数量
+     * </pre>
+     *
+     * <code>optional int32 count = 40 [json_name = "count"];</code>
+     *
+     * @return Whether the count field is set.
+     */
+    boolean hasCount();
+
+    /**
+     * <pre>
+     * 物品数量
+     * </pre>
+     *
+     * <code>optional int32 count = 40 [json_name = "count"];</code>
+     *
+     * @return The count.
+     */
+    int getCount();
+
+    /**
+     * <pre>
+     * 物品id，如果不是实例物体就等于classid
+     * </pre>
+     *
+     * <code>optional string id = 50 [json_name = "id"];</code>
+     *
+     * @return Whether the id field is set.
+     */
+    boolean hasId();
+
+    /**
+     * <pre>
+     * 物品id，如果不是实例物体就等于classid
+     * </pre>
+     *
+     * <code>optional string id = 50 [json_name = "id"];</code>
+     *
+     * @return The id.
+     */
+    java.lang.String getId();
+
+    /**
+     * <pre>
+     * 物品id，如果不是实例物体就等于classid
+     * </pre>
+     *
+     * <code>optional string id = 50 [json_name = "id"];</code>
+     *
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+    getIdBytes();
+
+    /**
+     * <pre>
+     * 物品类型id
+     * </pre>
+     *
+     * <code>optional string classId = 60 [json_name = "classId"];</code>
+     *
+     * @return Whether the classId field is set.
+     */
+    boolean hasClassId();
+
+    /**
+     * <pre>
+     * 物品类型id
+     * </pre>
+     *
+     * <code>optional string classId = 60 [json_name = "classId"];</code>
+     *
+     * @return The classId.
+     */
+    java.lang.String getClassId();
+
+    /**
+     * <pre>
+     * 物品类型id
+     * </pre>
+     *
+     * <code>optional string classId = 60 [json_name = "classId"];</code>
+     *
+     * @return The bytes for classId.
+     */
+    com.google.protobuf.ByteString
+    getClassIdBytes();
 }

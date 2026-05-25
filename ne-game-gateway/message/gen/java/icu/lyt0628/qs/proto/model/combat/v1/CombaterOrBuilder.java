@@ -7,72 +7,90 @@ package icu.lyt0628.qs.proto.model.combat.v1;
 
 @com.google.protobuf.Generated
 public interface CombaterOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.combat.v1.Combater)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.combat.v1.Combater)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional float health = 1 [json_name = "health"];</code>
-   * @return Whether the health field is set.
-   */
-  boolean hasHealth();
-  /**
-   * <code>optional float health = 1 [json_name = "health"];</code>
-   * @return The health.
-   */
-  float getHealth();
+    /**
+     * <code>optional float health = 1 [json_name = "health"];</code>
+     *
+     * @return Whether the health field is set.
+     */
+    boolean hasHealth();
 
-  /**
-   * <code>optional float mana = 2 [json_name = "mana"];</code>
-   * @return Whether the mana field is set.
-   */
-  boolean hasMana();
-  /**
-   * <code>optional float mana = 2 [json_name = "mana"];</code>
-   * @return The mana.
-   */
-  float getMana();
+    /**
+     * <code>optional float health = 1 [json_name = "health"];</code>
+     *
+     * @return The health.
+     */
+    float getHealth();
 
-  /**
-   * <code>optional float attack_power = 3 [json_name = "attackPower"];</code>
-   * @return Whether the attackPower field is set.
-   */
-  boolean hasAttackPower();
-  /**
-   * <code>optional float attack_power = 3 [json_name = "attackPower"];</code>
-   * @return The attackPower.
-   */
-  float getAttackPower();
+    /**
+     * <code>optional float mana = 2 [json_name = "mana"];</code>
+     *
+     * @return Whether the mana field is set.
+     */
+    boolean hasMana();
 
-  /**
-   * <code>optional float magic_power = 4 [json_name = "magicPower"];</code>
-   * @return Whether the magicPower field is set.
-   */
-  boolean hasMagicPower();
-  /**
-   * <code>optional float magic_power = 4 [json_name = "magicPower"];</code>
-   * @return The magicPower.
-   */
-  float getMagicPower();
+    /**
+     * <code>optional float mana = 2 [json_name = "mana"];</code>
+     *
+     * @return The mana.
+     */
+    float getMana();
 
-  /**
-   * <code>optional float defense = 5 [json_name = "defense"];</code>
-   * @return Whether the defense field is set.
-   */
-  boolean hasDefence();
-  /**
-   * <code>optional float defense = 5 [json_name = "defense"];</code>
-   * @return The defense.
-   */
-  float getDefence();
+    /**
+     * <code>optional float attack_power = 3 [json_name = "attackPower"];</code>
+     *
+     * @return Whether the attackPower field is set.
+     */
+    boolean hasAttackPower();
 
-  /**
-   * <code>optional float magic_defence = 6 [json_name = "magicDefense"];</code>
-   * @return Whether the magicDefense field is set.
-   */
-  boolean hasMagicDefence();
-  /**
-   * <code>optional float magic_defence = 6 [json_name = "magicDefense"];</code>
-   * @return The magicDefense.
-   */
-  float getMagicDefence();
+    /**
+     * <code>optional float attack_power = 3 [json_name = "attackPower"];</code>
+     *
+     * @return The attackPower.
+     */
+    float getAttackPower();
+
+    /**
+     * <code>optional float magic_power = 4 [json_name = "magicPower"];</code>
+     *
+     * @return Whether the magicPower field is set.
+     */
+    boolean hasMagicPower();
+
+    /**
+     * <code>optional float magic_power = 4 [json_name = "magicPower"];</code>
+     *
+     * @return The magicPower.
+     */
+    float getMagicPower();
+
+    /**
+     * <code>optional float defense = 5 [json_name = "defense"];</code>
+     *
+     * @return Whether the defense field is set.
+     */
+    boolean hasDefence();
+
+    /**
+     * <code>optional float defense = 5 [json_name = "defense"];</code>
+     *
+     * @return The defense.
+     */
+    float getDefence();
+
+    /**
+     * <code>optional float magic_defence = 6 [json_name = "magicDefense"];</code>
+     *
+     * @return Whether the magicDefense field is set.
+     */
+    boolean hasMagicDefence();
+
+    /**
+     * <code>optional float magic_defence = 6 [json_name = "magicDefense"];</code>
+     *
+     * @return The magicDefense.
+     */
+    float getMagicDefence();
 }

@@ -103,15 +103,16 @@ public class EntitySpawnManagerImpl implements EntitySpawnManager {
             EntityContext ctx = new EntityContext(
                     task.getEntityId(), task.getEntityRid(), task.getEntityType(),
                     world, task.getPrefabPath(), task.getPosition(), task.getRotation());
-             builderDispatcher.createEntity(ctx)
+            builderDispatcher.createEntity(ctx)
                     .doOnNext(this::registerEntity)
-                    .subscribe(go -> {}, err -> log.error("Create entity failed: {}", task.getEntityId(), err));
+                    .subscribe(go -> {
+                    }, err -> log.error("Create entity failed: {}", task.getEntityId(), err));
         }
     }
 
     private void unregisterEntity(String id) {
         var go = entityManager.unregister(id);  // 确保业务索引移除
-        if(go != null){
+        if (go != null) {
             go.destroy();
         }
     }

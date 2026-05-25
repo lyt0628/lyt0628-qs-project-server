@@ -3,6 +3,7 @@ package top.kzre.neframework.envelope;
 public interface RequestRegistry {
     /**
      * 注册一个请求-单响应处理器。
+     *
      * @param messageType  消息类型编号
      * @param requestType  请求类型的 Class
      * @param responseType 响应类型的 Class

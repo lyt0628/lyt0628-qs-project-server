@@ -7,30 +7,34 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface ChapterEventsRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.ChapterEventsResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.ChapterEventsResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.model.story.v1.Event> 
-      getEventsList();
-  /**
-   * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
-   */
-  icu.lyt0628.qs.proto.model.story.v1.Event getEvents(int index);
-  /**
-   * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
-   */
-  int getEventsCount();
-  /**
-   * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.model.story.v1.EventOrBuilder> 
-      getEventsOrBuilderList();
-  /**
-   * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
-   */
-  icu.lyt0628.qs.proto.model.story.v1.EventOrBuilder getEventsOrBuilder(
-      int index);
+    /**
+     * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.model.story.v1.Event>
+    getEventsList();
+
+    /**
+     * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
+     */
+    icu.lyt0628.qs.proto.model.story.v1.Event getEvents(int index);
+
+    /**
+     * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
+     */
+    int getEventsCount();
+
+    /**
+     * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.model.story.v1.EventOrBuilder>
+    getEventsOrBuilderList();
+
+    /**
+     * <code>repeated .proto.model.story.v1.Event events = 1 [json_name = "events"];</code>
+     */
+    icu.lyt0628.qs.proto.model.story.v1.EventOrBuilder getEventsOrBuilder(
+            int index);
 }

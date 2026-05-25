@@ -7,102 +7,126 @@ package icu.lyt0628.qs.proto.model.character.v1;
 
 @com.google.protobuf.Generated
 public interface GenericCharacterOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.character.v1.GenericCharacter)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.character.v1.GenericCharacter)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 角色持有的武器的实例id
-   * </pre>
-   *
-   * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-   * @return Whether the characterId field is set.
-   */
-  boolean hasCharacterId();
-  /**
-   * <pre>
-   * 角色持有的武器的实例id
-   * </pre>
-   *
-   * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-   * @return The characterId.
-   */
-  java.lang.String getCharacterId();
-  /**
-   * <pre>
-   * 角色持有的武器的实例id
-   * </pre>
-   *
-   * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-   * @return The bytes for characterId.
-   */
-  com.google.protobuf.ByteString
-      getCharacterIdBytes();
+    /**
+     * <pre>
+     * 角色持有的武器的实例id
+     * </pre>
+     *
+     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+     *
+     * @return Whether the characterId field is set.
+     */
+    boolean hasCharacterId();
 
-  /**
-   * <code>optional int32 level = 2 [json_name = "level"];</code>
-   * @return Whether the level field is set.
-   */
-  boolean hasLevel();
-  /**
-   * <code>optional int32 level = 2 [json_name = "level"];</code>
-   * @return The level.
-   */
-  int getLevel();
+    /**
+     * <pre>
+     * 角色持有的武器的实例id
+     * </pre>
+     *
+     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+     *
+     * @return The characterId.
+     */
+    java.lang.String getCharacterId();
 
-  /**
-   * <code>optional string script = 3 [json_name = "script"];</code>
-   * @return Whether the script field is set.
-   */
-  boolean hasScript();
-  /**
-   * <code>optional string script = 3 [json_name = "script"];</code>
-   * @return The script.
-   */
-  java.lang.String getScript();
-  /**
-   * <code>optional string script = 3 [json_name = "script"];</code>
-   * @return The bytes for script.
-   */
-  com.google.protobuf.ByteString
-      getScriptBytes();
+    /**
+     * <pre>
+     * 角色持有的武器的实例id
+     * </pre>
+     *
+     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+     *
+     * @return The bytes for characterId.
+     */
+    com.google.protobuf.ByteString
+    getCharacterIdBytes();
 
-  /**
-   * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-   * @return Whether the weaponId field is set.
-   */
-  boolean hasWeaponId();
-  /**
-   * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-   * @return The weaponId.
-   */
-  java.lang.String getWeaponId();
-  /**
-   * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-   * @return The bytes for weaponId.
-   */
-  com.google.protobuf.ByteString
-      getWeaponIdBytes();
+    /**
+     * <code>optional int32 level = 2 [json_name = "level"];</code>
+     *
+     * @return Whether the level field is set.
+     */
+    boolean hasLevel();
 
-  /**
-   * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
-   * @return Whether the isCombater field is set.
-   */
-  boolean hasIsCombater();
-  /**
-   * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
-   * @return The isCombater.
-   */
-  boolean getIsCombater();
+    /**
+     * <code>optional int32 level = 2 [json_name = "level"];</code>
+     *
+     * @return The level.
+     */
+    int getLevel();
 
-  /**
-   * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
-   * @return Whether the isAgent field is set.
-   */
-  boolean hasIsAgent();
-  /**
-   * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
-   * @return The isAgent.
-   */
-  boolean getIsAgent();
+    /**
+     * <code>optional string script = 3 [json_name = "script"];</code>
+     *
+     * @return Whether the script field is set.
+     */
+    boolean hasScript();
+
+    /**
+     * <code>optional string script = 3 [json_name = "script"];</code>
+     *
+     * @return The script.
+     */
+    java.lang.String getScript();
+
+    /**
+     * <code>optional string script = 3 [json_name = "script"];</code>
+     *
+     * @return The bytes for script.
+     */
+    com.google.protobuf.ByteString
+    getScriptBytes();
+
+    /**
+     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+     *
+     * @return Whether the weaponId field is set.
+     */
+    boolean hasWeaponId();
+
+    /**
+     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+     *
+     * @return The weaponId.
+     */
+    java.lang.String getWeaponId();
+
+    /**
+     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+     *
+     * @return The bytes for weaponId.
+     */
+    com.google.protobuf.ByteString
+    getWeaponIdBytes();
+
+    /**
+     * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
+     *
+     * @return Whether the isCombater field is set.
+     */
+    boolean hasIsCombater();
+
+    /**
+     * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
+     *
+     * @return The isCombater.
+     */
+    boolean getIsCombater();
+
+    /**
+     * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
+     *
+     * @return Whether the isAgent field is set.
+     */
+    boolean hasIsAgent();
+
+    /**
+     * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
+     *
+     * @return The isAgent.
+     */
+    boolean getIsAgent();
 }

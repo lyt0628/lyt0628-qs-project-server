@@ -18,7 +18,6 @@ public class Constants {
     public static final String PLAYER_ID_LYT0628 = "lyt0628";
 
 
-
     /**
      * 完成哨兵，当目标为哨兵的时候表示完成.
      */

@@ -25,19 +25,17 @@ public class NEServerConfig {
 
     @Bean
     @Scope("prototype")
-    PhysicWorld physicWorld()
-    {
+    PhysicWorld physicWorld() {
         return new JBulletPhysicWorld();
     }
 
     @Bean
-    PhysicsDomainFactory physicsDomainFactory()
-    {
+    PhysicsDomainFactory physicsDomainFactory() {
         return new JBulletDomainFactory();
     }
 
     @Bean
-    ImageReaderFactory imageReaderFactory(){
+    ImageReaderFactory imageReaderFactory() {
         return new DefaultImageReaderFactory();
     }
 
@@ -46,8 +44,7 @@ public class NEServerConfig {
      */
     @Bean
     @Scope("prototype")
-    Globals luaGlobal()
-    {
+    Globals luaGlobal() {
 //        Globals globals = new Globals();
 //        globals.load(new BaseLib());       // 基本库（必需）
 //        globals.load(new PackageLib());    // 包管理库

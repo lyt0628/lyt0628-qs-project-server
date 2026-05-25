@@ -5,7 +5,7 @@ import lombok.RequiredArgsConstructor;
 
 @Getter
 @RequiredArgsConstructor
-class FourArgsMessage<T, R, U, V> implements Message{
+class FourArgsMessage<T, R, U, V> implements Message {
     private final T first;
     private final R second;
     private final U third;

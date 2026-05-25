@@ -17,6 +17,7 @@ public class PlayerDailyQuestState {
     private String playerId;
     /**
      * 日常任务配置id
+     *
      * @see icu.lyt0628.qs.model.quest.DailyQuest
      */
     private String dailyQuestId;

@@ -9,7 +9,9 @@ import java.lang.annotation.*;
 @Documented
 @Component
 public @interface EnvelopeHandler {
-    /** 消息类型 ID */
+    /**
+     * 消息类型 ID
+     */
     int messageType();
 
 

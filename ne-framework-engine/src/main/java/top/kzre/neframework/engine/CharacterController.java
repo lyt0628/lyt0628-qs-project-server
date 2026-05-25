@@ -1,7 +1,6 @@
 package top.kzre.neframework.engine;
 
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.rigid.RigidBody;
 
 /**
  * 角色控制器接口，对应 C# 的 ICharacterController。
@@ -9,13 +8,21 @@ import icu.lyt0628.physics.api.rigid.RigidBody;
  */
 public interface CharacterController {
     void simulate(float deltaTime);
+
     void setMoveDirection(Vector3 walkDirection);
+
     void setVelocityForTimeInterval(Vector3 velocity, float timeInterval);
+
     void jump();
+
     void setJumpSpeed(float speed);
 
     boolean isGrounded();
+
     float getVerticalSpeed();
-    /** 当前所站立的刚体（地面），没有则为 null */
+
+    /**
+     * 当前所站立的刚体（地面），没有则为 null
+     */
     Transform getGroundTransform();
 }

@@ -9,1314 +9,1425 @@ package icu.lyt0628.qs.proto.msg.v1;
  * <pre>
  * &#47; 需要更多的信息用于同步，时间戳，同步序号
  * </pre>
- *
+ * <p>
  * Protobuf type {@code proto.msg.v1.SpawnSync}
  */
 @com.google.protobuf.Generated
 public final class SpawnSync extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.SpawnSync)
-    SpawnSyncOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "SpawnSync");
-  }
-  // Use SpawnSync.newBuilder() to construct.
-  private SpawnSync(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private SpawnSync() {
-    entryId_ = "";
-    address_ = "";
-    resourceTag_ = "";
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.SpawnSync)
+        SpawnSyncOrBuilder {
+    public static final int ENTRY_ID_FIELD_NUMBER = 1;
+    public static final int ADDRESS_FIELD_NUMBER = 2;
+    public static final int POSITION_FIELD_NUMBER = 3;
+    public static final int ROTATION_FIELD_NUMBER = 4;
+    public static final int RESOURCE_TAG_FIELD_NUMBER = 5;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.SpawnSync)
+    private static final icu.lyt0628.qs.proto.msg.v1.SpawnSync DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<SpawnSync>
+            PARSER = new com.google.protobuf.AbstractParser<SpawnSync>() {
+        @java.lang.Override
+        public SpawnSync parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_descriptor;
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "SpawnSync");
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_descriptor;
-  }
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.SpawnSync();
+    }
 
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.SpawnSync.class, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder.class);
-  }
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object entryId_ = "";
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object address_ = "";
+    private icu.lyt0628.qs.proto.model.physics.v1.Vector3 position_;
+    private icu.lyt0628.qs.proto.model.physics.v1.Quaternion rotation_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object resourceTag_ = "";
+    private byte memoizedIsInitialized = -1;
 
-  private int bitField0_;
-  public static final int ENTRY_ID_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object entryId_ = "";
-  /**
-   * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-   * @return Whether the entryId field is set.
-   */
-  @java.lang.Override
-  public boolean hasEntryId() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-   * @return The entryId.
-   */
-  @java.lang.Override
-  public java.lang.String getEntryId() {
-    java.lang.Object ref = entryId_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        entryId_ = s;
-      }
-      return s;
+    // Use SpawnSync.newBuilder() to construct.
+    private SpawnSync(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-  }
-  /**
-   * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-   * @return The bytes for entryId.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getEntryIdBytes() {
-    java.lang.Object ref = entryId_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      entryId_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
 
-  public static final int ADDRESS_FIELD_NUMBER = 2;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object address_ = "";
-  /**
-   * <code>required string address = 2 [json_name = "address"];</code>
-   * @return Whether the address field is set.
-   */
-  @java.lang.Override
-  public boolean hasAddress() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <code>required string address = 2 [json_name = "address"];</code>
-   * @return The address.
-   */
-  @java.lang.Override
-  public java.lang.String getAddress() {
-    java.lang.Object ref = address_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        address_ = s;
-      }
-      return s;
+    private SpawnSync() {
+        entryId_ = "";
+        address_ = "";
+        resourceTag_ = "";
     }
-  }
-  /**
-   * <code>required string address = 2 [json_name = "address"];</code>
-   * @return The bytes for address.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getAddressBytes() {
-    java.lang.Object ref = address_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      address_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
 
-  public static final int POSITION_FIELD_NUMBER = 3;
-  private icu.lyt0628.qs.proto.model.physics.v1.Vector3 position_;
-  /**
-   * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-   * @return Whether the position field is set.
-   */
-  @java.lang.Override
-  public boolean hasPosition() {
-    return ((bitField0_ & 0x00000004) != 0);
-  }
-  /**
-   * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-   * @return The position.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition() {
-    return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
-  }
-  /**
-   * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder() {
-    return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
-  }
-
-  public static final int ROTATION_FIELD_NUMBER = 4;
-  private icu.lyt0628.qs.proto.model.physics.v1.Quaternion rotation_;
-  /**
-   * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-   * @return Whether the rotation field is set.
-   */
-  @java.lang.Override
-  public boolean hasRotation() {
-    return ((bitField0_ & 0x00000008) != 0);
-  }
-  /**
-   * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-   * @return The rotation.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation() {
-    return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
-  }
-  /**
-   * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder() {
-    return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
-  }
-
-  public static final int RESOURCE_TAG_FIELD_NUMBER = 5;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object resourceTag_ = "";
-  /**
-   * <pre>
-   * SpawnSync 附带额外的构造元信息
-   * </pre>
-   *
-   * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-   * @return Whether the resourceTag field is set.
-   */
-  @java.lang.Override
-  public boolean hasResourceTag() {
-    return ((bitField0_ & 0x00000010) != 0);
-  }
-  /**
-   * <pre>
-   * SpawnSync 附带额外的构造元信息
-   * </pre>
-   *
-   * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-   * @return The resourceTag.
-   */
-  @java.lang.Override
-  public java.lang.String getResourceTag() {
-    java.lang.Object ref = resourceTag_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        resourceTag_ = s;
-      }
-      return s;
-    }
-  }
-  /**
-   * <pre>
-   * SpawnSync 附带额外的构造元信息
-   * </pre>
-   *
-   * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-   * @return The bytes for resourceTag.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getResourceTagBytes() {
-    java.lang.Object ref = resourceTag_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      resourceTag_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    if (!hasEntryId()) {
-      memoizedIsInitialized = 0;
-      return false;
-    }
-    if (!hasAddress()) {
-      memoizedIsInitialized = 0;
-      return false;
-    }
-    if (!hasPosition()) {
-      memoizedIsInitialized = 0;
-      return false;
-    }
-    if (!hasRotation()) {
-      memoizedIsInitialized = 0;
-      return false;
-    }
-    if (!hasResourceTag()) {
-      memoizedIsInitialized = 0;
-      return false;
-    }
-    if (!getPosition().isInitialized()) {
-      memoizedIsInitialized = 0;
-      return false;
-    }
-    if (!getRotation().isInitialized()) {
-      memoizedIsInitialized = 0;
-      return false;
-    }
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, entryId_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 2, address_);
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      output.writeMessage(3, getPosition());
-    }
-    if (((bitField0_ & 0x00000008) != 0)) {
-      output.writeMessage(4, getRotation());
-    }
-    if (((bitField0_ & 0x00000010) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 5, resourceTag_);
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(1, entryId_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(2, address_);
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3, getPosition());
-    }
-    if (((bitField0_ & 0x00000008) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4, getRotation());
-    }
-    if (((bitField0_ & 0x00000010) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(5, resourceTag_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.SpawnSync)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.msg.v1.SpawnSync other = (icu.lyt0628.qs.proto.msg.v1.SpawnSync) obj;
-
-    if (hasEntryId() != other.hasEntryId()) return false;
-    if (hasEntryId()) {
-      if (!getEntryId()
-          .equals(other.getEntryId())) return false;
-    }
-    if (hasAddress() != other.hasAddress()) return false;
-    if (hasAddress()) {
-      if (!getAddress()
-          .equals(other.getAddress())) return false;
-    }
-    if (hasPosition() != other.hasPosition()) return false;
-    if (hasPosition()) {
-      if (!getPosition()
-          .equals(other.getPosition())) return false;
-    }
-    if (hasRotation() != other.hasRotation()) return false;
-    if (hasRotation()) {
-      if (!getRotation()
-          .equals(other.getRotation())) return false;
-    }
-    if (hasResourceTag() != other.hasResourceTag()) return false;
-    if (hasResourceTag()) {
-      if (!getResourceTag()
-          .equals(other.getResourceTag())) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasEntryId()) {
-      hash = (37 * hash) + ENTRY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntryId().hashCode();
-    }
-    if (hasAddress()) {
-      hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getAddress().hashCode();
-    }
-    if (hasPosition()) {
-      hash = (37 * hash) + POSITION_FIELD_NUMBER;
-      hash = (53 * hash) + getPosition().hashCode();
-    }
-    if (hasRotation()) {
-      hash = (37 * hash) + ROTATION_FIELD_NUMBER;
-      hash = (53 * hash) + getRotation().hashCode();
-    }
-    if (hasResourceTag()) {
-      hash = (37 * hash) + RESOURCE_TAG_FIELD_NUMBER;
-      hash = (53 * hash) + getResourceTag().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.SpawnSync prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * <pre>
-   * &#47; 需要更多的信息用于同步，时间戳，同步序号
-   * </pre>
-   *
-   * Protobuf type {@code proto.msg.v1.SpawnSync}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.SpawnSync)
-      icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.SpawnSync prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.SpawnSync getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<SpawnSync> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.SpawnSync.class, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.SpawnSync.class, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.SpawnSync.newBuilder()
-    private Builder() {
-      maybeForceBuilderInitialization();
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessage
-              .alwaysUseFieldBuilders) {
-        internalGetPositionFieldBuilder();
-        internalGetRotationFieldBuilder();
-      }
-    }
+    /**
+     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+     *
+     * @return Whether the entryId field is set.
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      entryId_ = "";
-      address_ = "";
-      position_ = null;
-      if (positionBuilder_ != null) {
-        positionBuilder_.dispose();
-        positionBuilder_ = null;
-      }
-      rotation_ = null;
-      if (rotationBuilder_ != null) {
-        rotationBuilder_.dispose();
-        rotationBuilder_ = null;
-      }
-      resourceTag_ = "";
-      return this;
+    public boolean hasEntryId() {
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
+    /**
+     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+     *
+     * @return The entryId.
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_descriptor;
+    public java.lang.String getEntryId() {
+        java.lang.Object ref = entryId_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                entryId_ = s;
+            }
+            return s;
+        }
     }
 
+    /**
+     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+     *
+     * @return The bytes for entryId.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.SpawnSync getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
+    public com.google.protobuf.ByteString
+    getEntryIdBytes() {
+        java.lang.Object ref = entryId_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            entryId_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
+    /**
+     * <code>required string address = 2 [json_name = "address"];</code>
+     *
+     * @return Whether the address field is set.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.SpawnSync build() {
-      icu.lyt0628.qs.proto.msg.v1.SpawnSync result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
+    public boolean hasAddress() {
+        return ((bitField0_ & 0x00000002) != 0);
     }
 
+    /**
+     * <code>required string address = 2 [json_name = "address"];</code>
+     *
+     * @return The address.
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.SpawnSync buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.SpawnSync result = new icu.lyt0628.qs.proto.msg.v1.SpawnSync(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
+    public java.lang.String getAddress() {
+        java.lang.Object ref = address_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                address_ = s;
+            }
+            return s;
+        }
     }
 
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.SpawnSync result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.entryId_ = entryId_;
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.address_ = address_;
-        to_bitField0_ |= 0x00000002;
-      }
-      if (((from_bitField0_ & 0x00000004) != 0)) {
-        result.position_ = positionBuilder_ == null
-            ? position_
-            : positionBuilder_.build();
-        to_bitField0_ |= 0x00000004;
-      }
-      if (((from_bitField0_ & 0x00000008) != 0)) {
-        result.rotation_ = rotationBuilder_ == null
-            ? rotation_
-            : rotationBuilder_.build();
-        to_bitField0_ |= 0x00000008;
-      }
-      if (((from_bitField0_ & 0x00000010) != 0)) {
-        result.resourceTag_ = resourceTag_;
-        to_bitField0_ |= 0x00000010;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
+    /**
+     * <code>required string address = 2 [json_name = "address"];</code>
+     *
+     * @return The bytes for address.
+     */
     @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.SpawnSync) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.SpawnSync)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
+    public com.google.protobuf.ByteString
+    getAddressBytes() {
+        java.lang.Object ref = address_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            address_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.SpawnSync other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance()) return this;
-      if (other.hasEntryId()) {
-        entryId_ = other.entryId_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      if (other.hasAddress()) {
-        address_ = other.address_;
-        bitField0_ |= 0x00000002;
-        onChanged();
-      }
-      if (other.hasPosition()) {
-        mergePosition(other.getPosition());
-      }
-      if (other.hasRotation()) {
-        mergeRotation(other.getRotation());
-      }
-      if (other.hasResourceTag()) {
-        resourceTag_ = other.resourceTag_;
-        bitField0_ |= 0x00000010;
-        onChanged();
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    /**
+     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+     *
+     * @return Whether the position field is set.
+     */
+    @java.lang.Override
+    public boolean hasPosition() {
+        return ((bitField0_ & 0x00000004) != 0);
+    }
+
+    /**
+     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+     *
+     * @return The position.
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition() {
+        return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
+    }
+
+    /**
+     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder() {
+        return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
+    }
+
+    /**
+     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+     *
+     * @return Whether the rotation field is set.
+     */
+    @java.lang.Override
+    public boolean hasRotation() {
+        return ((bitField0_ & 0x00000008) != 0);
+    }
+
+    /**
+     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+     *
+     * @return The rotation.
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation() {
+        return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
+    }
+
+    /**
+     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder() {
+        return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
+    }
+
+    /**
+     * <pre>
+     * SpawnSync 附带额外的构造元信息
+     * </pre>
+     *
+     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+     *
+     * @return Whether the resourceTag field is set.
+     */
+    @java.lang.Override
+    public boolean hasResourceTag() {
+        return ((bitField0_ & 0x00000010) != 0);
+    }
+
+    /**
+     * <pre>
+     * SpawnSync 附带额外的构造元信息
+     * </pre>
+     *
+     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+     *
+     * @return The resourceTag.
+     */
+    @java.lang.Override
+    public java.lang.String getResourceTag() {
+        java.lang.Object ref = resourceTag_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                resourceTag_ = s;
+            }
+            return s;
+        }
+    }
+
+    /**
+     * <pre>
+     * SpawnSync 附带额外的构造元信息
+     * </pre>
+     *
+     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+     *
+     * @return The bytes for resourceTag.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+    getResourceTagBytes() {
+        java.lang.Object ref = resourceTag_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            resourceTag_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      if (!hasEntryId()) {
-        return false;
-      }
-      if (!hasAddress()) {
-        return false;
-      }
-      if (!hasPosition()) {
-        return false;
-      }
-      if (!hasRotation()) {
-        return false;
-      }
-      if (!hasResourceTag()) {
-        return false;
-      }
-      if (!getPosition().isInitialized()) {
-        return false;
-      }
-      if (!getRotation().isInitialized()) {
-        return false;
-      }
-      return true;
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        if (!hasEntryId()) {
+            memoizedIsInitialized = 0;
+            return false;
+        }
+        if (!hasAddress()) {
+            memoizedIsInitialized = 0;
+            return false;
+        }
+        if (!hasPosition()) {
+            memoizedIsInitialized = 0;
+            return false;
+        }
+        if (!hasRotation()) {
+            memoizedIsInitialized = 0;
+            return false;
+        }
+        if (!hasResourceTag()) {
+            memoizedIsInitialized = 0;
+            return false;
+        }
+        if (!getPosition().isInitialized()) {
+            memoizedIsInitialized = 0;
+            return false;
+        }
+        if (!getRotation().isInitialized()) {
+            memoizedIsInitialized = 0;
+            return false;
+        }
+        memoizedIsInitialized = 1;
+        return true;
     }
 
     @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              entryId_ = input.readBytes();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 18: {
-              address_ = input.readBytes();
-              bitField0_ |= 0x00000002;
-              break;
-            } // case 18
-            case 26: {
-              input.readMessage(
-                  internalGetPositionFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              bitField0_ |= 0x00000004;
-              break;
-            } // case 26
-            case 34: {
-              input.readMessage(
-                  internalGetRotationFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              bitField0_ |= 0x00000008;
-              break;
-            } // case 34
-            case 42: {
-              resourceTag_ = input.readBytes();
-              bitField0_ |= 0x00000010;
-              break;
-            } // case 42
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object entryId_ = "";
-    /**
-     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-     * @return Whether the entryId field is set.
-     */
-    public boolean hasEntryId() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-     * @return The entryId.
-     */
-    public java.lang.String getEntryId() {
-      java.lang.Object ref = entryId_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          entryId_ = s;
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, entryId_);
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 2, address_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            output.writeMessage(3, getPosition());
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+            output.writeMessage(4, getRotation());
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 5, resourceTag_);
+        }
+        getUnknownFields().writeTo(output);
     }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(1, entryId_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(2, address_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(3, getPosition());
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(4, getRotation());
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(5, resourceTag_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.SpawnSync)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.SpawnSync other = (icu.lyt0628.qs.proto.msg.v1.SpawnSync) obj;
+
+        if (hasEntryId() != other.hasEntryId()) return false;
+        if (hasEntryId()) {
+            if (!getEntryId()
+                    .equals(other.getEntryId())) return false;
+        }
+        if (hasAddress() != other.hasAddress()) return false;
+        if (hasAddress()) {
+            if (!getAddress()
+                    .equals(other.getAddress())) return false;
+        }
+        if (hasPosition() != other.hasPosition()) return false;
+        if (hasPosition()) {
+            if (!getPosition()
+                    .equals(other.getPosition())) return false;
+        }
+        if (hasRotation() != other.hasRotation()) return false;
+        if (hasRotation()) {
+            if (!getRotation()
+                    .equals(other.getRotation())) return false;
+        }
+        if (hasResourceTag() != other.hasResourceTag()) return false;
+        if (hasResourceTag()) {
+            if (!getResourceTag()
+                    .equals(other.getResourceTag())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasEntryId()) {
+            hash = (37 * hash) + ENTRY_ID_FIELD_NUMBER;
+            hash = (53 * hash) + getEntryId().hashCode();
+        }
+        if (hasAddress()) {
+            hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
+            hash = (53 * hash) + getAddress().hashCode();
+        }
+        if (hasPosition()) {
+            hash = (37 * hash) + POSITION_FIELD_NUMBER;
+            hash = (53 * hash) + getPosition().hashCode();
+        }
+        if (hasRotation()) {
+            hash = (37 * hash) + ROTATION_FIELD_NUMBER;
+            hash = (53 * hash) + getRotation().hashCode();
+        }
+        if (hasResourceTag()) {
+            hash = (37 * hash) + RESOURCE_TAG_FIELD_NUMBER;
+            hash = (53 * hash) + getResourceTag().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SpawnSync> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.SpawnSync getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
     /**
-     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-     * @return The bytes for entryId.
+     * <pre>
+     * &#47; 需要更多的信息用于同步，时间戳，同步序号
+     * </pre>
+     * <p>
+     * Protobuf type {@code proto.msg.v1.SpawnSync}
      */
-    public com.google.protobuf.ByteString
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.SpawnSync)
+            icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder {
+        private int bitField0_;
+        private java.lang.Object entryId_ = "";
+        private java.lang.Object address_ = "";
+        private icu.lyt0628.qs.proto.model.physics.v1.Vector3 position_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder> positionBuilder_;
+        private icu.lyt0628.qs.proto.model.physics.v1.Quaternion rotation_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder> rotationBuilder_;
+        private java.lang.Object resourceTag_ = "";
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.SpawnSync.newBuilder()
+        private Builder() {
+            maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+            maybeForceBuilderInitialization();
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.SpawnSync.class, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder.class);
+        }
+
+        private void maybeForceBuilderInitialization() {
+            if (com.google.protobuf.GeneratedMessage
+                    .alwaysUseFieldBuilders) {
+                internalGetPositionFieldBuilder();
+                internalGetRotationFieldBuilder();
+            }
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            entryId_ = "";
+            address_ = "";
+            position_ = null;
+            if (positionBuilder_ != null) {
+                positionBuilder_.dispose();
+                positionBuilder_ = null;
+            }
+            rotation_ = null;
+            if (rotationBuilder_ != null) {
+                rotationBuilder_.dispose();
+                rotationBuilder_ = null;
+            }
+            resourceTag_ = "";
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.SpawnSyncProto.internal_static_proto_msg_v1_SpawnSync_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SpawnSync getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SpawnSync build() {
+            icu.lyt0628.qs.proto.msg.v1.SpawnSync result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SpawnSync buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.SpawnSync result = new icu.lyt0628.qs.proto.msg.v1.SpawnSync(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.SpawnSync result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.entryId_ = entryId_;
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.address_ = address_;
+                to_bitField0_ |= 0x00000002;
+            }
+            if (((from_bitField0_ & 0x00000004) != 0)) {
+                result.position_ = positionBuilder_ == null
+                        ? position_
+                        : positionBuilder_.build();
+                to_bitField0_ |= 0x00000004;
+            }
+            if (((from_bitField0_ & 0x00000008) != 0)) {
+                result.rotation_ = rotationBuilder_ == null
+                        ? rotation_
+                        : rotationBuilder_.build();
+                to_bitField0_ |= 0x00000008;
+            }
+            if (((from_bitField0_ & 0x00000010) != 0)) {
+                result.resourceTag_ = resourceTag_;
+                to_bitField0_ |= 0x00000010;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.SpawnSync) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.SpawnSync) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.SpawnSync other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance()) return this;
+            if (other.hasEntryId()) {
+                entryId_ = other.entryId_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            if (other.hasAddress()) {
+                address_ = other.address_;
+                bitField0_ |= 0x00000002;
+                onChanged();
+            }
+            if (other.hasPosition()) {
+                mergePosition(other.getPosition());
+            }
+            if (other.hasRotation()) {
+                mergeRotation(other.getRotation());
+            }
+            if (other.hasResourceTag()) {
+                resourceTag_ = other.resourceTag_;
+                bitField0_ |= 0x00000010;
+                onChanged();
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            if (!hasEntryId()) {
+                return false;
+            }
+            if (!hasAddress()) {
+                return false;
+            }
+            if (!hasPosition()) {
+                return false;
+            }
+            if (!hasRotation()) {
+                return false;
+            }
+            if (!hasResourceTag()) {
+                return false;
+            }
+            if (!getPosition().isInitialized()) {
+                return false;
+            }
+            if (!getRotation().isInitialized()) {
+                return false;
+            }
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            entryId_ = input.readBytes();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 18: {
+                            address_ = input.readBytes();
+                            bitField0_ |= 0x00000002;
+                            break;
+                        } // case 18
+                        case 26: {
+                            input.readMessage(
+                                    internalGetPositionFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            bitField0_ |= 0x00000004;
+                            break;
+                        } // case 26
+                        case 34: {
+                            input.readMessage(
+                                    internalGetRotationFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            bitField0_ |= 0x00000008;
+                            break;
+                        } // case 34
+                        case 42: {
+                            resourceTag_ = input.readBytes();
+                            bitField0_ |= 0x00000010;
+                            break;
+                        } // case 42
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+         *
+         * @return Whether the entryId field is set.
+         */
+        public boolean hasEntryId() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+         *
+         * @return The entryId.
+         */
+        public java.lang.String getEntryId() {
+            java.lang.Object ref = entryId_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    entryId_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+         *
+         * @param value The entryId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setEntryId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            entryId_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+         *
+         * @return The bytes for entryId.
+         */
+        public com.google.protobuf.ByteString
         getEntryIdBytes() {
-      java.lang.Object ref = entryId_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        entryId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-     * @param value The entryId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setEntryId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      entryId_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearEntryId() {
-      entryId_ = getDefaultInstance().getEntryId();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-     * @param value The bytes for entryId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setEntryIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      entryId_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-
-    private java.lang.Object address_ = "";
-    /**
-     * <code>required string address = 2 [json_name = "address"];</code>
-     * @return Whether the address field is set.
-     */
-    public boolean hasAddress() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>required string address = 2 [json_name = "address"];</code>
-     * @return The address.
-     */
-    public java.lang.String getAddress() {
-      java.lang.Object ref = address_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          address_ = s;
+            java.lang.Object ref = entryId_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                entryId_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <code>required string address = 2 [json_name = "address"];</code>
-     * @return The bytes for address.
-     */
-    public com.google.protobuf.ByteString
+
+        /**
+         * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+         *
+         * @param value The bytes for entryId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setEntryIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            entryId_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearEntryId() {
+            entryId_ = getDefaultInstance().getEntryId();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required string address = 2 [json_name = "address"];</code>
+         *
+         * @return Whether the address field is set.
+         */
+        public boolean hasAddress() {
+            return ((bitField0_ & 0x00000002) != 0);
+        }
+
+        /**
+         * <code>required string address = 2 [json_name = "address"];</code>
+         *
+         * @return The address.
+         */
+        public java.lang.String getAddress() {
+            java.lang.Object ref = address_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    address_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>required string address = 2 [json_name = "address"];</code>
+         *
+         * @param value The address to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAddress(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            address_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required string address = 2 [json_name = "address"];</code>
+         *
+         * @return The bytes for address.
+         */
+        public com.google.protobuf.ByteString
         getAddressBytes() {
-      java.lang.Object ref = address_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        address_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <code>required string address = 2 [json_name = "address"];</code>
-     * @param value The address to set.
-     * @return This builder for chaining.
-     */
-    public Builder setAddress(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      address_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required string address = 2 [json_name = "address"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearAddress() {
-      address_ = getDefaultInstance().getAddress();
-      bitField0_ = (bitField0_ & ~0x00000002);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required string address = 2 [json_name = "address"];</code>
-     * @param value The bytes for address to set.
-     * @return This builder for chaining.
-     */
-    public Builder setAddressBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      address_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
+            java.lang.Object ref = address_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                address_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
 
-    private icu.lyt0628.qs.proto.model.physics.v1.Vector3 position_;
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder> positionBuilder_;
-    /**
-     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-     * @return Whether the position field is set.
-     */
-    public boolean hasPosition() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-     * @return The position.
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition() {
-      if (positionBuilder_ == null) {
-        return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
-      } else {
-        return positionBuilder_.getMessage();
-      }
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-     */
-    public Builder setPosition(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
-      if (positionBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+        /**
+         * <code>required string address = 2 [json_name = "address"];</code>
+         *
+         * @param value The bytes for address to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAddressBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            address_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
         }
-        position_ = value;
-      } else {
-        positionBuilder_.setMessage(value);
-      }
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-     */
-    public Builder setPosition(
-        icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder builderForValue) {
-      if (positionBuilder_ == null) {
-        position_ = builderForValue.build();
-      } else {
-        positionBuilder_.setMessage(builderForValue.build());
-      }
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-     */
-    public Builder mergePosition(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
-      if (positionBuilder_ == null) {
-        if (((bitField0_ & 0x00000004) != 0) &&
-          position_ != null &&
-          position_ != icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance()) {
-          getPositionBuilder().mergeFrom(value);
-        } else {
-          position_ = value;
+
+        /**
+         * <code>required string address = 2 [json_name = "address"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearAddress() {
+            address_ = getDefaultInstance().getAddress();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            onChanged();
+            return this;
         }
-      } else {
-        positionBuilder_.mergeFrom(value);
-      }
-      if (position_ != null) {
-        bitField0_ |= 0x00000004;
-        onChanged();
-      }
-      return this;
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-     */
-    public Builder clearPosition() {
-      bitField0_ = (bitField0_ & ~0x00000004);
-      position_ = null;
-      if (positionBuilder_ != null) {
-        positionBuilder_.dispose();
-        positionBuilder_ = null;
-      }
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder getPositionBuilder() {
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return internalGetPositionFieldBuilder().getBuilder();
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder() {
-      if (positionBuilder_ != null) {
-        return positionBuilder_.getMessageOrBuilder();
-      } else {
-        return position_ == null ?
-            icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
-      }
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder> 
+
+        /**
+         * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+         *
+         * @return Whether the position field is set.
+         */
+        public boolean hasPosition() {
+            return ((bitField0_ & 0x00000004) != 0);
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+         *
+         * @return The position.
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition() {
+            if (positionBuilder_ == null) {
+                return position_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
+            } else {
+                return positionBuilder_.getMessage();
+            }
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+         */
+        public Builder setPosition(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
+            if (positionBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                position_ = value;
+            } else {
+                positionBuilder_.setMessage(value);
+            }
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+         */
+        public Builder setPosition(
+                icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder builderForValue) {
+            if (positionBuilder_ == null) {
+                position_ = builderForValue.build();
+            } else {
+                positionBuilder_.setMessage(builderForValue.build());
+            }
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+         */
+        public Builder mergePosition(icu.lyt0628.qs.proto.model.physics.v1.Vector3 value) {
+            if (positionBuilder_ == null) {
+                if (((bitField0_ & 0x00000004) != 0) &&
+                        position_ != null &&
+                        position_ != icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance()) {
+                    getPositionBuilder().mergeFrom(value);
+                } else {
+                    position_ = value;
+                }
+            } else {
+                positionBuilder_.mergeFrom(value);
+            }
+            if (position_ != null) {
+                bitField0_ |= 0x00000004;
+                onChanged();
+            }
+            return this;
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+         */
+        public Builder clearPosition() {
+            bitField0_ = (bitField0_ & ~0x00000004);
+            position_ = null;
+            if (positionBuilder_ != null) {
+                positionBuilder_.dispose();
+                positionBuilder_ = null;
+            }
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder getPositionBuilder() {
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return internalGetPositionFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder() {
+            if (positionBuilder_ != null) {
+                return positionBuilder_.getMessageOrBuilder();
+            } else {
+                return position_ == null ?
+                        icu.lyt0628.qs.proto.model.physics.v1.Vector3.getDefaultInstance() : position_;
+            }
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder>
         internalGetPositionFieldBuilder() {
-      if (positionBuilder_ == null) {
-        positionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder>(
-                getPosition(),
-                getParentForChildren(),
-                isClean());
-        position_ = null;
-      }
-      return positionBuilder_;
-    }
+            if (positionBuilder_ == null) {
+                positionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.physics.v1.Vector3, icu.lyt0628.qs.proto.model.physics.v1.Vector3.Builder, icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder>(
+                        getPosition(),
+                        getParentForChildren(),
+                        isClean());
+                position_ = null;
+            }
+            return positionBuilder_;
+        }
 
-    private icu.lyt0628.qs.proto.model.physics.v1.Quaternion rotation_;
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder> rotationBuilder_;
-    /**
-     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-     * @return Whether the rotation field is set.
-     */
-    public boolean hasRotation() {
-      return ((bitField0_ & 0x00000008) != 0);
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-     * @return The rotation.
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation() {
-      if (rotationBuilder_ == null) {
-        return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
-      } else {
-        return rotationBuilder_.getMessage();
-      }
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-     */
-    public Builder setRotation(icu.lyt0628.qs.proto.model.physics.v1.Quaternion value) {
-      if (rotationBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+        /**
+         * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+         *
+         * @return Whether the rotation field is set.
+         */
+        public boolean hasRotation() {
+            return ((bitField0_ & 0x00000008) != 0);
         }
-        rotation_ = value;
-      } else {
-        rotationBuilder_.setMessage(value);
-      }
-      bitField0_ |= 0x00000008;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-     */
-    public Builder setRotation(
-        icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder builderForValue) {
-      if (rotationBuilder_ == null) {
-        rotation_ = builderForValue.build();
-      } else {
-        rotationBuilder_.setMessage(builderForValue.build());
-      }
-      bitField0_ |= 0x00000008;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-     */
-    public Builder mergeRotation(icu.lyt0628.qs.proto.model.physics.v1.Quaternion value) {
-      if (rotationBuilder_ == null) {
-        if (((bitField0_ & 0x00000008) != 0) &&
-          rotation_ != null &&
-          rotation_ != icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance()) {
-          getRotationBuilder().mergeFrom(value);
-        } else {
-          rotation_ = value;
+
+        /**
+         * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+         *
+         * @return The rotation.
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation() {
+            if (rotationBuilder_ == null) {
+                return rotation_ == null ? icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
+            } else {
+                return rotationBuilder_.getMessage();
+            }
         }
-      } else {
-        rotationBuilder_.mergeFrom(value);
-      }
-      if (rotation_ != null) {
-        bitField0_ |= 0x00000008;
-        onChanged();
-      }
-      return this;
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-     */
-    public Builder clearRotation() {
-      bitField0_ = (bitField0_ & ~0x00000008);
-      rotation_ = null;
-      if (rotationBuilder_ != null) {
-        rotationBuilder_.dispose();
-        rotationBuilder_ = null;
-      }
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder getRotationBuilder() {
-      bitField0_ |= 0x00000008;
-      onChanged();
-      return internalGetRotationFieldBuilder().getBuilder();
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder() {
-      if (rotationBuilder_ != null) {
-        return rotationBuilder_.getMessageOrBuilder();
-      } else {
-        return rotation_ == null ?
-            icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
-      }
-    }
-    /**
-     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder> 
+
+        /**
+         * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+         */
+        public Builder setRotation(icu.lyt0628.qs.proto.model.physics.v1.Quaternion value) {
+            if (rotationBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                rotation_ = value;
+            } else {
+                rotationBuilder_.setMessage(value);
+            }
+            bitField0_ |= 0x00000008;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+         */
+        public Builder setRotation(
+                icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder builderForValue) {
+            if (rotationBuilder_ == null) {
+                rotation_ = builderForValue.build();
+            } else {
+                rotationBuilder_.setMessage(builderForValue.build());
+            }
+            bitField0_ |= 0x00000008;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+         */
+        public Builder mergeRotation(icu.lyt0628.qs.proto.model.physics.v1.Quaternion value) {
+            if (rotationBuilder_ == null) {
+                if (((bitField0_ & 0x00000008) != 0) &&
+                        rotation_ != null &&
+                        rotation_ != icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance()) {
+                    getRotationBuilder().mergeFrom(value);
+                } else {
+                    rotation_ = value;
+                }
+            } else {
+                rotationBuilder_.mergeFrom(value);
+            }
+            if (rotation_ != null) {
+                bitField0_ |= 0x00000008;
+                onChanged();
+            }
+            return this;
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+         */
+        public Builder clearRotation() {
+            bitField0_ = (bitField0_ & ~0x00000008);
+            rotation_ = null;
+            if (rotationBuilder_ != null) {
+                rotationBuilder_.dispose();
+                rotationBuilder_ = null;
+            }
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder getRotationBuilder() {
+            bitField0_ |= 0x00000008;
+            onChanged();
+            return internalGetRotationFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder() {
+            if (rotationBuilder_ != null) {
+                return rotationBuilder_.getMessageOrBuilder();
+            } else {
+                return rotation_ == null ?
+                        icu.lyt0628.qs.proto.model.physics.v1.Quaternion.getDefaultInstance() : rotation_;
+            }
+        }
+
+        /**
+         * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder>
         internalGetRotationFieldBuilder() {
-      if (rotationBuilder_ == null) {
-        rotationBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder>(
-                getRotation(),
-                getParentForChildren(),
-                isClean());
-        rotation_ = null;
-      }
-      return rotationBuilder_;
-    }
-
-    private java.lang.Object resourceTag_ = "";
-    /**
-     * <pre>
-     * SpawnSync 附带额外的构造元信息
-     * </pre>
-     *
-     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-     * @return Whether the resourceTag field is set.
-     */
-    public boolean hasResourceTag() {
-      return ((bitField0_ & 0x00000010) != 0);
-    }
-    /**
-     * <pre>
-     * SpawnSync 附带额外的构造元信息
-     * </pre>
-     *
-     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-     * @return The resourceTag.
-     */
-    public java.lang.String getResourceTag() {
-      java.lang.Object ref = resourceTag_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          resourceTag_ = s;
+            if (rotationBuilder_ == null) {
+                rotationBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.physics.v1.Quaternion, icu.lyt0628.qs.proto.model.physics.v1.Quaternion.Builder, icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder>(
+                        getRotation(),
+                        getParentForChildren(),
+                        isClean());
+                rotation_ = null;
+            }
+            return rotationBuilder_;
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <pre>
-     * SpawnSync 附带额外的构造元信息
-     * </pre>
-     *
-     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-     * @return The bytes for resourceTag.
-     */
-    public com.google.protobuf.ByteString
+
+        /**
+         * <pre>
+         * SpawnSync 附带额外的构造元信息
+         * </pre>
+         *
+         * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+         *
+         * @return Whether the resourceTag field is set.
+         */
+        public boolean hasResourceTag() {
+            return ((bitField0_ & 0x00000010) != 0);
+        }
+
+        /**
+         * <pre>
+         * SpawnSync 附带额外的构造元信息
+         * </pre>
+         *
+         * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+         *
+         * @return The resourceTag.
+         */
+        public java.lang.String getResourceTag() {
+            java.lang.Object ref = resourceTag_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    resourceTag_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * SpawnSync 附带额外的构造元信息
+         * </pre>
+         *
+         * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+         *
+         * @param value The resourceTag to set.
+         * @return This builder for chaining.
+         */
+        public Builder setResourceTag(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            resourceTag_ = value;
+            bitField0_ |= 0x00000010;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * SpawnSync 附带额外的构造元信息
+         * </pre>
+         *
+         * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+         *
+         * @return The bytes for resourceTag.
+         */
+        public com.google.protobuf.ByteString
         getResourceTagBytes() {
-      java.lang.Object ref = resourceTag_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        resourceTag_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+            java.lang.Object ref = resourceTag_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                resourceTag_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * SpawnSync 附带额外的构造元信息
+         * </pre>
+         *
+         * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+         *
+         * @param value The bytes for resourceTag to set.
+         * @return This builder for chaining.
+         */
+        public Builder setResourceTagBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            resourceTag_ = value;
+            bitField0_ |= 0x00000010;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * SpawnSync 附带额外的构造元信息
+         * </pre>
+         *
+         * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearResourceTag() {
+            resourceTag_ = getDefaultInstance().getResourceTag();
+            bitField0_ = (bitField0_ & ~0x00000010);
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.SpawnSync)
     }
-    /**
-     * <pre>
-     * SpawnSync 附带额外的构造元信息
-     * </pre>
-     *
-     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-     * @param value The resourceTag to set.
-     * @return This builder for chaining.
-     */
-    public Builder setResourceTag(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      resourceTag_ = value;
-      bitField0_ |= 0x00000010;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * SpawnSync 附带额外的构造元信息
-     * </pre>
-     *
-     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearResourceTag() {
-      resourceTag_ = getDefaultInstance().getResourceTag();
-      bitField0_ = (bitField0_ & ~0x00000010);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * SpawnSync 附带额外的构造元信息
-     * </pre>
-     *
-     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-     * @param value The bytes for resourceTag to set.
-     * @return This builder for chaining.
-     */
-    public Builder setResourceTagBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      resourceTag_ = value;
-      bitField0_ |= 0x00000010;
-      onChanged();
-      return this;
-    }
-
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.SpawnSync)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.SpawnSync)
-  private static final icu.lyt0628.qs.proto.msg.v1.SpawnSync DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.SpawnSync();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.SpawnSync getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<SpawnSync>
-      PARSER = new com.google.protobuf.AbstractParser<SpawnSync>() {
-    @java.lang.Override
-    public SpawnSync parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
-    }
-  };
-
-  public static com.google.protobuf.Parser<SpawnSync> parser() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Parser<SpawnSync> getParserForType() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SpawnSync getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
 
 }
 

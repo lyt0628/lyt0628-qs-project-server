@@ -7,133 +7,160 @@ package icu.lyt0628.qs.proto.model.interact.v1;
 
 @com.google.protobuf.Generated
 public interface InteractionOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.interact.v1.Interaction)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.interact.v1.Interaction)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 交互类型
-   * </pre>
-   *
-   * <code>optional .proto.model.interact.v1.InteractType type = 1 [json_name = "type"];</code>
-   * @return Whether the type field is set.
-   */
-  boolean hasType();
-  /**
-   * <pre>
-   * 交互类型
-   * </pre>
-   *
-   * <code>optional .proto.model.interact.v1.InteractType type = 1 [json_name = "type"];</code>
-   * @return The type.
-   */
-  icu.lyt0628.qs.proto.model.interact.v1.InteractType getType();
+    /**
+     * <pre>
+     * 交互类型
+     * </pre>
+     *
+     * <code>optional .proto.model.interact.v1.InteractType type = 1 [json_name = "type"];</code>
+     *
+     * @return Whether the type field is set.
+     */
+    boolean hasType();
 
-  /**
-   * <code>optional bool repeat = 2 [json_name = "repeat"];</code>
-   * @return Whether the repeat field is set.
-   */
-  boolean hasRepeat();
-  /**
-   * <code>optional bool repeat = 2 [json_name = "repeat"];</code>
-   * @return The repeat.
-   */
-  boolean getRepeat();
+    /**
+     * <pre>
+     * 交互类型
+     * </pre>
+     *
+     * <code>optional .proto.model.interact.v1.InteractType type = 1 [json_name = "type"];</code>
+     *
+     * @return The type.
+     */
+    icu.lyt0628.qs.proto.model.interact.v1.InteractType getType();
 
-  /**
-   * <code>optional int32 repeat_limit = 3 [json_name = "repeatLimit"];</code>
-   * @return Whether the repeatLimit field is set.
-   */
-  boolean hasRepeatLimit();
-  /**
-   * <code>optional int32 repeat_limit = 3 [json_name = "repeatLimit"];</code>
-   * @return The repeatLimit.
-   */
-  int getRepeatLimit();
+    /**
+     * <code>optional bool repeat = 2 [json_name = "repeat"];</code>
+     *
+     * @return Whether the repeat field is set.
+     */
+    boolean hasRepeat();
 
-  /**
-   * <code>optional bool persist = 4 [json_name = "persist"];</code>
-   * @return Whether the persist field is set.
-   */
-  boolean hasPersist();
-  /**
-   * <code>optional bool persist = 4 [json_name = "persist"];</code>
-   * @return The persist.
-   */
-  boolean getPersist();
+    /**
+     * <code>optional bool repeat = 2 [json_name = "repeat"];</code>
+     *
+     * @return The repeat.
+     */
+    boolean getRepeat();
 
-  /**
-   * <pre>
-   * 对于简单的 引用形式的交互，指向被引用的资源id
-   * </pre>
-   *
-   * <code>optional string reference = 5 [json_name = "reference"];</code>
-   * @return Whether the reference field is set.
-   */
-  boolean hasReference();
-  /**
-   * <pre>
-   * 对于简单的 引用形式的交互，指向被引用的资源id
-   * </pre>
-   *
-   * <code>optional string reference = 5 [json_name = "reference"];</code>
-   * @return The reference.
-   */
-  java.lang.String getReference();
-  /**
-   * <pre>
-   * 对于简单的 引用形式的交互，指向被引用的资源id
-   * </pre>
-   *
-   * <code>optional string reference = 5 [json_name = "reference"];</code>
-   * @return The bytes for reference.
-   */
-  com.google.protobuf.ByteString
-      getReferenceBytes();
+    /**
+     * <code>optional int32 repeat_limit = 3 [json_name = "repeatLimit"];</code>
+     *
+     * @return Whether the repeatLimit field is set.
+     */
+    boolean hasRepeatLimit();
 
-  /**
-   * <pre>
-   * 交互id
-   * </pre>
-   *
-   * <code>optional string id = 10 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  boolean hasId();
-  /**
-   * <pre>
-   * 交互id
-   * </pre>
-   *
-   * <code>optional string id = 10 [json_name = "id"];</code>
-   * @return The id.
-   */
-  java.lang.String getId();
-  /**
-   * <pre>
-   * 交互id
-   * </pre>
-   *
-   * <code>optional string id = 10 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  com.google.protobuf.ByteString
-      getIdBytes();
+    /**
+     * <code>optional int32 repeat_limit = 3 [json_name = "repeatLimit"];</code>
+     *
+     * @return The repeatLimit.
+     */
+    int getRepeatLimit();
 
-  /**
-   * <code>optional string next_id = 11 [json_name = "nextId"];</code>
-   * @return Whether the nextId field is set.
-   */
-  boolean hasNextId();
-  /**
-   * <code>optional string next_id = 11 [json_name = "nextId"];</code>
-   * @return The nextId.
-   */
-  java.lang.String getNextId();
-  /**
-   * <code>optional string next_id = 11 [json_name = "nextId"];</code>
-   * @return The bytes for nextId.
-   */
-  com.google.protobuf.ByteString
-      getNextIdBytes();
+    /**
+     * <code>optional bool persist = 4 [json_name = "persist"];</code>
+     *
+     * @return Whether the persist field is set.
+     */
+    boolean hasPersist();
+
+    /**
+     * <code>optional bool persist = 4 [json_name = "persist"];</code>
+     *
+     * @return The persist.
+     */
+    boolean getPersist();
+
+    /**
+     * <pre>
+     * 对于简单的 引用形式的交互，指向被引用的资源id
+     * </pre>
+     *
+     * <code>optional string reference = 5 [json_name = "reference"];</code>
+     *
+     * @return Whether the reference field is set.
+     */
+    boolean hasReference();
+
+    /**
+     * <pre>
+     * 对于简单的 引用形式的交互，指向被引用的资源id
+     * </pre>
+     *
+     * <code>optional string reference = 5 [json_name = "reference"];</code>
+     *
+     * @return The reference.
+     */
+    java.lang.String getReference();
+
+    /**
+     * <pre>
+     * 对于简单的 引用形式的交互，指向被引用的资源id
+     * </pre>
+     *
+     * <code>optional string reference = 5 [json_name = "reference"];</code>
+     *
+     * @return The bytes for reference.
+     */
+    com.google.protobuf.ByteString
+    getReferenceBytes();
+
+    /**
+     * <pre>
+     * 交互id
+     * </pre>
+     *
+     * <code>optional string id = 10 [json_name = "id"];</code>
+     *
+     * @return Whether the id field is set.
+     */
+    boolean hasId();
+
+    /**
+     * <pre>
+     * 交互id
+     * </pre>
+     *
+     * <code>optional string id = 10 [json_name = "id"];</code>
+     *
+     * @return The id.
+     */
+    java.lang.String getId();
+
+    /**
+     * <pre>
+     * 交互id
+     * </pre>
+     *
+     * <code>optional string id = 10 [json_name = "id"];</code>
+     *
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+    getIdBytes();
+
+    /**
+     * <code>optional string next_id = 11 [json_name = "nextId"];</code>
+     *
+     * @return Whether the nextId field is set.
+     */
+    boolean hasNextId();
+
+    /**
+     * <code>optional string next_id = 11 [json_name = "nextId"];</code>
+     *
+     * @return The nextId.
+     */
+    java.lang.String getNextId();
+
+    /**
+     * <code>optional string next_id = 11 [json_name = "nextId"];</code>
+     *
+     * @return The bytes for nextId.
+     */
+    com.google.protobuf.ByteString
+    getNextIdBytes();
 }

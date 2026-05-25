@@ -7,47 +7,56 @@ package icu.lyt0628.qs.proto.model.dialog.v1;
 
 @com.google.protobuf.Generated
 public interface DialogOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.dialog.v1.Dialog)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.dialog.v1.Dialog)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required string id = 1 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  boolean hasId();
-  /**
-   * <code>required string id = 1 [json_name = "id"];</code>
-   * @return The id.
-   */
-  java.lang.String getId();
-  /**
-   * <code>required string id = 1 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  com.google.protobuf.ByteString
-      getIdBytes();
+    /**
+     * <code>required string id = 1 [json_name = "id"];</code>
+     *
+     * @return Whether the id field is set.
+     */
+    boolean hasId();
 
-  /**
-   * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.model.dialog.v1.DialogNode> 
-      getNodesList();
-  /**
-   * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
-   */
-  icu.lyt0628.qs.proto.model.dialog.v1.DialogNode getNodes(int index);
-  /**
-   * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
-   */
-  int getNodesCount();
-  /**
-   * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.model.dialog.v1.DialogNodeOrBuilder> 
-      getNodesOrBuilderList();
-  /**
-   * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
-   */
-  icu.lyt0628.qs.proto.model.dialog.v1.DialogNodeOrBuilder getNodesOrBuilder(
-      int index);
+    /**
+     * <code>required string id = 1 [json_name = "id"];</code>
+     *
+     * @return The id.
+     */
+    java.lang.String getId();
+
+    /**
+     * <code>required string id = 1 [json_name = "id"];</code>
+     *
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+    getIdBytes();
+
+    /**
+     * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.model.dialog.v1.DialogNode>
+    getNodesList();
+
+    /**
+     * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
+     */
+    icu.lyt0628.qs.proto.model.dialog.v1.DialogNode getNodes(int index);
+
+    /**
+     * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
+     */
+    int getNodesCount();
+
+    /**
+     * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.model.dialog.v1.DialogNodeOrBuilder>
+    getNodesOrBuilderList();
+
+    /**
+     * <code>repeated .proto.model.dialog.v1.DialogNode nodes = 5 [json_name = "nodes"];</code>
+     */
+    icu.lyt0628.qs.proto.model.dialog.v1.DialogNodeOrBuilder getNodesOrBuilder(
+            int index);
 }

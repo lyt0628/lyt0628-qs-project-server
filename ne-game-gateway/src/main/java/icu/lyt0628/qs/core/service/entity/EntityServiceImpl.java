@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
 @Service
-public class EntityServiceImpl implements EntityService{
+public class EntityServiceImpl implements EntityService {
     private final EntityRepo entityRepo;
 
     public EntityServiceImpl(EntityRepo entityRepo) {

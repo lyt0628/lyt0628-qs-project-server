@@ -13,7 +13,7 @@ import java.util.List;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class UnityTimelinePerformance extends Performance{
+public class UnityTimelinePerformance extends Performance {
     /**
      * TimelineAsset 资源路径
      */

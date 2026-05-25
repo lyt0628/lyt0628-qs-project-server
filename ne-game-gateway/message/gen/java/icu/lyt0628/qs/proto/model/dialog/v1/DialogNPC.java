@@ -10,756 +10,830 @@ package icu.lyt0628.qs.proto.model.dialog.v1;
  */
 @com.google.protobuf.Generated
 public final class DialogNPC extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.model.dialog.v1.DialogNPC)
-    DialogNPCOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "DialogNPC");
-  }
-  // Use DialogNPC.newBuilder() to construct.
-  private DialogNPC(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private DialogNPC() {
-    id_ = "";
-    displayName_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.model.dialog.v1.DialogNPC)
+        DialogNPCOrBuilder {
+    public static final int ID_FIELD_NUMBER = 1;
+    public static final int DISPLAY_NAME_FIELD_NUMBER = 2;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.model.dialog.v1.DialogNPC)
+    private static final icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<DialogNPC>
+            PARSER = new com.google.protobuf.AbstractParser<DialogNPC>() {
+        @java.lang.Override
+        public DialogNPC parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.class, icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int ID_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object id_ = "";
-  /**
-   * <pre>
-   * 返回的值类型需不需要做 id 呢
-   * </pre>
-   *
-   * <code>required string id = 1 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  @java.lang.Override
-  public boolean hasId() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <pre>
-   * 返回的值类型需不需要做 id 呢
-   * </pre>
-   *
-   * <code>required string id = 1 [json_name = "id"];</code>
-   * @return The id.
-   */
-  @java.lang.Override
-  public java.lang.String getId() {
-    java.lang.Object ref = id_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        id_ = s;
-      }
-      return s;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "DialogNPC");
     }
-  }
-  /**
-   * <pre>
-   * 返回的值类型需不需要做 id 呢
-   * </pre>
-   *
-   * <code>required string id = 1 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getIdBytes() {
-    java.lang.Object ref = id_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      id_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
+
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC();
     }
-  }
 
-  public static final int DISPLAY_NAME_FIELD_NUMBER = 2;
-  @SuppressWarnings("serial")
-  private com.google.protobuf.LazyStringArrayList displayName_ =
-      com.google.protobuf.LazyStringArrayList.emptyList();
-  /**
-   * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-   * @return A list containing the displayName.
-   */
-  public com.google.protobuf.ProtocolStringList
-      getDisplayNameList() {
-    return displayName_;
-  }
-  /**
-   * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-   * @return The count of displayName.
-   */
-  public int getDisplayNameCount() {
-    return displayName_.size();
-  }
-  /**
-   * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-   * @param index The index of the element to return.
-   * @return The displayName at the given index.
-   */
-  public java.lang.String getDisplayName(int index) {
-    return displayName_.get(index);
-  }
-  /**
-   * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the displayName at the given index.
-   */
-  public com.google.protobuf.ByteString
-      getDisplayNameBytes(int index) {
-    return displayName_.getByteString(index);
-  }
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object id_ = "";
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList displayName_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+    private byte memoizedIsInitialized = -1;
 
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    if (!hasId()) {
-      memoizedIsInitialized = 0;
-      return false;
+    // Use DialogNPC.newBuilder() to construct.
+    private DialogNPC(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    memoizedIsInitialized = 1;
-    return true;
-  }
 
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, id_);
+    private DialogNPC() {
+        id_ = "";
+        displayName_ =
+                com.google.protobuf.LazyStringArrayList.emptyList();
     }
-    for (int i = 0; i < displayName_.size(); i++) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 2, displayName_.getRaw(i));
-    }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(1, id_);
-    }
-    {
-      int dataSize = 0;
-      for (int i = 0; i < displayName_.size(); i++) {
-        dataSize += computeStringSizeNoTag(displayName_.getRaw(i));
-      }
-      size += dataSize;
-      size += 1 * getDisplayNameList().size();
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC other = (icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC) obj;
-
-    if (hasId() != other.hasId()) return false;
-    if (hasId()) {
-      if (!getId()
-          .equals(other.getId())) return false;
-    }
-    if (!getDisplayNameList()
-        .equals(other.getDisplayNameList())) return false;
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasId()) {
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId().hashCode();
-    }
-    if (getDisplayNameCount() > 0) {
-      hash = (37 * hash) + DISPLAY_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getDisplayNameList().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.model.dialog.v1.DialogNPC}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.model.dialog.v1.DialogNPC)
-      icu.lyt0628.qs.proto.model.dialog.v1.DialogNPCOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<DialogNPC> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.class, icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.class, icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      id_ = "";
-      displayName_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC build() {
-      icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC buildPartial() {
-      icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC result = new icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.id_ = id_;
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        displayName_.makeImmutable();
-        result.displayName_ = displayName_;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC) {
-        return mergeFrom((icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC other) {
-      if (other == icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.getDefaultInstance()) return this;
-      if (other.hasId()) {
-        id_ = other.id_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      if (!other.displayName_.isEmpty()) {
-        if (displayName_.isEmpty()) {
-          displayName_ = other.displayName_;
-          bitField0_ |= 0x00000002;
-        } else {
-          ensureDisplayNameIsMutable();
-          displayName_.addAll(other.displayName_);
-        }
-        onChanged();
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      if (!hasId()) {
-        return false;
-      }
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              id_ = input.readBytes();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 18: {
-              com.google.protobuf.ByteString bs = input.readBytes();
-              ensureDisplayNameIsMutable();
-              displayName_.add(bs);
-              break;
-            } // case 18
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object id_ = "";
     /**
      * <pre>
      * 返回的值类型需不需要做 id 呢
      * </pre>
      *
      * <code>required string id = 1 [json_name = "id"];</code>
+     *
      * @return Whether the id field is set.
      */
+    @java.lang.Override
     public boolean hasId() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <pre>
-     * 返回的值类型需不需要做 id 呢
-     * </pre>
-     *
-     * <code>required string id = 1 [json_name = "id"];</code>
-     * @return The id.
-     */
-    public java.lang.String getId() {
-      java.lang.Object ref = id_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          id_ = s;
-        }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 返回的值类型需不需要做 id 呢
-     * </pre>
-     *
-     * <code>required string id = 1 [json_name = "id"];</code>
-     * @return The bytes for id.
-     */
-    public com.google.protobuf.ByteString
-        getIdBytes() {
-      java.lang.Object ref = id_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        id_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 返回的值类型需不需要做 id 呢
-     * </pre>
-     *
-     * <code>required string id = 1 [json_name = "id"];</code>
-     * @param value The id to set.
-     * @return This builder for chaining.
-     */
-    public Builder setId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      id_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 返回的值类型需不需要做 id 呢
-     * </pre>
-     *
-     * <code>required string id = 1 [json_name = "id"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearId() {
-      id_ = getDefaultInstance().getId();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 返回的值类型需不需要做 id 呢
-     * </pre>
-     *
-     * <code>required string id = 1 [json_name = "id"];</code>
-     * @param value The bytes for id to set.
-     * @return This builder for chaining.
-     */
-    public Builder setIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      id_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
-    private com.google.protobuf.LazyStringArrayList displayName_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    private void ensureDisplayNameIsMutable() {
-      if (!displayName_.isModifiable()) {
-        displayName_ = new com.google.protobuf.LazyStringArrayList(displayName_);
-      }
-      bitField0_ |= 0x00000002;
+    /**
+     * <pre>
+     * 返回的值类型需不需要做 id 呢
+     * </pre>
+     *
+     * <code>required string id = 1 [json_name = "id"];</code>
+     *
+     * @return The id.
+     */
+    @java.lang.Override
+    public java.lang.String getId() {
+        java.lang.Object ref = id_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                id_ = s;
+            }
+            return s;
+        }
     }
+
+    /**
+     * <pre>
+     * 返回的值类型需不需要做 id 呢
+     * </pre>
+     *
+     * <code>required string id = 1 [json_name = "id"];</code>
+     *
+     * @return The bytes for id.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+    getIdBytes() {
+        java.lang.Object ref = id_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            id_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
+    }
+
     /**
      * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+     *
      * @return A list containing the displayName.
      */
     public com.google.protobuf.ProtocolStringList
-        getDisplayNameList() {
-      displayName_.makeImmutable();
-      return displayName_;
+    getDisplayNameList() {
+        return displayName_;
     }
+
     /**
      * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+     *
      * @return The count of displayName.
      */
     public int getDisplayNameCount() {
-      return displayName_.size();
+        return displayName_.size();
     }
+
     /**
      * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+     *
      * @param index The index of the element to return.
      * @return The displayName at the given index.
      */
     public java.lang.String getDisplayName(int index) {
-      return displayName_.get(index);
+        return displayName_.get(index);
     }
+
     /**
      * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+     *
      * @param index The index of the value to return.
      * @return The bytes of the displayName at the given index.
      */
     public com.google.protobuf.ByteString
-        getDisplayNameBytes(int index) {
-      return displayName_.getByteString(index);
-    }
-    /**
-     * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-     * @param index The index to set the value at.
-     * @param value The displayName to set.
-     * @return This builder for chaining.
-     */
-    public Builder setDisplayName(
-        int index, java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureDisplayNameIsMutable();
-      displayName_.set(index, value);
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-     * @param value The displayName to add.
-     * @return This builder for chaining.
-     */
-    public Builder addDisplayName(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureDisplayNameIsMutable();
-      displayName_.add(value);
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-     * @param values The displayName to add.
-     * @return This builder for chaining.
-     */
-    public Builder addAllDisplayName(
-        java.lang.Iterable<java.lang.String> values) {
-      ensureDisplayNameIsMutable();
-      com.google.protobuf.AbstractMessageLite.Builder.addAll(
-          values, displayName_);
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearDisplayName() {
-      displayName_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-      bitField0_ = (bitField0_ & ~0x00000002);;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-     * @param value The bytes of the displayName to add.
-     * @return This builder for chaining.
-     */
-    public Builder addDisplayNameBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureDisplayNameIsMutable();
-      displayName_.add(value);
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
+    getDisplayNameBytes(int index) {
+        return displayName_.getByteString(index);
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.model.dialog.v1.DialogNPC)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.model.dialog.v1.DialogNPC)
-  private static final icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC();
-  }
-
-  public static icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<DialogNPC>
-      PARSER = new com.google.protobuf.AbstractParser<DialogNPC>() {
     @java.lang.Override
-    public DialogNPC parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        if (!hasId()) {
+            memoizedIsInitialized = 0;
+            return false;
+        }
+        memoizedIsInitialized = 1;
+        return true;
     }
-  };
 
-  public static com.google.protobuf.Parser<DialogNPC> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, id_);
+        }
+        for (int i = 0; i < displayName_.size(); i++) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 2, displayName_.getRaw(i));
+        }
+        getUnknownFields().writeTo(output);
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<DialogNPC> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(1, id_);
+        }
+        {
+            int dataSize = 0;
+            for (int i = 0; i < displayName_.size(); i++) {
+                dataSize += computeStringSizeNoTag(displayName_.getRaw(i));
+            }
+            size += dataSize;
+            size += 1 * getDisplayNameList().size();
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC other = (icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC) obj;
+
+        if (hasId() != other.hasId()) return false;
+        if (hasId()) {
+            if (!getId()
+                    .equals(other.getId())) return false;
+        }
+        if (!getDisplayNameList()
+                .equals(other.getDisplayNameList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasId()) {
+            hash = (37 * hash) + ID_FIELD_NUMBER;
+            hash = (53 * hash) + getId().hashCode();
+        }
+        if (getDisplayNameCount() > 0) {
+            hash = (37 * hash) + DISPLAY_NAME_FIELD_NUMBER;
+            hash = (53 * hash) + getDisplayNameList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DialogNPC> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * Protobuf type {@code proto.model.dialog.v1.DialogNPC}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.model.dialog.v1.DialogNPC)
+            icu.lyt0628.qs.proto.model.dialog.v1.DialogNPCOrBuilder {
+        private int bitField0_;
+        private java.lang.Object id_ = "";
+        private com.google.protobuf.LazyStringArrayList displayName_ =
+                com.google.protobuf.LazyStringArrayList.emptyList();
+
+        // Construct using icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.class, icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            id_ = "";
+            displayName_ =
+                    com.google.protobuf.LazyStringArrayList.emptyList();
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.internal_static_proto_model_dialog_v1_DialogNPC_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC build() {
+            icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC buildPartial() {
+            icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC result = new icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.id_ = id_;
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                displayName_.makeImmutable();
+                result.displayName_ = displayName_;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC) {
+                return mergeFrom((icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC other) {
+            if (other == icu.lyt0628.qs.proto.model.dialog.v1.DialogNPC.getDefaultInstance()) return this;
+            if (other.hasId()) {
+                id_ = other.id_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            if (!other.displayName_.isEmpty()) {
+                if (displayName_.isEmpty()) {
+                    displayName_ = other.displayName_;
+                    bitField0_ |= 0x00000002;
+                } else {
+                    ensureDisplayNameIsMutable();
+                    displayName_.addAll(other.displayName_);
+                }
+                onChanged();
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            if (!hasId()) {
+                return false;
+            }
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            id_ = input.readBytes();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 18: {
+                            com.google.protobuf.ByteString bs = input.readBytes();
+                            ensureDisplayNameIsMutable();
+                            displayName_.add(bs);
+                            break;
+                        } // case 18
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 返回的值类型需不需要做 id 呢
+         * </pre>
+         *
+         * <code>required string id = 1 [json_name = "id"];</code>
+         *
+         * @return Whether the id field is set.
+         */
+        public boolean hasId() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <pre>
+         * 返回的值类型需不需要做 id 呢
+         * </pre>
+         *
+         * <code>required string id = 1 [json_name = "id"];</code>
+         *
+         * @return The id.
+         */
+        public java.lang.String getId() {
+            java.lang.Object ref = id_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    id_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 返回的值类型需不需要做 id 呢
+         * </pre>
+         *
+         * <code>required string id = 1 [json_name = "id"];</code>
+         *
+         * @param value The id to set.
+         * @return This builder for chaining.
+         */
+        public Builder setId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            id_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 返回的值类型需不需要做 id 呢
+         * </pre>
+         *
+         * <code>required string id = 1 [json_name = "id"];</code>
+         *
+         * @return The bytes for id.
+         */
+        public com.google.protobuf.ByteString
+        getIdBytes() {
+            java.lang.Object ref = id_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                id_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 返回的值类型需不需要做 id 呢
+         * </pre>
+         *
+         * <code>required string id = 1 [json_name = "id"];</code>
+         *
+         * @param value The bytes for id to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            id_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 返回的值类型需不需要做 id 呢
+         * </pre>
+         *
+         * <code>required string id = 1 [json_name = "id"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearId() {
+            id_ = getDefaultInstance().getId();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
+        }
+
+        private void ensureDisplayNameIsMutable() {
+            if (!displayName_.isModifiable()) {
+                displayName_ = new com.google.protobuf.LazyStringArrayList(displayName_);
+            }
+            bitField0_ |= 0x00000002;
+        }
+
+        /**
+         * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+         *
+         * @return A list containing the displayName.
+         */
+        public com.google.protobuf.ProtocolStringList
+        getDisplayNameList() {
+            displayName_.makeImmutable();
+            return displayName_;
+        }
+
+        /**
+         * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+         *
+         * @return The count of displayName.
+         */
+        public int getDisplayNameCount() {
+            return displayName_.size();
+        }
+
+        /**
+         * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+         *
+         * @param index The index of the element to return.
+         * @return The displayName at the given index.
+         */
+        public java.lang.String getDisplayName(int index) {
+            return displayName_.get(index);
+        }
+
+        /**
+         * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+         *
+         * @param index The index of the value to return.
+         * @return The bytes of the displayName at the given index.
+         */
+        public com.google.protobuf.ByteString
+        getDisplayNameBytes(int index) {
+            return displayName_.getByteString(index);
+        }
+
+        /**
+         * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+         *
+         * @param index The index to set the value at.
+         * @param value The displayName to set.
+         * @return This builder for chaining.
+         */
+        public Builder setDisplayName(
+                int index, java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureDisplayNameIsMutable();
+            displayName_.set(index, value);
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+         *
+         * @param value The displayName to add.
+         * @return This builder for chaining.
+         */
+        public Builder addDisplayName(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureDisplayNameIsMutable();
+            displayName_.add(value);
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+         *
+         * @param values The displayName to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllDisplayName(
+                java.lang.Iterable<java.lang.String> values) {
+            ensureDisplayNameIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                    values, displayName_);
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearDisplayName() {
+            displayName_ =
+                    com.google.protobuf.LazyStringArrayList.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            ;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+         *
+         * @param value The bytes of the displayName to add.
+         * @return This builder for chaining.
+         */
+        public Builder addDisplayNameBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureDisplayNameIsMutable();
+            displayName_.add(value);
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.model.dialog.v1.DialogNPC)
+    }
 
 }
 

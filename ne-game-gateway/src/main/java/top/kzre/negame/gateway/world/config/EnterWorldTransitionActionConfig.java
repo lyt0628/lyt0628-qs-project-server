@@ -25,7 +25,6 @@ import top.kzre.negame.gateway.util.SessionHolder;
 import top.kzre.negame.gateway.world.component.WorldHolder;
 import top.kzre.negame.messages.MessageType;
 
-
 import java.util.Objects;
 import java.util.Optional;
 import java.util.function.Function;
@@ -44,7 +43,7 @@ public class EnterWorldTransitionActionConfig {
 
         return stateContext -> {
             log.info("Enter world action triggered");
-            Entity client =  stateContext.getExtendedState()
+            Entity client = stateContext.getExtendedState()
                     .get(GameStateMachineExtendedStateKeys.CLIENT, Entity.class);
             if (client == null) {
                 log.error("Client entity not found in state context");
@@ -86,7 +85,7 @@ public class EnterWorldTransitionActionConfig {
 
             // 2. 等待加载完成或失败，驱动状态机
             return sharedProgress
-                    .doOnNext(e->log.info(e.toString()))
+                    .doOnNext(e -> log.info(e.toString()))
                     .filter(e -> e.getType() == ProgressEvent.EventType.COMPLETED
                             || e.getType() == ProgressEvent.EventType.FAILED)
                     .take(1)
@@ -108,8 +107,9 @@ public class EnterWorldTransitionActionConfig {
                                 WorldHolder holder = client.requireComponent(WorldHolder.class);
                                 if (holder.getWorldId() != null) {
                                     worldGrpcClient.destroyWorld(holder.getWorldId()).subscribe(
-                                            x->{},
-                                            ex->log.error("destroy world error. id={}", holder.getWorldId())
+                                            x -> {
+                                            },
+                                            ex -> log.error("destroy world error. id={}", holder.getWorldId())
                                     );
                                 }
                             } catch (Exception ignored) {
@@ -138,7 +138,10 @@ public class EnterWorldTransitionActionConfig {
     }
 
     private void safeComplete(PushStream stream) {
-        try { stream.complete(); } catch (Exception ignored) {}
+        try {
+            stream.complete();
+        } catch (Exception ignored) {
+        }
     }
 
     private top.kzre.negame.messages.msg.world.v1.ProgressEvent toProtobufOrNull(ProgressEvent event) {

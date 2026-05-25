@@ -16,8 +16,7 @@ import java.nio.charset.StandardCharsets;
 @EnvelopeHandler(messageType = MessageType.CS_HELLO, mapperClass = HelloRequestHandler.class)
 public class HelloRequestHandler implements
         IServerRequestHandler<HelloRequestHandler.HelloRequest, HelloRequestHandler.HelloResponse>,
-        IMessageMapper<HelloRequestHandler.HelloResponse, HelloRequestHandler.HelloRequest>
-{
+        IMessageMapper<HelloRequestHandler.HelloResponse, HelloRequestHandler.HelloRequest> {
     @Override
     public Mono<HelloResponse> handle(HelloRequest request, RequestContext context) {
         log.info("get client connected successfully.");
@@ -26,7 +25,7 @@ public class HelloRequestHandler implements
 
     @Override
     public byte[] serializeOutMessage(HelloResponse message) {
-        return  message.message.getBytes(StandardCharsets.US_ASCII);
+        return message.message.getBytes(StandardCharsets.US_ASCII);
     }
 
     @Override
@@ -34,10 +33,12 @@ public class HelloRequestHandler implements
         return new HelloRequest();
     }
 
-    public static class HelloRequest{}
+    public static class HelloRequest {
+    }
+
     @Data
     @AllArgsConstructor
-    public static class HelloResponse{
+    public static class HelloResponse {
         private String message;
     }
 }

@@ -8,14 +8,19 @@ package icu.lyt0628.negame.core.combat;
 public interface Combater {
 
     CombatDataModel getBaseCombatData();
+
     void setBaseCombatData(CombatDataModel CombatDataModel);
 
     CombatData getCombatData();
+
     void setCombatData(CombatData combatData);
-;
+
+    ;
+
     /**
      * 接受伤害
      */
     void takeDamage(Damage damage);
+
     void takeHeal(Heal heal);
 }

@@ -15,10 +15,6 @@ public enum ArmorSlot {
         this.mask = mask;
     }
 
-    public int getMask() {
-        return mask;
-    }
-
     /**
      * 根据掩码值返回对应的单个槽位（掩码必须恰好匹配某一个槽位）。
      * 如果掩码不代表单个槽位（如0、组合值或无效位），则返回 null。
@@ -61,5 +57,9 @@ public enum ArmorSlot {
             }
         }
         return slots;
+    }
+
+    public int getMask() {
+        return mask;
     }
 }

@@ -7,6 +7,6 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
-public class StoryPointModelImpl implements StoryPointModel{
+public class StoryPointModelImpl implements StoryPointModel {
     private String tag;
 }

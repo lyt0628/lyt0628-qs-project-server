@@ -7,23 +7,28 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface EventStoryPointsReqOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.EventStoryPointsReq)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.EventStoryPointsReq)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required string event_id = 1 [json_name = "eventId"];</code>
-   * @return Whether the eventId field is set.
-   */
-  boolean hasEventId();
-  /**
-   * <code>required string event_id = 1 [json_name = "eventId"];</code>
-   * @return The eventId.
-   */
-  java.lang.String getEventId();
-  /**
-   * <code>required string event_id = 1 [json_name = "eventId"];</code>
-   * @return The bytes for eventId.
-   */
-  com.google.protobuf.ByteString
-      getEventIdBytes();
+    /**
+     * <code>required string event_id = 1 [json_name = "eventId"];</code>
+     *
+     * @return Whether the eventId field is set.
+     */
+    boolean hasEventId();
+
+    /**
+     * <code>required string event_id = 1 [json_name = "eventId"];</code>
+     *
+     * @return The eventId.
+     */
+    java.lang.String getEventId();
+
+    /**
+     * <code>required string event_id = 1 [json_name = "eventId"];</code>
+     *
+     * @return The bytes for eventId.
+     */
+    com.google.protobuf.ByteString
+    getEventIdBytes();
 }

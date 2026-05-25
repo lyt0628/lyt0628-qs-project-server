@@ -12,6 +12,7 @@ public interface GenericCharacterFacade {
      * 判断实体 是否是 GenericCharacter 并且携带指定武器
      */
     boolean isEquipWeapon(Entity client, String entityId, String weaponId);
+
     Armor getArmor(Entity client, String entityId, String armorId);
 
     Weapon getWeapon(Entity client, String entityId, String armorId);

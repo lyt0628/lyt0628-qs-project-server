@@ -15,12 +15,11 @@ import java.util.Optional;
 @Slf4j
 public class PlayerSessionComponent extends ComponentBase implements PlayerSession {
 
+    private final Sinks.Many<PlayerSessionEvent> eventSink = Sinks.many().replay().latest();
     // 当前登录的玩家（null 表示未登录）
     private volatile Player curPlayer = null;
     // 当前会话的 token（JWT 等）
     private volatile String curToken = null;
-
-    private final Sinks.Many<PlayerSessionEvent> eventSink = Sinks.many().replay().latest();
 
     @Override
     public Optional<Player> player() {

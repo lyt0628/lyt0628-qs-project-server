@@ -7,7 +7,7 @@ import lombok.ToString;
 @EqualsAndHashCode(callSuper = true)
 @Data
 @ToString(callSuper = true)
-public class UntilTriggerStoryPoint extends StoryPoint{
+public class UntilTriggerStoryPoint extends StoryPoint {
     /**
      * Trigger 的 实体id.
      */

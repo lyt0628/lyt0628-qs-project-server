@@ -16,7 +16,7 @@ public interface SpawnSource {
      * 根据上下文查询某个源提供的Spawn信息，将会和
      * 内存中的 SpawnTask Diff，比对出需要被DeSpawn
      * 和Spawn的实体
-     *
+     * <p>
      * Spawn Patch用后置处理器就合适了
      * 对于可能产生异步的情况一定要使用响应式
      */

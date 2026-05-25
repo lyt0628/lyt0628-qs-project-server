@@ -6,9 +6,13 @@ package top.kzre.neframework.engine;
  */
 public interface TerrainData {
     HeightMap getHeightMap();
+
     float getTerrainHeight();
+
     float getTerrainWidth();
+
     float getTerrainLength();
+
     int getMeshResolution();
 
     /**

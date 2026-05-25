@@ -1,7 +1,6 @@
 package top.kzre.neframework.engine;
 
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.rigid.RigidBody;
 
 /**
  * 角色控制器装饰器基类，实现 ICharacterController 并委托给内部控制器。
@@ -15,25 +14,39 @@ public abstract class CharacterControllerDecoratorAdapter implements CharacterCo
     }
 
     @Override
-    public void simulate(float deltaTime) { inner.simulate(deltaTime); }
+    public void simulate(float deltaTime) {
+        inner.simulate(deltaTime);
+    }
 
     @Override
-    public void setMoveDirection(Vector3 walkDirection) { inner.setMoveDirection(walkDirection); }
+    public void setMoveDirection(Vector3 walkDirection) {
+        inner.setMoveDirection(walkDirection);
+    }
 
     @Override
-    public void setVelocityForTimeInterval(Vector3 velocity, float timeInterval) { inner.setVelocityForTimeInterval(velocity, timeInterval); }
+    public void setVelocityForTimeInterval(Vector3 velocity, float timeInterval) {
+        inner.setVelocityForTimeInterval(velocity, timeInterval);
+    }
 
     @Override
-    public void jump() { inner.jump(); }
+    public void jump() {
+        inner.jump();
+    }
 
     @Override
-    public void setJumpSpeed(float speed) { inner.setJumpSpeed(speed); }
+    public void setJumpSpeed(float speed) {
+        inner.setJumpSpeed(speed);
+    }
 
     @Override
-    public boolean isGrounded() { return inner.isGrounded(); }
+    public boolean isGrounded() {
+        return inner.isGrounded();
+    }
 
     @Override
-    public float getVerticalSpeed() { return inner.getVerticalSpeed(); }
+    public float getVerticalSpeed() {
+        return inner.getVerticalSpeed();
+    }
 
     @Override
     public Transform getGroundTransform() {

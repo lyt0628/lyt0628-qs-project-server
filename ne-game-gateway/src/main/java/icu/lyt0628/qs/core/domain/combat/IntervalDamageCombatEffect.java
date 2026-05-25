@@ -3,7 +3,7 @@
 //import top.kzre.neframework.core.Entity;
 //import top.kzre.negame.game.combat.service.CombatService;
 //
-///**
+/// **
 // * 间隔一定时长造成伤害的战斗效果（例如：烧伤、中毒）。
 // */
 //public class IntervalDamageCombatEffect extends CombatEffectBase {

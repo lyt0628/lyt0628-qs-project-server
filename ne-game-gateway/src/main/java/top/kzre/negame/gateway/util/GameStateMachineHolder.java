@@ -17,22 +17,24 @@ public class GameStateMachineHolder extends ComponentBase {
 
     @Override
     public void onStart() {
-        if(stateMachine != null){
+        if (stateMachine != null) {
             stateMachine.startReactively().subscribe(
-                    x->{},
-                    ex->log.error("error when start game state machine.error={}", ex),
-                    ()->log.info("start game state machine successfully.")
+                    x -> {
+                    },
+                    ex -> log.error("error when start game state machine.error={}", ex),
+                    () -> log.info("start game state machine successfully.")
             );
         }
     }
 
     @Override
     public void onDestroy() {
-        if(stateMachine != null){
+        if (stateMachine != null) {
             stateMachine.stopReactively().subscribe(
-                    x->{},
-                    ex->log.error("error when stop game state machine. message={}", ex),
-                    ()->log.info("stop game state machine successfully.")
+                    x -> {
+                    },
+                    ex -> log.error("error when stop game state machine. message={}", ex),
+                    () -> log.info("stop game state machine successfully.")
             );
         }
     }

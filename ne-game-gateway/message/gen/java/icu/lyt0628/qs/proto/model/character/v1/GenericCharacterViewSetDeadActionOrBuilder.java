@@ -7,17 +7,20 @@ package icu.lyt0628.qs.proto.model.character.v1;
 
 @com.google.protobuf.Generated
 public interface GenericCharacterViewSetDeadActionOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.character.v1.GenericCharacterViewSetDeadAction)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.character.v1.GenericCharacterViewSetDeadAction)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional bool is_dead = 1 [json_name = "isDead"];</code>
-   * @return Whether the isDead field is set.
-   */
-  boolean hasIsDead();
-  /**
-   * <code>optional bool is_dead = 1 [json_name = "isDead"];</code>
-   * @return The isDead.
-   */
-  boolean getIsDead();
+    /**
+     * <code>optional bool is_dead = 1 [json_name = "isDead"];</code>
+     *
+     * @return Whether the isDead field is set.
+     */
+    boolean hasIsDead();
+
+    /**
+     * <code>optional bool is_dead = 1 [json_name = "isDead"];</code>
+     *
+     * @return The isDead.
+     */
+    boolean getIsDead();
 }

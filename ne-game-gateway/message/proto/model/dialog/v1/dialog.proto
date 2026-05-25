@@ -3,12 +3,12 @@ package proto.model.dialog.v1;
 
 
 message Dialog {
-    required string id =1;
+    required string id = 1;
     repeated DialogNode nodes = 5;
 
 }
 
-message DialogNode{
+message DialogNode {
     required string id = 1; // 对话节点 id
     optional string content = 2; // Npc 的说话内容
     required string npc_id = 4;

@@ -11,25 +11,23 @@ import org.springframework.data.mongodb.core.mapping.Document;
 /**
  * 幕，三层故事结构的最上层，由一系列章节组成。用来组织主线故事。
  * 幕由多个章节组成，每个章节
- *
+ * <p>
  * 只是章节的简单聚合，用来细分数据层次的，本身没有多大含义
  * 如果有需要跨 Chapter 的剧情设计出现，就需要有独立的根来索引故事
  * 一幕完成，的条件是幕中的所有章节线性遍历完成了
- *
  */
 @EqualsAndHashCode(callSuper = true)
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
 @Document
-public class Act extends PersistStoryLayer{
+public class Act extends PersistStoryLayer {
     @Id
     private String id;
     /**
      * 是否是故事的结束
      */
     private boolean isEnd;
-
 
 
     // 我们采用引用关联的标准方式

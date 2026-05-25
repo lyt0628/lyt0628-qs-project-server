@@ -1,4 +1,3 @@
-
 package proto.msg.v1;
 
 enum LoadWorldState {
@@ -14,6 +13,6 @@ message LoadWorldProgressResp {
 
     // 进度条的描述信息
     optional string description = 2;
-    
+
     optional LoadWorldState state = 3; // 世界加载状态
 }

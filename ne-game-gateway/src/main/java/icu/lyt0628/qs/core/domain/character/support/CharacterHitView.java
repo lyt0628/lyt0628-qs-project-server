@@ -3,7 +3,6 @@ package icu.lyt0628.qs.core.domain.character.support;
 import icu.lyt0628.physics.api.math.Vector2;
 import icu.lyt0628.physics.api.math.Vector2Interface;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.core.domain.character.CharacterCreationContext;
 import icu.lyt0628.qs.core.domain.character.CharacterInitializationContext;
 import icu.lyt0628.qs.util.Direction;
@@ -31,9 +30,9 @@ import java.util.Objects;
  * 先来往上构思角色控制的层次。
  * 最基本的是 view 层次，提供了最原始的控制 api。不包含复杂的领域，是精细控制的边界
  * 然后是 facade 视图门面，门面对一组 view 进行统一控制
- *
+ * <p>
  * 上面两个层级，完成了 能够做什么 的这个任务
- *
+ * <p>
  * 再接下来的层级 就要解决 做什么，的领域问题了
  * 比方说，设置 locomotion 的速度
  * [0,1] 的输入区间映射到多少的速度区间呢? 这个速度区间由哪个领域概念决定呢？
@@ -45,8 +44,7 @@ import java.util.Objects;
 @Component
 @Scope("prototype")
 public class CharacterHitView extends ObjectBehaviourBase
-        implements BehaviourView, StateMachineListener<String, String>
-{
+        implements BehaviourView, StateMachineListener<String, String> {
 
     public static final String STATE_HIT = "STATE_HIT";
     public static final String EVENT_HIT = "EVENT_HIT";
@@ -75,7 +73,7 @@ public class CharacterHitView extends ObjectBehaviourBase
     private float elapsedTime;
     private Direction impactDir;
 
-    public void hit(){
+    public void hit() {
         stateMachine.sendEvent(Mono.just(MessageBuilder
                 .withPayload(CharacterHitView.EVENT_HIT).build())).subscribe();
     }
@@ -104,30 +102,30 @@ public class CharacterHitView extends ObjectBehaviourBase
 
     @Override
     public void update() {
-        if(stateMachine == null){
+        if (stateMachine == null) {
             return;
         }
 
         State<String, String> state = stateMachine.getState();
-        if(state == null){
+        if (state == null) {
             return;
         }
         String s = state.getId();
-        if(Objects.equals(s, STATE_HIT)){
+        if (Objects.equals(s, STATE_HIT)) {
             log.info("on hit state.elapsedTime={}, impactDir={}", elapsedTime, impactDir);
             GameWorld world = getGameObject().getWorld();
             float dt = world.getDeltaTime();
             elapsedTime += dt;
 
-            if(elapsedTime < impactTime){
+            if (elapsedTime < impactTime) {
                 Vector3 direction = getImpactDirection();
                 log.info("impact direction={}", direction);
                 characterController.setMoveDirection(direction.scale(impactSpeed).scale(dt));
-            }else {
+            } else {
                 characterController.setMoveDirection(Vector3.zero);
             }
 
-            if(elapsedTime > impactTime + stopTime){
+            if (elapsedTime > impactTime + stopTime) {
                 stateMachine.sendEvent(Mono.just(MessageBuilder
                         .withPayload(EVENT_HIT_END).build())).subscribe();
             }
@@ -154,11 +152,12 @@ public class CharacterHitView extends ObjectBehaviourBase
     @Override
     public void stateChanged(State<String, String> from, State<String, String> to) {
     }
+
     // 为什么没有被调用，这个方法
     @Override
     public void stateEntered(State<String, String> state) {
         String s = state.getId();
-        if(Objects.equals(s, STATE_HIT)){
+        if (Objects.equals(s, STATE_HIT)) {
             elapsedTime = 0;
             processImpactDirection();
         }
@@ -167,10 +166,10 @@ public class CharacterHitView extends ObjectBehaviourBase
     /**
      * 预处理受击方向，简化成简单的前后左右
      */
-    private void processImpactDirection(){
+    private void processImpactDirection() {
         log.info("impactDirection={}", impactDirection);
 
-        if(impactDirection.magnitude() < 0.001f){
+        if (impactDirection.magnitude() < 0.001f) {
             // 默认向后方的冲击
             impactDir = Direction.BACK;
             return;
@@ -182,7 +181,6 @@ public class CharacterHitView extends ObjectBehaviourBase
         localDirection = transform.inverseTransformDirection(localDirection);
         impactDir = VectorUtils.findMainDirection(localDirection);
     }
-
 
 
     @Override

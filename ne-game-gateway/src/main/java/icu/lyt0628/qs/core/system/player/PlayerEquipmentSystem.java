@@ -5,7 +5,6 @@ import top.kzre.neframework.core.Entity;
 /**
  * 玩家随身携带的武器和道具
  * 设置槽位 以及使用对应槽位信息
- *
  */
 public interface PlayerEquipmentSystem {
     /**
@@ -33,6 +32,7 @@ public interface PlayerEquipmentSystem {
      * 装备右手武器
      */
     void armRightWeapon(Entity client, int index);
+
     void setRightWeapon(Entity client, int index, String weaponId);
 
     /**

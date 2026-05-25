@@ -7,32 +7,39 @@ package icu.lyt0628.qs.proto.model.story.v1;
 
 @com.google.protobuf.Generated
 public interface UntilPositionStoryPointDataOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.story.v1.UntilPositionStoryPointData)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.story.v1.UntilPositionStoryPointData)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   * @return Whether the position field is set.
-   */
-  boolean hasPosition();
-  /**
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   * @return The position.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition();
-  /**
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder();
+    /**
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     *
+     * @return Whether the position field is set.
+     */
+    boolean hasPosition();
 
-  /**
-   * <code>optional float distance = 2 [json_name = "distance"];</code>
-   * @return Whether the distance field is set.
-   */
-  boolean hasDistance();
-  /**
-   * <code>optional float distance = 2 [json_name = "distance"];</code>
-   * @return The distance.
-   */
-  float getDistance();
+    /**
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     *
+     * @return The position.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition();
+
+    /**
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder();
+
+    /**
+     * <code>optional float distance = 2 [json_name = "distance"];</code>
+     *
+     * @return Whether the distance field is set.
+     */
+    boolean hasDistance();
+
+    /**
+     * <code>optional float distance = 2 [json_name = "distance"];</code>
+     *
+     * @return The distance.
+     */
+    float getDistance();
 }

@@ -9,5 +9,6 @@ import icu.lyt0628.qs.core.domain.character.CharacterInitializationContext;
  */
 public interface BehaviourView {
     void onBuildCharacter(CharacterCreationContext ctx) throws Exception;
+
     void onCharacterInitialized(CharacterInitializationContext context);
 }

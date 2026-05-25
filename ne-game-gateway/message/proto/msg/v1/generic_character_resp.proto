@@ -5,5 +5,5 @@ import "model/combat/v1/combater.proto";
 
 message GenericCharacterResp {
     optional proto.model.character.v1.GenericCharacter character = 1;
-    optional proto.model.combat.v1.Combater combater = 2; 
+    optional proto.model.combat.v1.Combater combater = 2;
 }

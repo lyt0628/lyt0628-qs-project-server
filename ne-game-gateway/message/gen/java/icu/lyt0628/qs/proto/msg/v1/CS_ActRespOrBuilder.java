@@ -7,66 +7,80 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface CS_ActRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_ActResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_ActResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph> 
-      getChapterGraphsList();
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.ChapterGraph getChapterGraphs(int index);
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  int getChapterGraphsCount();
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder> 
-      getChapterGraphsOrBuilderList();
-  /**
-   * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder getChapterGraphsOrBuilder(
-      int index);
+    /**
+     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.msg.v1.ChapterGraph>
+    getChapterGraphsList();
 
-  /**
-   * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-   * @return A list containing the chapters.
-   */
-  java.util.List<java.lang.String>
-      getChaptersList();
-  /**
-   * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-   * @return The count of chapters.
-   */
-  int getChaptersCount();
-  /**
-   * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-   * @param index The index of the element to return.
-   * @return The chapters at the given index.
-   */
-  java.lang.String getChapters(int index);
-  /**
-   * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the chapters at the given index.
-   */
-  com.google.protobuf.ByteString
-      getChaptersBytes(int index);
+    /**
+     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.ChapterGraph getChapterGraphs(int index);
 
-  /**
-   * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
-   * @return Whether the isEnd field is set.
-   */
-  boolean hasIsEnd();
-  /**
-   * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
-   * @return The isEnd.
-   */
-  boolean getIsEnd();
+    /**
+     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+     */
+    int getChapterGraphsCount();
+
+    /**
+     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder>
+    getChapterGraphsOrBuilderList();
+
+    /**
+     * <code>repeated .proto.msg.v1.ChapterGraph chapter_graphs = 2 [json_name = "chapterGraphs"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.ChapterGraphOrBuilder getChapterGraphsOrBuilder(
+            int index);
+
+    /**
+     * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+     *
+     * @return A list containing the chapters.
+     */
+    java.util.List<java.lang.String>
+    getChaptersList();
+
+    /**
+     * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+     *
+     * @return The count of chapters.
+     */
+    int getChaptersCount();
+
+    /**
+     * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The chapters at the given index.
+     */
+    java.lang.String getChapters(int index);
+
+    /**
+     * <code>repeated string chapters = 3 [json_name = "chapters"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the chapters at the given index.
+     */
+    com.google.protobuf.ByteString
+    getChaptersBytes(int index);
+
+    /**
+     * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
+     *
+     * @return Whether the isEnd field is set.
+     */
+    boolean hasIsEnd();
+
+    /**
+     * <code>optional bool is_end = 4 [json_name = "isEnd"];</code>
+     *
+     * @return The isEnd.
+     */
+    boolean getIsEnd();
 }

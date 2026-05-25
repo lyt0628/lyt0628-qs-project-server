@@ -7,620 +7,783 @@ package icu.lyt0628.qs.proto;
 
 @com.google.protobuf.Generated
 public interface GameRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.GameResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.GameResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-   * @return Whether the header field is set.
-   */
-  boolean hasHeader();
-  /**
-   * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-   * @return The header.
-   */
-  icu.lyt0628.qs.proto.GameResp.RespHeader getHeader();
-  /**
-   * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-   */
-  icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder getHeaderOrBuilder();
+    /**
+     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+     *
+     * @return Whether the header field is set.
+     */
+    boolean hasHeader();
 
-  /**
-   * <code>string reference = 10 [json_name = "reference"];</code>
-   * @return The reference.
-   */
-  java.lang.String getReference();
-  /**
-   * <code>string reference = 10 [json_name = "reference"];</code>
-   * @return The bytes for reference.
-   */
-  com.google.protobuf.ByteString
-      getReferenceBytes();
+    /**
+     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+     *
+     * @return The header.
+     */
+    icu.lyt0628.qs.proto.GameResp.RespHeader getHeader();
 
-  /**
-   * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-   * @return Whether the spawn field is set.
-   */
-  boolean hasSpawn();
-  /**
-   * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-   * @return The spawn.
-   */
-  icu.lyt0628.qs.proto.msg.v1.SpawnSync getSpawn();
-  /**
-   * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder getSpawnOrBuilder();
+    /**
+     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+     */
+    icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder getHeaderOrBuilder();
 
-  /**
-   * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-   * @return Whether the move field is set.
-   */
-  boolean hasMove();
-  /**
-   * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-   * @return The move.
-   */
-  icu.lyt0628.qs.proto.msg.v1.MoveSync getMove();
-  /**
-   * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder getMoveOrBuilder();
+    /**
+     * <code>string reference = 10 [json_name = "reference"];</code>
+     *
+     * @return The reference.
+     */
+    java.lang.String getReference();
 
-  /**
-   * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-   * @return Whether the despawn field is set.
-   */
-  boolean hasDespawn();
-  /**
-   * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-   * @return The despawn.
-   */
-  icu.lyt0628.qs.proto.msg.v1.DespawnSync getDespawn();
-  /**
-   * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder getDespawnOrBuilder();
+    /**
+     * <code>string reference = 10 [json_name = "reference"];</code>
+     *
+     * @return The bytes for reference.
+     */
+    com.google.protobuf.ByteString
+    getReferenceBytes();
 
-  /**
-   * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-   * @return Whether the scSpawnEvent field is set.
-   */
-  boolean hasScSpawnEvent();
-  /**
-   * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-   * @return The scSpawnEvent.
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent getScSpawnEvent();
-  /**
-   * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder getScSpawnEventOrBuilder();
+    /**
+     * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+     *
+     * @return Whether the spawn field is set.
+     */
+    boolean hasSpawn();
 
-  /**
-   * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-   * @return Whether the weaponInstance field is set.
-   */
-  boolean hasWeaponInstance();
-  /**
-   * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-   * @return The weaponInstance.
-   */
-  icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getWeaponInstance();
-  /**
-   * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-   */
-  icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder getWeaponInstanceOrBuilder();
+    /**
+     * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+     *
+     * @return The spawn.
+     */
+    icu.lyt0628.qs.proto.msg.v1.SpawnSync getSpawn();
 
-  /**
-   * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-   * @return Whether the weapon field is set.
-   */
-  boolean hasWeapon();
-  /**
-   * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-   * @return The weapon.
-   */
-  icu.lyt0628.qs.proto.model.item.v1.Weapon getWeapon();
-  /**
-   * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-   */
-  icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder getWeaponOrBuilder();
+    /**
+     * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder getSpawnOrBuilder();
 
-  /**
-   * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-   * @return Whether the csPerformanceResp field is set.
-   */
-  boolean hasCsPerformanceResp();
-  /**
-   * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-   * @return The csPerformanceResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getCsPerformanceResp();
-  /**
-   * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder getCsPerformanceRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+     *
+     * @return Whether the move field is set.
+     */
+    boolean hasMove();
 
-  /**
-   * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-   * @return Whether the csGameStoryResp field is set.
-   */
-  boolean hasCsGameStoryResp();
-  /**
-   * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-   * @return The csGameStoryResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getCsGameStoryResp();
-  /**
-   * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder getCsGameStoryRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+     *
+     * @return The move.
+     */
+    icu.lyt0628.qs.proto.msg.v1.MoveSync getMove();
 
-  /**
-   * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-   * @return Whether the csActResp field is set.
-   */
-  boolean hasCsActResp();
-  /**
-   * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-   * @return The csActResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_ActResp getCsActResp();
-  /**
-   * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder getCsActRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder getMoveOrBuilder();
 
-  /**
-   * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-   * @return Whether the csChapterResp field is set.
-   */
-  boolean hasCsChapterResp();
-  /**
-   * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-   * @return The csChapterResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getCsChapterResp();
-  /**
-   * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder getCsChapterRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+     *
+     * @return Whether the despawn field is set.
+     */
+    boolean hasDespawn();
 
-  /**
-   * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-   * @return Whether the csEventResp field is set.
-   */
-  boolean hasCsEventResp();
-  /**
-   * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-   * @return The csEventResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_EventResp getCsEventResp();
-  /**
-   * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder getCsEventRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+     *
+     * @return The despawn.
+     */
+    icu.lyt0628.qs.proto.msg.v1.DespawnSync getDespawn();
 
-  /**
-   * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-   * @return Whether the prop field is set.
-   */
-  boolean hasProp();
-  /**
-   * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-   * @return The prop.
-   */
-  icu.lyt0628.qs.proto.model.item.v1.Prop getProp();
-  /**
-   * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-   */
-  icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder getPropOrBuilder();
+    /**
+     * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder getDespawnOrBuilder();
 
-  /**
-   * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-   * @return Whether the csPickableItem field is set.
-   */
-  boolean hasCsPickableItem();
-  /**
-   * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-   * @return The csPickableItem.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_PickableItem getCsPickableItem();
-  /**
-   * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder getCsPickableItemOrBuilder();
+    /**
+     * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+     *
+     * @return Whether the scSpawnEvent field is set.
+     */
+    boolean hasScSpawnEvent();
 
-  /**
-   * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-   * @return Whether the questList field is set.
-   */
-  boolean hasQuestList();
-  /**
-   * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-   * @return The questList.
-   */
-  icu.lyt0628.qs.proto.model.quest.v1.QuestList getQuestList();
-  /**
-   * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-   */
-  icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder getQuestListOrBuilder();
+    /**
+     * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+     *
+     * @return The scSpawnEvent.
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent getScSpawnEvent();
 
-  /**
-   * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-   * @return Whether the playerQuestStateList field is set.
-   */
-  boolean hasPlayerQuestStateList();
-  /**
-   * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-   * @return The playerQuestStateList.
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList getPlayerQuestStateList();
-  /**
-   * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder getPlayerQuestStateListOrBuilder();
+    /**
+     * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder getScSpawnEventOrBuilder();
 
-  /**
-   * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-   * @return Whether the playerStoryContext field is set.
-   */
-  boolean hasPlayerStoryContext();
-  /**
-   * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-   * @return The playerStoryContext.
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext getPlayerStoryContext();
-  /**
-   * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder getPlayerStoryContextOrBuilder();
+    /**
+     * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+     *
+     * @return Whether the weaponInstance field is set.
+     */
+    boolean hasWeaponInstance();
 
-  /**
-   * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-   * @return Whether the quest field is set.
-   */
-  boolean hasQuest();
-  /**
-   * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-   * @return The quest.
-   */
-  icu.lyt0628.qs.proto.model.quest.v1.Quest getQuest();
-  /**
-   * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-   */
-  icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder getQuestOrBuilder();
+    /**
+     * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+     *
+     * @return The weaponInstance.
+     */
+    icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getWeaponInstance();
 
-  /**
-   * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-   * @return Whether the combatDataSnapshot field is set.
-   */
-  boolean hasCombatDataSnapshot();
-  /**
-   * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-   * @return The combatDataSnapshot.
-   */
-  icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot getCombatDataSnapshot();
-  /**
-   * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-   */
-  icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder getCombatDataSnapshotOrBuilder();
+    /**
+     * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+     */
+    icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder getWeaponInstanceOrBuilder();
 
-  /**
-   * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-   * @return Whether the playerCharacter field is set.
-   */
-  boolean hasPlayerCharacter();
-  /**
-   * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-   * @return The playerCharacter.
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter getPlayerCharacter();
-  /**
-   * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder getPlayerCharacterOrBuilder();
+    /**
+     * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+     *
+     * @return Whether the weapon field is set.
+     */
+    boolean hasWeapon();
 
-  /**
-   * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-   * @return Whether the agentCharacter field is set.
-   */
-  boolean hasAgentCharacter();
-  /**
-   * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-   * @return The agentCharacter.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.AgentCharacter getAgentCharacter();
-  /**
-   * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-   */
-  icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder getAgentCharacterOrBuilder();
+    /**
+     * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+     *
+     * @return The weapon.
+     */
+    icu.lyt0628.qs.proto.model.item.v1.Weapon getWeapon();
 
-  /**
-   * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-   * @return Whether the armorInstance field is set.
-   */
-  boolean hasArmorInstance();
-  /**
-   * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-   * @return The armorInstance.
-   */
-  icu.lyt0628.qs.proto.model.item.v1.ArmorInstance getArmorInstance();
-  /**
-   * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-   */
-  icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder getArmorInstanceOrBuilder();
+    /**
+     * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+     */
+    icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder getWeaponOrBuilder();
 
-  /**
-   * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-   * @return Whether the damageResult field is set.
-   */
-  boolean hasDamageResult();
-  /**
-   * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-   * @return The damageResult.
-   */
-  icu.lyt0628.qs.proto.model.combat.v1.DamageResult getDamageResult();
-  /**
-   * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-   */
-  icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder getDamageResultOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+     *
+     * @return Whether the csPerformanceResp field is set.
+     */
+    boolean hasCsPerformanceResp();
 
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-   * @return Whether the scGenericCharacterViewAction field is set.
-   */
-  boolean hasScGenericCharacterViewAction();
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-   * @return The scGenericCharacterViewAction.
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction getScGenericCharacterViewAction();
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder getScGenericCharacterViewActionOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+     *
+     * @return The csPerformanceResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getCsPerformanceResp();
 
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-   * @return Whether the scGenericCharacterAction field is set.
-   */
-  boolean hasScGenericCharacterAction();
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-   * @return The scGenericCharacterAction.
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction getScGenericCharacterAction();
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder getScGenericCharacterActionOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder getCsPerformanceRespOrBuilder();
 
-  /**
-   * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-   * @return Whether the scPlayerQuestActionResult field is set.
-   */
-  boolean hasScPlayerQuestActionResult();
-  /**
-   * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-   * @return The scPlayerQuestActionResult.
-   */
-  icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult getScPlayerQuestActionResult();
-  /**
-   * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder getScPlayerQuestActionResultOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+     *
+     * @return Whether the csGameStoryResp field is set.
+     */
+    boolean hasCsGameStoryResp();
 
-  /**
-   * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-   * @return Whether the scCombaterSync field is set.
-   */
-  boolean hasScCombaterSync();
-  /**
-   * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-   * @return The scCombaterSync.
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync getScCombaterSync();
-  /**
-   * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder getScCombaterSyncOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+     *
+     * @return The csGameStoryResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getCsGameStoryResp();
 
-  /**
-   * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-   * @return Whether the scTransformSync field is set.
-   */
-  boolean hasScTransformSync();
-  /**
-   * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-   * @return The scTransformSync.
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_TransformSync getScTransformSync();
-  /**
-   * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder getScTransformSyncOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder getCsGameStoryRespOrBuilder();
 
-  /**
-   * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-   * @return Whether the playerInventory field is set.
-   */
-  boolean hasPlayerInventory();
-  /**
-   * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-   * @return The playerInventory.
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getPlayerInventory();
-  /**
-   * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-   */
-  icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder getPlayerInventoryOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+     *
+     * @return Whether the csActResp field is set.
+     */
+    boolean hasCsActResp();
 
-  /**
-   * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-   * @return Whether the eventStoryPointsResp field is set.
-   */
-  boolean hasEventStoryPointsResp();
-  /**
-   * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-   * @return The eventStoryPointsResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp getEventStoryPointsResp();
-  /**
-   * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder getEventStoryPointsRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+     *
+     * @return The csActResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_ActResp getCsActResp();
 
-  /**
-   * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-   * @return Whether the chapterEventsResp field is set.
-   */
-  boolean hasChapterEventsResp();
-  /**
-   * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-   * @return The chapterEventsResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp getChapterEventsResp();
-  /**
-   * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder getChapterEventsRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder getCsActRespOrBuilder();
 
-  /**
-   * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-   * @return Whether the combaterStatusSync field is set.
-   */
-  boolean hasCombaterStatusSync();
-  /**
-   * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-   * @return The combaterStatusSync.
-   */
-  icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync getCombaterStatusSync();
-  /**
-   * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder getCombaterStatusSyncOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+     *
+     * @return Whether the csChapterResp field is set.
+     */
+    boolean hasCsChapterResp();
 
-  /**
-   * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-   * @return Whether the genericCharacterActionResult field is set.
-   */
-  boolean hasGenericCharacterActionResult();
-  /**
-   * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-   * @return The genericCharacterActionResult.
-   */
-  icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult getGenericCharacterActionResult();
-  /**
-   * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder getGenericCharacterActionResultOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+     *
+     * @return The csChapterResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getCsChapterResp();
 
-  /**
-   * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-   * @return Whether the dialogResp field is set.
-   */
-  boolean hasDialogResp();
-  /**
-   * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-   * @return The dialogResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.DialogResp getDialogResp();
-  /**
-   * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder getDialogRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder getCsChapterRespOrBuilder();
 
-  /**
-   * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-   * @return Whether the interactableNpcResp field is set.
-   */
-  boolean hasInteractableNpcResp();
-  /**
-   * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-   * @return The interactableNpcResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getInteractableNpcResp();
-  /**
-   * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder getInteractableNpcRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+     *
+     * @return Whether the csEventResp field is set.
+     */
+    boolean hasCsEventResp();
 
-  /**
-   * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-   * @return Whether the genericCharacterResp field is set.
-   */
-  boolean hasGenericCharacterResp();
-  /**
-   * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-   * @return The genericCharacterResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp getGenericCharacterResp();
-  /**
-   * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder getGenericCharacterRespOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+     *
+     * @return The csEventResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_EventResp getCsEventResp();
 
-  /**
-   * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-   * @return Whether the genericCharacterViewActionSync field is set.
-   */
-  boolean hasGenericCharacterViewActionSync();
-  /**
-   * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-   * @return The genericCharacterViewActionSync.
-   */
-  icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getGenericCharacterViewActionSync();
-  /**
-   * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder getGenericCharacterViewActionSyncOrBuilder();
+    /**
+     * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder getCsEventRespOrBuilder();
 
-  /**
-   * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-   * @return Whether the loginResp field is set.
-   */
-  boolean hasLoginResp();
-  /**
-   * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-   * @return The loginResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.LoginResp getLoginResp();
-  /**
-   * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder getLoginRespOrBuilder();
+    /**
+     * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+     *
+     * @return Whether the prop field is set.
+     */
+    boolean hasProp();
 
-  /**
-   * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-   * @return Whether the loadWorldProgressResp field is set.
-   */
-  boolean hasLoadWorldProgressResp();
-  /**
-   * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-   * @return The loadWorldProgressResp.
-   */
-  icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp getLoadWorldProgressResp();
-  /**
-   * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder getLoadWorldProgressRespOrBuilder();
+    /**
+     * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+     *
+     * @return The prop.
+     */
+    icu.lyt0628.qs.proto.model.item.v1.Prop getProp();
 
-  /**
-   * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-   * @return Whether the envelope field is set.
-   */
-  boolean hasEnvelope();
-  /**
-   * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-   * @return The envelope.
-   */
-  icu.lyt0628.qs.proto.msg.v1.Envelope getEnvelope();
-  /**
-   * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-   */
-  icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder getEnvelopeOrBuilder();
+    /**
+     * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+     */
+    icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder getPropOrBuilder();
 
-  icu.lyt0628.qs.proto.GameResp.PayloadCase getPayloadCase();
+    /**
+     * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+     *
+     * @return Whether the csPickableItem field is set.
+     */
+    boolean hasCsPickableItem();
+
+    /**
+     * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+     *
+     * @return The csPickableItem.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_PickableItem getCsPickableItem();
+
+    /**
+     * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder getCsPickableItemOrBuilder();
+
+    /**
+     * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+     *
+     * @return Whether the questList field is set.
+     */
+    boolean hasQuestList();
+
+    /**
+     * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+     *
+     * @return The questList.
+     */
+    icu.lyt0628.qs.proto.model.quest.v1.QuestList getQuestList();
+
+    /**
+     * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+     */
+    icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder getQuestListOrBuilder();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+     *
+     * @return Whether the playerQuestStateList field is set.
+     */
+    boolean hasPlayerQuestStateList();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+     *
+     * @return The playerQuestStateList.
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList getPlayerQuestStateList();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder getPlayerQuestStateListOrBuilder();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+     *
+     * @return Whether the playerStoryContext field is set.
+     */
+    boolean hasPlayerStoryContext();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+     *
+     * @return The playerStoryContext.
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext getPlayerStoryContext();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder getPlayerStoryContextOrBuilder();
+
+    /**
+     * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+     *
+     * @return Whether the quest field is set.
+     */
+    boolean hasQuest();
+
+    /**
+     * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+     *
+     * @return The quest.
+     */
+    icu.lyt0628.qs.proto.model.quest.v1.Quest getQuest();
+
+    /**
+     * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+     */
+    icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder getQuestOrBuilder();
+
+    /**
+     * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+     *
+     * @return Whether the combatDataSnapshot field is set.
+     */
+    boolean hasCombatDataSnapshot();
+
+    /**
+     * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+     *
+     * @return The combatDataSnapshot.
+     */
+    icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot getCombatDataSnapshot();
+
+    /**
+     * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+     */
+    icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder getCombatDataSnapshotOrBuilder();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+     *
+     * @return Whether the playerCharacter field is set.
+     */
+    boolean hasPlayerCharacter();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+     *
+     * @return The playerCharacter.
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter getPlayerCharacter();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder getPlayerCharacterOrBuilder();
+
+    /**
+     * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+     *
+     * @return Whether the agentCharacter field is set.
+     */
+    boolean hasAgentCharacter();
+
+    /**
+     * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+     *
+     * @return The agentCharacter.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.AgentCharacter getAgentCharacter();
+
+    /**
+     * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+     */
+    icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder getAgentCharacterOrBuilder();
+
+    /**
+     * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+     *
+     * @return Whether the armorInstance field is set.
+     */
+    boolean hasArmorInstance();
+
+    /**
+     * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+     *
+     * @return The armorInstance.
+     */
+    icu.lyt0628.qs.proto.model.item.v1.ArmorInstance getArmorInstance();
+
+    /**
+     * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+     */
+    icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder getArmorInstanceOrBuilder();
+
+    /**
+     * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+     *
+     * @return Whether the damageResult field is set.
+     */
+    boolean hasDamageResult();
+
+    /**
+     * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+     *
+     * @return The damageResult.
+     */
+    icu.lyt0628.qs.proto.model.combat.v1.DamageResult getDamageResult();
+
+    /**
+     * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+     */
+    icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder getDamageResultOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+     *
+     * @return Whether the scGenericCharacterViewAction field is set.
+     */
+    boolean hasScGenericCharacterViewAction();
+
+    /**
+     * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+     *
+     * @return The scGenericCharacterViewAction.
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction getScGenericCharacterViewAction();
+
+    /**
+     * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder getScGenericCharacterViewActionOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+     *
+     * @return Whether the scGenericCharacterAction field is set.
+     */
+    boolean hasScGenericCharacterAction();
+
+    /**
+     * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+     *
+     * @return The scGenericCharacterAction.
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction getScGenericCharacterAction();
+
+    /**
+     * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder getScGenericCharacterActionOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+     *
+     * @return Whether the scPlayerQuestActionResult field is set.
+     */
+    boolean hasScPlayerQuestActionResult();
+
+    /**
+     * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+     *
+     * @return The scPlayerQuestActionResult.
+     */
+    icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult getScPlayerQuestActionResult();
+
+    /**
+     * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder getScPlayerQuestActionResultOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+     *
+     * @return Whether the scCombaterSync field is set.
+     */
+    boolean hasScCombaterSync();
+
+    /**
+     * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+     *
+     * @return The scCombaterSync.
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync getScCombaterSync();
+
+    /**
+     * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder getScCombaterSyncOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+     *
+     * @return Whether the scTransformSync field is set.
+     */
+    boolean hasScTransformSync();
+
+    /**
+     * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+     *
+     * @return The scTransformSync.
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_TransformSync getScTransformSync();
+
+    /**
+     * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder getScTransformSyncOrBuilder();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+     *
+     * @return Whether the playerInventory field is set.
+     */
+    boolean hasPlayerInventory();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+     *
+     * @return The playerInventory.
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getPlayerInventory();
+
+    /**
+     * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+     */
+    icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder getPlayerInventoryOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+     *
+     * @return Whether the eventStoryPointsResp field is set.
+     */
+    boolean hasEventStoryPointsResp();
+
+    /**
+     * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+     *
+     * @return The eventStoryPointsResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp getEventStoryPointsResp();
+
+    /**
+     * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder getEventStoryPointsRespOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+     *
+     * @return Whether the chapterEventsResp field is set.
+     */
+    boolean hasChapterEventsResp();
+
+    /**
+     * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+     *
+     * @return The chapterEventsResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp getChapterEventsResp();
+
+    /**
+     * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder getChapterEventsRespOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+     *
+     * @return Whether the combaterStatusSync field is set.
+     */
+    boolean hasCombaterStatusSync();
+
+    /**
+     * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+     *
+     * @return The combaterStatusSync.
+     */
+    icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync getCombaterStatusSync();
+
+    /**
+     * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder getCombaterStatusSyncOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+     *
+     * @return Whether the genericCharacterActionResult field is set.
+     */
+    boolean hasGenericCharacterActionResult();
+
+    /**
+     * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+     *
+     * @return The genericCharacterActionResult.
+     */
+    icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult getGenericCharacterActionResult();
+
+    /**
+     * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder getGenericCharacterActionResultOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+     *
+     * @return Whether the dialogResp field is set.
+     */
+    boolean hasDialogResp();
+
+    /**
+     * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+     *
+     * @return The dialogResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.DialogResp getDialogResp();
+
+    /**
+     * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder getDialogRespOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+     *
+     * @return Whether the interactableNpcResp field is set.
+     */
+    boolean hasInteractableNpcResp();
+
+    /**
+     * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+     *
+     * @return The interactableNpcResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getInteractableNpcResp();
+
+    /**
+     * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder getInteractableNpcRespOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+     *
+     * @return Whether the genericCharacterResp field is set.
+     */
+    boolean hasGenericCharacterResp();
+
+    /**
+     * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+     *
+     * @return The genericCharacterResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp getGenericCharacterResp();
+
+    /**
+     * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder getGenericCharacterRespOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+     *
+     * @return Whether the genericCharacterViewActionSync field is set.
+     */
+    boolean hasGenericCharacterViewActionSync();
+
+    /**
+     * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+     *
+     * @return The genericCharacterViewActionSync.
+     */
+    icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getGenericCharacterViewActionSync();
+
+    /**
+     * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder getGenericCharacterViewActionSyncOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+     *
+     * @return Whether the loginResp field is set.
+     */
+    boolean hasLoginResp();
+
+    /**
+     * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+     *
+     * @return The loginResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.LoginResp getLoginResp();
+
+    /**
+     * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder getLoginRespOrBuilder();
+
+    /**
+     * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+     *
+     * @return Whether the loadWorldProgressResp field is set.
+     */
+    boolean hasLoadWorldProgressResp();
+
+    /**
+     * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+     *
+     * @return The loadWorldProgressResp.
+     */
+    icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp getLoadWorldProgressResp();
+
+    /**
+     * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder getLoadWorldProgressRespOrBuilder();
+
+    /**
+     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+     *
+     * @return Whether the envelope field is set.
+     */
+    boolean hasEnvelope();
+
+    /**
+     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+     *
+     * @return The envelope.
+     */
+    icu.lyt0628.qs.proto.msg.v1.Envelope getEnvelope();
+
+    /**
+     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+     */
+    icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder getEnvelopeOrBuilder();
+
+    icu.lyt0628.qs.proto.GameResp.PayloadCase getPayloadCase();
 }

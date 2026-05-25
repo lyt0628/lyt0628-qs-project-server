@@ -1,6 +1,6 @@
 package icu.lyt0628.hierarchyconfigurer;
 
-public class ChildConfigurerBase<U extends V, V> implements StandaloneChildConfigurer<U, V>{
+public class ChildConfigurerBase<U extends V, V> implements StandaloneChildConfigurer<U, V> {
 
     private U parent;
 

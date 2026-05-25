@@ -11,24 +11,26 @@ import lombok.With;
 
 @EqualsAndHashCode
 public final class Quaternion {
+    public static Quaternion identity = new Quaternion();
     private float x;
     private float y;
     private float z;
     private float w;
 
-    public Quaternion(){
+    public Quaternion() {
         x = 0;
         y = 0;
         z = 0;
         w = 1;
     }
 
-    public static Quaternion euler(Vector3 v){
+    public static Quaternion euler(Vector3 v) {
         return euler(v.getX(), v.getY(), v.getZ());
     }
 
     /**
      * 根据欧拉角（角度制，顺序 ZXY: Roll (Z), Pitch (X), Yaw (Y)）生成四元数。
+     *
      * @param pitch 绕 X 轴旋转角度（度）
      * @param yaw   绕 Y 轴旋转角度（度）
      * @param roll  绕 Z 轴旋转角度（度）
@@ -59,39 +61,7 @@ public final class Quaternion {
         return new Quaternion(qx, qy, qz, qw).normalized();
     }
 
-    /**
-     * 获取欧拉角（角度制），顺序为 ZXY（Roll, Pitch, Yaw）
-     * 返回的 Vector3 中 x = Pitch (绕 X 轴), y = Yaw (绕 Y 轴), z = Roll (绕 Z 轴)
-     */
-
-    public Vector3 getEulerAngle() {
-        float qx = x, qy = y, qz = z, qw = w;
-
-        // 绕 Y 轴的正弦值 (sinYaw)
-        float sinY = 2.0f * (qw * qy - qz * qx);
-        final float epsilon = 1e-6f;
-        float pitch, yaw, roll;
-
-        if (Math.abs(sinY) >= 1.0f - epsilon) {
-            // 万向锁，yaw 接近 ±90°
-            yaw = (float) Math.asin(sinY);
-            pitch = 2.0f * (float) Math.atan2(qx, qw);
-            roll = 0.0f;
-        } else {
-            pitch = (float) Math.atan2(2.0f * (qw * qx + qy * qz), 1.0f - 2.0f * (qx * qx + qy * qy));
-            yaw = (float) Math.asin(sinY);
-            roll = (float) Math.atan2(2.0f * (qw * qz + qx * qy), 1.0f - 2.0f * (qy * qy + qz * qz));
-        }
-
-        // 弧度转角度
-        float pitchDeg = (float) Math.toDegrees(pitch);
-        float yawDeg   = (float) Math.toDegrees(yaw);
-        float rollDeg  = (float) Math.toDegrees(roll);
-
-        return new Vector3(pitchDeg, yawDeg, rollDeg);
-    }
-
-    public static Quaternion lookRotation(Vector3 direction, Vector3 up){
+    public static Quaternion lookRotation(Vector3 direction, Vector3 up) {
         //TODO 下面实现有些问题， 现在先简单打个补丁就好
         direction = new Vector3(-direction.getX(), direction.getY(), direction.getZ());
 
@@ -122,25 +92,25 @@ public final class Quaternion {
         float qw, qx, qy, qz;
 
         if (trace > 0) {
-            float s = (float)Math.sqrt(trace + 1.0f) * 2f;
+            float s = (float) Math.sqrt(trace + 1.0f) * 2f;
             qw = 0.25f * s;
             qx = (m21 - m12) / s;
             qy = (m02 - m20) / s;
             qz = (m10 - m01) / s;
         } else if ((m00 > m11) && (m00 > m22)) {
-            float s = (float)Math.sqrt(1.0f + m00 - m11 - m22) * 2f;
+            float s = (float) Math.sqrt(1.0f + m00 - m11 - m22) * 2f;
             qw = (m21 - m12) / s;
             qx = 0.25f * s;
             qy = (m01 + m10) / s;
             qz = (m02 + m20) / s;
         } else if (m11 > m22) {
-            float s = (float)Math.sqrt(1.0f + m11 - m00 - m22) * 2f;
+            float s = (float) Math.sqrt(1.0f + m11 - m00 - m22) * 2f;
             qw = (m02 - m20) / s;
             qx = (m01 + m10) / s;
             qy = 0.25f * s;
             qz = (m12 + m21) / s;
         } else {
-            float s = (float)Math.sqrt(1.0f + m22 - m00 - m11) * 2f;
+            float s = (float) Math.sqrt(1.0f + m22 - m00 - m11) * 2f;
             qw = (m10 - m01) / s;
             qx = (m02 + m20) / s;
             qy = (m12 + m21) / s;
@@ -150,10 +120,37 @@ public final class Quaternion {
         return new Quaternion(qx, qy, qz, qw);
     }
 
-    public static Quaternion identity = new Quaternion();
+    /**
+     * 获取欧拉角（角度制），顺序为 ZXY（Roll, Pitch, Yaw）
+     * 返回的 Vector3 中 x = Pitch (绕 X 轴), y = Yaw (绕 Y 轴), z = Roll (绕 Z 轴)
+     */
 
+    public Vector3 getEulerAngle() {
+        float qx = x, qy = y, qz = z, qw = w;
 
+        // 绕 Y 轴的正弦值 (sinYaw)
+        float sinY = 2.0f * (qw * qy - qz * qx);
+        final float epsilon = 1e-6f;
+        float pitch, yaw, roll;
 
+        if (Math.abs(sinY) >= 1.0f - epsilon) {
+            // 万向锁，yaw 接近 ±90°
+            yaw = (float) Math.asin(sinY);
+            pitch = 2.0f * (float) Math.atan2(qx, qw);
+            roll = 0.0f;
+        } else {
+            pitch = (float) Math.atan2(2.0f * (qw * qx + qy * qz), 1.0f - 2.0f * (qx * qx + qy * qy));
+            yaw = (float) Math.asin(sinY);
+            roll = (float) Math.atan2(2.0f * (qw * qz + qx * qy), 1.0f - 2.0f * (qy * qy + qz * qz));
+        }
+
+        // 弧度转角度
+        float pitchDeg = (float) Math.toDegrees(pitch);
+        float yawDeg = (float) Math.toDegrees(yaw);
+        float rollDeg = (float) Math.toDegrees(roll);
+
+        return new Vector3(pitchDeg, yawDeg, rollDeg);
+    }
 
     public Quaternion mul(Quaternion other) {
         // 四元数乘法公式: q1 * q2 =

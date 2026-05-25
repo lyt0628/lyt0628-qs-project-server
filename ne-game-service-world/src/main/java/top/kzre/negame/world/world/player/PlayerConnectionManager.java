@@ -8,8 +8,12 @@ import java.util.Set;
 
 public interface PlayerConnectionManager {
     void register(String playerId, StreamObserver<WorldEvent> observer, String entityId);
+
     void unregister(String playerId);
+
     Optional<StreamObserver<WorldEvent>> getObserver(String playerId);
+
     Set<String> getOnlinePlayerIds();
+
     boolean isEmpty();
 }

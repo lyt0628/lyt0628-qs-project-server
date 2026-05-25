@@ -149,12 +149,14 @@ public interface TaskCoordinator {
 
     /**
      * 获取当前最大并发任务数。
+     *
      * @return 并发数，默认为 CPU 核心数 × 2
      */
     int getConcurrency();
 
     /**
      * 设置最大并发任务数。必须在 {@link #start()} 之前调用。
+     *
      * @param concurrency 并发数，建议 ≥ 1
      */
     void setConcurrency(int concurrency);

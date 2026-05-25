@@ -37,7 +37,6 @@ public class PlayerInventoryServiceImpl implements PlayerInventoryService {
     }
 
 
-
     @Override
     public Mono<Void> addNewItem(String playerId, String itemClassId, ItemType itemType) {
         return addNewItems(playerId, itemClassId, itemType, 1);
@@ -89,7 +88,7 @@ public class PlayerInventoryServiceImpl implements PlayerInventoryService {
     }
 
     @Override
-    public Mono<Void> addProp(String playerId, String propId){
+    public Mono<Void> addProp(String playerId, String propId) {
         return addProps(playerId, propId, 1);
     }
 
@@ -118,7 +117,7 @@ public class PlayerInventoryServiceImpl implements PlayerInventoryService {
     }
 
     @Override
-    public Mono<Void> addWeapon(String playerId, String weaponInstanceId){
+    public Mono<Void> addWeapon(String playerId, String weaponInstanceId) {
         return addWeapon(playerId, weaponInstanceId, 1);
     }
 
@@ -202,12 +201,11 @@ public class PlayerInventoryServiceImpl implements PlayerInventoryService {
         if (itemStack == null || itemStack.isEmpty()) {
             return Mono.empty();
         }
-        if(StringUtils.isNotBlank(itemStack.itemId())){
+        if (StringUtils.isNotBlank(itemStack.itemId())) {
             return addItems(playerId, itemStack.itemId(), itemStack.itemType(), itemStack.amount());
-        }
-        else if(StringUtils.isNotBlank(itemStack.classId())) {
+        } else if (StringUtils.isNotBlank(itemStack.classId())) {
             return addNewItems(playerId, itemStack.itemId(), itemStack.itemType(), itemStack.amount());
-        }else {
+        } else {
             throw new IllegalArgumentException();
         }
     }
@@ -477,7 +475,7 @@ public class PlayerInventoryServiceImpl implements PlayerInventoryService {
                         return Mono.just(1);
                     }
                     // 检查防具
-                    if(inventory.getArmors().contains(itemId)){
+                    if (inventory.getArmors().contains(itemId)) {
                         return Mono.just(1);
                     }
                     // 检查装备材料

@@ -36,10 +36,10 @@ public class GenericCharacterAgentEntityBuilder implements EntityBuilder {
     public Mono<GameObject> createEntity(EntityContext meta) {
         return prefabEntityBuilder.createEntity(meta)
                 .flatMap(gameObject -> genericCharacterInitializer.initialize(gameObject)
-                        .then(Mono.defer(()-> genericCharacterService.getGenericCharacterByEntityRid(meta.getEntityRid())
+                        .then(Mono.defer(() -> genericCharacterService.getGenericCharacterByEntityRid(meta.getEntityRid())
                                 .flatMap(character -> {
                                     Optional<GenericCharacterBehaviour> genericCharacterBehaviourOptional = gameObject.findComponent(GenericCharacterBehaviour.class);
-                                    if(genericCharacterBehaviourOptional.isEmpty()){
+                                    if (genericCharacterBehaviourOptional.isEmpty()) {
                                         throw new RuntimeException();
                                     }
                                     GenericCharacterBehaviour genericCharacterBehaviour = genericCharacterBehaviourOptional.get();
@@ -48,7 +48,7 @@ public class GenericCharacterAgentEntityBuilder implements EntityBuilder {
 
                                     // 添加控制组件
                                     // 确保所需组件存在
-                                    if(!gameObject.containsComponent(GenericAgent.class)){
+                                    if (!gameObject.containsComponent(GenericAgent.class)) {
                                         gameObject.addComponent(new GenericAgentBehaviour());
                                     }
 

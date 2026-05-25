@@ -16,6 +16,7 @@ import top.kzre.neframework.engine.Transform;
 @Scope("prototype")
 public class PlayerStateRuntimePersister extends ObjectBehaviourBase {
     private final PlayerStateRepo playerStateRepo;
+
     public PlayerStateRuntimePersister(PlayerStateRepo playerStateRepo) {
         this.playerStateRepo = playerStateRepo;
     }

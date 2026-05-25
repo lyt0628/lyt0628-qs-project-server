@@ -7,58 +7,62 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class SpawnConfirmReqProto extends com.google.protobuf.GeneratedFile {
-  private SpawnConfirmReqProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "SpawnConfirmReqProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_SpawnConfirmReq_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_SpawnConfirmReq_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_SpawnConfirmReq_fieldAccessorTable;
+            internal_static_proto_msg_v1_SpawnConfirmReq_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\036msg/v1/spawn_confirm_req.proto\022\014proto." +
-      "msg.v1\",\n\017SpawnConfirmReq\022\031\n\010entry_id\030\001 " +
-      "\001(\tR\007entryIdB\213\001\n\033icu.lyt0628.qs.proto.ms" +
-      "g.v1B\024SpawnConfirmReqProtoP\001\242\002\003PMX\252\002\022QS." +
-      "IO.Proto.Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\M" +
-      "sg\\V1\\GPBMetadata\352\002\016Proto::Msg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_msg_v1_SpawnConfirmReq_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_SpawnConfirmReq_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_SpawnConfirmReq_descriptor,
-        new java.lang.String[] { "EntryId", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "SpawnConfirmReqProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\036msg/v1/spawn_confirm_req.proto\022\014proto." +
+                        "msg.v1\",\n\017SpawnConfirmReq\022\031\n\010entry_id\030\001 " +
+                        "\001(\tR\007entryIdB\213\001\n\033icu.lyt0628.qs.proto.ms" +
+                        "g.v1B\024SpawnConfirmReqProtoP\001\242\002\003PMX\252\002\022QS." +
+                        "IO.Proto.Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\M" +
+                        "sg\\V1\\GPBMetadata\352\002\016Proto::Msg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_msg_v1_SpawnConfirmReq_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_SpawnConfirmReq_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_SpawnConfirmReq_descriptor,
+                new java.lang.String[]{"EntryId",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private SpawnConfirmReqProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Combater extends BehaviourModel{
+public class Combater extends BehaviourModel {
     /**
      * 生命值
      */

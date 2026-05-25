@@ -6,5 +6,5 @@ import lombok.Data;
 @AllArgsConstructor
 @Data
 public class GenericCharacterReqDto {
-    private  String entityRid;
+    private String entityRid;
 }

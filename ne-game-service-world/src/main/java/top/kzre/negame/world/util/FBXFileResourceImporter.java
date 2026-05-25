@@ -13,9 +13,9 @@ public class FBXFileResourceImporter extends ResourceImporter {
 
     @SuppressWarnings("unchecked")
     @Override
-    protected  <T> Mono<T> loadResource(String ext, InputStream inputStream, String typeName) {
+    protected <T> Mono<T> loadResource(String ext, InputStream inputStream, String typeName) {
         try {
-            if(!FBXFile.class.isAssignableFrom(Class.forName(typeName))){
+            if (!FBXFile.class.isAssignableFrom(Class.forName(typeName))) {
                 return Mono.empty();
             }
         } catch (ClassNotFoundException e) {
@@ -28,7 +28,7 @@ public class FBXFileResourceImporter extends ResourceImporter {
         } catch (IOException | FBXFormatException e) {
             return Mono.error(e);
         }
-        return Mono.just((T)f);
+        return Mono.just((T) f);
     }
 
     @Override

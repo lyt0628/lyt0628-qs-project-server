@@ -8,7 +8,7 @@ import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
 @Service
-public class WeaponServiceImpl implements WeaponService{
+public class WeaponServiceImpl implements WeaponService {
     private final WeaponRepo weaponRepo;
     private final WeaponModelRepo weaponModelRepo;
 

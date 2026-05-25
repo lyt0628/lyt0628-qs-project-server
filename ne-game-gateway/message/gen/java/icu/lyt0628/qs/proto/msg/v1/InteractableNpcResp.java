@@ -10,603 +10,639 @@ package icu.lyt0628.qs.proto.msg.v1;
  */
 @com.google.protobuf.Generated
 public final class InteractableNpcResp extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.InteractableNpcResp)
-    InteractableNpcRespOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "InteractableNpcResp");
-  }
-  // Use InteractableNpcResp.newBuilder() to construct.
-  private InteractableNpcResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private InteractableNpcResp() {
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.InteractableNpcResp)
+        InteractableNpcRespOrBuilder {
+    public static final int INTERACTABLE_NPC_FIELD_NUMBER = 1;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.InteractableNpcResp)
+    private static final icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<InteractableNpcResp>
+            PARSER = new com.google.protobuf.AbstractParser<InteractableNpcResp>() {
+        @java.lang.Override
+        public InteractableNpcResp parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.class, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder.class);
-  }
-
-  private int bitField0_;
-  public static final int INTERACTABLE_NPC_FIELD_NUMBER = 1;
-  private icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc interactableNpc_;
-  /**
-   * <pre>
-   * 可交互的 NPC 列表
-   * </pre>
-   *
-   * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-   * @return Whether the interactableNpc field is set.
-   */
-  @java.lang.Override
-  public boolean hasInteractableNpc() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <pre>
-   * 可交互的 NPC 列表
-   * </pre>
-   *
-   * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-   * @return The interactableNpc.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc getInteractableNpc() {
-    return interactableNpc_ == null ? icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance() : interactableNpc_;
-  }
-  /**
-   * <pre>
-   * 可交互的 NPC 列表
-   * </pre>
-   *
-   * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder getInteractableNpcOrBuilder() {
-    return interactableNpc_ == null ? icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance() : interactableNpc_;
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      output.writeMessage(1, getInteractableNpc());
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "InteractableNpcResp");
     }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1, getInteractableNpc());
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp();
     }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
+    private int bitField0_;
+    private icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc interactableNpc_;
+    private byte memoizedIsInitialized = -1;
+    // Use InteractableNpcResp.newBuilder() to construct.
+    private InteractableNpcResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp)) {
-      return super.equals(obj);
+
+    private InteractableNpcResp() {
     }
-    icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp other = (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) obj;
 
-    if (hasInteractableNpc() != other.hasInteractableNpc()) return false;
-    if (hasInteractableNpc()) {
-      if (!getInteractableNpc()
-          .equals(other.getInteractableNpc())) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasInteractableNpc()) {
-      hash = (37 * hash) + INTERACTABLE_NPC_FIELD_NUMBER;
-      hash = (53 * hash) + getInteractableNpc().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.msg.v1.InteractableNpcResp}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.InteractableNpcResp)
-      icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<InteractableNpcResp> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.class, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.class, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.newBuilder()
-    private Builder() {
-      maybeForceBuilderInitialization();
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessage
-              .alwaysUseFieldBuilders) {
-        internalGetInteractableNpcFieldBuilder();
-      }
-    }
+    /**
+     * <pre>
+     * 可交互的 NPC 列表
+     * </pre>
+     *
+     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+     *
+     * @return Whether the interactableNpc field is set.
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      interactableNpc_ = null;
-      if (interactableNpcBuilder_ != null) {
-        interactableNpcBuilder_.dispose();
-        interactableNpcBuilder_ = null;
-      }
-      return this;
+    public boolean hasInteractableNpc() {
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
+    /**
+     * <pre>
+     * 可交互的 NPC 列表
+     * </pre>
+     *
+     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+     *
+     * @return The interactableNpc.
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_descriptor;
+    public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc getInteractableNpc() {
+        return interactableNpc_ == null ? icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance() : interactableNpc_;
     }
 
+    /**
+     * <pre>
+     * 可交互的 NPC 列表
+     * </pre>
+     *
+     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp build() {
-      icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp result = new icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.interactableNpc_ = interactableNpcBuilder_ == null
-            ? interactableNpc_
-            : interactableNpcBuilder_.build();
-        to_bitField0_ |= 0x00000001;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance()) return this;
-      if (other.hasInteractableNpc()) {
-        mergeInteractableNpc(other.getInteractableNpc());
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder getInteractableNpcOrBuilder() {
+        return interactableNpc_ == null ? icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance() : interactableNpc_;
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      return true;
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
 
     @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              input.readMessage(
-                  internalGetInteractableNpcFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            output.writeMessage(1, getInteractableNpc());
+        }
+        getUnknownFields().writeTo(output);
     }
-    private int bitField0_;
 
-    private icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc interactableNpc_;
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder> interactableNpcBuilder_;
-    /**
-     * <pre>
-     * 可交互的 NPC 列表
-     * </pre>
-     *
-     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-     * @return Whether the interactableNpc field is set.
-     */
-    public boolean hasInteractableNpc() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <pre>
-     * 可交互的 NPC 列表
-     * </pre>
-     *
-     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-     * @return The interactableNpc.
-     */
-    public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc getInteractableNpc() {
-      if (interactableNpcBuilder_ == null) {
-        return interactableNpc_ == null ? icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance() : interactableNpc_;
-      } else {
-        return interactableNpcBuilder_.getMessage();
-      }
-    }
-    /**
-     * <pre>
-     * 可交互的 NPC 列表
-     * </pre>
-     *
-     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-     */
-    public Builder setInteractableNpc(icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc value) {
-      if (interactableNpcBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1, getInteractableNpc());
         }
-        interactableNpc_ = value;
-      } else {
-        interactableNpcBuilder_.setMessage(value);
-      }
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
     }
-    /**
-     * <pre>
-     * 可交互的 NPC 列表
-     * </pre>
-     *
-     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-     */
-    public Builder setInteractableNpc(
-        icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder builderForValue) {
-      if (interactableNpcBuilder_ == null) {
-        interactableNpc_ = builderForValue.build();
-      } else {
-        interactableNpcBuilder_.setMessage(builderForValue.build());
-      }
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 可交互的 NPC 列表
-     * </pre>
-     *
-     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-     */
-    public Builder mergeInteractableNpc(icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc value) {
-      if (interactableNpcBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0) &&
-          interactableNpc_ != null &&
-          interactableNpc_ != icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance()) {
-          getInteractableNpcBuilder().mergeFrom(value);
-        } else {
-          interactableNpc_ = value;
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
         }
-      } else {
-        interactableNpcBuilder_.mergeFrom(value);
-      }
-      if (interactableNpc_ != null) {
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      return this;
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp other = (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) obj;
+
+        if (hasInteractableNpc() != other.hasInteractableNpc()) return false;
+        if (hasInteractableNpc()) {
+            if (!getInteractableNpc()
+                    .equals(other.getInteractableNpc())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
     }
-    /**
-     * <pre>
-     * 可交互的 NPC 列表
-     * </pre>
-     *
-     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-     */
-    public Builder clearInteractableNpc() {
-      bitField0_ = (bitField0_ & ~0x00000001);
-      interactableNpc_ = null;
-      if (interactableNpcBuilder_ != null) {
-        interactableNpcBuilder_.dispose();
-        interactableNpcBuilder_ = null;
-      }
-      onChanged();
-      return this;
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasInteractableNpc()) {
+            hash = (37 * hash) + INTERACTABLE_NPC_FIELD_NUMBER;
+            hash = (53 * hash) + getInteractableNpc().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
     }
-    /**
-     * <pre>
-     * 可交互的 NPC 列表
-     * </pre>
-     *
-     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder getInteractableNpcBuilder() {
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return internalGetInteractableNpcFieldBuilder().getBuilder();
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
     }
-    /**
-     * <pre>
-     * 可交互的 NPC 列表
-     * </pre>
-     *
-     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder getInteractableNpcOrBuilder() {
-      if (interactableNpcBuilder_ != null) {
-        return interactableNpcBuilder_.getMessageOrBuilder();
-      } else {
-        return interactableNpc_ == null ?
-            icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance() : interactableNpc_;
-      }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
     }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<InteractableNpcResp> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
     /**
-     * <pre>
-     * 可交互的 NPC 列表
-     * </pre>
-     *
-     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+     * Protobuf type {@code proto.msg.v1.InteractableNpcResp}
      */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder> 
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.InteractableNpcResp)
+            icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder {
+        private int bitField0_;
+        private icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc interactableNpc_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder> interactableNpcBuilder_;
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.newBuilder()
+        private Builder() {
+            maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+            maybeForceBuilderInitialization();
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.class, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder.class);
+        }
+
+        private void maybeForceBuilderInitialization() {
+            if (com.google.protobuf.GeneratedMessage
+                    .alwaysUseFieldBuilders) {
+                internalGetInteractableNpcFieldBuilder();
+            }
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            interactableNpc_ = null;
+            if (interactableNpcBuilder_ != null) {
+                interactableNpcBuilder_.dispose();
+                interactableNpcBuilder_ = null;
+            }
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespProto.internal_static_proto_msg_v1_InteractableNpcResp_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp build() {
+            icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp result = new icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.interactableNpc_ = interactableNpcBuilder_ == null
+                        ? interactableNpc_
+                        : interactableNpcBuilder_.build();
+                to_bitField0_ |= 0x00000001;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance()) return this;
+            if (other.hasInteractableNpc()) {
+                mergeInteractableNpc(other.getInteractableNpc());
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            input.readMessage(
+                                    internalGetInteractableNpcFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 可交互的 NPC 列表
+         * </pre>
+         *
+         * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+         *
+         * @return Whether the interactableNpc field is set.
+         */
+        public boolean hasInteractableNpc() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <pre>
+         * 可交互的 NPC 列表
+         * </pre>
+         *
+         * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+         *
+         * @return The interactableNpc.
+         */
+        public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc getInteractableNpc() {
+            if (interactableNpcBuilder_ == null) {
+                return interactableNpc_ == null ? icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance() : interactableNpc_;
+            } else {
+                return interactableNpcBuilder_.getMessage();
+            }
+        }
+
+        /**
+         * <pre>
+         * 可交互的 NPC 列表
+         * </pre>
+         *
+         * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+         */
+        public Builder setInteractableNpc(icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc value) {
+            if (interactableNpcBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                interactableNpc_ = value;
+            } else {
+                interactableNpcBuilder_.setMessage(value);
+            }
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 可交互的 NPC 列表
+         * </pre>
+         *
+         * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+         */
+        public Builder setInteractableNpc(
+                icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder builderForValue) {
+            if (interactableNpcBuilder_ == null) {
+                interactableNpc_ = builderForValue.build();
+            } else {
+                interactableNpcBuilder_.setMessage(builderForValue.build());
+            }
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 可交互的 NPC 列表
+         * </pre>
+         *
+         * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+         */
+        public Builder mergeInteractableNpc(icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc value) {
+            if (interactableNpcBuilder_ == null) {
+                if (((bitField0_ & 0x00000001) != 0) &&
+                        interactableNpc_ != null &&
+                        interactableNpc_ != icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance()) {
+                    getInteractableNpcBuilder().mergeFrom(value);
+                } else {
+                    interactableNpc_ = value;
+                }
+            } else {
+                interactableNpcBuilder_.mergeFrom(value);
+            }
+            if (interactableNpc_ != null) {
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 可交互的 NPC 列表
+         * </pre>
+         *
+         * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+         */
+        public Builder clearInteractableNpc() {
+            bitField0_ = (bitField0_ & ~0x00000001);
+            interactableNpc_ = null;
+            if (interactableNpcBuilder_ != null) {
+                interactableNpcBuilder_.dispose();
+                interactableNpcBuilder_ = null;
+            }
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 可交互的 NPC 列表
+         * </pre>
+         *
+         * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder getInteractableNpcBuilder() {
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return internalGetInteractableNpcFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <pre>
+         * 可交互的 NPC 列表
+         * </pre>
+         *
+         * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder getInteractableNpcOrBuilder() {
+            if (interactableNpcBuilder_ != null) {
+                return interactableNpcBuilder_.getMessageOrBuilder();
+            } else {
+                return interactableNpc_ == null ?
+                        icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.getDefaultInstance() : interactableNpc_;
+            }
+        }
+
+        /**
+         * <pre>
+         * 可交互的 NPC 列表
+         * </pre>
+         *
+         * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder>
         internalGetInteractableNpcFieldBuilder() {
-      if (interactableNpcBuilder_ == null) {
-        interactableNpcBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder>(
-                getInteractableNpc(),
-                getParentForChildren(),
-                isClean());
-        interactableNpc_ = null;
-      }
-      return interactableNpcBuilder_;
+            if (interactableNpcBuilder_ == null) {
+                interactableNpcBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc.Builder, icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder>(
+                        getInteractableNpc(),
+                        getParentForChildren(),
+                        isClean());
+                interactableNpc_ = null;
+            }
+            return interactableNpcBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.InteractableNpcResp)
     }
-
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.InteractableNpcResp)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.InteractableNpcResp)
-  private static final icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<InteractableNpcResp>
-      PARSER = new com.google.protobuf.AbstractParser<InteractableNpcResp>() {
-    @java.lang.Override
-    public InteractableNpcResp parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
-    }
-  };
-
-  public static com.google.protobuf.Parser<InteractableNpcResp> parser() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Parser<InteractableNpcResp> getParserForType() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
 
 }
 

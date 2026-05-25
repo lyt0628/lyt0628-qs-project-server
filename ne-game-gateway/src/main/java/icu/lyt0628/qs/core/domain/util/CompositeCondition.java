@@ -5,7 +5,7 @@ import reactor.core.publisher.Mono;
 
 import java.util.List;
 
-public class CompositeCondition implements Condition{
+public class CompositeCondition implements Condition {
     private final LogicOp op;
     private final List<Condition> conditions;
 
@@ -17,22 +17,22 @@ public class CompositeCondition implements Condition{
     @Override
     public Mono<Boolean> isSatisfied(ConditionContext context) {
 
-        return Flux.fromIterable(conditions).flatMap(cond->cond.isSatisfied(context))
+        return Flux.fromIterable(conditions).flatMap(cond -> cond.isSatisfied(context))
                 .collectList()
-                .map(bs->{
-                     switch (op) {
+                .map(bs -> {
+                    switch (op) {
                         case LogicOp.AND -> {
-                             return bs.stream().allMatch(b->b);
-                         }
-                         case OR -> {
-                             return bs.stream().anyMatch(b->b);
-                         }
-                         case NOT -> {
-                             return bs.stream().noneMatch(b->b);
-                         }
-                         case null, default -> {
-                             return false;
-                         }
+                            return bs.stream().allMatch(b -> b);
+                        }
+                        case OR -> {
+                            return bs.stream().anyMatch(b -> b);
+                        }
+                        case NOT -> {
+                            return bs.stream().noneMatch(b -> b);
+                        }
+                        case null, default -> {
+                            return false;
+                        }
                     }
                 });
     }

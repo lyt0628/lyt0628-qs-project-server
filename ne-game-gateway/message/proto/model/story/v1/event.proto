@@ -2,7 +2,7 @@
 
 package proto.model.story.v1;
 
-message Event{
+message Event {
     required string id = 1; // 事件id
 }
 

@@ -12,4 +12,5 @@ public record QuestObjective(
         String targetId,
         List<String> targetIds,
         int targetCount
-) {}
+) {
+}

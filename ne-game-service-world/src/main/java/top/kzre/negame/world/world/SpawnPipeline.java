@@ -33,31 +33,41 @@ public class SpawnPipeline {
         filteredSource.addSpawnSource(innerLayer);
     }
 
-    /** 添加待生成玩家 */
+    /**
+     * 添加待生成玩家
+     */
     public void addPendingPlayer(String playerId) {
         log.info("SpawnPipeline.addPendingPlayer: playerId={}", playerId);
 
         playerSpawnSource.addPendingPlayer(playerId);
     }
 
-    /** 通知实体死亡 */
+    /**
+     * 通知实体死亡
+     */
     public void onEntityDeath(String entityId) {
         log.info("SpawnPipeline.onEntityDeath: entityId={}", entityId);
 
         filteredSource.addDeadEntityId(entityId);
     }
 
-    /** 获取顶层生成源（供 EntitySpawnManager 使用） */
+    /**
+     * 获取顶层生成源（供 EntitySpawnManager 使用）
+     */
     public SpawnSource getTopSource() {
         return filteredSource;
     }
 
-    /** 重置所有生成源及死亡列表 */
+    /**
+     * 重置所有生成源及死亡列表
+     */
     public void reset() {
         filteredSource.reset();
     }
 
-    /** 动态添加基础生成源 */
+    /**
+     * 动态添加基础生成源
+     */
     public void addBaseSource(SpawnSource source) {
         innerLayer.register(source);
     }

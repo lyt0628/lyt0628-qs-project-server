@@ -8,7 +8,7 @@ import reactor.core.publisher.Mono;
 import top.kzre.neframework.engine.GameObject;
 
 @Service
-public class GenericCharacterServiceImpl implements GenericCharacterService{
+public class GenericCharacterServiceImpl implements GenericCharacterService {
     private final GenericCharacterRepo genericCharacterRepo;
 
     public GenericCharacterServiceImpl(GenericCharacterRepo genericCharacterRepo) {
@@ -28,7 +28,7 @@ public class GenericCharacterServiceImpl implements GenericCharacterService{
 
     @Override
     public Weapon getWeapon(GameObject go) {
-        if(!isGenericCharacter(go)){
+        if (!isGenericCharacter(go)) {
             return null;
         }
         icu.lyt0628.qs.core.domain.character.generic.GenericCharacter character = go.requireComponent(icu.lyt0628.qs.core.domain.character.generic.GenericCharacter.class);

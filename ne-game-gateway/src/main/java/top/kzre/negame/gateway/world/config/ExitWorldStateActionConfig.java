@@ -30,7 +30,7 @@ public class ExitWorldStateActionConfig {
     @Bean(StateMachineActionQualifiers.EXIT_WORLD_STATE_ACTION)
     public Function<StateContext<ClientState, ClientEvent>, Mono<Void>> exitWorldAction() {
         return stateContext -> {
-            Entity client =  stateContext.getExtendedState()
+            Entity client = stateContext.getExtendedState()
                     .get(GameStateMachineExtendedStateKeys.CLIENT, Entity.class);
             if (client == null) {
                 return Mono.empty();
@@ -48,11 +48,10 @@ public class ExitWorldStateActionConfig {
             // 2. 关闭推送流
             PushStream pushStream = holder.getWorldPushStream();
             if (pushStream != null) {
-                try
-                {
+                try {
                     pushStream.complete();
                     log.info("World push stream completed");
-                }catch (IllegalStateException ex){
+                } catch (IllegalStateException ex) {
                     // 客户端连接已经关闭，我们直接忽略这个异常， TODO 拆分出go网关后，我们就不必处理这个了
                     log.info("connection closed. ignore stream error.");
                 }

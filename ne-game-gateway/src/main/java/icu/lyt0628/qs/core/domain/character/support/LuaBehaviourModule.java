@@ -13,7 +13,7 @@ import top.kzre.negame.world.component.LuaEnvHolder;
 /**
  * Lua 实现的 行为模组
  */
-public class LuaBehaviourModule extends BehaviourModule{
+public class LuaBehaviourModule extends BehaviourModule {
 
     private final LuaValue action1;
     private final LuaValue action2;
@@ -57,33 +57,32 @@ public class LuaBehaviourModule extends BehaviourModule{
     }
 
 
-
     @Override
     public void onModuleUpdate() {
         super.onModuleUpdate();
         /// 执行Lua 脚本
-        if(updateModule != null){
+        if (updateModule != null) {
             updateModule.call(module);
         }
     }
 
     @Override
     protected void shutdownModule() {
-        if(shutdownModule != null){
+        if (shutdownModule != null) {
             shutdownModule.call(module);
         }
     }
 
     @Override
     public void action1() {
-        if(action1 != null){
-             action1.call(module);
+        if (action1 != null) {
+            action1.call(module);
         }
     }
 
     @Override
     public void action2() {
-        if(action2 != null){
+        if (action2 != null) {
             action2.call(module);
         }
 
@@ -91,7 +90,7 @@ public class LuaBehaviourModule extends BehaviourModule{
 
     @Override
     public void action3() {
-        if(action3 != null){
+        if (action3 != null) {
             action3.call(module);
         }
 
@@ -99,7 +98,7 @@ public class LuaBehaviourModule extends BehaviourModule{
 
     @Override
     public void action4() {
-        if(action4 != null){
+        if (action4 != null) {
             action4.call(module);
         }
 
@@ -107,7 +106,7 @@ public class LuaBehaviourModule extends BehaviourModule{
 
     @Override
     public void action5() {
-        if(action5 != null){
+        if (action5 != null) {
             action5.call(module);
         }
 
@@ -115,7 +114,7 @@ public class LuaBehaviourModule extends BehaviourModule{
 
     @Override
     public void action6() {
-        if(action6 != null){
+        if (action6 != null) {
             action6.call(module);
         }
     }

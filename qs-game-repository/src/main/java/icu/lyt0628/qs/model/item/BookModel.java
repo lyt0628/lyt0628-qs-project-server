@@ -7,5 +7,5 @@ import org.springframework.data.mongodb.core.mapping.Document;
 @EqualsAndHashCode(callSuper = true)
 @Data
 @Document
-public class BookModel extends ItemModel{
+public class BookModel extends ItemModel {
 }

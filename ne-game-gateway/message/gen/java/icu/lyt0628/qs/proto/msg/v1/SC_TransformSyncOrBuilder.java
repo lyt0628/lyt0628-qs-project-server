@@ -7,168 +7,194 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface SC_TransformSyncOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.SC_TransformSync)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.SC_TransformSync)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entityId = 1 [json_name = "entityId"];</code>
-   * @return Whether the entityId field is set.
-   */
-  boolean hasEntityId();
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entityId = 1 [json_name = "entityId"];</code>
-   * @return The entityId.
-   */
-  java.lang.String getEntityId();
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entityId = 1 [json_name = "entityId"];</code>
-   * @return The bytes for entityId.
-   */
-  com.google.protobuf.ByteString
-      getEntityIdBytes();
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entityId = 1 [json_name = "entityId"];</code>
+     *
+     * @return Whether the entityId field is set.
+     */
+    boolean hasEntityId();
 
-  /**
-   * <pre>
-   * 位置X
-   * </pre>
-   *
-   * <code>optional float posX = 10 [json_name = "posX"];</code>
-   * @return Whether the posX field is set.
-   */
-  boolean hasPosX();
-  /**
-   * <pre>
-   * 位置X
-   * </pre>
-   *
-   * <code>optional float posX = 10 [json_name = "posX"];</code>
-   * @return The posX.
-   */
-  float getPosX();
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entityId = 1 [json_name = "entityId"];</code>
+     *
+     * @return The entityId.
+     */
+    java.lang.String getEntityId();
 
-  /**
-   * <pre>
-   * 位置Y
-   * </pre>
-   *
-   * <code>optional float posY = 11 [json_name = "posY"];</code>
-   * @return Whether the posY field is set.
-   */
-  boolean hasPosY();
-  /**
-   * <pre>
-   * 位置Y
-   * </pre>
-   *
-   * <code>optional float posY = 11 [json_name = "posY"];</code>
-   * @return The posY.
-   */
-  float getPosY();
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entityId = 1 [json_name = "entityId"];</code>
+     *
+     * @return The bytes for entityId.
+     */
+    com.google.protobuf.ByteString
+    getEntityIdBytes();
 
-  /**
-   * <pre>
-   * 位置Z
-   * </pre>
-   *
-   * <code>optional float posZ = 12 [json_name = "posZ"];</code>
-   * @return Whether the posZ field is set.
-   */
-  boolean hasPosZ();
-  /**
-   * <pre>
-   * 位置Z
-   * </pre>
-   *
-   * <code>optional float posZ = 12 [json_name = "posZ"];</code>
-   * @return The posZ.
-   */
-  float getPosZ();
+    /**
+     * <pre>
+     * 位置X
+     * </pre>
+     *
+     * <code>optional float posX = 10 [json_name = "posX"];</code>
+     *
+     * @return Whether the posX field is set.
+     */
+    boolean hasPosX();
 
-  /**
-   * <pre>
-   * 旋转还是直接使用 四元数吧，避免万向锁和精度损失
-   * </pre>
-   *
-   * <code>optional float rotX = 20 [json_name = "rotX"];</code>
-   * @return Whether the rotX field is set.
-   */
-  boolean hasRotX();
-  /**
-   * <pre>
-   * 旋转还是直接使用 四元数吧，避免万向锁和精度损失
-   * </pre>
-   *
-   * <code>optional float rotX = 20 [json_name = "rotX"];</code>
-   * @return The rotX.
-   */
-  float getRotX();
+    /**
+     * <pre>
+     * 位置X
+     * </pre>
+     *
+     * <code>optional float posX = 10 [json_name = "posX"];</code>
+     *
+     * @return The posX.
+     */
+    float getPosX();
 
-  /**
-   * <pre>
-   * 旋转Y
-   * </pre>
-   *
-   * <code>optional float rotY = 21 [json_name = "rotY"];</code>
-   * @return Whether the rotY field is set.
-   */
-  boolean hasRotY();
-  /**
-   * <pre>
-   * 旋转Y
-   * </pre>
-   *
-   * <code>optional float rotY = 21 [json_name = "rotY"];</code>
-   * @return The rotY.
-   */
-  float getRotY();
+    /**
+     * <pre>
+     * 位置Y
+     * </pre>
+     *
+     * <code>optional float posY = 11 [json_name = "posY"];</code>
+     *
+     * @return Whether the posY field is set.
+     */
+    boolean hasPosY();
 
-  /**
-   * <pre>
-   * 旋转Z
-   * </pre>
-   *
-   * <code>optional float rotZ = 22 [json_name = "rotZ"];</code>
-   * @return Whether the rotZ field is set.
-   */
-  boolean hasRotZ();
-  /**
-   * <pre>
-   * 旋转Z
-   * </pre>
-   *
-   * <code>optional float rotZ = 22 [json_name = "rotZ"];</code>
-   * @return The rotZ.
-   */
-  float getRotZ();
+    /**
+     * <pre>
+     * 位置Y
+     * </pre>
+     *
+     * <code>optional float posY = 11 [json_name = "posY"];</code>
+     *
+     * @return The posY.
+     */
+    float getPosY();
 
-  /**
-   * <pre>
-   * 旋转W
-   * </pre>
-   *
-   * <code>optional float rotW = 23 [json_name = "rotW"];</code>
-   * @return Whether the rotW field is set.
-   */
-  boolean hasRotW();
-  /**
-   * <pre>
-   * 旋转W
-   * </pre>
-   *
-   * <code>optional float rotW = 23 [json_name = "rotW"];</code>
-   * @return The rotW.
-   */
-  float getRotW();
+    /**
+     * <pre>
+     * 位置Z
+     * </pre>
+     *
+     * <code>optional float posZ = 12 [json_name = "posZ"];</code>
+     *
+     * @return Whether the posZ field is set.
+     */
+    boolean hasPosZ();
+
+    /**
+     * <pre>
+     * 位置Z
+     * </pre>
+     *
+     * <code>optional float posZ = 12 [json_name = "posZ"];</code>
+     *
+     * @return The posZ.
+     */
+    float getPosZ();
+
+    /**
+     * <pre>
+     * 旋转还是直接使用 四元数吧，避免万向锁和精度损失
+     * </pre>
+     *
+     * <code>optional float rotX = 20 [json_name = "rotX"];</code>
+     *
+     * @return Whether the rotX field is set.
+     */
+    boolean hasRotX();
+
+    /**
+     * <pre>
+     * 旋转还是直接使用 四元数吧，避免万向锁和精度损失
+     * </pre>
+     *
+     * <code>optional float rotX = 20 [json_name = "rotX"];</code>
+     *
+     * @return The rotX.
+     */
+    float getRotX();
+
+    /**
+     * <pre>
+     * 旋转Y
+     * </pre>
+     *
+     * <code>optional float rotY = 21 [json_name = "rotY"];</code>
+     *
+     * @return Whether the rotY field is set.
+     */
+    boolean hasRotY();
+
+    /**
+     * <pre>
+     * 旋转Y
+     * </pre>
+     *
+     * <code>optional float rotY = 21 [json_name = "rotY"];</code>
+     *
+     * @return The rotY.
+     */
+    float getRotY();
+
+    /**
+     * <pre>
+     * 旋转Z
+     * </pre>
+     *
+     * <code>optional float rotZ = 22 [json_name = "rotZ"];</code>
+     *
+     * @return Whether the rotZ field is set.
+     */
+    boolean hasRotZ();
+
+    /**
+     * <pre>
+     * 旋转Z
+     * </pre>
+     *
+     * <code>optional float rotZ = 22 [json_name = "rotZ"];</code>
+     *
+     * @return The rotZ.
+     */
+    float getRotZ();
+
+    /**
+     * <pre>
+     * 旋转W
+     * </pre>
+     *
+     * <code>optional float rotW = 23 [json_name = "rotW"];</code>
+     *
+     * @return Whether the rotW field is set.
+     */
+    boolean hasRotW();
+
+    /**
+     * <pre>
+     * 旋转W
+     * </pre>
+     *
+     * <code>optional float rotW = 23 [json_name = "rotW"];</code>
+     *
+     * @return The rotW.
+     */
+    float getRotW();
 }

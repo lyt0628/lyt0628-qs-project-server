@@ -23,16 +23,16 @@ public final class Pair<S, T> {
         return new Pair<S, T>(first, second);
     }
 
+    public static <S, T> Collector<org.springframework.data.util.Pair<S, T>, ?, Map<S, T>> toMap() {
+        return Collectors.toMap(org.springframework.data.util.Pair::getFirst, org.springframework.data.util.Pair::getSecond);
+    }
+
     public S getFirst() {
         return this.first;
     }
 
     public T getSecond() {
         return this.second;
-    }
-
-    public static <S, T> Collector<org.springframework.data.util.Pair<S, T>, ?, Map<S, T>> toMap() {
-        return Collectors.toMap(org.springframework.data.util.Pair::getFirst, org.springframework.data.util.Pair::getSecond);
     }
 
     public boolean equals(@Nullable Object o) {

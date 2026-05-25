@@ -10,12 +10,12 @@ import lombok.EqualsAndHashCode;
 @EqualsAndHashCode(callSuper = true)
 @Data
 @AllArgsConstructor
-public class InstantiationPerformance extends Performance{
+public class InstantiationPerformance extends Performance {
     /**
      * VFX 和其他不一样，配置本身和表演是强耦合的
      * 并不是引用其他资源，自己就是完整配置
      * 因此所有数据存在文档中
-     *
+     * <p>
      * 预制体的资源路径
      */
     private String prefab;
@@ -27,7 +27,7 @@ public class InstantiationPerformance extends Performance{
     private boolean instantiateInWorld;
     private boolean initEnable;
 
-    public InstantiationPerformance(){
+    public InstantiationPerformance() {
         pos = Vector3.zero;
         rot = Quaternion.identity;
     }

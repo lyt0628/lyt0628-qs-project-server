@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class TextPerformance extends Performance{
+public class TextPerformance extends Performance {
     private String text;
 
     @Override

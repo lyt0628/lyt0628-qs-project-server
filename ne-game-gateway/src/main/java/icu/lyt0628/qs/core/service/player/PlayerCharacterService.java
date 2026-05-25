@@ -8,6 +8,8 @@ import reactor.core.publisher.Mono;
  */
 public interface PlayerCharacterService {
     Mono<PlayerCharacter> getPlayerCharacter(String playerId, String characterId);
+
     Mono<PlayerCharacter> getOrCreatePlayerCharacter(String playerId, String characterId);
+
     Mono<PlayerCharacter> createPlayerCharacter(String playerId, String characterId);
 }

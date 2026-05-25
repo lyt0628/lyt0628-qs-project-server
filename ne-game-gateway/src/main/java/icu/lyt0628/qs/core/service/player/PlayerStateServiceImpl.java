@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
 
 @Component
-public class PlayerStateServiceImpl implements PlayerStateService{
+public class PlayerStateServiceImpl implements PlayerStateService {
     private final PlayerStateRepo playerStateRepo;
 
     public PlayerStateServiceImpl(PlayerStateRepo playerStateRepo) {

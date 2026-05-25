@@ -5,16 +5,17 @@ import icu.lyt0628.negame.core.combat.CombatData;
 import java.util.LinkedList;
 import java.util.List;
 
-public class CompositeCombatListener implements CombaterListener{
+public class CompositeCombatListener implements CombaterListener {
     private final List<CombaterListener> listeners = new LinkedList<>();
-    public void register(CombaterListener listener){
-        if(listener != null){
+
+    public void register(CombaterListener listener) {
+        if (listener != null) {
             listeners.add(listener);
         }
     }
 
-    public void unregister(CombaterListener listener){
-        if(listener !=null){
+    public void unregister(CombaterListener listener) {
+        if (listener != null) {
             listeners.remove(listener);
         }
     }

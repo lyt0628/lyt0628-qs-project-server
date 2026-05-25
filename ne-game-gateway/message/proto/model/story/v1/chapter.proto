@@ -1,7 +1,5 @@
-
-
 package proto.model.story.v1;
 
-message Chapter{
+message Chapter {
     optional string id = 1; // 事件i
 }

@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
 
 @Component
-public class StoryPointFactoryImpl implements StoryPointFactory{
+public class StoryPointFactoryImpl implements StoryPointFactory {
     // 无状态的故事点，直接获取单例
 //    private final DefaultStoryPoint defaultStoryPoint = new DefaultStoryPoint();
 //    private final PerformanceStoryPoint performanceStoryPoint = new PerformanceStoryPoint();
@@ -23,14 +23,15 @@ public class StoryPointFactoryImpl implements StoryPointFactory{
     public Mono<StoryPoint> getStoryPoint(String storyPointId) {
         return storyPointService.getById(storyPointId)
                 .map(storyPoint -> {
-                    switch (storyPoint){
-                        case UntilPositionStoryPoint untilPositionStoryPoint->{
+                    switch (storyPoint) {
+                        case UntilPositionStoryPoint untilPositionStoryPoint -> {
                             return new icu.lyt0628.qs.core.domain.story.UntilPositionStoryPoint(storyPoint.getInitTransforms(), storyPoint.getFinalTransforms(), storyPoint.getControlEntities(),
                                     ModelUtils.convert(untilPositionStoryPoint.getPos()), untilPositionStoryPoint.getDistance());
                         }
                         default -> {
                             return new DefaultStoryPoint(storyPoint.getInitTransforms(), storyPoint.getFinalTransforms(), storyPoint.getControlEntities());
-                        }}
+                        }
+                    }
                 });
     }
 }

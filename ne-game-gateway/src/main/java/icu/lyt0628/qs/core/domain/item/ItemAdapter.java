@@ -8,13 +8,13 @@ import lombok.Data;
  * 服务器更要缓存享元了，
  */
 @Data
-public abstract class ItemAdapter implements Item{
-    public ItemAdapter(String id, String classId, String description){
+public abstract class ItemAdapter implements Item {
+    private final String id;
+    private final String classId;
+    private final String description;
+    public ItemAdapter(String id, String classId, String description) {
         this.id = id;
         this.classId = classId;
         this.description = description;
     }
-    private final String id;
-    private final String classId;
-    private final String description;
 }

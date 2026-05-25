@@ -235,9 +235,9 @@ public class Terrain extends ObjectBehaviourBase {
 
         for (int z = 0; z < usedResolution - 1; z++) {
             for (int x = 0; x < usedResolution - 1; x++) {
-                int topLeft     = z * usedResolution + x;
-                int topRight    = topLeft + 1;
-                int bottomLeft  = (z + 1) * usedResolution + x;
+                int topLeft = z * usedResolution + x;
+                int topRight = topLeft + 1;
+                int bottomLeft = (z + 1) * usedResolution + x;
                 int bottomRight = bottomLeft + 1;
 
                 if (holes == null) {

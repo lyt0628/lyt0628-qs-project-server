@@ -11,7 +11,7 @@ import lombok.ToString;
 @EqualsAndHashCode(callSuper = true)
 @Data
 @ToString(callSuper = true)
-public class UntilPositionStoryPoint extends StoryPoint{
+public class UntilPositionStoryPoint extends StoryPoint {
     private Vector3 pos;
     private float distance;
 

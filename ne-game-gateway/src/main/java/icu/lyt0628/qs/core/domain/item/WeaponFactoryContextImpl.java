@@ -10,7 +10,7 @@ import top.kzre.neframework.engine.GameObject;
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
-public class WeaponFactoryContextImpl implements WeaponFactoryContext{
+public class WeaponFactoryContextImpl implements WeaponFactoryContext {
     private String id;
     private int level;
     private int exp;

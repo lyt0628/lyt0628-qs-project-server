@@ -10,7 +10,7 @@ import top.kzre.neframework.engine.GameObject;
  * 用简单模组方式实现的武器
  */
 @Component
-public class SimpleModuleWeaponFactory implements WeaponFactory{
+public class SimpleModuleWeaponFactory implements WeaponFactory {
     @Override
     public Weapon getWeapon(WeaponFactoryContext context) {
         GameObject go = context.getGameObject();
@@ -21,7 +21,7 @@ public class SimpleModuleWeaponFactory implements WeaponFactory{
         int exp = context.getExp();
 
         var m = context.getModel();
-        WeaponLevel l = m.getLevels().get(level-1);
+        WeaponLevel l = m.getLevels().get(level - 1);
         var model = new WeaponModel(m.getClassId(), m.getType(),
                 l.getAttackPower(), l.getAttackPercent(),
                 l.getMagicPower(), l.getMagicPercent(),

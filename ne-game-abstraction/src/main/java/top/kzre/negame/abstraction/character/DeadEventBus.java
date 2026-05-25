@@ -6,5 +6,6 @@ import top.kzre.negame.abstraction.character.event.DeadEvent;
 
 public interface DeadEventBus {
     Flux<ContextEvent<DeadEvent>> deadEvents();
+
     void push(ContextEvent<DeadEvent> event);
 }

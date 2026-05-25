@@ -7,66 +7,76 @@ package icu.lyt0628.qs.proto.model.character.v1;
 
 @com.google.protobuf.Generated
 public interface UseSkillCommandOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.character.v1.UseSkillCommand)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.character.v1.UseSkillCommand)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 使用武器技能阶段
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.UseWeaponSkillStage use_weapon_skill_stage = 10 [json_name = "useWeaponSkillStage"];</code>
-   * @return Whether the useWeaponSkillStage field is set.
-   */
-  boolean hasUseWeaponSkillStage();
-  /**
-   * <pre>
-   * 使用武器技能阶段
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.UseWeaponSkillStage use_weapon_skill_stage = 10 [json_name = "useWeaponSkillStage"];</code>
-   * @return The useWeaponSkillStage.
-   */
-  icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStage getUseWeaponSkillStage();
+    /**
+     * <pre>
+     * 使用武器技能阶段
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.UseWeaponSkillStage use_weapon_skill_stage = 10 [json_name = "useWeaponSkillStage"];</code>
+     *
+     * @return Whether the useWeaponSkillStage field is set.
+     */
+    boolean hasUseWeaponSkillStage();
 
-  /**
-   * <pre>
-   * 使用对象的实体id
-   * </pre>
-   *
-   * <code>repeated string target_id = 20 [json_name = "targetId"];</code>
-   * @return A list containing the targetId.
-   */
-  java.util.List<java.lang.String>
-      getTargetIdList();
-  /**
-   * <pre>
-   * 使用对象的实体id
-   * </pre>
-   *
-   * <code>repeated string target_id = 20 [json_name = "targetId"];</code>
-   * @return The count of targetId.
-   */
-  int getTargetIdCount();
-  /**
-   * <pre>
-   * 使用对象的实体id
-   * </pre>
-   *
-   * <code>repeated string target_id = 20 [json_name = "targetId"];</code>
-   * @param index The index of the element to return.
-   * @return The targetId at the given index.
-   */
-  java.lang.String getTargetId(int index);
-  /**
-   * <pre>
-   * 使用对象的实体id
-   * </pre>
-   *
-   * <code>repeated string target_id = 20 [json_name = "targetId"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the targetId at the given index.
-   */
-  com.google.protobuf.ByteString
-      getTargetIdBytes(int index);
+    /**
+     * <pre>
+     * 使用武器技能阶段
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.UseWeaponSkillStage use_weapon_skill_stage = 10 [json_name = "useWeaponSkillStage"];</code>
+     *
+     * @return The useWeaponSkillStage.
+     */
+    icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStage getUseWeaponSkillStage();
+
+    /**
+     * <pre>
+     * 使用对象的实体id
+     * </pre>
+     *
+     * <code>repeated string target_id = 20 [json_name = "targetId"];</code>
+     *
+     * @return A list containing the targetId.
+     */
+    java.util.List<java.lang.String>
+    getTargetIdList();
+
+    /**
+     * <pre>
+     * 使用对象的实体id
+     * </pre>
+     *
+     * <code>repeated string target_id = 20 [json_name = "targetId"];</code>
+     *
+     * @return The count of targetId.
+     */
+    int getTargetIdCount();
+
+    /**
+     * <pre>
+     * 使用对象的实体id
+     * </pre>
+     *
+     * <code>repeated string target_id = 20 [json_name = "targetId"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The targetId at the given index.
+     */
+    java.lang.String getTargetId(int index);
+
+    /**
+     * <pre>
+     * 使用对象的实体id
+     * </pre>
+     *
+     * <code>repeated string target_id = 20 [json_name = "targetId"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the targetId at the given index.
+     */
+    com.google.protobuf.ByteString
+    getTargetIdBytes(int index);
 }

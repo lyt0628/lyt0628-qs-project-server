@@ -1,4 +1,3 @@
-
 package proto.model.ui.item.v1;
 
 message UiProp {

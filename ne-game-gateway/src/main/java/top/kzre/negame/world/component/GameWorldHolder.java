@@ -23,10 +23,9 @@ import java.util.concurrent.TimeUnit;
 @Component
 public class GameWorldHolder extends ComponentBase {
 
+    private final WorldManager worldManager;
     @Getter
     private GameWorld world;
-    private final WorldManager worldManager;
-
     private ScheduledExecutorService worldExecutor;
     private ScheduledFuture<?> updateFuture;
 

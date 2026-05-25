@@ -9,1584 +9,1731 @@ package icu.lyt0628.qs.proto.model.ui.item.v1;
  * <pre>
  * &#47; 最简略的物品信息，用于展示货架的格子
  * </pre>
- *
+ * <p>
  * Protobuf type {@code proto.model.ui.item.v1.UiItem}
  */
 @com.google.protobuf.Generated
 public final class UiItem extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.model.ui.item.v1.UiItem)
-    UiItemOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "UiItem");
-  }
-  // Use UiItem.newBuilder() to construct.
-  private UiItem(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private UiItem() {
-    name_ = "";
-    description_ = "";
-    image_ = "";
-    type_ = 0;
-    id_ = "";
-    classId_ = "";
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.model.ui.item.v1.UiItem)
+        UiItemOrBuilder {
+    public static final int NAME_FIELD_NUMBER = 1;
+    public static final int DESCRIPTION_FIELD_NUMBER = 10;
+    public static final int IMAGE_FIELD_NUMBER = 20;
+    public static final int TYPE_FIELD_NUMBER = 30;
+    public static final int COUNT_FIELD_NUMBER = 40;
+    public static final int ID_FIELD_NUMBER = 50;
+    public static final int CLASSID_FIELD_NUMBER = 60;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.model.ui.item.v1.UiItem)
+    private static final icu.lyt0628.qs.proto.model.ui.item.v1.UiItem DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<UiItem>
+            PARSER = new com.google.protobuf.AbstractParser<UiItem>() {
+        @java.lang.Override
+        public UiItem parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_descriptor;
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "UiItem");
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_descriptor;
-  }
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.ui.item.v1.UiItem();
+    }
 
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.class, icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.Builder.class);
-  }
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object description_ = "";
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object image_ = "";
+    private int type_ = 0;
+    private int count_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object id_ = "";
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object classId_ = "";
+    private byte memoizedIsInitialized = -1;
 
-  private int bitField0_;
-  public static final int NAME_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object name_ = "";
-  /**
-   * <pre>
-   * 物品名称，现在先当成是完整文本，后面在去查翻译表
-   * </pre>
-   *
-   * <code>optional string name = 1 [json_name = "name"];</code>
-   * @return Whether the name field is set.
-   */
-  @java.lang.Override
-  public boolean hasName() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <pre>
-   * 物品名称，现在先当成是完整文本，后面在去查翻译表
-   * </pre>
-   *
-   * <code>optional string name = 1 [json_name = "name"];</code>
-   * @return The name.
-   */
-  @java.lang.Override
-  public java.lang.String getName() {
-    java.lang.Object ref = name_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        name_ = s;
-      }
-      return s;
+    // Use UiItem.newBuilder() to construct.
+    private UiItem(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-  }
-  /**
-   * <pre>
-   * 物品名称，现在先当成是完整文本，后面在去查翻译表
-   * </pre>
-   *
-   * <code>optional string name = 1 [json_name = "name"];</code>
-   * @return The bytes for name.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getNameBytes() {
-    java.lang.Object ref = name_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      name_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
 
-  public static final int DESCRIPTION_FIELD_NUMBER = 10;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object description_ = "";
-  /**
-   * <pre>
-   * 物品描述
-   * </pre>
-   *
-   * <code>optional string description = 10 [json_name = "description"];</code>
-   * @return Whether the description field is set.
-   */
-  @java.lang.Override
-  public boolean hasDescription() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <pre>
-   * 物品描述
-   * </pre>
-   *
-   * <code>optional string description = 10 [json_name = "description"];</code>
-   * @return The description.
-   */
-  @java.lang.Override
-  public java.lang.String getDescription() {
-    java.lang.Object ref = description_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        description_ = s;
-      }
-      return s;
+    private UiItem() {
+        name_ = "";
+        description_ = "";
+        image_ = "";
+        type_ = 0;
+        id_ = "";
+        classId_ = "";
     }
-  }
-  /**
-   * <pre>
-   * 物品描述
-   * </pre>
-   *
-   * <code>optional string description = 10 [json_name = "description"];</code>
-   * @return The bytes for description.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getDescriptionBytes() {
-    java.lang.Object ref = description_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      description_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
 
-  public static final int IMAGE_FIELD_NUMBER = 20;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object image_ = "";
-  /**
-   * <pre>
-   * 物品图片路径
-   * </pre>
-   *
-   * <code>optional string image = 20 [json_name = "image"];</code>
-   * @return Whether the image field is set.
-   */
-  @java.lang.Override
-  public boolean hasImage() {
-    return ((bitField0_ & 0x00000004) != 0);
-  }
-  /**
-   * <pre>
-   * 物品图片路径
-   * </pre>
-   *
-   * <code>optional string image = 20 [json_name = "image"];</code>
-   * @return The image.
-   */
-  @java.lang.Override
-  public java.lang.String getImage() {
-    java.lang.Object ref = image_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        image_ = s;
-      }
-      return s;
-    }
-  }
-  /**
-   * <pre>
-   * 物品图片路径
-   * </pre>
-   *
-   * <code>optional string image = 20 [json_name = "image"];</code>
-   * @return The bytes for image.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getImageBytes() {
-    java.lang.Object ref = image_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      image_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
-
-  public static final int TYPE_FIELD_NUMBER = 30;
-  private int type_ = 0;
-  /**
-   * <pre>
-   * 物品类型
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
-   * @return Whether the type field is set.
-   */
-  @java.lang.Override public boolean hasType() {
-    return ((bitField0_ & 0x00000008) != 0);
-  }
-  /**
-   * <pre>
-   * 物品类型
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
-   * @return The type.
-   */
-  @java.lang.Override public icu.lyt0628.qs.proto.model.item.v1.ItemType getType() {
-    icu.lyt0628.qs.proto.model.item.v1.ItemType result = icu.lyt0628.qs.proto.model.item.v1.ItemType.forNumber(type_);
-    return result == null ? icu.lyt0628.qs.proto.model.item.v1.ItemType.ITEM_TYPE_UNSPECIFIED : result;
-  }
-
-  public static final int COUNT_FIELD_NUMBER = 40;
-  private int count_ = 0;
-  /**
-   * <pre>
-   * 物品数量
-   * </pre>
-   *
-   * <code>optional int32 count = 40 [json_name = "count"];</code>
-   * @return Whether the count field is set.
-   */
-  @java.lang.Override
-  public boolean hasCount() {
-    return ((bitField0_ & 0x00000010) != 0);
-  }
-  /**
-   * <pre>
-   * 物品数量
-   * </pre>
-   *
-   * <code>optional int32 count = 40 [json_name = "count"];</code>
-   * @return The count.
-   */
-  @java.lang.Override
-  public int getCount() {
-    return count_;
-  }
-
-  public static final int ID_FIELD_NUMBER = 50;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object id_ = "";
-  /**
-   * <pre>
-   * 物品id，如果不是实例物体就等于classid
-   * </pre>
-   *
-   * <code>optional string id = 50 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  @java.lang.Override
-  public boolean hasId() {
-    return ((bitField0_ & 0x00000020) != 0);
-  }
-  /**
-   * <pre>
-   * 物品id，如果不是实例物体就等于classid
-   * </pre>
-   *
-   * <code>optional string id = 50 [json_name = "id"];</code>
-   * @return The id.
-   */
-  @java.lang.Override
-  public java.lang.String getId() {
-    java.lang.Object ref = id_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        id_ = s;
-      }
-      return s;
-    }
-  }
-  /**
-   * <pre>
-   * 物品id，如果不是实例物体就等于classid
-   * </pre>
-   *
-   * <code>optional string id = 50 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getIdBytes() {
-    java.lang.Object ref = id_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      id_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
-
-  public static final int CLASSID_FIELD_NUMBER = 60;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object classId_ = "";
-  /**
-   * <pre>
-   * 物品类型id
-   * </pre>
-   *
-   * <code>optional string classId = 60 [json_name = "classId"];</code>
-   * @return Whether the classId field is set.
-   */
-  @java.lang.Override
-  public boolean hasClassId() {
-    return ((bitField0_ & 0x00000040) != 0);
-  }
-  /**
-   * <pre>
-   * 物品类型id
-   * </pre>
-   *
-   * <code>optional string classId = 60 [json_name = "classId"];</code>
-   * @return The classId.
-   */
-  @java.lang.Override
-  public java.lang.String getClassId() {
-    java.lang.Object ref = classId_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        classId_ = s;
-      }
-      return s;
-    }
-  }
-  /**
-   * <pre>
-   * 物品类型id
-   * </pre>
-   *
-   * <code>optional string classId = 60 [json_name = "classId"];</code>
-   * @return The bytes for classId.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getClassIdBytes() {
-    java.lang.Object ref = classId_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      classId_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, name_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 10, description_);
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 20, image_);
-    }
-    if (((bitField0_ & 0x00000008) != 0)) {
-      output.writeEnum(30, type_);
-    }
-    if (((bitField0_ & 0x00000010) != 0)) {
-      output.writeInt32(40, count_);
-    }
-    if (((bitField0_ & 0x00000020) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 50, id_);
-    }
-    if (((bitField0_ & 0x00000040) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 60, classId_);
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(1, name_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(10, description_);
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(20, image_);
-    }
-    if (((bitField0_ & 0x00000008) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeEnumSize(30, type_);
-    }
-    if (((bitField0_ & 0x00000010) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeInt32Size(40, count_);
-    }
-    if (((bitField0_ & 0x00000020) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(50, id_);
-    }
-    if (((bitField0_ & 0x00000040) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(60, classId_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.model.ui.item.v1.UiItem)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.model.ui.item.v1.UiItem other = (icu.lyt0628.qs.proto.model.ui.item.v1.UiItem) obj;
-
-    if (hasName() != other.hasName()) return false;
-    if (hasName()) {
-      if (!getName()
-          .equals(other.getName())) return false;
-    }
-    if (hasDescription() != other.hasDescription()) return false;
-    if (hasDescription()) {
-      if (!getDescription()
-          .equals(other.getDescription())) return false;
-    }
-    if (hasImage() != other.hasImage()) return false;
-    if (hasImage()) {
-      if (!getImage()
-          .equals(other.getImage())) return false;
-    }
-    if (hasType() != other.hasType()) return false;
-    if (hasType()) {
-      if (type_ != other.type_) return false;
-    }
-    if (hasCount() != other.hasCount()) return false;
-    if (hasCount()) {
-      if (getCount()
-          != other.getCount()) return false;
-    }
-    if (hasId() != other.hasId()) return false;
-    if (hasId()) {
-      if (!getId()
-          .equals(other.getId())) return false;
-    }
-    if (hasClassId() != other.hasClassId()) return false;
-    if (hasClassId()) {
-      if (!getClassId()
-          .equals(other.getClassId())) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasName()) {
-      hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getName().hashCode();
-    }
-    if (hasDescription()) {
-      hash = (37 * hash) + DESCRIPTION_FIELD_NUMBER;
-      hash = (53 * hash) + getDescription().hashCode();
-    }
-    if (hasImage()) {
-      hash = (37 * hash) + IMAGE_FIELD_NUMBER;
-      hash = (53 * hash) + getImage().hashCode();
-    }
-    if (hasType()) {
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + type_;
-    }
-    if (hasCount()) {
-      hash = (37 * hash) + COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getCount();
-    }
-    if (hasId()) {
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId().hashCode();
-    }
-    if (hasClassId()) {
-      hash = (37 * hash) + CLASSID_FIELD_NUMBER;
-      hash = (53 * hash) + getClassId().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.model.ui.item.v1.UiItem prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * <pre>
-   * &#47; 最简略的物品信息，用于展示货架的格子
-   * </pre>
-   *
-   * Protobuf type {@code proto.model.ui.item.v1.UiItem}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.model.ui.item.v1.UiItem)
-      icu.lyt0628.qs.proto.model.ui.item.v1.UiItemOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.model.ui.item.v1.UiItem prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<UiItem> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.class, icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.class, icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      name_ = "";
-      description_ = "";
-      image_ = "";
-      type_ = 0;
-      count_ = 0;
-      id_ = "";
-      classId_ = "";
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.ui.item.v1.UiItem getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.ui.item.v1.UiItem build() {
-      icu.lyt0628.qs.proto.model.ui.item.v1.UiItem result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.ui.item.v1.UiItem buildPartial() {
-      icu.lyt0628.qs.proto.model.ui.item.v1.UiItem result = new icu.lyt0628.qs.proto.model.ui.item.v1.UiItem(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.model.ui.item.v1.UiItem result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.name_ = name_;
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.description_ = description_;
-        to_bitField0_ |= 0x00000002;
-      }
-      if (((from_bitField0_ & 0x00000004) != 0)) {
-        result.image_ = image_;
-        to_bitField0_ |= 0x00000004;
-      }
-      if (((from_bitField0_ & 0x00000008) != 0)) {
-        result.type_ = type_;
-        to_bitField0_ |= 0x00000008;
-      }
-      if (((from_bitField0_ & 0x00000010) != 0)) {
-        result.count_ = count_;
-        to_bitField0_ |= 0x00000010;
-      }
-      if (((from_bitField0_ & 0x00000020) != 0)) {
-        result.id_ = id_;
-        to_bitField0_ |= 0x00000020;
-      }
-      if (((from_bitField0_ & 0x00000040) != 0)) {
-        result.classId_ = classId_;
-        to_bitField0_ |= 0x00000040;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.model.ui.item.v1.UiItem) {
-        return mergeFrom((icu.lyt0628.qs.proto.model.ui.item.v1.UiItem)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.model.ui.item.v1.UiItem other) {
-      if (other == icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.getDefaultInstance()) return this;
-      if (other.hasName()) {
-        name_ = other.name_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      if (other.hasDescription()) {
-        description_ = other.description_;
-        bitField0_ |= 0x00000002;
-        onChanged();
-      }
-      if (other.hasImage()) {
-        image_ = other.image_;
-        bitField0_ |= 0x00000004;
-        onChanged();
-      }
-      if (other.hasType()) {
-        setType(other.getType());
-      }
-      if (other.hasCount()) {
-        setCount(other.getCount());
-      }
-      if (other.hasId()) {
-        id_ = other.id_;
-        bitField0_ |= 0x00000020;
-        onChanged();
-      }
-      if (other.hasClassId()) {
-        classId_ = other.classId_;
-        bitField0_ |= 0x00000040;
-        onChanged();
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              name_ = input.readBytes();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 82: {
-              description_ = input.readBytes();
-              bitField0_ |= 0x00000002;
-              break;
-            } // case 82
-            case 162: {
-              image_ = input.readBytes();
-              bitField0_ |= 0x00000004;
-              break;
-            } // case 162
-            case 240: {
-              int tmpRaw = input.readEnum();
-              icu.lyt0628.qs.proto.model.item.v1.ItemType tmpValue =
-                  icu.lyt0628.qs.proto.model.item.v1.ItemType.forNumber(tmpRaw);
-              if (tmpValue == null) {
-                mergeUnknownVarintField(30, tmpRaw);
-              } else {
-                type_ = tmpRaw;
-                bitField0_ |= 0x00000008;
-              }
-              break;
-            } // case 240
-            case 320: {
-              count_ = input.readInt32();
-              bitField0_ |= 0x00000010;
-              break;
-            } // case 320
-            case 402: {
-              id_ = input.readBytes();
-              bitField0_ |= 0x00000020;
-              break;
-            } // case 402
-            case 482: {
-              classId_ = input.readBytes();
-              bitField0_ |= 0x00000040;
-              break;
-            } // case 482
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object name_ = "";
     /**
      * <pre>
      * 物品名称，现在先当成是完整文本，后面在去查翻译表
      * </pre>
      *
      * <code>optional string name = 1 [json_name = "name"];</code>
+     *
      * @return Whether the name field is set.
      */
+    @java.lang.Override
     public boolean hasName() {
-      return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
     }
+
     /**
      * <pre>
      * 物品名称，现在先当成是完整文本，后面在去查翻译表
      * </pre>
      *
      * <code>optional string name = 1 [json_name = "name"];</code>
+     *
      * @return The name.
      */
+    @java.lang.Override
     public java.lang.String getName() {
-      java.lang.Object ref = name_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          name_ = s;
+        java.lang.Object ref = name_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                name_ = s;
+            }
+            return s;
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
     }
+
     /**
      * <pre>
      * 物品名称，现在先当成是完整文本，后面在去查翻译表
      * </pre>
      *
      * <code>optional string name = 1 [json_name = "name"];</code>
+     *
      * @return The bytes for name.
      */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getNameBytes() {
-      java.lang.Object ref = name_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        name_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 物品名称，现在先当成是完整文本，后面在去查翻译表
-     * </pre>
-     *
-     * <code>optional string name = 1 [json_name = "name"];</code>
-     * @param value The name to set.
-     * @return This builder for chaining.
-     */
-    public Builder setName(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      name_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品名称，现在先当成是完整文本，后面在去查翻译表
-     * </pre>
-     *
-     * <code>optional string name = 1 [json_name = "name"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearName() {
-      name_ = getDefaultInstance().getName();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品名称，现在先当成是完整文本，后面在去查翻译表
-     * </pre>
-     *
-     * <code>optional string name = 1 [json_name = "name"];</code>
-     * @param value The bytes for name to set.
-     * @return This builder for chaining.
-     */
-    public Builder setNameBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      name_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
+    getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            name_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
-    private java.lang.Object description_ = "";
     /**
      * <pre>
      * 物品描述
      * </pre>
      *
      * <code>optional string description = 10 [json_name = "description"];</code>
+     *
      * @return Whether the description field is set.
      */
+    @java.lang.Override
     public boolean hasDescription() {
-      return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
     }
+
     /**
      * <pre>
      * 物品描述
      * </pre>
      *
      * <code>optional string description = 10 [json_name = "description"];</code>
+     *
      * @return The description.
      */
+    @java.lang.Override
     public java.lang.String getDescription() {
-      java.lang.Object ref = description_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          description_ = s;
+        java.lang.Object ref = description_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                description_ = s;
+            }
+            return s;
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
     }
+
     /**
      * <pre>
      * 物品描述
      * </pre>
      *
      * <code>optional string description = 10 [json_name = "description"];</code>
+     *
      * @return The bytes for description.
      */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getDescriptionBytes() {
-      java.lang.Object ref = description_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        description_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 物品描述
-     * </pre>
-     *
-     * <code>optional string description = 10 [json_name = "description"];</code>
-     * @param value The description to set.
-     * @return This builder for chaining.
-     */
-    public Builder setDescription(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      description_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品描述
-     * </pre>
-     *
-     * <code>optional string description = 10 [json_name = "description"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearDescription() {
-      description_ = getDefaultInstance().getDescription();
-      bitField0_ = (bitField0_ & ~0x00000002);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品描述
-     * </pre>
-     *
-     * <code>optional string description = 10 [json_name = "description"];</code>
-     * @param value The bytes for description to set.
-     * @return This builder for chaining.
-     */
-    public Builder setDescriptionBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      description_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
+    getDescriptionBytes() {
+        java.lang.Object ref = description_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            description_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
-    private java.lang.Object image_ = "";
     /**
      * <pre>
      * 物品图片路径
      * </pre>
      *
      * <code>optional string image = 20 [json_name = "image"];</code>
+     *
      * @return Whether the image field is set.
      */
+    @java.lang.Override
     public boolean hasImage() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <pre>
-     * 物品图片路径
-     * </pre>
-     *
-     * <code>optional string image = 20 [json_name = "image"];</code>
-     * @return The image.
-     */
-    public java.lang.String getImage() {
-      java.lang.Object ref = image_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          image_ = s;
-        }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 物品图片路径
-     * </pre>
-     *
-     * <code>optional string image = 20 [json_name = "image"];</code>
-     * @return The bytes for image.
-     */
-    public com.google.protobuf.ByteString
-        getImageBytes() {
-      java.lang.Object ref = image_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        image_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 物品图片路径
-     * </pre>
-     *
-     * <code>optional string image = 20 [json_name = "image"];</code>
-     * @param value The image to set.
-     * @return This builder for chaining.
-     */
-    public Builder setImage(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      image_ = value;
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品图片路径
-     * </pre>
-     *
-     * <code>optional string image = 20 [json_name = "image"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearImage() {
-      image_ = getDefaultInstance().getImage();
-      bitField0_ = (bitField0_ & ~0x00000004);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品图片路径
-     * </pre>
-     *
-     * <code>optional string image = 20 [json_name = "image"];</code>
-     * @param value The bytes for image to set.
-     * @return This builder for chaining.
-     */
-    public Builder setImageBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      image_ = value;
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
+        return ((bitField0_ & 0x00000004) != 0);
     }
 
-    private int type_ = 0;
+    /**
+     * <pre>
+     * 物品图片路径
+     * </pre>
+     *
+     * <code>optional string image = 20 [json_name = "image"];</code>
+     *
+     * @return The image.
+     */
+    @java.lang.Override
+    public java.lang.String getImage() {
+        java.lang.Object ref = image_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                image_ = s;
+            }
+            return s;
+        }
+    }
+
+    /**
+     * <pre>
+     * 物品图片路径
+     * </pre>
+     *
+     * <code>optional string image = 20 [json_name = "image"];</code>
+     *
+     * @return The bytes for image.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+    getImageBytes() {
+        java.lang.Object ref = image_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            image_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
+    }
+
     /**
      * <pre>
      * 物品类型
      * </pre>
      *
      * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
+     *
      * @return Whether the type field is set.
      */
-    @java.lang.Override public boolean hasType() {
-      return ((bitField0_ & 0x00000008) != 0);
+    @java.lang.Override
+    public boolean hasType() {
+        return ((bitField0_ & 0x00000008) != 0);
     }
+
     /**
      * <pre>
      * 物品类型
      * </pre>
      *
      * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
+     *
      * @return The type.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.ItemType getType() {
-      icu.lyt0628.qs.proto.model.item.v1.ItemType result = icu.lyt0628.qs.proto.model.item.v1.ItemType.forNumber(type_);
-      return result == null ? icu.lyt0628.qs.proto.model.item.v1.ItemType.ITEM_TYPE_UNSPECIFIED : result;
-    }
-    /**
-     * <pre>
-     * 物品类型
-     * </pre>
-     *
-     * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
-     * @param value The type to set.
-     * @return This builder for chaining.
-     */
-    public Builder setType(icu.lyt0628.qs.proto.model.item.v1.ItemType value) {
-      if (value == null) { throw new NullPointerException(); }
-      bitField0_ |= 0x00000008;
-      type_ = value.getNumber();
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品类型
-     * </pre>
-     *
-     * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearType() {
-      bitField0_ = (bitField0_ & ~0x00000008);
-      type_ = 0;
-      onChanged();
-      return this;
+        icu.lyt0628.qs.proto.model.item.v1.ItemType result = icu.lyt0628.qs.proto.model.item.v1.ItemType.forNumber(type_);
+        return result == null ? icu.lyt0628.qs.proto.model.item.v1.ItemType.ITEM_TYPE_UNSPECIFIED : result;
     }
 
-    private int count_ ;
     /**
      * <pre>
      * 物品数量
      * </pre>
      *
      * <code>optional int32 count = 40 [json_name = "count"];</code>
+     *
      * @return Whether the count field is set.
      */
     @java.lang.Override
     public boolean hasCount() {
-      return ((bitField0_ & 0x00000010) != 0);
+        return ((bitField0_ & 0x00000010) != 0);
     }
+
     /**
      * <pre>
      * 物品数量
      * </pre>
      *
      * <code>optional int32 count = 40 [json_name = "count"];</code>
+     *
      * @return The count.
      */
     @java.lang.Override
     public int getCount() {
-      return count_;
-    }
-    /**
-     * <pre>
-     * 物品数量
-     * </pre>
-     *
-     * <code>optional int32 count = 40 [json_name = "count"];</code>
-     * @param value The count to set.
-     * @return This builder for chaining.
-     */
-    public Builder setCount(int value) {
-
-      count_ = value;
-      bitField0_ |= 0x00000010;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品数量
-     * </pre>
-     *
-     * <code>optional int32 count = 40 [json_name = "count"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearCount() {
-      bitField0_ = (bitField0_ & ~0x00000010);
-      count_ = 0;
-      onChanged();
-      return this;
+        return count_;
     }
 
-    private java.lang.Object id_ = "";
     /**
      * <pre>
      * 物品id，如果不是实例物体就等于classid
      * </pre>
      *
      * <code>optional string id = 50 [json_name = "id"];</code>
+     *
      * @return Whether the id field is set.
      */
+    @java.lang.Override
     public boolean hasId() {
-      return ((bitField0_ & 0x00000020) != 0);
+        return ((bitField0_ & 0x00000020) != 0);
     }
+
     /**
      * <pre>
      * 物品id，如果不是实例物体就等于classid
      * </pre>
      *
      * <code>optional string id = 50 [json_name = "id"];</code>
+     *
      * @return The id.
      */
+    @java.lang.Override
     public java.lang.String getId() {
-      java.lang.Object ref = id_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          id_ = s;
+        java.lang.Object ref = id_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                id_ = s;
+            }
+            return s;
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
     }
+
     /**
      * <pre>
      * 物品id，如果不是实例物体就等于classid
      * </pre>
      *
      * <code>optional string id = 50 [json_name = "id"];</code>
+     *
      * @return The bytes for id.
      */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getIdBytes() {
-      java.lang.Object ref = id_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        id_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 物品id，如果不是实例物体就等于classid
-     * </pre>
-     *
-     * <code>optional string id = 50 [json_name = "id"];</code>
-     * @param value The id to set.
-     * @return This builder for chaining.
-     */
-    public Builder setId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      id_ = value;
-      bitField0_ |= 0x00000020;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品id，如果不是实例物体就等于classid
-     * </pre>
-     *
-     * <code>optional string id = 50 [json_name = "id"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearId() {
-      id_ = getDefaultInstance().getId();
-      bitField0_ = (bitField0_ & ~0x00000020);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品id，如果不是实例物体就等于classid
-     * </pre>
-     *
-     * <code>optional string id = 50 [json_name = "id"];</code>
-     * @param value The bytes for id to set.
-     * @return This builder for chaining.
-     */
-    public Builder setIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      id_ = value;
-      bitField0_ |= 0x00000020;
-      onChanged();
-      return this;
+    getIdBytes() {
+        java.lang.Object ref = id_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            id_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
-    private java.lang.Object classId_ = "";
     /**
      * <pre>
      * 物品类型id
      * </pre>
      *
      * <code>optional string classId = 60 [json_name = "classId"];</code>
+     *
      * @return Whether the classId field is set.
      */
+    @java.lang.Override
     public boolean hasClassId() {
-      return ((bitField0_ & 0x00000040) != 0);
+        return ((bitField0_ & 0x00000040) != 0);
     }
+
     /**
      * <pre>
      * 物品类型id
      * </pre>
      *
      * <code>optional string classId = 60 [json_name = "classId"];</code>
+     *
      * @return The classId.
      */
+    @java.lang.Override
     public java.lang.String getClassId() {
-      java.lang.Object ref = classId_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          classId_ = s;
+        java.lang.Object ref = classId_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                classId_ = s;
+            }
+            return s;
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
     }
+
     /**
      * <pre>
      * 物品类型id
      * </pre>
      *
      * <code>optional string classId = 60 [json_name = "classId"];</code>
+     *
      * @return The bytes for classId.
      */
-    public com.google.protobuf.ByteString
-        getClassIdBytes() {
-      java.lang.Object ref = classId_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        classId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 物品类型id
-     * </pre>
-     *
-     * <code>optional string classId = 60 [json_name = "classId"];</code>
-     * @param value The classId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setClassId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      classId_ = value;
-      bitField0_ |= 0x00000040;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品类型id
-     * </pre>
-     *
-     * <code>optional string classId = 60 [json_name = "classId"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearClassId() {
-      classId_ = getDefaultInstance().getClassId();
-      bitField0_ = (bitField0_ & ~0x00000040);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 物品类型id
-     * </pre>
-     *
-     * <code>optional string classId = 60 [json_name = "classId"];</code>
-     * @param value The bytes for classId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setClassIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      classId_ = value;
-      bitField0_ |= 0x00000040;
-      onChanged();
-      return this;
-    }
-
-    // @@protoc_insertion_point(builder_scope:proto.model.ui.item.v1.UiItem)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.model.ui.item.v1.UiItem)
-  private static final icu.lyt0628.qs.proto.model.ui.item.v1.UiItem DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.ui.item.v1.UiItem();
-  }
-
-  public static icu.lyt0628.qs.proto.model.ui.item.v1.UiItem getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<UiItem>
-      PARSER = new com.google.protobuf.AbstractParser<UiItem>() {
     @java.lang.Override
-    public UiItem parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public com.google.protobuf.ByteString
+    getClassIdBytes() {
+        java.lang.Object ref = classId_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            classId_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
-  };
 
-  public static com.google.protobuf.Parser<UiItem> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<UiItem> getParserForType() {
-    return PARSER;
-  }
+        memoizedIsInitialized = 1;
+        return true;
+    }
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.ui.item.v1.UiItem getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, name_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 10, description_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 20, image_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+            output.writeEnum(30, type_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+            output.writeInt32(40, count_);
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 50, id_);
+        }
+        if (((bitField0_ & 0x00000040) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 60, classId_);
+        }
+        getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(1, name_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(10, description_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(20, image_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeEnumSize(30, type_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeInt32Size(40, count_);
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(50, id_);
+        }
+        if (((bitField0_ & 0x00000040) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(60, classId_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.model.ui.item.v1.UiItem)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.model.ui.item.v1.UiItem other = (icu.lyt0628.qs.proto.model.ui.item.v1.UiItem) obj;
+
+        if (hasName() != other.hasName()) return false;
+        if (hasName()) {
+            if (!getName()
+                    .equals(other.getName())) return false;
+        }
+        if (hasDescription() != other.hasDescription()) return false;
+        if (hasDescription()) {
+            if (!getDescription()
+                    .equals(other.getDescription())) return false;
+        }
+        if (hasImage() != other.hasImage()) return false;
+        if (hasImage()) {
+            if (!getImage()
+                    .equals(other.getImage())) return false;
+        }
+        if (hasType() != other.hasType()) return false;
+        if (hasType()) {
+            if (type_ != other.type_) return false;
+        }
+        if (hasCount() != other.hasCount()) return false;
+        if (hasCount()) {
+            if (getCount()
+                    != other.getCount()) return false;
+        }
+        if (hasId() != other.hasId()) return false;
+        if (hasId()) {
+            if (!getId()
+                    .equals(other.getId())) return false;
+        }
+        if (hasClassId() != other.hasClassId()) return false;
+        if (hasClassId()) {
+            if (!getClassId()
+                    .equals(other.getClassId())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasName()) {
+            hash = (37 * hash) + NAME_FIELD_NUMBER;
+            hash = (53 * hash) + getName().hashCode();
+        }
+        if (hasDescription()) {
+            hash = (37 * hash) + DESCRIPTION_FIELD_NUMBER;
+            hash = (53 * hash) + getDescription().hashCode();
+        }
+        if (hasImage()) {
+            hash = (37 * hash) + IMAGE_FIELD_NUMBER;
+            hash = (53 * hash) + getImage().hashCode();
+        }
+        if (hasType()) {
+            hash = (37 * hash) + TYPE_FIELD_NUMBER;
+            hash = (53 * hash) + type_;
+        }
+        if (hasCount()) {
+            hash = (37 * hash) + COUNT_FIELD_NUMBER;
+            hash = (53 * hash) + getCount();
+        }
+        if (hasId()) {
+            hash = (37 * hash) + ID_FIELD_NUMBER;
+            hash = (53 * hash) + getId().hashCode();
+        }
+        if (hasClassId()) {
+            hash = (37 * hash) + CLASSID_FIELD_NUMBER;
+            hash = (53 * hash) + getClassId().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<UiItem> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.ui.item.v1.UiItem getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * <pre>
+     * &#47; 最简略的物品信息，用于展示货架的格子
+     * </pre>
+     * <p>
+     * Protobuf type {@code proto.model.ui.item.v1.UiItem}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.model.ui.item.v1.UiItem)
+            icu.lyt0628.qs.proto.model.ui.item.v1.UiItemOrBuilder {
+        private int bitField0_;
+        private java.lang.Object name_ = "";
+        private java.lang.Object description_ = "";
+        private java.lang.Object image_ = "";
+        private int type_ = 0;
+        private int count_;
+        private java.lang.Object id_ = "";
+        private java.lang.Object classId_ = "";
+
+        // Construct using icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.class, icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            name_ = "";
+            description_ = "";
+            image_ = "";
+            type_ = 0;
+            count_ = 0;
+            id_ = "";
+            classId_ = "";
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.model.ui.item.v1.UiItemProto.internal_static_proto_model_ui_item_v1_UiItem_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.ui.item.v1.UiItem getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.ui.item.v1.UiItem build() {
+            icu.lyt0628.qs.proto.model.ui.item.v1.UiItem result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.ui.item.v1.UiItem buildPartial() {
+            icu.lyt0628.qs.proto.model.ui.item.v1.UiItem result = new icu.lyt0628.qs.proto.model.ui.item.v1.UiItem(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.model.ui.item.v1.UiItem result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.name_ = name_;
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.description_ = description_;
+                to_bitField0_ |= 0x00000002;
+            }
+            if (((from_bitField0_ & 0x00000004) != 0)) {
+                result.image_ = image_;
+                to_bitField0_ |= 0x00000004;
+            }
+            if (((from_bitField0_ & 0x00000008) != 0)) {
+                result.type_ = type_;
+                to_bitField0_ |= 0x00000008;
+            }
+            if (((from_bitField0_ & 0x00000010) != 0)) {
+                result.count_ = count_;
+                to_bitField0_ |= 0x00000010;
+            }
+            if (((from_bitField0_ & 0x00000020) != 0)) {
+                result.id_ = id_;
+                to_bitField0_ |= 0x00000020;
+            }
+            if (((from_bitField0_ & 0x00000040) != 0)) {
+                result.classId_ = classId_;
+                to_bitField0_ |= 0x00000040;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.model.ui.item.v1.UiItem) {
+                return mergeFrom((icu.lyt0628.qs.proto.model.ui.item.v1.UiItem) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.model.ui.item.v1.UiItem other) {
+            if (other == icu.lyt0628.qs.proto.model.ui.item.v1.UiItem.getDefaultInstance()) return this;
+            if (other.hasName()) {
+                name_ = other.name_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            if (other.hasDescription()) {
+                description_ = other.description_;
+                bitField0_ |= 0x00000002;
+                onChanged();
+            }
+            if (other.hasImage()) {
+                image_ = other.image_;
+                bitField0_ |= 0x00000004;
+                onChanged();
+            }
+            if (other.hasType()) {
+                setType(other.getType());
+            }
+            if (other.hasCount()) {
+                setCount(other.getCount());
+            }
+            if (other.hasId()) {
+                id_ = other.id_;
+                bitField0_ |= 0x00000020;
+                onChanged();
+            }
+            if (other.hasClassId()) {
+                classId_ = other.classId_;
+                bitField0_ |= 0x00000040;
+                onChanged();
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            name_ = input.readBytes();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 82: {
+                            description_ = input.readBytes();
+                            bitField0_ |= 0x00000002;
+                            break;
+                        } // case 82
+                        case 162: {
+                            image_ = input.readBytes();
+                            bitField0_ |= 0x00000004;
+                            break;
+                        } // case 162
+                        case 240: {
+                            int tmpRaw = input.readEnum();
+                            icu.lyt0628.qs.proto.model.item.v1.ItemType tmpValue =
+                                    icu.lyt0628.qs.proto.model.item.v1.ItemType.forNumber(tmpRaw);
+                            if (tmpValue == null) {
+                                mergeUnknownVarintField(30, tmpRaw);
+                            } else {
+                                type_ = tmpRaw;
+                                bitField0_ |= 0x00000008;
+                            }
+                            break;
+                        } // case 240
+                        case 320: {
+                            count_ = input.readInt32();
+                            bitField0_ |= 0x00000010;
+                            break;
+                        } // case 320
+                        case 402: {
+                            id_ = input.readBytes();
+                            bitField0_ |= 0x00000020;
+                            break;
+                        } // case 402
+                        case 482: {
+                            classId_ = input.readBytes();
+                            bitField0_ |= 0x00000040;
+                            break;
+                        } // case 482
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品名称，现在先当成是完整文本，后面在去查翻译表
+         * </pre>
+         *
+         * <code>optional string name = 1 [json_name = "name"];</code>
+         *
+         * @return Whether the name field is set.
+         */
+        public boolean hasName() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <pre>
+         * 物品名称，现在先当成是完整文本，后面在去查翻译表
+         * </pre>
+         *
+         * <code>optional string name = 1 [json_name = "name"];</code>
+         *
+         * @return The name.
+         */
+        public java.lang.String getName() {
+            java.lang.Object ref = name_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    name_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品名称，现在先当成是完整文本，后面在去查翻译表
+         * </pre>
+         *
+         * <code>optional string name = 1 [json_name = "name"];</code>
+         *
+         * @param value The name to set.
+         * @return This builder for chaining.
+         */
+        public Builder setName(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            name_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品名称，现在先当成是完整文本，后面在去查翻译表
+         * </pre>
+         *
+         * <code>optional string name = 1 [json_name = "name"];</code>
+         *
+         * @return The bytes for name.
+         */
+        public com.google.protobuf.ByteString
+        getNameBytes() {
+            java.lang.Object ref = name_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                name_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品名称，现在先当成是完整文本，后面在去查翻译表
+         * </pre>
+         *
+         * <code>optional string name = 1 [json_name = "name"];</code>
+         *
+         * @param value The bytes for name to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNameBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            name_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品名称，现在先当成是完整文本，后面在去查翻译表
+         * </pre>
+         *
+         * <code>optional string name = 1 [json_name = "name"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearName() {
+            name_ = getDefaultInstance().getName();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品描述
+         * </pre>
+         *
+         * <code>optional string description = 10 [json_name = "description"];</code>
+         *
+         * @return Whether the description field is set.
+         */
+        public boolean hasDescription() {
+            return ((bitField0_ & 0x00000002) != 0);
+        }
+
+        /**
+         * <pre>
+         * 物品描述
+         * </pre>
+         *
+         * <code>optional string description = 10 [json_name = "description"];</code>
+         *
+         * @return The description.
+         */
+        public java.lang.String getDescription() {
+            java.lang.Object ref = description_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    description_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品描述
+         * </pre>
+         *
+         * <code>optional string description = 10 [json_name = "description"];</code>
+         *
+         * @param value The description to set.
+         * @return This builder for chaining.
+         */
+        public Builder setDescription(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            description_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品描述
+         * </pre>
+         *
+         * <code>optional string description = 10 [json_name = "description"];</code>
+         *
+         * @return The bytes for description.
+         */
+        public com.google.protobuf.ByteString
+        getDescriptionBytes() {
+            java.lang.Object ref = description_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                description_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品描述
+         * </pre>
+         *
+         * <code>optional string description = 10 [json_name = "description"];</code>
+         *
+         * @param value The bytes for description to set.
+         * @return This builder for chaining.
+         */
+        public Builder setDescriptionBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            description_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品描述
+         * </pre>
+         *
+         * <code>optional string description = 10 [json_name = "description"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearDescription() {
+            description_ = getDefaultInstance().getDescription();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品图片路径
+         * </pre>
+         *
+         * <code>optional string image = 20 [json_name = "image"];</code>
+         *
+         * @return Whether the image field is set.
+         */
+        public boolean hasImage() {
+            return ((bitField0_ & 0x00000004) != 0);
+        }
+
+        /**
+         * <pre>
+         * 物品图片路径
+         * </pre>
+         *
+         * <code>optional string image = 20 [json_name = "image"];</code>
+         *
+         * @return The image.
+         */
+        public java.lang.String getImage() {
+            java.lang.Object ref = image_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    image_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品图片路径
+         * </pre>
+         *
+         * <code>optional string image = 20 [json_name = "image"];</code>
+         *
+         * @param value The image to set.
+         * @return This builder for chaining.
+         */
+        public Builder setImage(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            image_ = value;
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品图片路径
+         * </pre>
+         *
+         * <code>optional string image = 20 [json_name = "image"];</code>
+         *
+         * @return The bytes for image.
+         */
+        public com.google.protobuf.ByteString
+        getImageBytes() {
+            java.lang.Object ref = image_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                image_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品图片路径
+         * </pre>
+         *
+         * <code>optional string image = 20 [json_name = "image"];</code>
+         *
+         * @param value The bytes for image to set.
+         * @return This builder for chaining.
+         */
+        public Builder setImageBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            image_ = value;
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品图片路径
+         * </pre>
+         *
+         * <code>optional string image = 20 [json_name = "image"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearImage() {
+            image_ = getDefaultInstance().getImage();
+            bitField0_ = (bitField0_ & ~0x00000004);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品类型
+         * </pre>
+         *
+         * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
+         *
+         * @return Whether the type field is set.
+         */
+        @java.lang.Override
+        public boolean hasType() {
+            return ((bitField0_ & 0x00000008) != 0);
+        }
+
+        /**
+         * <pre>
+         * 物品类型
+         * </pre>
+         *
+         * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
+         *
+         * @return The type.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.ItemType getType() {
+            icu.lyt0628.qs.proto.model.item.v1.ItemType result = icu.lyt0628.qs.proto.model.item.v1.ItemType.forNumber(type_);
+            return result == null ? icu.lyt0628.qs.proto.model.item.v1.ItemType.ITEM_TYPE_UNSPECIFIED : result;
+        }
+
+        /**
+         * <pre>
+         * 物品类型
+         * </pre>
+         *
+         * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
+         *
+         * @param value The type to set.
+         * @return This builder for chaining.
+         */
+        public Builder setType(icu.lyt0628.qs.proto.model.item.v1.ItemType value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            bitField0_ |= 0x00000008;
+            type_ = value.getNumber();
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品类型
+         * </pre>
+         *
+         * <code>optional .proto.model.item.v1.ItemType type = 30 [json_name = "type"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearType() {
+            bitField0_ = (bitField0_ & ~0x00000008);
+            type_ = 0;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品数量
+         * </pre>
+         *
+         * <code>optional int32 count = 40 [json_name = "count"];</code>
+         *
+         * @return Whether the count field is set.
+         */
+        @java.lang.Override
+        public boolean hasCount() {
+            return ((bitField0_ & 0x00000010) != 0);
+        }
+
+        /**
+         * <pre>
+         * 物品数量
+         * </pre>
+         *
+         * <code>optional int32 count = 40 [json_name = "count"];</code>
+         *
+         * @return The count.
+         */
+        @java.lang.Override
+        public int getCount() {
+            return count_;
+        }
+
+        /**
+         * <pre>
+         * 物品数量
+         * </pre>
+         *
+         * <code>optional int32 count = 40 [json_name = "count"];</code>
+         *
+         * @param value The count to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCount(int value) {
+
+            count_ = value;
+            bitField0_ |= 0x00000010;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品数量
+         * </pre>
+         *
+         * <code>optional int32 count = 40 [json_name = "count"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearCount() {
+            bitField0_ = (bitField0_ & ~0x00000010);
+            count_ = 0;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品id，如果不是实例物体就等于classid
+         * </pre>
+         *
+         * <code>optional string id = 50 [json_name = "id"];</code>
+         *
+         * @return Whether the id field is set.
+         */
+        public boolean hasId() {
+            return ((bitField0_ & 0x00000020) != 0);
+        }
+
+        /**
+         * <pre>
+         * 物品id，如果不是实例物体就等于classid
+         * </pre>
+         *
+         * <code>optional string id = 50 [json_name = "id"];</code>
+         *
+         * @return The id.
+         */
+        public java.lang.String getId() {
+            java.lang.Object ref = id_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    id_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品id，如果不是实例物体就等于classid
+         * </pre>
+         *
+         * <code>optional string id = 50 [json_name = "id"];</code>
+         *
+         * @param value The id to set.
+         * @return This builder for chaining.
+         */
+        public Builder setId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            id_ = value;
+            bitField0_ |= 0x00000020;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品id，如果不是实例物体就等于classid
+         * </pre>
+         *
+         * <code>optional string id = 50 [json_name = "id"];</code>
+         *
+         * @return The bytes for id.
+         */
+        public com.google.protobuf.ByteString
+        getIdBytes() {
+            java.lang.Object ref = id_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                id_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品id，如果不是实例物体就等于classid
+         * </pre>
+         *
+         * <code>optional string id = 50 [json_name = "id"];</code>
+         *
+         * @param value The bytes for id to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            id_ = value;
+            bitField0_ |= 0x00000020;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品id，如果不是实例物体就等于classid
+         * </pre>
+         *
+         * <code>optional string id = 50 [json_name = "id"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearId() {
+            id_ = getDefaultInstance().getId();
+            bitField0_ = (bitField0_ & ~0x00000020);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品类型id
+         * </pre>
+         *
+         * <code>optional string classId = 60 [json_name = "classId"];</code>
+         *
+         * @return Whether the classId field is set.
+         */
+        public boolean hasClassId() {
+            return ((bitField0_ & 0x00000040) != 0);
+        }
+
+        /**
+         * <pre>
+         * 物品类型id
+         * </pre>
+         *
+         * <code>optional string classId = 60 [json_name = "classId"];</code>
+         *
+         * @return The classId.
+         */
+        public java.lang.String getClassId() {
+            java.lang.Object ref = classId_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    classId_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品类型id
+         * </pre>
+         *
+         * <code>optional string classId = 60 [json_name = "classId"];</code>
+         *
+         * @param value The classId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setClassId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            classId_ = value;
+            bitField0_ |= 0x00000040;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品类型id
+         * </pre>
+         *
+         * <code>optional string classId = 60 [json_name = "classId"];</code>
+         *
+         * @return The bytes for classId.
+         */
+        public com.google.protobuf.ByteString
+        getClassIdBytes() {
+            java.lang.Object ref = classId_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                classId_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 物品类型id
+         * </pre>
+         *
+         * <code>optional string classId = 60 [json_name = "classId"];</code>
+         *
+         * @param value The bytes for classId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setClassIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            classId_ = value;
+            bitField0_ |= 0x00000040;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 物品类型id
+         * </pre>
+         *
+         * <code>optional string classId = 60 [json_name = "classId"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearClassId() {
+            classId_ = getDefaultInstance().getClassId();
+            bitField0_ = (bitField0_ & ~0x00000040);
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.model.ui.item.v1.UiItem)
+    }
 
 }
 

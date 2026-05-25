@@ -7,7 +7,7 @@ public record DefaultImage(
         Color[] pixels
 ) implements Image {
 
-    public Color getPixel(int w, int h){
+    public Color getPixel(int w, int h) {
         return pixels[w * height + h];
     }
 }

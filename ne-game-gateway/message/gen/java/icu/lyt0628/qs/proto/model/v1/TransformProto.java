@@ -7,66 +7,70 @@ package icu.lyt0628.qs.proto.model.v1;
 
 @com.google.protobuf.Generated
 public final class TransformProto extends com.google.protobuf.GeneratedFile {
-  private TransformProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "TransformProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_v1_Transform_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_v1_Transform_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_v1_Transform_fieldAccessorTable;
+            internal_static_proto_model_v1_Transform_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\030model/v1/transform.proto\022\016proto.model." +
-      "v1\032!model/physics/v1/quaternion.proto\032\036m" +
-      "odel/physics/v1/vector3.proto\"\210\001\n\tTransf" +
-      "orm\022;\n\010position\030\001 \001(\0132\037.proto.model.phys" +
-      "ics.v1.Vector3R\010position\022>\n\010rotation\030\002 \001" +
-      "(\0132\".proto.model.physics.v1.QuaternionR\010" +
-      "rotationB\217\001\n\035icu.lyt0628.qs.proto.model." +
-      "v1B\016TransformProtoP\001\242\002\003PMX\252\002\024QS.IO.Proto" +
-      ".Model.V1\312\002\016Proto\\Model\\V1\342\002\032Proto\\Model" +
-      "\\V1\\GPBMetadata\352\002\020Proto::Model::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.physics.v1.QuaternionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.physics.v1.Vector3Proto.getDescriptor(),
-        });
-    internal_static_proto_model_v1_Transform_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_v1_Transform_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_v1_Transform_descriptor,
-        new java.lang.String[] { "Position", "Rotation", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.physics.v1.QuaternionProto.getDescriptor();
-    icu.lyt0628.qs.proto.model.physics.v1.Vector3Proto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "TransformProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\030model/v1/transform.proto\022\016proto.model." +
+                        "v1\032!model/physics/v1/quaternion.proto\032\036m" +
+                        "odel/physics/v1/vector3.proto\"\210\001\n\tTransf" +
+                        "orm\022;\n\010position\030\001 \001(\0132\037.proto.model.phys" +
+                        "ics.v1.Vector3R\010position\022>\n\010rotation\030\002 \001" +
+                        "(\0132\".proto.model.physics.v1.QuaternionR\010" +
+                        "rotationB\217\001\n\035icu.lyt0628.qs.proto.model." +
+                        "v1B\016TransformProtoP\001\242\002\003PMX\252\002\024QS.IO.Proto" +
+                        ".Model.V1\312\002\016Proto\\Model\\V1\342\002\032Proto\\Model" +
+                        "\\V1\\GPBMetadata\352\002\020Proto::Model::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.physics.v1.QuaternionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.physics.v1.Vector3Proto.getDescriptor(),
+                        });
+        internal_static_proto_model_v1_Transform_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_v1_Transform_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_v1_Transform_descriptor,
+                new java.lang.String[]{"Position", "Rotation",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.physics.v1.QuaternionProto.getDescriptor();
+        icu.lyt0628.qs.proto.model.physics.v1.Vector3Proto.getDescriptor();
+    }
+    private TransformProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

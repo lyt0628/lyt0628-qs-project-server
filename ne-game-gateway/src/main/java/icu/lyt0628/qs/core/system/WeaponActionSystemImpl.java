@@ -20,23 +20,23 @@ import java.util.List;
  * 武器行动的调用者
  */
 @Service
-public class WeaponActionSystemImpl implements WeaponActionSystem{
+public class WeaponActionSystemImpl implements WeaponActionSystem {
     /**
      * 从客户端发起的 weaponAction 请求
      */
     @Override
-    public Mono<Void> useWeaponLightAttack(Entity client, String entityId, String[] targetIds, UseWeaponSkillStage stage){
-        return Mono.fromRunnable(()->{
+    public Mono<Void> useWeaponLightAttack(Entity client, String entityId, String[] targetIds, UseWeaponSkillStage stage) {
+        return Mono.fromRunnable(() -> {
             EntityManager entityManager = client.requireComponent(EntityManager.class);
             GameEntity entity = entityManager.getGameEntity(entityId);
             // 先判断以什么接口暴露 weapon(不要判断的话可以通过消息给出)
             GameObject go = entity.getGameObject();
             ///  GenericCharacter 形式装备武器
-            if(go.containsComponent(GenericCharacter.class)){
+            if (go.containsComponent(GenericCharacter.class)) {
                 GenericCharacter character = go.requireComponent(GenericCharacter.class);
                 GenericCharacterEquipment equipment = character.getModel().getEquipment();
                 Weapon weapon = equipment.getWeapon();
-                if(weapon != null){
+                if (weapon != null) {
                     List<GameEntity> targets = Arrays.stream(targetIds).map(entityManager::getGameEntity).toList();
                     WeaponSkillContextImpl weaponAttackContext = new WeaponSkillContextImpl(
                             targets, UseWeaponSkillStage.TRIGGER

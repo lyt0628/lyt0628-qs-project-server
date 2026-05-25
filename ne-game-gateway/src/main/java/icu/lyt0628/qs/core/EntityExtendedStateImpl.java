@@ -5,8 +5,9 @@ import java.util.HashMap;
 import java.util.Map;
 
 
-public class EntityExtendedStateImpl extends ComponentBase implements EntityExtendedState{
+public class EntityExtendedStateImpl extends ComponentBase implements EntityExtendedState {
     private final Map<Object, Object> map = new HashMap<>();
+
     @Override
     public <T> void put(Object key, T value) {
         map.put(key, value);

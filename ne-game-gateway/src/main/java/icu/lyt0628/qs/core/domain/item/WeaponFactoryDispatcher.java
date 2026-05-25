@@ -7,10 +7,11 @@ import java.util.concurrent.ConcurrentHashMap;
 
 @Component
 public class WeaponFactoryDispatcher
-    implements WeaponFactory, WeaponFactoryRegistry {
+        implements WeaponFactory, WeaponFactoryRegistry {
     private final ConcurrentHashMap<String, WeaponFactory> classFactoryMap = new ConcurrentHashMap<>();
     private final ConcurrentHashMap<WeaponImplementType, WeaponFactory> implementFactoryMap = new ConcurrentHashMap<>();
-    public WeaponFactoryDispatcher(SimpleModuleWeaponFactory simpleModuleWeaponFactory){
+
+    public WeaponFactoryDispatcher(SimpleModuleWeaponFactory simpleModuleWeaponFactory) {
         registerByImplementType(WeaponImplementType.SIMPLE_MODULE_WEAPON, simpleModuleWeaponFactory);
     }
 
@@ -26,11 +27,11 @@ public class WeaponFactoryDispatcher
 
     private WeaponFactory resolveWeaponFactory(WeaponFactoryContext context) {
         WeaponFactory factory;
-        if(classFactoryMap.containsKey(context.getClassId())){
+        if (classFactoryMap.containsKey(context.getClassId())) {
             factory = classFactoryMap.get(context.getClassId());
-        }else if(implementFactoryMap.containsKey(context.getImplementType())){
+        } else if (implementFactoryMap.containsKey(context.getImplementType())) {
             factory = implementFactoryMap.get(context.getImplementType());
-        }else {
+        } else {
             throw new RuntimeException();
         }
         return factory;

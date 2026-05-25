@@ -11,8 +11,9 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
-public class BoxCollider extends Collider{
+public class BoxCollider extends Collider {
     private Vector3 halfExtents;
+
     @Override
     protected CollisionShapeModel getShape() {
         return null;

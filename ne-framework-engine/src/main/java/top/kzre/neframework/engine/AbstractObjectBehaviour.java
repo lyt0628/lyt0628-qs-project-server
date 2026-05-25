@@ -4,7 +4,8 @@ import lombok.Getter;
 import lombok.Setter;
 
 public abstract class AbstractObjectBehaviour implements ObjectBehaviour {
-    @Getter @Setter
+    @Getter
+    @Setter
     private GameObject gameObject;
     private boolean enabled = true;
 
@@ -25,18 +26,19 @@ public abstract class AbstractObjectBehaviour implements ObjectBehaviour {
 
     @Override
     public void enable() {
-        if(!enabled){
+        if (!enabled) {
             enabled = true;
             onEnable();
         }
     }
 
     protected abstract void onEnable();
-    protected abstract void  onDisable();
+
+    protected abstract void onDisable();
 
     @Override
     public void disable() {
-        if(enabled){
+        if (enabled) {
             enabled = false;
             onDisable();
         }

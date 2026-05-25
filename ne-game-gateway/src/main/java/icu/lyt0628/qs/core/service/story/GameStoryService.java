@@ -13,5 +13,6 @@ public interface GameStoryService {
      * 获取所有的故事线
      */
     Flux<GameStory> getAllStories();
+
     Mono<GameStory> getById(String id);
 }

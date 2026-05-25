@@ -35,7 +35,7 @@ public class RigidBody extends ObjectBehaviourBase {
 
     @Override
     public void start() {
-        if(rigidBody == null){
+        if (rigidBody == null) {
             GameWorld world = getGameObject().getWorld();
             initRigidBody(world);
         }
@@ -49,10 +49,10 @@ public class RigidBody extends ObjectBehaviourBase {
 
         GameObject go = getGameObject();
         CollisionShapeModel shapeModel;
-        if(go.containsComponent(MeshHolder.class)){
+        if (go.containsComponent(MeshHolder.class)) {
             shapeModel = go.requireComponent(MeshHolder.class).getMeshModel();
-        }else {
-            shapeModel = new BoxModelImpl(new Vector3(1f,0.1f,1f));
+        } else {
+            shapeModel = new BoxModelImpl(new Vector3(1f, 0.1f, 1f));
 //            go.addComponent(context.getBean(MeshHolder.class));
 //            shapeModel = go.getComponent(MeshHolder.class).getMesh();
         }
@@ -85,20 +85,20 @@ public class RigidBody extends ObjectBehaviourBase {
     public void onDestroy() {
         GameWorld world = getGameObject().getWorld();
         PhysicWorld physicWorld = world.getWorld();
-        if(physicWorld != null){
+        if (physicWorld != null) {
             physicWorld.removeRigidBody(rigidBody);
         }
     }
 
     /// 由物理世界控制的变换位置
-    icu.lyt0628.physics.api.Transform getTransform(){
-        if(rigidBody == null){
+    icu.lyt0628.physics.api.Transform getTransform() {
+        if (rigidBody == null) {
             return new TransformImpl();
         }
         return rigidBody.getTransform();
     }
 
-    void setTransform(icu.lyt0628.physics.api.Transform transform){
+    void setTransform(icu.lyt0628.physics.api.Transform transform) {
         rigidBody.setTransform(transform);
     }
 

@@ -10,1147 +10,1259 @@ package icu.lyt0628.qs.proto.model.character.v1;
  */
 @com.google.protobuf.Generated
 public final class GenericCharacter extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.model.character.v1.GenericCharacter)
-    GenericCharacterOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GenericCharacter");
-  }
-  // Use GenericCharacter.newBuilder() to construct.
-  private GenericCharacter(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private GenericCharacter() {
-    characterId_ = "";
-    script_ = "";
-    weaponId_ = "";
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.model.character.v1.GenericCharacter)
+        GenericCharacterOrBuilder {
+    public static final int CHARACTER_ID_FIELD_NUMBER = 1;
+    public static final int LEVEL_FIELD_NUMBER = 2;
+    public static final int SCRIPT_FIELD_NUMBER = 3;
+    public static final int WEAPON_ID_FIELD_NUMBER = 10;
+    public static final int IS_COMBATER_FIELD_NUMBER = 20;
+    public static final int IS_AGENT_FIELD_NUMBER = 30;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.model.character.v1.GenericCharacter)
+    private static final icu.lyt0628.qs.proto.model.character.v1.GenericCharacter DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<GenericCharacter>
+            PARSER = new com.google.protobuf.AbstractParser<GenericCharacter>() {
+        @java.lang.Override
+        public GenericCharacter parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_descriptor;
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GenericCharacter");
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_descriptor;
-  }
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.character.v1.GenericCharacter();
+    }
 
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.class, icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.Builder.class);
-  }
+    private int bitField0_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object characterId_ = "";
+    private int level_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object script_ = "";
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object weaponId_ = "";
+    private boolean isCombater_ = false;
+    private boolean isAgent_ = false;
+    private byte memoizedIsInitialized = -1;
 
-  private int bitField0_;
-  public static final int CHARACTER_ID_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object characterId_ = "";
-  /**
-   * <pre>
-   * 角色持有的武器的实例id
-   * </pre>
-   *
-   * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-   * @return Whether the characterId field is set.
-   */
-  @java.lang.Override
-  public boolean hasCharacterId() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <pre>
-   * 角色持有的武器的实例id
-   * </pre>
-   *
-   * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-   * @return The characterId.
-   */
-  @java.lang.Override
-  public java.lang.String getCharacterId() {
-    java.lang.Object ref = characterId_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        characterId_ = s;
-      }
-      return s;
+    // Use GenericCharacter.newBuilder() to construct.
+    private GenericCharacter(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-  }
-  /**
-   * <pre>
-   * 角色持有的武器的实例id
-   * </pre>
-   *
-   * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-   * @return The bytes for characterId.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getCharacterIdBytes() {
-    java.lang.Object ref = characterId_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      characterId_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
 
-  public static final int LEVEL_FIELD_NUMBER = 2;
-  private int level_ = 0;
-  /**
-   * <code>optional int32 level = 2 [json_name = "level"];</code>
-   * @return Whether the level field is set.
-   */
-  @java.lang.Override
-  public boolean hasLevel() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <code>optional int32 level = 2 [json_name = "level"];</code>
-   * @return The level.
-   */
-  @java.lang.Override
-  public int getLevel() {
-    return level_;
-  }
+    private GenericCharacter() {
+        characterId_ = "";
+        script_ = "";
+        weaponId_ = "";
+    }
 
-  public static final int SCRIPT_FIELD_NUMBER = 3;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object script_ = "";
-  /**
-   * <code>optional string script = 3 [json_name = "script"];</code>
-   * @return Whether the script field is set.
-   */
-  @java.lang.Override
-  public boolean hasScript() {
-    return ((bitField0_ & 0x00000004) != 0);
-  }
-  /**
-   * <code>optional string script = 3 [json_name = "script"];</code>
-   * @return The script.
-   */
-  @java.lang.Override
-  public java.lang.String getScript() {
-    java.lang.Object ref = script_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        script_ = s;
-      }
-      return s;
-    }
-  }
-  /**
-   * <code>optional string script = 3 [json_name = "script"];</code>
-   * @return The bytes for script.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getScriptBytes() {
-    java.lang.Object ref = script_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      script_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
-
-  public static final int WEAPON_ID_FIELD_NUMBER = 10;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object weaponId_ = "";
-  /**
-   * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-   * @return Whether the weaponId field is set.
-   */
-  @java.lang.Override
-  public boolean hasWeaponId() {
-    return ((bitField0_ & 0x00000008) != 0);
-  }
-  /**
-   * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-   * @return The weaponId.
-   */
-  @java.lang.Override
-  public java.lang.String getWeaponId() {
-    java.lang.Object ref = weaponId_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      if (bs.isValidUtf8()) {
-        weaponId_ = s;
-      }
-      return s;
-    }
-  }
-  /**
-   * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-   * @return The bytes for weaponId.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getWeaponIdBytes() {
-    java.lang.Object ref = weaponId_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      weaponId_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
-
-  public static final int IS_COMBATER_FIELD_NUMBER = 20;
-  private boolean isCombater_ = false;
-  /**
-   * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
-   * @return Whether the isCombater field is set.
-   */
-  @java.lang.Override
-  public boolean hasIsCombater() {
-    return ((bitField0_ & 0x00000010) != 0);
-  }
-  /**
-   * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
-   * @return The isCombater.
-   */
-  @java.lang.Override
-  public boolean getIsCombater() {
-    return isCombater_;
-  }
-
-  public static final int IS_AGENT_FIELD_NUMBER = 30;
-  private boolean isAgent_ = false;
-  /**
-   * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
-   * @return Whether the isAgent field is set.
-   */
-  @java.lang.Override
-  public boolean hasIsAgent() {
-    return ((bitField0_ & 0x00000020) != 0);
-  }
-  /**
-   * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
-   * @return The isAgent.
-   */
-  @java.lang.Override
-  public boolean getIsAgent() {
-    return isAgent_;
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, characterId_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      output.writeInt32(2, level_);
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 3, script_);
-    }
-    if (((bitField0_ & 0x00000008) != 0)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 10, weaponId_);
-    }
-    if (((bitField0_ & 0x00000010) != 0)) {
-      output.writeBool(20, isCombater_);
-    }
-    if (((bitField0_ & 0x00000020) != 0)) {
-      output.writeBool(30, isAgent_);
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(1, characterId_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeInt32Size(2, level_);
-    }
-    if (((bitField0_ & 0x00000004) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(3, script_);
-    }
-    if (((bitField0_ & 0x00000008) != 0)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(10, weaponId_);
-    }
-    if (((bitField0_ & 0x00000010) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeBoolSize(20, isCombater_);
-    }
-    if (((bitField0_ & 0x00000020) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeBoolSize(30, isAgent_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.model.character.v1.GenericCharacter)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.model.character.v1.GenericCharacter other = (icu.lyt0628.qs.proto.model.character.v1.GenericCharacter) obj;
-
-    if (hasCharacterId() != other.hasCharacterId()) return false;
-    if (hasCharacterId()) {
-      if (!getCharacterId()
-          .equals(other.getCharacterId())) return false;
-    }
-    if (hasLevel() != other.hasLevel()) return false;
-    if (hasLevel()) {
-      if (getLevel()
-          != other.getLevel()) return false;
-    }
-    if (hasScript() != other.hasScript()) return false;
-    if (hasScript()) {
-      if (!getScript()
-          .equals(other.getScript())) return false;
-    }
-    if (hasWeaponId() != other.hasWeaponId()) return false;
-    if (hasWeaponId()) {
-      if (!getWeaponId()
-          .equals(other.getWeaponId())) return false;
-    }
-    if (hasIsCombater() != other.hasIsCombater()) return false;
-    if (hasIsCombater()) {
-      if (getIsCombater()
-          != other.getIsCombater()) return false;
-    }
-    if (hasIsAgent() != other.hasIsAgent()) return false;
-    if (hasIsAgent()) {
-      if (getIsAgent()
-          != other.getIsAgent()) return false;
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasCharacterId()) {
-      hash = (37 * hash) + CHARACTER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCharacterId().hashCode();
-    }
-    if (hasLevel()) {
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
-    }
-    if (hasScript()) {
-      hash = (37 * hash) + SCRIPT_FIELD_NUMBER;
-      hash = (53 * hash) + getScript().hashCode();
-    }
-    if (hasWeaponId()) {
-      hash = (37 * hash) + WEAPON_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getWeaponId().hashCode();
-    }
-    if (hasIsCombater()) {
-      hash = (37 * hash) + IS_COMBATER_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsCombater());
-    }
-    if (hasIsAgent()) {
-      hash = (37 * hash) + IS_AGENT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsAgent());
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.model.character.v1.GenericCharacter prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.model.character.v1.GenericCharacter}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.model.character.v1.GenericCharacter)
-      icu.lyt0628.qs.proto.model.character.v1.GenericCharacterOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.model.character.v1.GenericCharacter prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<GenericCharacter> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.class, icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.class, icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      characterId_ = "";
-      level_ = 0;
-      script_ = "";
-      weaponId_ = "";
-      isCombater_ = false;
-      isAgent_ = false;
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.character.v1.GenericCharacter getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.character.v1.GenericCharacter build() {
-      icu.lyt0628.qs.proto.model.character.v1.GenericCharacter result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.character.v1.GenericCharacter buildPartial() {
-      icu.lyt0628.qs.proto.model.character.v1.GenericCharacter result = new icu.lyt0628.qs.proto.model.character.v1.GenericCharacter(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.model.character.v1.GenericCharacter result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.characterId_ = characterId_;
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.level_ = level_;
-        to_bitField0_ |= 0x00000002;
-      }
-      if (((from_bitField0_ & 0x00000004) != 0)) {
-        result.script_ = script_;
-        to_bitField0_ |= 0x00000004;
-      }
-      if (((from_bitField0_ & 0x00000008) != 0)) {
-        result.weaponId_ = weaponId_;
-        to_bitField0_ |= 0x00000008;
-      }
-      if (((from_bitField0_ & 0x00000010) != 0)) {
-        result.isCombater_ = isCombater_;
-        to_bitField0_ |= 0x00000010;
-      }
-      if (((from_bitField0_ & 0x00000020) != 0)) {
-        result.isAgent_ = isAgent_;
-        to_bitField0_ |= 0x00000020;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.model.character.v1.GenericCharacter) {
-        return mergeFrom((icu.lyt0628.qs.proto.model.character.v1.GenericCharacter)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.model.character.v1.GenericCharacter other) {
-      if (other == icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.getDefaultInstance()) return this;
-      if (other.hasCharacterId()) {
-        characterId_ = other.characterId_;
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      if (other.hasLevel()) {
-        setLevel(other.getLevel());
-      }
-      if (other.hasScript()) {
-        script_ = other.script_;
-        bitField0_ |= 0x00000004;
-        onChanged();
-      }
-      if (other.hasWeaponId()) {
-        weaponId_ = other.weaponId_;
-        bitField0_ |= 0x00000008;
-        onChanged();
-      }
-      if (other.hasIsCombater()) {
-        setIsCombater(other.getIsCombater());
-      }
-      if (other.hasIsAgent()) {
-        setIsAgent(other.getIsAgent());
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              characterId_ = input.readBytes();
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 10
-            case 16: {
-              level_ = input.readInt32();
-              bitField0_ |= 0x00000002;
-              break;
-            } // case 16
-            case 26: {
-              script_ = input.readBytes();
-              bitField0_ |= 0x00000004;
-              break;
-            } // case 26
-            case 82: {
-              weaponId_ = input.readBytes();
-              bitField0_ |= 0x00000008;
-              break;
-            } // case 82
-            case 160: {
-              isCombater_ = input.readBool();
-              bitField0_ |= 0x00000010;
-              break;
-            } // case 160
-            case 240: {
-              isAgent_ = input.readBool();
-              bitField0_ |= 0x00000020;
-              break;
-            } // case 240
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.lang.Object characterId_ = "";
     /**
      * <pre>
      * 角色持有的武器的实例id
      * </pre>
      *
      * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+     *
      * @return Whether the characterId field is set.
      */
+    @java.lang.Override
     public boolean hasCharacterId() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <pre>
-     * 角色持有的武器的实例id
-     * </pre>
-     *
-     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-     * @return The characterId.
-     */
-    public java.lang.String getCharacterId() {
-      java.lang.Object ref = characterId_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          characterId_ = s;
-        }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 角色持有的武器的实例id
-     * </pre>
-     *
-     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-     * @return The bytes for characterId.
-     */
-    public com.google.protobuf.ByteString
-        getCharacterIdBytes() {
-      java.lang.Object ref = characterId_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        characterId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <pre>
-     * 角色持有的武器的实例id
-     * </pre>
-     *
-     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-     * @param value The characterId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setCharacterId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      characterId_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色持有的武器的实例id
-     * </pre>
-     *
-     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearCharacterId() {
-      characterId_ = getDefaultInstance().getCharacterId();
-      bitField0_ = (bitField0_ & ~0x00000001);
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 角色持有的武器的实例id
-     * </pre>
-     *
-     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
-     * @param value The bytes for characterId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setCharacterIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      characterId_ = value;
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
+        return ((bitField0_ & 0x00000001) != 0);
     }
 
-    private int level_ ;
+    /**
+     * <pre>
+     * 角色持有的武器的实例id
+     * </pre>
+     *
+     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+     *
+     * @return The characterId.
+     */
+    @java.lang.Override
+    public java.lang.String getCharacterId() {
+        java.lang.Object ref = characterId_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                characterId_ = s;
+            }
+            return s;
+        }
+    }
+
+    /**
+     * <pre>
+     * 角色持有的武器的实例id
+     * </pre>
+     *
+     * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+     *
+     * @return The bytes for characterId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+    getCharacterIdBytes() {
+        java.lang.Object ref = characterId_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            characterId_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
+    }
+
     /**
      * <code>optional int32 level = 2 [json_name = "level"];</code>
+     *
      * @return Whether the level field is set.
      */
     @java.lang.Override
     public boolean hasLevel() {
-      return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
     }
+
     /**
      * <code>optional int32 level = 2 [json_name = "level"];</code>
+     *
      * @return The level.
      */
     @java.lang.Override
     public int getLevel() {
-      return level_;
-    }
-    /**
-     * <code>optional int32 level = 2 [json_name = "level"];</code>
-     * @param value The level to set.
-     * @return This builder for chaining.
-     */
-    public Builder setLevel(int value) {
-
-      level_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional int32 level = 2 [json_name = "level"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearLevel() {
-      bitField0_ = (bitField0_ & ~0x00000002);
-      level_ = 0;
-      onChanged();
-      return this;
+        return level_;
     }
 
-    private java.lang.Object script_ = "";
     /**
      * <code>optional string script = 3 [json_name = "script"];</code>
+     *
      * @return Whether the script field is set.
      */
+    @java.lang.Override
     public boolean hasScript() {
-      return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
     }
+
     /**
      * <code>optional string script = 3 [json_name = "script"];</code>
+     *
      * @return The script.
      */
+    @java.lang.Override
     public java.lang.String getScript() {
-      java.lang.Object ref = script_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          script_ = s;
+        java.lang.Object ref = script_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                script_ = s;
+            }
+            return s;
         }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
     }
+
     /**
      * <code>optional string script = 3 [json_name = "script"];</code>
+     *
      * @return The bytes for script.
      */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getScriptBytes() {
-      java.lang.Object ref = script_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        script_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <code>optional string script = 3 [json_name = "script"];</code>
-     * @param value The script to set.
-     * @return This builder for chaining.
-     */
-    public Builder setScript(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      script_ = value;
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string script = 3 [json_name = "script"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearScript() {
-      script_ = getDefaultInstance().getScript();
-      bitField0_ = (bitField0_ & ~0x00000004);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string script = 3 [json_name = "script"];</code>
-     * @param value The bytes for script to set.
-     * @return This builder for chaining.
-     */
-    public Builder setScriptBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      script_ = value;
-      bitField0_ |= 0x00000004;
-      onChanged();
-      return this;
+    getScriptBytes() {
+        java.lang.Object ref = script_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            script_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
     }
 
-    private java.lang.Object weaponId_ = "";
     /**
      * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+     *
      * @return Whether the weaponId field is set.
      */
+    @java.lang.Override
     public boolean hasWeaponId() {
-      return ((bitField0_ & 0x00000008) != 0);
-    }
-    /**
-     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-     * @return The weaponId.
-     */
-    public java.lang.String getWeaponId() {
-      java.lang.Object ref = weaponId_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        if (bs.isValidUtf8()) {
-          weaponId_ = s;
-        }
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-     * @return The bytes for weaponId.
-     */
-    public com.google.protobuf.ByteString
-        getWeaponIdBytes() {
-      java.lang.Object ref = weaponId_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        weaponId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-     * @param value The weaponId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setWeaponId(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      weaponId_ = value;
-      bitField0_ |= 0x00000008;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearWeaponId() {
-      weaponId_ = getDefaultInstance().getWeaponId();
-      bitField0_ = (bitField0_ & ~0x00000008);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
-     * @param value The bytes for weaponId to set.
-     * @return This builder for chaining.
-     */
-    public Builder setWeaponIdBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      weaponId_ = value;
-      bitField0_ |= 0x00000008;
-      onChanged();
-      return this;
+        return ((bitField0_ & 0x00000008) != 0);
     }
 
-    private boolean isCombater_ ;
+    /**
+     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+     *
+     * @return The weaponId.
+     */
+    @java.lang.Override
+    public java.lang.String getWeaponId() {
+        java.lang.Object ref = weaponId_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            if (bs.isValidUtf8()) {
+                weaponId_ = s;
+            }
+            return s;
+        }
+    }
+
+    /**
+     * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+     *
+     * @return The bytes for weaponId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+    getWeaponIdBytes() {
+        java.lang.Object ref = weaponId_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            weaponId_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
+    }
+
     /**
      * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
+     *
      * @return Whether the isCombater field is set.
      */
     @java.lang.Override
     public boolean hasIsCombater() {
-      return ((bitField0_ & 0x00000010) != 0);
+        return ((bitField0_ & 0x00000010) != 0);
     }
+
     /**
      * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
+     *
      * @return The isCombater.
      */
     @java.lang.Override
     public boolean getIsCombater() {
-      return isCombater_;
-    }
-    /**
-     * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
-     * @param value The isCombater to set.
-     * @return This builder for chaining.
-     */
-    public Builder setIsCombater(boolean value) {
-
-      isCombater_ = value;
-      bitField0_ |= 0x00000010;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearIsCombater() {
-      bitField0_ = (bitField0_ & ~0x00000010);
-      isCombater_ = false;
-      onChanged();
-      return this;
+        return isCombater_;
     }
 
-    private boolean isAgent_ ;
     /**
      * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
+     *
      * @return Whether the isAgent field is set.
      */
     @java.lang.Override
     public boolean hasIsAgent() {
-      return ((bitField0_ & 0x00000020) != 0);
+        return ((bitField0_ & 0x00000020) != 0);
     }
+
     /**
      * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
+     *
      * @return The isAgent.
      */
     @java.lang.Override
     public boolean getIsAgent() {
-      return isAgent_;
-    }
-    /**
-     * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
-     * @param value The isAgent to set.
-     * @return This builder for chaining.
-     */
-    public Builder setIsAgent(boolean value) {
-
-      isAgent_ = value;
-      bitField0_ |= 0x00000020;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearIsAgent() {
-      bitField0_ = (bitField0_ & ~0x00000020);
-      isAgent_ = false;
-      onChanged();
-      return this;
+        return isAgent_;
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.model.character.v1.GenericCharacter)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.model.character.v1.GenericCharacter)
-  private static final icu.lyt0628.qs.proto.model.character.v1.GenericCharacter DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.character.v1.GenericCharacter();
-  }
-
-  public static icu.lyt0628.qs.proto.model.character.v1.GenericCharacter getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<GenericCharacter>
-      PARSER = new com.google.protobuf.AbstractParser<GenericCharacter>() {
     @java.lang.Override
-    public GenericCharacter parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
-  };
 
-  public static com.google.protobuf.Parser<GenericCharacter> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, characterId_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            output.writeInt32(2, level_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 3, script_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 10, weaponId_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+            output.writeBool(20, isCombater_);
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+            output.writeBool(30, isAgent_);
+        }
+        getUnknownFields().writeTo(output);
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<GenericCharacter> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.character.v1.GenericCharacter getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(1, characterId_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeInt32Size(2, level_);
+        }
+        if (((bitField0_ & 0x00000004) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(3, script_);
+        }
+        if (((bitField0_ & 0x00000008) != 0)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(10, weaponId_);
+        }
+        if (((bitField0_ & 0x00000010) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeBoolSize(20, isCombater_);
+        }
+        if (((bitField0_ & 0x00000020) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeBoolSize(30, isAgent_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.model.character.v1.GenericCharacter)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.model.character.v1.GenericCharacter other = (icu.lyt0628.qs.proto.model.character.v1.GenericCharacter) obj;
+
+        if (hasCharacterId() != other.hasCharacterId()) return false;
+        if (hasCharacterId()) {
+            if (!getCharacterId()
+                    .equals(other.getCharacterId())) return false;
+        }
+        if (hasLevel() != other.hasLevel()) return false;
+        if (hasLevel()) {
+            if (getLevel()
+                    != other.getLevel()) return false;
+        }
+        if (hasScript() != other.hasScript()) return false;
+        if (hasScript()) {
+            if (!getScript()
+                    .equals(other.getScript())) return false;
+        }
+        if (hasWeaponId() != other.hasWeaponId()) return false;
+        if (hasWeaponId()) {
+            if (!getWeaponId()
+                    .equals(other.getWeaponId())) return false;
+        }
+        if (hasIsCombater() != other.hasIsCombater()) return false;
+        if (hasIsCombater()) {
+            if (getIsCombater()
+                    != other.getIsCombater()) return false;
+        }
+        if (hasIsAgent() != other.hasIsAgent()) return false;
+        if (hasIsAgent()) {
+            if (getIsAgent()
+                    != other.getIsAgent()) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasCharacterId()) {
+            hash = (37 * hash) + CHARACTER_ID_FIELD_NUMBER;
+            hash = (53 * hash) + getCharacterId().hashCode();
+        }
+        if (hasLevel()) {
+            hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+            hash = (53 * hash) + getLevel();
+        }
+        if (hasScript()) {
+            hash = (37 * hash) + SCRIPT_FIELD_NUMBER;
+            hash = (53 * hash) + getScript().hashCode();
+        }
+        if (hasWeaponId()) {
+            hash = (37 * hash) + WEAPON_ID_FIELD_NUMBER;
+            hash = (53 * hash) + getWeaponId().hashCode();
+        }
+        if (hasIsCombater()) {
+            hash = (37 * hash) + IS_COMBATER_FIELD_NUMBER;
+            hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+                    getIsCombater());
+        }
+        if (hasIsAgent()) {
+            hash = (37 * hash) + IS_AGENT_FIELD_NUMBER;
+            hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+                    getIsAgent());
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GenericCharacter> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.character.v1.GenericCharacter getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * Protobuf type {@code proto.model.character.v1.GenericCharacter}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.model.character.v1.GenericCharacter)
+            icu.lyt0628.qs.proto.model.character.v1.GenericCharacterOrBuilder {
+        private int bitField0_;
+        private java.lang.Object characterId_ = "";
+        private int level_;
+        private java.lang.Object script_ = "";
+        private java.lang.Object weaponId_ = "";
+        private boolean isCombater_;
+        private boolean isAgent_;
+
+        // Construct using icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.class, icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            characterId_ = "";
+            level_ = 0;
+            script_ = "";
+            weaponId_ = "";
+            isCombater_ = false;
+            isAgent_ = false;
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterProto.internal_static_proto_model_character_v1_GenericCharacter_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.GenericCharacter getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.GenericCharacter build() {
+            icu.lyt0628.qs.proto.model.character.v1.GenericCharacter result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.GenericCharacter buildPartial() {
+            icu.lyt0628.qs.proto.model.character.v1.GenericCharacter result = new icu.lyt0628.qs.proto.model.character.v1.GenericCharacter(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.model.character.v1.GenericCharacter result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.characterId_ = characterId_;
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.level_ = level_;
+                to_bitField0_ |= 0x00000002;
+            }
+            if (((from_bitField0_ & 0x00000004) != 0)) {
+                result.script_ = script_;
+                to_bitField0_ |= 0x00000004;
+            }
+            if (((from_bitField0_ & 0x00000008) != 0)) {
+                result.weaponId_ = weaponId_;
+                to_bitField0_ |= 0x00000008;
+            }
+            if (((from_bitField0_ & 0x00000010) != 0)) {
+                result.isCombater_ = isCombater_;
+                to_bitField0_ |= 0x00000010;
+            }
+            if (((from_bitField0_ & 0x00000020) != 0)) {
+                result.isAgent_ = isAgent_;
+                to_bitField0_ |= 0x00000020;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.model.character.v1.GenericCharacter) {
+                return mergeFrom((icu.lyt0628.qs.proto.model.character.v1.GenericCharacter) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.model.character.v1.GenericCharacter other) {
+            if (other == icu.lyt0628.qs.proto.model.character.v1.GenericCharacter.getDefaultInstance()) return this;
+            if (other.hasCharacterId()) {
+                characterId_ = other.characterId_;
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            if (other.hasLevel()) {
+                setLevel(other.getLevel());
+            }
+            if (other.hasScript()) {
+                script_ = other.script_;
+                bitField0_ |= 0x00000004;
+                onChanged();
+            }
+            if (other.hasWeaponId()) {
+                weaponId_ = other.weaponId_;
+                bitField0_ |= 0x00000008;
+                onChanged();
+            }
+            if (other.hasIsCombater()) {
+                setIsCombater(other.getIsCombater());
+            }
+            if (other.hasIsAgent()) {
+                setIsAgent(other.getIsAgent());
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            characterId_ = input.readBytes();
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 10
+                        case 16: {
+                            level_ = input.readInt32();
+                            bitField0_ |= 0x00000002;
+                            break;
+                        } // case 16
+                        case 26: {
+                            script_ = input.readBytes();
+                            bitField0_ |= 0x00000004;
+                            break;
+                        } // case 26
+                        case 82: {
+                            weaponId_ = input.readBytes();
+                            bitField0_ |= 0x00000008;
+                            break;
+                        } // case 82
+                        case 160: {
+                            isCombater_ = input.readBool();
+                            bitField0_ |= 0x00000010;
+                            break;
+                        } // case 160
+                        case 240: {
+                            isAgent_ = input.readBool();
+                            bitField0_ |= 0x00000020;
+                            break;
+                        } // case 240
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色持有的武器的实例id
+         * </pre>
+         *
+         * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+         *
+         * @return Whether the characterId field is set.
+         */
+        public boolean hasCharacterId() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <pre>
+         * 角色持有的武器的实例id
+         * </pre>
+         *
+         * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+         *
+         * @return The characterId.
+         */
+        public java.lang.String getCharacterId() {
+            java.lang.Object ref = characterId_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    characterId_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 角色持有的武器的实例id
+         * </pre>
+         *
+         * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+         *
+         * @param value The characterId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCharacterId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            characterId_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色持有的武器的实例id
+         * </pre>
+         *
+         * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+         *
+         * @return The bytes for characterId.
+         */
+        public com.google.protobuf.ByteString
+        getCharacterIdBytes() {
+            java.lang.Object ref = characterId_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                characterId_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <pre>
+         * 角色持有的武器的实例id
+         * </pre>
+         *
+         * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+         *
+         * @param value The bytes for characterId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCharacterIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            characterId_ = value;
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 角色持有的武器的实例id
+         * </pre>
+         *
+         * <code>optional string character_id = 1 [json_name = "characterId"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearCharacterId() {
+            characterId_ = getDefaultInstance().getCharacterId();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional int32 level = 2 [json_name = "level"];</code>
+         *
+         * @return Whether the level field is set.
+         */
+        @java.lang.Override
+        public boolean hasLevel() {
+            return ((bitField0_ & 0x00000002) != 0);
+        }
+
+        /**
+         * <code>optional int32 level = 2 [json_name = "level"];</code>
+         *
+         * @return The level.
+         */
+        @java.lang.Override
+        public int getLevel() {
+            return level_;
+        }
+
+        /**
+         * <code>optional int32 level = 2 [json_name = "level"];</code>
+         *
+         * @param value The level to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevel(int value) {
+
+            level_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional int32 level = 2 [json_name = "level"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearLevel() {
+            bitField0_ = (bitField0_ & ~0x00000002);
+            level_ = 0;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string script = 3 [json_name = "script"];</code>
+         *
+         * @return Whether the script field is set.
+         */
+        public boolean hasScript() {
+            return ((bitField0_ & 0x00000004) != 0);
+        }
+
+        /**
+         * <code>optional string script = 3 [json_name = "script"];</code>
+         *
+         * @return The script.
+         */
+        public java.lang.String getScript() {
+            java.lang.Object ref = script_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    script_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>optional string script = 3 [json_name = "script"];</code>
+         *
+         * @param value The script to set.
+         * @return This builder for chaining.
+         */
+        public Builder setScript(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            script_ = value;
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string script = 3 [json_name = "script"];</code>
+         *
+         * @return The bytes for script.
+         */
+        public com.google.protobuf.ByteString
+        getScriptBytes() {
+            java.lang.Object ref = script_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                script_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <code>optional string script = 3 [json_name = "script"];</code>
+         *
+         * @param value The bytes for script to set.
+         * @return This builder for chaining.
+         */
+        public Builder setScriptBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            script_ = value;
+            bitField0_ |= 0x00000004;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string script = 3 [json_name = "script"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearScript() {
+            script_ = getDefaultInstance().getScript();
+            bitField0_ = (bitField0_ & ~0x00000004);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+         *
+         * @return Whether the weaponId field is set.
+         */
+        public boolean hasWeaponId() {
+            return ((bitField0_ & 0x00000008) != 0);
+        }
+
+        /**
+         * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+         *
+         * @return The weaponId.
+         */
+        public java.lang.String getWeaponId() {
+            java.lang.Object ref = weaponId_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                if (bs.isValidUtf8()) {
+                    weaponId_ = s;
+                }
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+         *
+         * @param value The weaponId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setWeaponId(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            weaponId_ = value;
+            bitField0_ |= 0x00000008;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+         *
+         * @return The bytes for weaponId.
+         */
+        public com.google.protobuf.ByteString
+        getWeaponIdBytes() {
+            java.lang.Object ref = weaponId_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                weaponId_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+         *
+         * @param value The bytes for weaponId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setWeaponIdBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            weaponId_ = value;
+            bitField0_ |= 0x00000008;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional string weapon_id = 10 [json_name = "weaponId"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearWeaponId() {
+            weaponId_ = getDefaultInstance().getWeaponId();
+            bitField0_ = (bitField0_ & ~0x00000008);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
+         *
+         * @return Whether the isCombater field is set.
+         */
+        @java.lang.Override
+        public boolean hasIsCombater() {
+            return ((bitField0_ & 0x00000010) != 0);
+        }
+
+        /**
+         * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
+         *
+         * @return The isCombater.
+         */
+        @java.lang.Override
+        public boolean getIsCombater() {
+            return isCombater_;
+        }
+
+        /**
+         * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
+         *
+         * @param value The isCombater to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsCombater(boolean value) {
+
+            isCombater_ = value;
+            bitField0_ |= 0x00000010;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional bool is_combater = 20 [json_name = "isCombater"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearIsCombater() {
+            bitField0_ = (bitField0_ & ~0x00000010);
+            isCombater_ = false;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
+         *
+         * @return Whether the isAgent field is set.
+         */
+        @java.lang.Override
+        public boolean hasIsAgent() {
+            return ((bitField0_ & 0x00000020) != 0);
+        }
+
+        /**
+         * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
+         *
+         * @return The isAgent.
+         */
+        @java.lang.Override
+        public boolean getIsAgent() {
+            return isAgent_;
+        }
+
+        /**
+         * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
+         *
+         * @param value The isAgent to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsAgent(boolean value) {
+
+            isAgent_ = value;
+            bitField0_ |= 0x00000020;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional bool is_agent = 30 [json_name = "isAgent"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearIsAgent() {
+            bitField0_ = (bitField0_ & ~0x00000020);
+            isAgent_ = false;
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.model.character.v1.GenericCharacter)
+    }
 
 }
 

@@ -5,13 +5,14 @@ import icu.lyt0628.negame.core.combat.CombatEffectType;
 
 public abstract class CombatEffectBase implements CombatEffect {
     protected final String id;
-    protected float remainingTime;
     protected final boolean permanent;
     protected final float value;
     protected final CombatEffectType type;
+    protected float remainingTime;
 
     /**
      * 构造一个非永久效果。
+     *
      * @param id       效果配置ID
      * @param duration 持续时间（秒），若为永久效果请使用另一个构造器
      * @param value    效果数值
@@ -27,7 +28,8 @@ public abstract class CombatEffectBase implements CombatEffect {
 
     /**
      * 构造一个永久效果。
-     * @param id   效果配置ID
+     *
+     * @param id    效果配置ID
      * @param value 效果数值
      * @param type  效果类型
      */

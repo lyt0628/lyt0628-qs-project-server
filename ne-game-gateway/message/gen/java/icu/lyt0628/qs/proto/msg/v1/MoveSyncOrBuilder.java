@@ -7,87 +7,99 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface MoveSyncOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.MoveSync)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.MoveSync)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 角色位置
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   * @return Whether the position field is set.
-   */
-  boolean hasPosition();
-  /**
-   * <pre>
-   * 角色位置
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   * @return The position.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition();
-  /**
-   * <pre>
-   * 角色位置
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder();
+    /**
+     * <pre>
+     * 角色位置
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     *
+     * @return Whether the position field is set.
+     */
+    boolean hasPosition();
 
-  /**
-   * <pre>
-   * 角色朝向
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-   * @return Whether the rotation field is set.
-   */
-  boolean hasRotation();
-  /**
-   * <pre>
-   * 角色朝向
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-   * @return The rotation.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation();
-  /**
-   * <pre>
-   * 角色朝向
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder();
+    /**
+     * <pre>
+     * 角色位置
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     *
+     * @return The position.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition();
 
-  /**
-   * <pre>
-   * 角色速度
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-   * @return Whether the velocity field is set.
-   */
-  boolean hasVelocity();
-  /**
-   * <pre>
-   * 角色速度
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-   * @return The velocity.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3 getVelocity();
-  /**
-   * <pre>
-   * 角色速度
-   * </pre>
-   *
-   * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getVelocityOrBuilder();
+    /**
+     * <pre>
+     * 角色位置
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 position = 1 [json_name = "position"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder();
+
+    /**
+     * <pre>
+     * 角色朝向
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+     *
+     * @return Whether the rotation field is set.
+     */
+    boolean hasRotation();
+
+    /**
+     * <pre>
+     * 角色朝向
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+     *
+     * @return The rotation.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation();
+
+    /**
+     * <pre>
+     * 角色朝向
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Quaternion rotation = 2 [json_name = "rotation"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder();
+
+    /**
+     * <pre>
+     * 角色速度
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+     *
+     * @return Whether the velocity field is set.
+     */
+    boolean hasVelocity();
+
+    /**
+     * <pre>
+     * 角色速度
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+     *
+     * @return The velocity.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3 getVelocity();
+
+    /**
+     * <pre>
+     * 角色速度
+     * </pre>
+     *
+     * <code>optional .proto.model.physics.v1.Vector3 velocity = 3 [json_name = "velocity"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getVelocityOrBuilder();
 }

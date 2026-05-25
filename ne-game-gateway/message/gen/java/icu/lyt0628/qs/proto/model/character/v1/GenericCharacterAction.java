@@ -10,104 +10,108 @@ package icu.lyt0628.qs.proto.model.character.v1;
  */
 @com.google.protobuf.Generated
 public enum GenericCharacterAction
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <code>GENERIC_CHARACTER_ACTION_UNSPECIFICAED = 0;</code>
-   */
-  GENERIC_CHARACTER_ACTION_UNSPECIFICAED(0),
-  /**
-   * <code>GENERIC_CHARACTER_ACTION_LIGHT_ATTACK = 1;</code>
-   */
-  GENERIC_CHARACTER_ACTION_LIGHT_ATTACK(1),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>GENERIC_CHARACTER_ACTION_UNSPECIFICAED = 0;</code>
+     */
+    GENERIC_CHARACTER_ACTION_UNSPECIFICAED(0),
+    /**
+     * <code>GENERIC_CHARACTER_ACTION_LIGHT_ATTACK = 1;</code>
+     */
+    GENERIC_CHARACTER_ACTION_LIGHT_ATTACK(1),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GenericCharacterAction");
-  }
-  /**
-   * <code>GENERIC_CHARACTER_ACTION_UNSPECIFICAED = 0;</code>
-   */
-  public static final int GENERIC_CHARACTER_ACTION_UNSPECIFICAED_VALUE = 0;
-  /**
-   * <code>GENERIC_CHARACTER_ACTION_LIGHT_ATTACK = 1;</code>
-   */
-  public static final int GENERIC_CHARACTER_ACTION_LIGHT_ATTACK_VALUE = 1;
+    /**
+     * <code>GENERIC_CHARACTER_ACTION_UNSPECIFICAED = 0;</code>
+     */
+    public static final int GENERIC_CHARACTER_ACTION_UNSPECIFICAED_VALUE = 0;
+    /**
+     * <code>GENERIC_CHARACTER_ACTION_LIGHT_ATTACK = 1;</code>
+     */
+    public static final int GENERIC_CHARACTER_ACTION_LIGHT_ATTACK_VALUE = 1;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            GenericCharacterAction> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<GenericCharacterAction>() {
+                public GenericCharacterAction findValueByNumber(int number) {
+                    return GenericCharacterAction.forNumber(number);
+                }
+            };
+    private static final GenericCharacterAction[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static GenericCharacterAction valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static GenericCharacterAction forNumber(int value) {
-    switch (value) {
-      case 0: return GENERIC_CHARACTER_ACTION_UNSPECIFICAED;
-      case 1: return GENERIC_CHARACTER_ACTION_LIGHT_ATTACK;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GenericCharacterAction");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<GenericCharacterAction>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      GenericCharacterAction> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<GenericCharacterAction>() {
-          public GenericCharacterAction findValueByNumber(int number) {
-            return GenericCharacterAction.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterActionProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final GenericCharacterAction[] VALUES = values();
-
-  public static GenericCharacterAction valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private GenericCharacterAction(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static GenericCharacterAction valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private GenericCharacterAction(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static GenericCharacterAction forNumber(int value) {
+        switch (value) {
+            case 0:
+                return GENERIC_CHARACTER_ACTION_UNSPECIFICAED;
+            case 1:
+                return GENERIC_CHARACTER_ACTION_LIGHT_ATTACK;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.character.v1.GenericCharacterAction)
+    public static com.google.protobuf.Internal.EnumLiteMap<GenericCharacterAction>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.character.v1.GenericCharacterActionProto.getDescriptor().getEnumType(0);
+    }
+
+    public static GenericCharacterAction valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.character.v1.GenericCharacterAction)
 }
 

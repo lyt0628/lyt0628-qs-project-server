@@ -8,7 +8,7 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class ImageFactoryConfig {
     @Bean
-    ImageReaderFactory imageReaderFactory(){
+    ImageReaderFactory imageReaderFactory() {
         return new DefaultImageReaderFactory();
     }
 }

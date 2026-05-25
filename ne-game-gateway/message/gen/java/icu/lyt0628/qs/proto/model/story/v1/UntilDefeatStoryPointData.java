@@ -10,602 +10,656 @@ package icu.lyt0628.qs.proto.model.story.v1;
  */
 @com.google.protobuf.Generated
 public final class UntilDefeatStoryPointData extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.model.story.v1.UntilDefeatStoryPointData)
-    UntilDefeatStoryPointDataOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "UntilDefeatStoryPointData");
-  }
-  // Use UntilDefeatStoryPointData.newBuilder() to construct.
-  private UntilDefeatStoryPointData(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private UntilDefeatStoryPointData() {
-    targetIds_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.model.story.v1.UntilDefeatStoryPointData)
+        UntilDefeatStoryPointDataOrBuilder {
+    public static final int TARGET_IDS_FIELD_NUMBER = 1;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.model.story.v1.UntilDefeatStoryPointData)
+    private static final icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<UntilDefeatStoryPointData>
+            PARSER = new com.google.protobuf.AbstractParser<UntilDefeatStoryPointData>() {
+        @java.lang.Override
+        public UntilDefeatStoryPointData parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.class, icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.Builder.class);
-  }
-
-  public static final int TARGET_IDS_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private com.google.protobuf.LazyStringArrayList targetIds_ =
-      com.google.protobuf.LazyStringArrayList.emptyList();
-  /**
-   * <pre>
-   * 需要被击败的目标id
-   * </pre>
-   *
-   * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-   * @return A list containing the targetIds.
-   */
-  public com.google.protobuf.ProtocolStringList
-      getTargetIdsList() {
-    return targetIds_;
-  }
-  /**
-   * <pre>
-   * 需要被击败的目标id
-   * </pre>
-   *
-   * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-   * @return The count of targetIds.
-   */
-  public int getTargetIdsCount() {
-    return targetIds_.size();
-  }
-  /**
-   * <pre>
-   * 需要被击败的目标id
-   * </pre>
-   *
-   * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-   * @param index The index of the element to return.
-   * @return The targetIds at the given index.
-   */
-  public java.lang.String getTargetIds(int index) {
-    return targetIds_.get(index);
-  }
-  /**
-   * <pre>
-   * 需要被击败的目标id
-   * </pre>
-   *
-   * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the targetIds at the given index.
-   */
-  public com.google.protobuf.ByteString
-      getTargetIdsBytes(int index) {
-    return targetIds_.getByteString(index);
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    for (int i = 0; i < targetIds_.size(); i++) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 1, targetIds_.getRaw(i));
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "UntilDefeatStoryPointData");
     }
-    getUnknownFields().writeTo(output);
-  }
 
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    {
-      int dataSize = 0;
-      for (int i = 0; i < targetIds_.size(); i++) {
-        dataSize += computeStringSizeNoTag(targetIds_.getRaw(i));
-      }
-      size += dataSize;
-      size += 1 * getTargetIdsList().size();
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData();
     }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList targetIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+    private byte memoizedIsInitialized = -1;
+    // Use UntilDefeatStoryPointData.newBuilder() to construct.
+    private UntilDefeatStoryPointData(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    if (!(obj instanceof icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData)) {
-      return super.equals(obj);
+
+    private UntilDefeatStoryPointData() {
+        targetIds_ =
+                com.google.protobuf.LazyStringArrayList.emptyList();
     }
-    icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData other = (icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData) obj;
 
-    if (!getTargetIdsList()
-        .equals(other.getTargetIdsList())) return false;
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (getTargetIdsCount() > 0) {
-      hash = (37 * hash) + TARGET_IDS_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetIdsList().hashCode();
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.model.story.v1.UntilDefeatStoryPointData}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.model.story.v1.UntilDefeatStoryPointData)
-      icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointDataOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<UntilDefeatStoryPointData> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.class, icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.class, icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      targetIds_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData build() {
-      icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData buildPartial() {
-      icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData result = new icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData result) {
-      int from_bitField0_ = bitField0_;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        targetIds_.makeImmutable();
-        result.targetIds_ = targetIds_;
-      }
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData) {
-        return mergeFrom((icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData other) {
-      if (other == icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.getDefaultInstance()) return this;
-      if (!other.targetIds_.isEmpty()) {
-        if (targetIds_.isEmpty()) {
-          targetIds_ = other.targetIds_;
-          bitField0_ |= 0x00000001;
-        } else {
-          ensureTargetIdsIsMutable();
-          targetIds_.addAll(other.targetIds_);
-        }
-        onChanged();
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              com.google.protobuf.ByteString bs = input.readBytes();
-              ensureTargetIdsIsMutable();
-              targetIds_.add(bs);
-              break;
-            } // case 10
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private com.google.protobuf.LazyStringArrayList targetIds_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    private void ensureTargetIdsIsMutable() {
-      if (!targetIds_.isModifiable()) {
-        targetIds_ = new com.google.protobuf.LazyStringArrayList(targetIds_);
-      }
-      bitField0_ |= 0x00000001;
-    }
     /**
      * <pre>
      * 需要被击败的目标id
      * </pre>
      *
      * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+     *
      * @return A list containing the targetIds.
      */
     public com.google.protobuf.ProtocolStringList
-        getTargetIdsList() {
-      targetIds_.makeImmutable();
-      return targetIds_;
+    getTargetIdsList() {
+        return targetIds_;
     }
+
     /**
      * <pre>
      * 需要被击败的目标id
      * </pre>
      *
      * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+     *
      * @return The count of targetIds.
      */
     public int getTargetIdsCount() {
-      return targetIds_.size();
+        return targetIds_.size();
     }
+
     /**
      * <pre>
      * 需要被击败的目标id
      * </pre>
      *
      * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+     *
      * @param index The index of the element to return.
      * @return The targetIds at the given index.
      */
     public java.lang.String getTargetIds(int index) {
-      return targetIds_.get(index);
+        return targetIds_.get(index);
     }
+
     /**
      * <pre>
      * 需要被击败的目标id
      * </pre>
      *
      * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+     *
      * @param index The index of the value to return.
      * @return The bytes of the targetIds at the given index.
      */
     public com.google.protobuf.ByteString
-        getTargetIdsBytes(int index) {
-      return targetIds_.getByteString(index);
-    }
-    /**
-     * <pre>
-     * 需要被击败的目标id
-     * </pre>
-     *
-     * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-     * @param index The index to set the value at.
-     * @param value The targetIds to set.
-     * @return This builder for chaining.
-     */
-    public Builder setTargetIds(
-        int index, java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureTargetIdsIsMutable();
-      targetIds_.set(index, value);
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 需要被击败的目标id
-     * </pre>
-     *
-     * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-     * @param value The targetIds to add.
-     * @return This builder for chaining.
-     */
-    public Builder addTargetIds(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureTargetIdsIsMutable();
-      targetIds_.add(value);
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 需要被击败的目标id
-     * </pre>
-     *
-     * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-     * @param values The targetIds to add.
-     * @return This builder for chaining.
-     */
-    public Builder addAllTargetIds(
-        java.lang.Iterable<java.lang.String> values) {
-      ensureTargetIdsIsMutable();
-      com.google.protobuf.AbstractMessageLite.Builder.addAll(
-          values, targetIds_);
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 需要被击败的目标id
-     * </pre>
-     *
-     * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearTargetIds() {
-      targetIds_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-      bitField0_ = (bitField0_ & ~0x00000001);;
-      onChanged();
-      return this;
-    }
-    /**
-     * <pre>
-     * 需要被击败的目标id
-     * </pre>
-     *
-     * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-     * @param value The bytes of the targetIds to add.
-     * @return This builder for chaining.
-     */
-    public Builder addTargetIdsBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      ensureTargetIdsIsMutable();
-      targetIds_.add(value);
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
+    getTargetIdsBytes(int index) {
+        return targetIds_.getByteString(index);
     }
 
-    // @@protoc_insertion_point(builder_scope:proto.model.story.v1.UntilDefeatStoryPointData)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.model.story.v1.UntilDefeatStoryPointData)
-  private static final icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData();
-  }
-
-  public static icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<UntilDefeatStoryPointData>
-      PARSER = new com.google.protobuf.AbstractParser<UntilDefeatStoryPointData>() {
     @java.lang.Override
-    public UntilDefeatStoryPointData parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
-  };
 
-  public static com.google.protobuf.Parser<UntilDefeatStoryPointData> parser() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        for (int i = 0; i < targetIds_.size(); i++) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 1, targetIds_.getRaw(i));
+        }
+        getUnknownFields().writeTo(output);
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<UntilDefeatStoryPointData> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        size = 0;
+        {
+            int dataSize = 0;
+            for (int i = 0; i < targetIds_.size(); i++) {
+                dataSize += computeStringSizeNoTag(targetIds_.getRaw(i));
+            }
+            size += dataSize;
+            size += 1 * getTargetIdsList().size();
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData other = (icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData) obj;
+
+        if (!getTargetIdsList()
+                .equals(other.getTargetIdsList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getTargetIdsCount() > 0) {
+            hash = (37 * hash) + TARGET_IDS_FIELD_NUMBER;
+            hash = (53 * hash) + getTargetIdsList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<UntilDefeatStoryPointData> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * Protobuf type {@code proto.model.story.v1.UntilDefeatStoryPointData}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.model.story.v1.UntilDefeatStoryPointData)
+            icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointDataOrBuilder {
+        private int bitField0_;
+        private com.google.protobuf.LazyStringArrayList targetIds_ =
+                com.google.protobuf.LazyStringArrayList.emptyList();
+
+        // Construct using icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.class, icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            targetIds_ =
+                    com.google.protobuf.LazyStringArrayList.emptyList();
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData build() {
+            icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData buildPartial() {
+            icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData result = new icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData result) {
+            int from_bitField0_ = bitField0_;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                targetIds_.makeImmutable();
+                result.targetIds_ = targetIds_;
+            }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData) {
+                return mergeFrom((icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData other) {
+            if (other == icu.lyt0628.qs.proto.model.story.v1.UntilDefeatStoryPointData.getDefaultInstance())
+                return this;
+            if (!other.targetIds_.isEmpty()) {
+                if (targetIds_.isEmpty()) {
+                    targetIds_ = other.targetIds_;
+                    bitField0_ |= 0x00000001;
+                } else {
+                    ensureTargetIdsIsMutable();
+                    targetIds_.addAll(other.targetIds_);
+                }
+                onChanged();
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            com.google.protobuf.ByteString bs = input.readBytes();
+                            ensureTargetIdsIsMutable();
+                            targetIds_.add(bs);
+                            break;
+                        } // case 10
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        private void ensureTargetIdsIsMutable() {
+            if (!targetIds_.isModifiable()) {
+                targetIds_ = new com.google.protobuf.LazyStringArrayList(targetIds_);
+            }
+            bitField0_ |= 0x00000001;
+        }
+
+        /**
+         * <pre>
+         * 需要被击败的目标id
+         * </pre>
+         *
+         * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+         *
+         * @return A list containing the targetIds.
+         */
+        public com.google.protobuf.ProtocolStringList
+        getTargetIdsList() {
+            targetIds_.makeImmutable();
+            return targetIds_;
+        }
+
+        /**
+         * <pre>
+         * 需要被击败的目标id
+         * </pre>
+         *
+         * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+         *
+         * @return The count of targetIds.
+         */
+        public int getTargetIdsCount() {
+            return targetIds_.size();
+        }
+
+        /**
+         * <pre>
+         * 需要被击败的目标id
+         * </pre>
+         *
+         * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+         *
+         * @param index The index of the element to return.
+         * @return The targetIds at the given index.
+         */
+        public java.lang.String getTargetIds(int index) {
+            return targetIds_.get(index);
+        }
+
+        /**
+         * <pre>
+         * 需要被击败的目标id
+         * </pre>
+         *
+         * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+         *
+         * @param index The index of the value to return.
+         * @return The bytes of the targetIds at the given index.
+         */
+        public com.google.protobuf.ByteString
+        getTargetIdsBytes(int index) {
+            return targetIds_.getByteString(index);
+        }
+
+        /**
+         * <pre>
+         * 需要被击败的目标id
+         * </pre>
+         *
+         * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+         *
+         * @param index The index to set the value at.
+         * @param value The targetIds to set.
+         * @return This builder for chaining.
+         */
+        public Builder setTargetIds(
+                int index, java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureTargetIdsIsMutable();
+            targetIds_.set(index, value);
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 需要被击败的目标id
+         * </pre>
+         *
+         * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+         *
+         * @param value The targetIds to add.
+         * @return This builder for chaining.
+         */
+        public Builder addTargetIds(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureTargetIdsIsMutable();
+            targetIds_.add(value);
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 需要被击败的目标id
+         * </pre>
+         *
+         * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+         *
+         * @param values The targetIds to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllTargetIds(
+                java.lang.Iterable<java.lang.String> values) {
+            ensureTargetIdsIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                    values, targetIds_);
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 需要被击败的目标id
+         * </pre>
+         *
+         * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearTargetIds() {
+            targetIds_ =
+                    com.google.protobuf.LazyStringArrayList.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000001);
+            ;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 需要被击败的目标id
+         * </pre>
+         *
+         * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+         *
+         * @param value The bytes of the targetIds to add.
+         * @return This builder for chaining.
+         */
+        public Builder addTargetIdsBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            ensureTargetIdsIsMutable();
+            targetIds_.add(value);
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.model.story.v1.UntilDefeatStoryPointData)
+    }
 
 }
 

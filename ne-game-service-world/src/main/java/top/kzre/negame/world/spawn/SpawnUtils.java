@@ -4,10 +4,12 @@ import java.util.*;
 
 public final class SpawnUtils {
 
-    private SpawnUtils() {}
+    private SpawnUtils() {
+    }
 
     /**
      * 将多个层级的 spawn / despawn 合并，按优先级从低到高应用。
+     *
      * @param layers 每个元素代表一个层级，包含 spawn 实体 ID 列表和 despawn 实体 ID 集合
      * @return 包含最终 spawn 列表和全局 despawn 集合的结果
      */
@@ -66,10 +68,10 @@ public final class SpawnUtils {
     }
 
     // 合并后的结果
-        public record MergedLayer(List<SpawnTask> spawns, List<String> despawns) {
+    public record MergedLayer(List<SpawnTask> spawns, List<String> despawns) {
 
         public SpawnResult toSpawnResult() {
-                return new SpawnResultImpl(spawns, despawns);
-            }
+            return new SpawnResultImpl(spawns, despawns);
         }
+    }
 }

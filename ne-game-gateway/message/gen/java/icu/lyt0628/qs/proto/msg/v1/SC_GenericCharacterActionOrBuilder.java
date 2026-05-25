@@ -7,34 +7,42 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface SC_GenericCharacterActionOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.SC_GenericCharacterAction)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.SC_GenericCharacterAction)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return Whether the entityId field is set.
-   */
-  boolean hasEntityId();
-  /**
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The entityId.
-   */
-  java.lang.String getEntityId();
-  /**
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The bytes for entityId.
-   */
-  com.google.protobuf.ByteString
-      getEntityIdBytes();
+    /**
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return Whether the entityId field is set.
+     */
+    boolean hasEntityId();
 
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterAction action = 2 [json_name = "action"];</code>
-   * @return Whether the action field is set.
-   */
-  boolean hasAction();
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterAction action = 2 [json_name = "action"];</code>
-   * @return The action.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.GenericCharacterAction getAction();
+    /**
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The entityId.
+     */
+    java.lang.String getEntityId();
+
+    /**
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The bytes for entityId.
+     */
+    com.google.protobuf.ByteString
+    getEntityIdBytes();
+
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacterAction action = 2 [json_name = "action"];</code>
+     *
+     * @return Whether the action field is set.
+     */
+    boolean hasAction();
+
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacterAction action = 2 [json_name = "action"];</code>
+     *
+     * @return The action.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterAction getAction();
 }

@@ -7,66 +7,70 @@ package icu.lyt0628.qs.proto.model.ui.item.v1;
 
 @com.google.protobuf.Generated
 public final class UiItemProto extends com.google.protobuf.GeneratedFile {
-  private UiItemProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "UiItemProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_ui_item_v1_UiItem_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_ui_item_v1_UiItem_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_ui_item_v1_UiItem_fieldAccessorTable;
+            internal_static_proto_model_ui_item_v1_UiItem_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\036model/ui/item/v1/ui_item.proto\022\026proto." +
-      "model.ui.item.v1\032\035model/item/v1/item_typ" +
-      "e.proto\"\307\001\n\006UiItem\022\022\n\004name\030\001 \001(\tR\004name\022 " +
-      "\n\013description\030\n \001(\tR\013description\022\024\n\005imag" +
-      "e\030\024 \001(\tR\005image\0221\n\004type\030\036 \001(\0162\035.proto.mod" +
-      "el.item.v1.ItemTypeR\004type\022\024\n\005count\030( \001(\005" +
-      "R\005count\022\016\n\002id\0302 \001(\tR\002id\022\030\n\007classId\030< \001(\t" +
-      "R\007classIdB\267\001\n%icu.lyt0628.qs.proto.model" +
-      ".ui.item.v1B\013UiItemProtoP\001\242\002\004PMUI\252\002\034QS.I" +
-      "O.Proto.Model.Ui.Item.V1\312\002\026Proto\\Model\\U" +
-      "i\\Item\\V1\342\002\"Proto\\Model\\Ui\\Item\\V1\\GPBMe" +
-      "tadata\352\002\032Proto::Model::Ui::Item::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.item.v1.ItemTypeProto.getDescriptor(),
-        });
-    internal_static_proto_model_ui_item_v1_UiItem_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_ui_item_v1_UiItem_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_ui_item_v1_UiItem_descriptor,
-        new java.lang.String[] { "Name", "Description", "Image", "Type", "Count", "Id", "ClassId", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.item.v1.ItemTypeProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "UiItemProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\036model/ui/item/v1/ui_item.proto\022\026proto." +
+                        "model.ui.item.v1\032\035model/item/v1/item_typ" +
+                        "e.proto\"\307\001\n\006UiItem\022\022\n\004name\030\001 \001(\tR\004name\022 " +
+                        "\n\013description\030\n \001(\tR\013description\022\024\n\005imag" +
+                        "e\030\024 \001(\tR\005image\0221\n\004type\030\036 \001(\0162\035.proto.mod" +
+                        "el.item.v1.ItemTypeR\004type\022\024\n\005count\030( \001(\005" +
+                        "R\005count\022\016\n\002id\0302 \001(\tR\002id\022\030\n\007classId\030< \001(\t" +
+                        "R\007classIdB\267\001\n%icu.lyt0628.qs.proto.model" +
+                        ".ui.item.v1B\013UiItemProtoP\001\242\002\004PMUI\252\002\034QS.I" +
+                        "O.Proto.Model.Ui.Item.V1\312\002\026Proto\\Model\\U" +
+                        "i\\Item\\V1\342\002\"Proto\\Model\\Ui\\Item\\V1\\GPBMe" +
+                        "tadata\352\002\032Proto::Model::Ui::Item::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.item.v1.ItemTypeProto.getDescriptor(),
+                        });
+        internal_static_proto_model_ui_item_v1_UiItem_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_ui_item_v1_UiItem_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_ui_item_v1_UiItem_descriptor,
+                new java.lang.String[]{"Name", "Description", "Image", "Type", "Count", "Id", "ClassId",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.item.v1.ItemTypeProto.getDescriptor();
+    }
+    private UiItemProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

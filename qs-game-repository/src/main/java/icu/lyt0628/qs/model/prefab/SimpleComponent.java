@@ -8,6 +8,6 @@ import lombok.RequiredArgsConstructor;
 @EqualsAndHashCode(callSuper = true)
 @RequiredArgsConstructor
 @Data
-public class SimpleComponent extends BehaviourModel{
+public class SimpleComponent extends BehaviourModel {
     private final BehaviourType type;
 }

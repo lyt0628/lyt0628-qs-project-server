@@ -1,7 +1,6 @@
 package icu.lyt0628.qs.core.model;
 
 
-
 /**
  * 防具实例完整数据（实例数据 + 模型数据）
  */
@@ -15,4 +14,5 @@ public record ArmorInstance(
         float healthPercent,
         float defensePercent,
         float magicDefensePercent
-) {}
+) {
+}

@@ -10,11 +10,14 @@ public interface StoryLayerContext {
      * 当前故事id
      */
     String getStoryId();
+
     /**
      * 当层层级执行的幕id
      */
     String getActId();
+
     String getChapterGraphId();
+
     String getChapterId();
 
     /**

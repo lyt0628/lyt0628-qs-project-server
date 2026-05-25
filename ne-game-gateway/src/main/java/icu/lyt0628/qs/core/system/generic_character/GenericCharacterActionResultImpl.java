@@ -6,7 +6,7 @@ import lombok.Data;
 @AllArgsConstructor
 @Data
 public class GenericCharacterActionResultImpl
-    implements GenericCharacterActionResult{
+        implements GenericCharacterActionResult {
 
     GenericCharacterActionResultType result;
 }

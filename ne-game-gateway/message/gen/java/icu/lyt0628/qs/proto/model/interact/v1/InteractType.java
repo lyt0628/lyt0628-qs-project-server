@@ -10,137 +10,142 @@ package icu.lyt0628.qs.proto.model.interact.v1;
  */
 @com.google.protobuf.Generated
 public enum InteractType
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <pre>
-   * 未知交互类型
-   * </pre>
-   *
-   * <code>INTERACT_TYPE_UNSPECIFIED = 0;</code>
-   */
-  INTERACT_TYPE_UNSPECIFIED(0),
-  /**
-   * <pre>
-   * NPC交互
-   * </pre>
-   *
-   * <code>INTERACT_TYPE_DIALOG = 1;</code>
-   */
-  INTERACT_TYPE_DIALOG(1),
-  /**
-   * <pre>
-   * 物品交互
-   * </pre>
-   *
-   * <code>INTERACT_TYPE_EVENT = 2;</code>
-   */
-  INTERACT_TYPE_EVENT(2),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <pre>
+     * 未知交互类型
+     * </pre>
+     *
+     * <code>INTERACT_TYPE_UNSPECIFIED = 0;</code>
+     */
+    INTERACT_TYPE_UNSPECIFIED(0),
+    /**
+     * <pre>
+     * NPC交互
+     * </pre>
+     *
+     * <code>INTERACT_TYPE_DIALOG = 1;</code>
+     */
+    INTERACT_TYPE_DIALOG(1),
+    /**
+     * <pre>
+     * 物品交互
+     * </pre>
+     *
+     * <code>INTERACT_TYPE_EVENT = 2;</code>
+     */
+    INTERACT_TYPE_EVENT(2),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "InteractType");
-  }
-  /**
-   * <pre>
-   * 未知交互类型
-   * </pre>
-   *
-   * <code>INTERACT_TYPE_UNSPECIFIED = 0;</code>
-   */
-  public static final int INTERACT_TYPE_UNSPECIFIED_VALUE = 0;
-  /**
-   * <pre>
-   * NPC交互
-   * </pre>
-   *
-   * <code>INTERACT_TYPE_DIALOG = 1;</code>
-   */
-  public static final int INTERACT_TYPE_DIALOG_VALUE = 1;
-  /**
-   * <pre>
-   * 物品交互
-   * </pre>
-   *
-   * <code>INTERACT_TYPE_EVENT = 2;</code>
-   */
-  public static final int INTERACT_TYPE_EVENT_VALUE = 2;
+    /**
+     * <pre>
+     * 未知交互类型
+     * </pre>
+     *
+     * <code>INTERACT_TYPE_UNSPECIFIED = 0;</code>
+     */
+    public static final int INTERACT_TYPE_UNSPECIFIED_VALUE = 0;
+    /**
+     * <pre>
+     * NPC交互
+     * </pre>
+     *
+     * <code>INTERACT_TYPE_DIALOG = 1;</code>
+     */
+    public static final int INTERACT_TYPE_DIALOG_VALUE = 1;
+    /**
+     * <pre>
+     * 物品交互
+     * </pre>
+     *
+     * <code>INTERACT_TYPE_EVENT = 2;</code>
+     */
+    public static final int INTERACT_TYPE_EVENT_VALUE = 2;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            InteractType> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<InteractType>() {
+                public InteractType findValueByNumber(int number) {
+                    return InteractType.forNumber(number);
+                }
+            };
+    private static final InteractType[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static InteractType valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static InteractType forNumber(int value) {
-    switch (value) {
-      case 0: return INTERACT_TYPE_UNSPECIFIED;
-      case 1: return INTERACT_TYPE_DIALOG;
-      case 2: return INTERACT_TYPE_EVENT;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "InteractType");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<InteractType>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      InteractType> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<InteractType>() {
-          public InteractType findValueByNumber(int number) {
-            return InteractType.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final InteractType[] VALUES = values();
-
-  public static InteractType valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private InteractType(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static InteractType valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private InteractType(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static InteractType forNumber(int value) {
+        switch (value) {
+            case 0:
+                return INTERACT_TYPE_UNSPECIFIED;
+            case 1:
+                return INTERACT_TYPE_DIALOG;
+            case 2:
+                return INTERACT_TYPE_EVENT;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.interact.v1.InteractType)
+    public static com.google.protobuf.Internal.EnumLiteMap<InteractType>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcProto.getDescriptor().getEnumType(0);
+    }
+
+    public static InteractType valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.interact.v1.InteractType)
 }
 

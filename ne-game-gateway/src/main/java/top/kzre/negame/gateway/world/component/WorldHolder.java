@@ -9,13 +9,17 @@ import top.kzre.neframework.envelope.PushStream;
 import top.kzre.negame.worldgrpc.proto.WorldEvent;
 
 public class WorldHolder extends ComponentBase {
-    @Getter @Setter
+    @Getter
+    @Setter
     private String worldId;
-    @Getter @Setter
+    @Getter
+    @Setter
     private Flux<WorldEvent> worldEventStream;
-    @Getter @Setter
+    @Getter
+    @Setter
     private Disposable worldEventSubscription;
-    @Getter @Setter
+    @Getter
+    @Setter
     private PushStream worldPushStream;
 
     public boolean isInWorld() {

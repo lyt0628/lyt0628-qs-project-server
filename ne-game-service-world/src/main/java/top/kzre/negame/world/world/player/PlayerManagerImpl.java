@@ -15,22 +15,10 @@ import java.util.concurrent.ConcurrentLinkedDeque;
 @Slf4j
 public final class PlayerManagerImpl implements PlayerManager {
 
-    // 统一的玩家上下文
-    private final Map<String, PlayerContext> players = new ConcurrentHashMap<>();
-
     // 历史位置保留数量限制
     private static final int MAX_HISTORY_SIZE = 300;
-
-    /**
-     * 玩家上下文，聚合所有与该玩家相关的数据。
-     */
-    private static class PlayerContext {
-        volatile StreamObserver<WorldEvent> observer;
-        volatile String entityId;
-        final Map<String, Vector3> knownPositions = new ConcurrentHashMap<>();
-        final PlayerRttInfo rttInfo = new PlayerRttInfo();
-        final Deque<LocationSnapshot> historyPositions = new ConcurrentLinkedDeque<>();
-    }
+    // 统一的玩家上下文
+    private final Map<String, PlayerContext> players = new ConcurrentHashMap<>();
 
     @Override
     public void register(String playerId, StreamObserver<WorldEvent> observer, String entityId) {
@@ -120,8 +108,6 @@ public final class PlayerManagerImpl implements PlayerManager {
         }
     }
 
-    // ---------- 新增 RTT 与历史位置管理方法 ----------
-
     /**
      * 更新玩家 RTT 信息（根据客户端上报的 RttMetrics）。
      */
@@ -144,6 +130,8 @@ public final class PlayerManagerImpl implements PlayerManager {
         info.setLastUpdateTimestamp(System.currentTimeMillis());
         log.debug("RTT updated for player {}: smoothed={}ms, lossRate={}", playerId, info.getSmoothedRttMs(), info.getLossRate());
     }
+
+    // ---------- 新增 RTT 与历史位置管理方法 ----------
 
     /**
      * 获取玩家的 RTT 信息。
@@ -173,7 +161,8 @@ public final class PlayerManagerImpl implements PlayerManager {
 
     /**
      * 根据时间戳查找最接近的历史位置，用于回溯校验。
-     * @param playerId 玩家ID
+     *
+     * @param playerId        玩家ID
      * @param targetTimestamp 目标时间戳（毫秒）
      * @return 最接近的历史位置，若无历史记录返回 Optional.empty()
      */
@@ -209,5 +198,16 @@ public final class PlayerManagerImpl implements PlayerManager {
         if (ctx != null) {
             ctx.historyPositions.clear();
         }
+    }
+
+    /**
+     * 玩家上下文，聚合所有与该玩家相关的数据。
+     */
+    private static class PlayerContext {
+        final Map<String, Vector3> knownPositions = new ConcurrentHashMap<>();
+        final PlayerRttInfo rttInfo = new PlayerRttInfo();
+        final Deque<LocationSnapshot> historyPositions = new ConcurrentLinkedDeque<>();
+        volatile StreamObserver<WorldEvent> observer;
+        volatile String entityId;
     }
 }

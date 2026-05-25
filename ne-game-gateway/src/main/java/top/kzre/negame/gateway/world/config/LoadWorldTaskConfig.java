@@ -11,7 +11,6 @@ import top.kzre.neframework.core.Entity;
 import top.kzre.neframework.envelope.PushStream;
 import top.kzre.negame.abstraction.util.EntityTaskCoordinatorFactory;
 import top.kzre.negame.abstraction.util.progress.ParallelTaskCoordinator;
-
 import top.kzre.negame.abstraction.util.progress.Task;
 import top.kzre.negame.abstraction.util.progress.TaskProgress;
 import top.kzre.negame.game.player.constant.Constants;
@@ -25,7 +24,8 @@ import top.kzre.negame.worldgrpc.proto.WorldEvent;
 
 /**
  * 加载大世界需要完成的任务定义.
- * @author Kzre(Chen-hui-xiang)
+ *
+ * @author Kzre(Chen - hui - xiang)
  */
 @Slf4j
 @Configuration
@@ -80,7 +80,7 @@ public class LoadWorldTaskConfig {
                             log.info("World enter task: resolved playerId={}", playerId);
                             return createAndEnterWorld(entity, playerId);
                         })
-                        .doOnComplete(()->log.info("enter world task complete."))
+                        .doOnComplete(() -> log.info("enter world task complete."))
                         .switchIfEmpty(Flux.just(new TaskProgress(taskId, "玩家ID缺失", 0f, true)))
         );
     }

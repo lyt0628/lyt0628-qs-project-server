@@ -10,138 +10,144 @@ package icu.lyt0628.qs.proto;
  */
 @com.google.protobuf.Generated
 public enum ReqType
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <code>REQ_TYPE_UNSPECIFIED = 0;</code>
-   */
-  REQ_TYPE_UNSPECIFIED(0),
-  /**
-   * <pre>
-   * 请求响应模型
-   * </pre>
-   *
-   * <code>REQ_TYPE_REQ = 1;</code>
-   */
-  REQ_TYPE_REQ(1),
-  /**
-   * <code>REQ_TYPE_RESP = 2;</code>
-   */
-  REQ_TYPE_RESP(2),
-  /**
-   * <pre>
-   * 客户端推流模型 双向流呢？我们不考虑这个，流默认是双向的，至于对方响应不响应，纯粹看业务约定了
-   * </pre>
-   *
-   * <code>REQ_TYPE_STREAM = 3;</code>
-   */
-  REQ_TYPE_STREAM(3),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>REQ_TYPE_UNSPECIFIED = 0;</code>
+     */
+    REQ_TYPE_UNSPECIFIED(0),
+    /**
+     * <pre>
+     * 请求响应模型
+     * </pre>
+     *
+     * <code>REQ_TYPE_REQ = 1;</code>
+     */
+    REQ_TYPE_REQ(1),
+    /**
+     * <code>REQ_TYPE_RESP = 2;</code>
+     */
+    REQ_TYPE_RESP(2),
+    /**
+     * <pre>
+     * 客户端推流模型 双向流呢？我们不考虑这个，流默认是双向的，至于对方响应不响应，纯粹看业务约定了
+     * </pre>
+     *
+     * <code>REQ_TYPE_STREAM = 3;</code>
+     */
+    REQ_TYPE_STREAM(3),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "ReqType");
-  }
-  /**
-   * <code>REQ_TYPE_UNSPECIFIED = 0;</code>
-   */
-  public static final int REQ_TYPE_UNSPECIFIED_VALUE = 0;
-  /**
-   * <pre>
-   * 请求响应模型
-   * </pre>
-   *
-   * <code>REQ_TYPE_REQ = 1;</code>
-   */
-  public static final int REQ_TYPE_REQ_VALUE = 1;
-  /**
-   * <code>REQ_TYPE_RESP = 2;</code>
-   */
-  public static final int REQ_TYPE_RESP_VALUE = 2;
-  /**
-   * <pre>
-   * 客户端推流模型 双向流呢？我们不考虑这个，流默认是双向的，至于对方响应不响应，纯粹看业务约定了
-   * </pre>
-   *
-   * <code>REQ_TYPE_STREAM = 3;</code>
-   */
-  public static final int REQ_TYPE_STREAM_VALUE = 3;
+    /**
+     * <code>REQ_TYPE_UNSPECIFIED = 0;</code>
+     */
+    public static final int REQ_TYPE_UNSPECIFIED_VALUE = 0;
+    /**
+     * <pre>
+     * 请求响应模型
+     * </pre>
+     *
+     * <code>REQ_TYPE_REQ = 1;</code>
+     */
+    public static final int REQ_TYPE_REQ_VALUE = 1;
+    /**
+     * <code>REQ_TYPE_RESP = 2;</code>
+     */
+    public static final int REQ_TYPE_RESP_VALUE = 2;
+    /**
+     * <pre>
+     * 客户端推流模型 双向流呢？我们不考虑这个，流默认是双向的，至于对方响应不响应，纯粹看业务约定了
+     * </pre>
+     *
+     * <code>REQ_TYPE_STREAM = 3;</code>
+     */
+    public static final int REQ_TYPE_STREAM_VALUE = 3;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            ReqType> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<ReqType>() {
+                public ReqType findValueByNumber(int number) {
+                    return ReqType.forNumber(number);
+                }
+            };
+    private static final ReqType[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static ReqType valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static ReqType forNumber(int value) {
-    switch (value) {
-      case 0: return REQ_TYPE_UNSPECIFIED;
-      case 1: return REQ_TYPE_REQ;
-      case 2: return REQ_TYPE_RESP;
-      case 3: return REQ_TYPE_STREAM;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "ReqType");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<ReqType>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      ReqType> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<ReqType>() {
-          public ReqType findValueByNumber(int number) {
-            return ReqType.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.GameReqProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final ReqType[] VALUES = values();
-
-  public static ReqType valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private ReqType(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static ReqType valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private ReqType(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static ReqType forNumber(int value) {
+        switch (value) {
+            case 0:
+                return REQ_TYPE_UNSPECIFIED;
+            case 1:
+                return REQ_TYPE_REQ;
+            case 2:
+                return REQ_TYPE_RESP;
+            case 3:
+                return REQ_TYPE_STREAM;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.ReqType)
+    public static com.google.protobuf.Internal.EnumLiteMap<ReqType>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.GameReqProto.getDescriptor().getEnumType(0);
+    }
+
+    public static ReqType valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.ReqType)
 }
 

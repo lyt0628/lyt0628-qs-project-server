@@ -15,6 +15,7 @@ import top.kzre.negame.game.entity.config.EntityMapping;
 public class PickableItemEntityBuilder implements EntityBuilder {
     private final PickableItemService pickableItemService;
     private final PrefabEntityBuilder prefabEntityBuilder;
+
     public PickableItemEntityBuilder(PickableItemService pickableItemService, PrefabEntityBuilder prefabEntityBuilder) {
         this.pickableItemService = pickableItemService;
         this.prefabEntityBuilder = prefabEntityBuilder;
@@ -25,11 +26,11 @@ public class PickableItemEntityBuilder implements EntityBuilder {
         return prefabEntityBuilder.createEntity(meta)
                 .flatMap(gameObject -> pickableItemService
                         .getByEntityRid(meta.getEntityRid())
-                        .flatMap(model->{
+                        .flatMap(model -> {
 
                             PickableItem pickableItem;
                             if (!gameObject.containsComponent(PickableItem.class)) {
-                                pickableItem = new PickableItem(model.getItemId(), model.getItemClassId() , model.getItemType(), false);
+                                pickableItem = new PickableItem(model.getItemId(), model.getItemClassId(), model.getItemType(), false);
                                 gameObject.addComponent(pickableItem);
                             } else {
                                 throw new RuntimeException(); // 拾取物品的初始化不允许重入

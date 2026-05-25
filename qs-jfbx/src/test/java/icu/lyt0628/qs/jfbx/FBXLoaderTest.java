@@ -129,7 +129,7 @@ class FBXLoaderTest {
                         System.out.println("Vertices (" + (vertices.length / 3) + "):");
                         for (int i = 0; i < vertices.length && i < 15; i += 3) {
                             System.out.printf("  v%d: (%.4f, %.4f, %.4f)%n",
-                                    i/3, vertices[i], vertices[i+1], vertices[i+2]);
+                                    i / 3, vertices[i], vertices[i + 1], vertices[i + 2]);
                         }
                         if (vertices.length > 15) {
                             System.out.println("  ... (truncated)");

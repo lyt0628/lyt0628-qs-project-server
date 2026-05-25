@@ -37,13 +37,13 @@ public class CombatEffectSystem extends GameSystemBase {
                 if (remaining <= 0f) {
                     // 效果过期，移除
                     CombatEffect removedEffect = effectMgr.removeEffect(effect.getId());
-                    if(removedEffect!=null){
+                    if (removedEffect != null) {
                         removedEffect.onRemove(entityId);
                     }
                 } else {
                     effect.setRemainingTime(remaining);
                     // 可选：每帧调用 onUpdate（如持续伤害）
-                     effect.onUpdate(entityId, deltaTime);
+                    effect.onUpdate(entityId, deltaTime);
                 }
             }
         }

@@ -5,7 +5,7 @@ import org.springframework.data.mongodb.repository.ReactiveMongoRepository;
 
 
 public interface PlayerStateRepo
-extends ReactiveMongoRepository<PlayerState, String> {
+        extends ReactiveMongoRepository<PlayerState, String> {
 //    Mono<PlayerState> findByUid(String uid);
 
 //    @Query("{ 'uid': ?0 }")

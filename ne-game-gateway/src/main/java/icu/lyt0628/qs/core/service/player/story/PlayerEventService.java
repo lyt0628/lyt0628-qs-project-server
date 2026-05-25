@@ -25,7 +25,9 @@ public interface PlayerEventService {
      * 检查玩家的该事件是否完成
      */
     Mono<Boolean> isEventCompleted(String playerId, String eventId);
+
     Mono<Boolean> isEventActive(String playerId, String eventId);
+
     /**
      * 重置事件（清除运行时状态，删除数据库记录或重置标记）。
      */

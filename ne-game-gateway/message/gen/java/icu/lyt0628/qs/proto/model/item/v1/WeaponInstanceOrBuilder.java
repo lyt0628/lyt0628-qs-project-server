@@ -7,197 +7,228 @@ package icu.lyt0628.qs.proto.model.item.v1;
 
 @com.google.protobuf.Generated
 public interface WeaponInstanceOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.item.v1.WeaponInstance)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.item.v1.WeaponInstance)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 武器实例唯一标识
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  boolean hasId();
-  /**
-   * <pre>
-   * 武器实例唯一标识
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The id.
-   */
-  java.lang.String getId();
-  /**
-   * <pre>
-   * 武器实例唯一标识
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  com.google.protobuf.ByteString
-      getIdBytes();
+    /**
+     * <pre>
+     * 武器实例唯一标识
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return Whether the id field is set.
+     */
+    boolean hasId();
 
-  /**
-   * <pre>
-   * 武器种类ID（用于关联静态配置表）
-   * </pre>
-   *
-   * <code>optional string class_id = 2 [json_name = "classId"];</code>
-   * @return Whether the classId field is set.
-   */
-  boolean hasClassId();
-  /**
-   * <pre>
-   * 武器种类ID（用于关联静态配置表）
-   * </pre>
-   *
-   * <code>optional string class_id = 2 [json_name = "classId"];</code>
-   * @return The classId.
-   */
-  java.lang.String getClassId();
-  /**
-   * <pre>
-   * 武器种类ID（用于关联静态配置表）
-   * </pre>
-   *
-   * <code>optional string class_id = 2 [json_name = "classId"];</code>
-   * @return The bytes for classId.
-   */
-  com.google.protobuf.ByteString
-      getClassIdBytes();
+    /**
+     * <pre>
+     * 武器实例唯一标识
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return The id.
+     */
+    java.lang.String getId();
 
-  /**
-   * <pre>
-   * 当前等级
-   * </pre>
-   *
-   * <code>optional int32 level = 3 [json_name = "level"];</code>
-   * @return Whether the level field is set.
-   */
-  boolean hasLevel();
-  /**
-   * <pre>
-   * 当前等级
-   * </pre>
-   *
-   * <code>optional int32 level = 3 [json_name = "level"];</code>
-   * @return The level.
-   */
-  int getLevel();
+    /**
+     * <pre>
+     * 武器实例唯一标识
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+    getIdBytes();
 
-  /**
-   * <pre>
-   * 当前经验值
-   * </pre>
-   *
-   * <code>optional int32 exp = 4 [json_name = "exp"];</code>
-   * @return Whether the exp field is set.
-   */
-  boolean hasExp();
-  /**
-   * <pre>
-   * 当前经验值
-   * </pre>
-   *
-   * <code>optional int32 exp = 4 [json_name = "exp"];</code>
-   * @return The exp.
-   */
-  int getExp();
+    /**
+     * <pre>
+     * 武器种类ID（用于关联静态配置表）
+     * </pre>
+     *
+     * <code>optional string class_id = 2 [json_name = "classId"];</code>
+     *
+     * @return Whether the classId field is set.
+     */
+    boolean hasClassId();
 
-  /**
-   * <pre>
-   * 基础攻击力
-   * </pre>
-   *
-   * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
-   * @return Whether the attackPower field is set.
-   */
-  boolean hasAttackPower();
-  /**
-   * <pre>
-   * 基础攻击力
-   * </pre>
-   *
-   * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
-   * @return The attackPower.
-   */
-  float getAttackPower();
+    /**
+     * <pre>
+     * 武器种类ID（用于关联静态配置表）
+     * </pre>
+     *
+     * <code>optional string class_id = 2 [json_name = "classId"];</code>
+     *
+     * @return The classId.
+     */
+    java.lang.String getClassId();
 
-  /**
-   * <pre>
-   * 攻击力百分比加成
-   * </pre>
-   *
-   * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
-   * @return Whether the attackPercent field is set.
-   */
-  boolean hasAttackPercent();
-  /**
-   * <pre>
-   * 攻击力百分比加成
-   * </pre>
-   *
-   * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
-   * @return The attackPercent.
-   */
-  float getAttackPercent();
+    /**
+     * <pre>
+     * 武器种类ID（用于关联静态配置表）
+     * </pre>
+     *
+     * <code>optional string class_id = 2 [json_name = "classId"];</code>
+     *
+     * @return The bytes for classId.
+     */
+    com.google.protobuf.ByteString
+    getClassIdBytes();
 
-  /**
-   * <pre>
-   * 基础魔法攻击力
-   * </pre>
-   *
-   * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
-   * @return Whether the magicPower field is set.
-   */
-  boolean hasMagicPower();
-  /**
-   * <pre>
-   * 基础魔法攻击力
-   * </pre>
-   *
-   * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
-   * @return The magicPower.
-   */
-  float getMagicPower();
+    /**
+     * <pre>
+     * 当前等级
+     * </pre>
+     *
+     * <code>optional int32 level = 3 [json_name = "level"];</code>
+     *
+     * @return Whether the level field is set.
+     */
+    boolean hasLevel();
 
-  /**
-   * <pre>
-   * 魔法攻击力百分比加成
-   * </pre>
-   *
-   * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
-   * @return Whether the magicPercent field is set.
-   */
-  boolean hasMagicPercent();
-  /**
-   * <pre>
-   * 魔法攻击力百分比加成
-   * </pre>
-   *
-   * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
-   * @return The magicPercent.
-   */
-  float getMagicPercent();
+    /**
+     * <pre>
+     * 当前等级
+     * </pre>
+     *
+     * <code>optional int32 level = 3 [json_name = "level"];</code>
+     *
+     * @return The level.
+     */
+    int getLevel();
 
-  /**
-   * <pre>
-   * 暴击率加成
-   * </pre>
-   *
-   * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
-   * @return Whether the criticalRate field is set.
-   */
-  boolean hasCriticalRate();
-  /**
-   * <pre>
-   * 暴击率加成
-   * </pre>
-   *
-   * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
-   * @return The criticalRate.
-   */
-  float getCriticalRate();
+    /**
+     * <pre>
+     * 当前经验值
+     * </pre>
+     *
+     * <code>optional int32 exp = 4 [json_name = "exp"];</code>
+     *
+     * @return Whether the exp field is set.
+     */
+    boolean hasExp();
+
+    /**
+     * <pre>
+     * 当前经验值
+     * </pre>
+     *
+     * <code>optional int32 exp = 4 [json_name = "exp"];</code>
+     *
+     * @return The exp.
+     */
+    int getExp();
+
+    /**
+     * <pre>
+     * 基础攻击力
+     * </pre>
+     *
+     * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
+     *
+     * @return Whether the attackPower field is set.
+     */
+    boolean hasAttackPower();
+
+    /**
+     * <pre>
+     * 基础攻击力
+     * </pre>
+     *
+     * <code>optional float attack_power = 5 [json_name = "attackPower"];</code>
+     *
+     * @return The attackPower.
+     */
+    float getAttackPower();
+
+    /**
+     * <pre>
+     * 攻击力百分比加成
+     * </pre>
+     *
+     * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
+     *
+     * @return Whether the attackPercent field is set.
+     */
+    boolean hasAttackPercent();
+
+    /**
+     * <pre>
+     * 攻击力百分比加成
+     * </pre>
+     *
+     * <code>optional float attack_percent = 6 [json_name = "attackPercent"];</code>
+     *
+     * @return The attackPercent.
+     */
+    float getAttackPercent();
+
+    /**
+     * <pre>
+     * 基础魔法攻击力
+     * </pre>
+     *
+     * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
+     *
+     * @return Whether the magicPower field is set.
+     */
+    boolean hasMagicPower();
+
+    /**
+     * <pre>
+     * 基础魔法攻击力
+     * </pre>
+     *
+     * <code>optional float magic_power = 7 [json_name = "magicPower"];</code>
+     *
+     * @return The magicPower.
+     */
+    float getMagicPower();
+
+    /**
+     * <pre>
+     * 魔法攻击力百分比加成
+     * </pre>
+     *
+     * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
+     *
+     * @return Whether the magicPercent field is set.
+     */
+    boolean hasMagicPercent();
+
+    /**
+     * <pre>
+     * 魔法攻击力百分比加成
+     * </pre>
+     *
+     * <code>optional float magic_percent = 8 [json_name = "magicPercent"];</code>
+     *
+     * @return The magicPercent.
+     */
+    float getMagicPercent();
+
+    /**
+     * <pre>
+     * 暴击率加成
+     * </pre>
+     *
+     * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
+     *
+     * @return Whether the criticalRate field is set.
+     */
+    boolean hasCriticalRate();
+
+    /**
+     * <pre>
+     * 暴击率加成
+     * </pre>
+     *
+     * <code>optional float critical_rate = 9 [json_name = "criticalRate"];</code>
+     *
+     * @return The criticalRate.
+     */
+    float getCriticalRate();
 }

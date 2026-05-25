@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
-public class CapsuleCollider extends Collider{
+public class CapsuleCollider extends Collider {
     private float height;
     private float radius;
     private Vector3 center;

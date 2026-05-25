@@ -8,10 +8,12 @@ public final class BitMaskUtils {
     // 最大支持的位数（long 为 64 位）
     public static final int MAX_BITS = 64;
 
-    private BitMaskUtils() {} // 禁止实例化
+    private BitMaskUtils() {
+    } // 禁止实例化
 
     /**
      * 根据位索引创建掩码（索引范围 0~63）
+     *
      * @param bitIndex 位索引（0 表示最低位）
      * @return 对应的掩码值
      */
@@ -24,6 +26,7 @@ public final class BitMaskUtils {
 
     /**
      * 根据多个位索引创建组合掩码
+     *
      * @param bitIndices 位索引数组
      * @return 组合后的掩码
      */
@@ -37,8 +40,9 @@ public final class BitMaskUtils {
 
     /**
      * 检查掩码中是否包含指定的位
+     *
      * @param mask 原掩码
-     * @param bit 要检查的位（单一位掩码）
+     * @param bit  要检查的位（单一位掩码）
      * @return 若包含则返回 true
      */
     public static boolean has(long mask, long bit) {
@@ -47,6 +51,7 @@ public final class BitMaskUtils {
 
     /**
      * 检查掩码中是否包含任意一个指定的位（至少一个）
+     *
      * @param mask 原掩码
      * @param bits 要检查的位组合
      * @return 若至少包含一个则返回 true
@@ -57,6 +62,7 @@ public final class BitMaskUtils {
 
     /**
      * 检查掩码中是否包含所有指定的位
+     *
      * @param mask 原掩码
      * @param bits 要检查的位组合
      * @return 若包含全部则返回 true
@@ -67,6 +73,7 @@ public final class BitMaskUtils {
 
     /**
      * 向掩码中添加一个或多个位
+     *
      * @param mask 原掩码
      * @param bits 要添加的位组合
      * @return 新的掩码
@@ -77,6 +84,7 @@ public final class BitMaskUtils {
 
     /**
      * 从掩码中移除一个或多个位
+     *
      * @param mask 原掩码
      * @param bits 要移除的位组合
      * @return 新的掩码
@@ -87,6 +95,7 @@ public final class BitMaskUtils {
 
     /**
      * 获取两个掩码的交集
+     *
      * @param a 掩码 A
      * @param b 掩码 B
      * @return 交集掩码
@@ -97,6 +106,7 @@ public final class BitMaskUtils {
 
     /**
      * 获取两个掩码的并集
+     *
      * @param a 掩码 A
      * @param b 掩码 B
      * @return 并集掩码
@@ -107,6 +117,7 @@ public final class BitMaskUtils {
 
     /**
      * 获取掩码中所有位的索引列表（用于调试）
+     *
      * @param mask 掩码
      * @return 位索引列表（升序）
      */
@@ -123,6 +134,7 @@ public final class BitMaskUtils {
 
     /**
      * 将掩码转换为二进制字符串（仅显示有效位，便于调试）
+     *
      * @param mask 掩码
      * @return 二进制字符串（高位在左）
      */

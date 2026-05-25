@@ -14,18 +14,17 @@ import java.util.Optional;
 public class DefaultPlayer implements Player {
     @Getter
     private final String playerId;
-
-    private String avatarEntityId;
     private final Sinks.Many<Optional<String>> avatarSink = Sinks.many().replay().latest();
+    private String avatarEntityId;
 
     public DefaultPlayer(@NonNull String playerId) {
         this.playerId = playerId;
     }
 
-    public void setAvatar(@Nullable String avatarEntityId){
+    public void setAvatar(@Nullable String avatarEntityId) {
         this.avatarEntityId = avatarEntityId;
         avatarSink.emitNext(Optional.ofNullable(avatarEntityId), (signalType, emitResult) -> {
-            if(emitResult.isFailure()){
+            if (emitResult.isFailure()) {
                 log.error("error when set player avatar entity id.");
             }
             return true;

@@ -57,6 +57,15 @@ public class StorySpawnSource implements SpawnSource {
         this.playerEventStateQueryService = playerEventStateQueryService;
     }
 
+    // 底层合并两个层级 spawn/despawn
+    private static List<String> resolveEntities(List<String> highSpawns,
+                                                List<String> lowSpawns,
+                                                List<String> lowDespawns) {
+        List<String> result = new ArrayList<>(ListUtils.sum(highSpawns, lowSpawns));
+        result.removeAll(lowDespawns);
+        return result;
+    }
+
     @Override
     public Mono<SpawnResult> query(SpawnContext context) {
         Entity client = context.client();
@@ -64,7 +73,7 @@ public class StorySpawnSource implements SpawnSource {
         extendedState.put(ClientEntityExtendedStateKeys.CLIENT_EXTENDED_STATE_KEY_STORY_SPAWN_SOURCE_QUERY_TIME,
                 Instant.now().toEpochMilli());
         Optional<String> playerIdOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerIdOpt.isEmpty()){
+        if (playerIdOpt.isEmpty()) {
             return Mono.just(SpawnResult.empty());
         }
         String playerId = playerIdOpt.get();
@@ -135,7 +144,7 @@ public class StorySpawnSource implements SpawnSource {
         return Flux.fromIterable(spawns)
                 .flatMap(rid -> entityService.getById(rid).flatMap(this::toSpawnTask))
                 .collectList()
-                .map(tasks -> (SpawnResult)new SpawnResult(tasks, new ArrayList<>(despawns)))
+                .map(tasks -> (SpawnResult) new SpawnResult(tasks, new ArrayList<>(despawns)))
                 .switchIfEmpty(Mono.just(new SpawnResult(List.of(), new ArrayList<>(despawns))));
     }
 
@@ -168,15 +177,6 @@ public class StorySpawnSource implements SpawnSource {
                 ModelUtils.convert(entity.getPosition()),
                 ModelUtils.convert(entity.getRotation()),
                 entity.getType()));
-    }
-
-    // 底层合并两个层级 spawn/despawn
-    private static List<String> resolveEntities(List<String> highSpawns,
-                                                List<String> lowSpawns,
-                                                List<String> lowDespawns) {
-        List<String> result = new ArrayList<>(ListUtils.sum(highSpawns, lowSpawns));
-        result.removeAll(lowDespawns);
-        return result;
     }
 
     @Override

@@ -8,7 +8,10 @@ import icu.lyt0628.physics.api.rigid.RigidBody;
  */
 public interface RaycastResult {
     boolean isHit();
+
     RigidBody getRigidBody();
+
     Vector3 getPoint();
+
     Vector3 getNormal();
 }

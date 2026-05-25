@@ -6,7 +6,7 @@ import top.kzre.neframework.core.Entity;
 import top.kzre.negame.world.spawn.SpawnService;
 
 @Service
-public class WorldSystemImpl implements WorldSystem{
+public class WorldSystemImpl implements WorldSystem {
     @Override
     public Mono<Void> resetWorld(Entity client) {
         SpawnService spawnService = client.requireComponent(SpawnService.class);

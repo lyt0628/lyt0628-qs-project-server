@@ -10,7 +10,8 @@ import top.kzre.neframework.core.Entity;
  */
 public final class PlayerLocomotionUtils {
 
-    private PlayerLocomotionUtils() {}
+    private PlayerLocomotionUtils() {
+    }
 
     /**
      * 设置移动方向与奔跑状态。

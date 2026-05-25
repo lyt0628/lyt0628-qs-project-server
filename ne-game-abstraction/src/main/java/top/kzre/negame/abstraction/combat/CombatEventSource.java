@@ -11,5 +11,6 @@ import top.kzre.negame.abstraction.combat.event.HitEvent;
 @Deprecated
 public interface CombatEventSource {
     Flux<ContextEvent<HitEvent>> hitEvents();
+
     Flux<ContextEvent<DamageEvent>> damageEvents();
 }

@@ -5,9 +5,14 @@ package icu.lyt0628.qs.core.domain.character.domain.talent;
  */
 public interface Talent {
     int strength();
+
     int vitality();
+
     int intelligence();
+
     int dexterity();
+
     int spirit();
+
     int luck();
 }

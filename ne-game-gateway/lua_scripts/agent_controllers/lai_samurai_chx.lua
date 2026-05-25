@@ -4,7 +4,6 @@
 
 local WEAPON_ID = "68e4bc3e3b96855433ec00fc"
 
-
 local M = {}
 
 function M:init()

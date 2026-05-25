@@ -7,47 +7,54 @@ package icu.lyt0628.qs.proto.model.story.v1;
 
 @com.google.protobuf.Generated
 public interface UntilDefeatStoryPointDataOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.story.v1.UntilDefeatStoryPointData)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.story.v1.UntilDefeatStoryPointData)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 需要被击败的目标id
-   * </pre>
-   *
-   * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-   * @return A list containing the targetIds.
-   */
-  java.util.List<java.lang.String>
-      getTargetIdsList();
-  /**
-   * <pre>
-   * 需要被击败的目标id
-   * </pre>
-   *
-   * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-   * @return The count of targetIds.
-   */
-  int getTargetIdsCount();
-  /**
-   * <pre>
-   * 需要被击败的目标id
-   * </pre>
-   *
-   * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-   * @param index The index of the element to return.
-   * @return The targetIds at the given index.
-   */
-  java.lang.String getTargetIds(int index);
-  /**
-   * <pre>
-   * 需要被击败的目标id
-   * </pre>
-   *
-   * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the targetIds at the given index.
-   */
-  com.google.protobuf.ByteString
-      getTargetIdsBytes(int index);
+    /**
+     * <pre>
+     * 需要被击败的目标id
+     * </pre>
+     *
+     * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+     *
+     * @return A list containing the targetIds.
+     */
+    java.util.List<java.lang.String>
+    getTargetIdsList();
+
+    /**
+     * <pre>
+     * 需要被击败的目标id
+     * </pre>
+     *
+     * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+     *
+     * @return The count of targetIds.
+     */
+    int getTargetIdsCount();
+
+    /**
+     * <pre>
+     * 需要被击败的目标id
+     * </pre>
+     *
+     * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The targetIds at the given index.
+     */
+    java.lang.String getTargetIds(int index);
+
+    /**
+     * <pre>
+     * 需要被击败的目标id
+     * </pre>
+     *
+     * <code>repeated string target_ids = 1 [json_name = "targetIds"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the targetIds at the given index.
+     */
+    com.google.protobuf.ByteString
+    getTargetIdsBytes(int index);
 }

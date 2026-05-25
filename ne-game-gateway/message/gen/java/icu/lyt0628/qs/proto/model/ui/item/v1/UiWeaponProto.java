@@ -7,62 +7,66 @@ package icu.lyt0628.qs.proto.model.ui.item.v1;
 
 @com.google.protobuf.Generated
 public final class UiWeaponProto extends com.google.protobuf.GeneratedFile {
-  private UiWeaponProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "UiWeaponProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_ui_item_v1_UiWeapon_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_ui_item_v1_UiWeapon_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_ui_item_v1_UiWeapon_fieldAccessorTable;
+            internal_static_proto_model_ui_item_v1_UiWeapon_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n model/ui/item/v1/ui_weapon.proto\022\026prot" +
-      "o.model.ui.item.v1\"\220\001\n\010UiWeapon\022\022\n\004name\030" +
-      "\001 \001(\tR\004name\022 \n\013description\030\n \001(\tR\013descri" +
-      "ption\022\024\n\005image\030\024 \001(\tR\005image\022\027\n\007hp_buff\0302" +
-      " \001(\002R\006hpBuff\022\037\n\013attack_buff\030d \001(\002R\nattac" +
-      "kBuffB\271\001\n%icu.lyt0628.qs.proto.model.ui." +
-      "item.v1B\rUiWeaponProtoP\001\242\002\004PMUI\252\002\034QS.IO." +
-      "Proto.Model.Ui.Item.V1\312\002\026Proto\\Model\\Ui\\" +
-      "Item\\V1\342\002\"Proto\\Model\\Ui\\Item\\V1\\GPBMeta" +
-      "data\352\002\032Proto::Model::Ui::Item::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_model_ui_item_v1_UiWeapon_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_ui_item_v1_UiWeapon_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_ui_item_v1_UiWeapon_descriptor,
-        new java.lang.String[] { "Name", "Description", "Image", "HpBuff", "AttackBuff", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "UiWeaponProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n model/ui/item/v1/ui_weapon.proto\022\026prot" +
+                        "o.model.ui.item.v1\"\220\001\n\010UiWeapon\022\022\n\004name\030" +
+                        "\001 \001(\tR\004name\022 \n\013description\030\n \001(\tR\013descri" +
+                        "ption\022\024\n\005image\030\024 \001(\tR\005image\022\027\n\007hp_buff\0302" +
+                        " \001(\002R\006hpBuff\022\037\n\013attack_buff\030d \001(\002R\nattac" +
+                        "kBuffB\271\001\n%icu.lyt0628.qs.proto.model.ui." +
+                        "item.v1B\rUiWeaponProtoP\001\242\002\004PMUI\252\002\034QS.IO." +
+                        "Proto.Model.Ui.Item.V1\312\002\026Proto\\Model\\Ui\\" +
+                        "Item\\V1\342\002\"Proto\\Model\\Ui\\Item\\V1\\GPBMeta" +
+                        "data\352\002\032Proto::Model::Ui::Item::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_model_ui_item_v1_UiWeapon_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_ui_item_v1_UiWeapon_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_ui_item_v1_UiWeapon_descriptor,
+                new java.lang.String[]{"Name", "Description", "Image", "HpBuff", "AttackBuff",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private UiWeaponProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

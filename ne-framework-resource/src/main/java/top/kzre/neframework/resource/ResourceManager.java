@@ -20,36 +20,34 @@ import java.util.Objects;
 public final class ResourceManager {
     private static final List<ResourceLocator> resourceLocators = new ArrayList<>();
     private static final List<ResourceProvider> resourceProviders = new ArrayList<>();
+    private static final String BASE_PATH = "D:\\qs-server\\qs-project\\qs-netty\\resources";
 
-    public static void addResourceProvider(ResourceProvider provider){
+    public static void addResourceProvider(ResourceProvider provider) {
         resourceProviders.add(provider);
     }
 
-    public static void addResourceLocator(ResourceLocator locator){
+    public static void addResourceLocator(ResourceLocator locator) {
         resourceLocators.add(locator);
     }
 
-
-    public static <T> Mono<T> load(String key, Class<T> type){
+    public static <T> Mono<T> load(String key, Class<T> type) {
         return Flux.fromIterable(resourceLocators)
                 // 找出location
-                .flatMap(locator-> locator.locate(key,type))
+                .flatMap(locator -> locator.locate(key, type))
                 .switchIfEmpty(Mono.error(new Exception("No locator")))
                 // 提供资源
-                .flatMap(location-> Flux.fromIterable(resourceProviders)
+                .flatMap(location -> Flux.fromIterable(resourceProviders)
                         // 过滤提供者
-                        .filter(provider-> Objects.equals(provider.getId(), location.getProviderId()))
+                        .filter(provider -> Objects.equals(provider.getId(), location.getProviderId()))
                         .switchIfEmpty(Mono.error(new Exception("No Provider")))
-                        .flatMap(provider-> provider.<T>provide(location)))
+                        .flatMap(provider -> provider.<T>provide(location)))
                 // 拿到第一个获取到的资源，如果获取不到资源就返回 empty，由于懒加载的，所以资源不会开销不会太大
                 .next().switchIfEmpty(Mono.error(new InvalidResourceKeyException(key)));
     }
 
-    private static final String BASE_PATH = "D:\\qs-server\\qs-project\\qs-netty\\resources";
-
     @Deprecated
     @SuppressWarnings("unchecked")
-    public static <T> T loadAsset(String key){
+    public static <T> T loadAsset(String key) {
         // 读取本地文件，查找key
         Path path = Paths.get(BASE_PATH, key); // 假设key 就是文件名，我们先扁平放置
         File file = path.toFile();

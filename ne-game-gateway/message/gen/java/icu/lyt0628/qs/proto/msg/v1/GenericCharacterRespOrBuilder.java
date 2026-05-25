@@ -7,36 +7,44 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface GenericCharacterRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.GenericCharacterResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.GenericCharacterResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacter character = 1 [json_name = "character"];</code>
-   * @return Whether the character field is set.
-   */
-  boolean hasCharacter();
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacter character = 1 [json_name = "character"];</code>
-   * @return The character.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.GenericCharacter getCharacter();
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacter character = 1 [json_name = "character"];</code>
-   */
-  icu.lyt0628.qs.proto.model.character.v1.GenericCharacterOrBuilder getCharacterOrBuilder();
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacter character = 1 [json_name = "character"];</code>
+     *
+     * @return Whether the character field is set.
+     */
+    boolean hasCharacter();
 
-  /**
-   * <code>optional .proto.model.combat.v1.Combater combater = 2 [json_name = "combater"];</code>
-   * @return Whether the combater field is set.
-   */
-  boolean hasCombater();
-  /**
-   * <code>optional .proto.model.combat.v1.Combater combater = 2 [json_name = "combater"];</code>
-   * @return The combater.
-   */
-  icu.lyt0628.qs.proto.model.combat.v1.Combater getCombater();
-  /**
-   * <code>optional .proto.model.combat.v1.Combater combater = 2 [json_name = "combater"];</code>
-   */
-  icu.lyt0628.qs.proto.model.combat.v1.CombaterOrBuilder getCombaterOrBuilder();
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacter character = 1 [json_name = "character"];</code>
+     *
+     * @return The character.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.GenericCharacter getCharacter();
+
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacter character = 1 [json_name = "character"];</code>
+     */
+    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterOrBuilder getCharacterOrBuilder();
+
+    /**
+     * <code>optional .proto.model.combat.v1.Combater combater = 2 [json_name = "combater"];</code>
+     *
+     * @return Whether the combater field is set.
+     */
+    boolean hasCombater();
+
+    /**
+     * <code>optional .proto.model.combat.v1.Combater combater = 2 [json_name = "combater"];</code>
+     *
+     * @return The combater.
+     */
+    icu.lyt0628.qs.proto.model.combat.v1.Combater getCombater();
+
+    /**
+     * <code>optional .proto.model.combat.v1.Combater combater = 2 [json_name = "combater"];</code>
+     */
+    icu.lyt0628.qs.proto.model.combat.v1.CombaterOrBuilder getCombaterOrBuilder();
 }

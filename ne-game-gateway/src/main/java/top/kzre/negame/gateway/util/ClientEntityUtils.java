@@ -15,27 +15,24 @@ import java.util.Optional;
 
 public class ClientEntityUtils {
     @Deprecated
-    public static GameEventFacade getEventFacade(Entity client){
+    public static GameEventFacade getEventFacade(Entity client) {
         ClientGameEventFacadeHolder eventFacadeHolder = client.requireComponent(ClientGameEventFacadeHolder.class);
         return eventFacadeHolder.getFacade();
     }
 
 
-    public static GameWorld getWorld(Entity client){
+    public static GameWorld getWorld(Entity client) {
         // TODO 这些简单holder 都不要用接口
         GameWorldHolder worldHolder = client.requireComponent(GameWorldHolder.class);
         return worldHolder.getWorld();
     }
 
 
-
-
-
     public static StoryRuntime getStoryRuntime(Entity client) {
         StoryRuntime runtime;
         if (client.containsComponent(StoryRuntime.class)) {
             runtime = client.requireComponent(StoryRuntime.class);
-        }else {
+        } else {
             runtime = new StoryRuntime();
             client.addComponent(runtime);
         }
@@ -44,7 +41,7 @@ public class ClientEntityUtils {
 
 
     @Deprecated
-    public static GameEventFacade getEventFacade(GameObject go){
+    public static GameEventFacade getEventFacade(GameObject go) {
         Flux<Object> just = Flux.just();
 
         throw new IllegalStateException();
@@ -55,19 +52,17 @@ public class ClientEntityUtils {
     }
 
 
-
-    public static Optional<String> findPlayerId(Entity client){
-        if(client == null){
+    public static Optional<String> findPlayerId(Entity client) {
+        if (client == null) {
             return Optional.empty();
         }
-        if(!client.containsComponent(PlayerSessionComponent.class)){
+        if (!client.containsComponent(PlayerSessionComponent.class)) {
             return Optional.empty();
         }
-       return client.findComponent(PlayerSessionComponent.class)
-               .flatMap(PlayerSessionComponent::player)
-               .map(Player::getPlayerId);
+        return client.findComponent(PlayerSessionComponent.class)
+                .flatMap(PlayerSessionComponent::player)
+                .map(Player::getPlayerId);
     }
-
 
 
 }

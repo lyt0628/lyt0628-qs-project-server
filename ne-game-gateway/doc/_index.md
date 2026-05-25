@@ -1,9 +1,7 @@
-
 # 位置同步
 
 由 icu.lyt0628.qs.domain.util.MoveSyncSender 负责发送位置同步消息。
 客户端 消息处理器接受后查找实体，直接同步transform.
-
 
 # 增加一个实体的步骤
 

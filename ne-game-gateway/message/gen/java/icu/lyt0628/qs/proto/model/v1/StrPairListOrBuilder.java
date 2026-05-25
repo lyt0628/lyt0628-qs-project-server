@@ -7,30 +7,34 @@ package icu.lyt0628.qs.proto.model.v1;
 
 @com.google.protobuf.Generated
 public interface StrPairListOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.v1.StrPairList)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.v1.StrPairList)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair> 
-      getItemsList();
-  /**
-   * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.StrPair getItems(int index);
-  /**
-   * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
-   */
-  int getItemsCount();
-  /**
-   * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder> 
-      getItemsOrBuilderList();
-  /**
-   * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder getItemsOrBuilder(
-      int index);
+    /**
+     * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.model.v1.StrPair>
+    getItemsList();
+
+    /**
+     * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.StrPair getItems(int index);
+
+    /**
+     * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
+     */
+    int getItemsCount();
+
+    /**
+     * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder>
+    getItemsOrBuilderList();
+
+    /**
+     * <code>repeated .proto.model.v1.StrPair items = 1 [json_name = "items"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.StrPairOrBuilder getItemsOrBuilder(
+            int index);
 }

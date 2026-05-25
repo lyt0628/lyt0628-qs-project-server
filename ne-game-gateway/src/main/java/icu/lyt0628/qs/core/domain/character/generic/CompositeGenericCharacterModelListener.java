@@ -6,14 +6,14 @@ import java.util.List;
 public class CompositeGenericCharacterModelListener implements GenericCharacterModelListener {
     private final List<GenericCharacterModelListener> listeners = new ArrayList<>();
 
-    public void register(GenericCharacterModelListener listener){
-        if(listener != null){
+    public void register(GenericCharacterModelListener listener) {
+        if (listener != null) {
             listeners.add(listener);
         }
     }
 
-    public void unregister(GenericCharacterModelListener listener){
-        if(listener != null){
+    public void unregister(GenericCharacterModelListener listener) {
+        if (listener != null) {
             listeners.remove(listener);
         }
     }

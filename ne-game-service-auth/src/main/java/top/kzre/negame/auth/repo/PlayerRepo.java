@@ -7,5 +7,6 @@ import top.kzre.negame.auth.model.Player;
 
 public interface PlayerRepo extends ReactiveCrudRepository<Player, String> {
     Mono<Player> findByUsername(String username);
+
     Mono<Boolean> existsByUsername(String username);
 }

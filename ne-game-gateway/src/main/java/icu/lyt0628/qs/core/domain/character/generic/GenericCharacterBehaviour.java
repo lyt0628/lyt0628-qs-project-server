@@ -19,15 +19,13 @@ import top.kzre.neframework.engine.ObjectBehaviourBase;
 @Scope("prototype")
 public final class GenericCharacterBehaviour extends ObjectBehaviourBase implements GenericCharacter {
 
+    private static final float SPEED_FACTOR = 5.7f;
     @Getter
     private GenericCharacterModel model;
     private GenericCharacterView view;
     private GenericCharacterClientView clientView;
 
-
-    private static final float SPEED_FACTOR = 5.7f;
-
-    public void construct(GenericCharacterModel model){
+    public void construct(GenericCharacterModel model) {
         this.model = model;
     }
 
@@ -48,23 +46,23 @@ public final class GenericCharacterBehaviour extends ObjectBehaviourBase impleme
     @Override
     public boolean equipWeapon(Weapon weapon) {
         GenericCharacterEquipment equipment = model.getEquipment();
-        if(equipment.getWeapon() == weapon){
+        if (equipment.getWeapon() == weapon) {
             return false;
         }
 
-       if(weapon.equip()){ // TODO 思考 这个equip 除了僵直以外还有什么用
-           equipment.setWeapon(weapon);
+        if (weapon.equip()) { // TODO 思考 这个equip 除了僵直以外还有什么用
+            equipment.setWeapon(weapon);
 
-           return true;
-       }else {
-           return false;
-       }
+            return true;
+        } else {
+            return false;
+        }
     }
 
     @Override
     public void equipWeaponForce(Weapon weapon) {
         GenericCharacterEquipment equipment = model.getEquipment();
-        if(equipment.getWeapon() == weapon){
+        if (equipment.getWeapon() == weapon) {
             return;
         }
 
@@ -114,7 +112,7 @@ public final class GenericCharacterBehaviour extends ObjectBehaviourBase impleme
 
     @Override
     public void die() {
-        if(isDead()) {
+        if (isDead()) {
             return;
         }
         model.setDead(true);
@@ -137,7 +135,7 @@ public final class GenericCharacterBehaviour extends ObjectBehaviourBase impleme
 
     @Override
     public String getCharacterId() {
-        if(model ==null){
+        if (model == null) {
             throw new RuntimeException();
         }
         return model.getCharacterId();
@@ -145,7 +143,7 @@ public final class GenericCharacterBehaviour extends ObjectBehaviourBase impleme
 
     @Override
     public int getLevel() {
-        if(model == null){
+        if (model == null) {
             throw new RuntimeException();
         }
         return model.getLevel();

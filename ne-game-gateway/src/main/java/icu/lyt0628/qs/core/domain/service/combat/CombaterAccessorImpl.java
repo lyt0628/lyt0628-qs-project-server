@@ -16,14 +16,14 @@ public class CombaterAccessorImpl implements CombaterAccessor {
     @Override
     public Combater getCombater(GameObject go) {
         Combater combater = go.requireComponent(Combater.class);
-        if(combater == null){
+        if (combater == null) {
             throw new IllegalArgumentException();
         }
         return combater;
     }
 
     @Override
-    public CombatData getCombatData(GameObject go){
+    public CombatData getCombatData(GameObject go) {
         Combater combater = getCombater(go);
         return combater.getCombatData();
     }

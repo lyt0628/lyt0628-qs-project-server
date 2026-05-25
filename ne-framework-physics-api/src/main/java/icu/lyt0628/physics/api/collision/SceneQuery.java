@@ -16,19 +16,28 @@ public interface SceneQuery {
      * 射线投射检测
      */
     RaycastResult rayTest(Vector3 from, Vector3 to);
+
     RaycastResult[] rayTestAll(Vector3 from, Vector3 to);
+
     /**
      * 扫掠检测
      */
     RaycastResult sweepTest(CapsuleModel shapeModel, Transform from, Transform to);
+
     RaycastResult sweepTest(SphereModel shapeModel, Transform from, Transform to);
+
     RaycastResult sweepTest(BoxModel shapeModel, Transform from, Transform to);
+
     RaycastResult[] sweepTestAll(CapsuleModel shapeModel, Transform from, Transform to);
+
     RaycastResult[] sweepTestAll(SphereModel shapeModel, Transform from, Transform to);
+
     RaycastResult[] sweepTestAll(BoxModel shapeModel, Transform from, Transform to);
+
     /**
      * 重叠检测
      */
     RigidBody[] overlap(SphereModel shapeModel, Transform transform);
+
     RigidBody[] overlap(CapsuleModel shapeModel, Transform transform);
 }

@@ -7,33 +7,37 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface InteractableNpcRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.InteractableNpcResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.InteractableNpcResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 可交互的 NPC 列表
-   * </pre>
-   *
-   * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-   * @return Whether the interactableNpc field is set.
-   */
-  boolean hasInteractableNpc();
-  /**
-   * <pre>
-   * 可交互的 NPC 列表
-   * </pre>
-   *
-   * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-   * @return The interactableNpc.
-   */
-  icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc getInteractableNpc();
-  /**
-   * <pre>
-   * 可交互的 NPC 列表
-   * </pre>
-   *
-   * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
-   */
-  icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder getInteractableNpcOrBuilder();
+    /**
+     * <pre>
+     * 可交互的 NPC 列表
+     * </pre>
+     *
+     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+     *
+     * @return Whether the interactableNpc field is set.
+     */
+    boolean hasInteractableNpc();
+
+    /**
+     * <pre>
+     * 可交互的 NPC 列表
+     * </pre>
+     *
+     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+     *
+     * @return The interactableNpc.
+     */
+    icu.lyt0628.qs.proto.model.interact.v1.InteractableNpc getInteractableNpc();
+
+    /**
+     * <pre>
+     * 可交互的 NPC 列表
+     * </pre>
+     *
+     * <code>optional .proto.model.interact.v1.InteractableNpc interactable_npc = 1 [json_name = "interactableNpc"];</code>
+     */
+    icu.lyt0628.qs.proto.model.interact.v1.InteractableNpcOrBuilder getInteractableNpcOrBuilder();
 }

@@ -21,11 +21,14 @@ import java.util.Set;
 @Document
 public class PlayerStoryContext {
     /**
+     * 当前故事是否已经完成
+     */
+    boolean completed;
+    /**
      * 记录id
      */
     @Id
     private String id;
-
     /**
      * 玩家id
      */
@@ -43,10 +46,6 @@ public class PlayerStoryContext {
      * 不用记录事件是否已经完成，我们设计都是按照章节为原子的。
      */
     private Map<String, String> activeChapterEvents = new HashMap<>();
-    /**
-     * 当前故事是否已经完成
-     */
-    boolean completed;
     /**
      * 当前幕是否已经完成
      */

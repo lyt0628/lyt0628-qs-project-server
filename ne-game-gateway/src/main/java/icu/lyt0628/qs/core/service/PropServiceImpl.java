@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
 @Service
-public class PropServiceImpl implements PropService{
+public class PropServiceImpl implements PropService {
     private final PropModelRepo propModelRepo;
 
     public PropServiceImpl(PropModelRepo propModelRepo) {

@@ -17,7 +17,7 @@ import java.util.*;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Merchant extends EntityComponent{
+public class Merchant extends EntityComponent {
 
     /**
      * 商人的角色id， 只有顶级类别才有这个
@@ -30,7 +30,7 @@ public class Merchant extends EntityComponent{
     @Data
     private static class GoodsItem {
         private String itemClassId; // 客户端获取时要转换成完整的ItemStack
-        private Map<Currency, Integer> prices =new HashMap<>();
+        private Map<Currency, Integer> prices = new HashMap<>();
         private int buyLimit = -1; // 无限次数购买
     }
 }

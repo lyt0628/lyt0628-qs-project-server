@@ -14,7 +14,6 @@ public class PlayerEquipmentServiceImpl implements PlayerEquipmentService {
     }
 
 
-
     @Override
     public Mono<Void> equipWeapon(Entity client, int slot, String weaponId) {
         return Mono.empty();

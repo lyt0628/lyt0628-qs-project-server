@@ -37,6 +37,29 @@ public class CombatServiceImpl implements CombatService {
         this.damageCalculationDomainService = damageCalculationDomainService;
     }
 
+    private static void checkLivingObject(Entity client, String entityId, String defenderEntityId,
+                                          Combater defenderCombater, GameObject defenderGo) {
+        Optional.ofNullable(defenderCombater)
+                .map(Combater::getCombatData)
+                .filter(combatData -> combatData.health() <= 0)
+                .ifPresent(combatData -> {
+                    Optional.ofNullable(defenderGo)
+                            .filter(go -> go.containsComponent(Living.class))
+                            .map(go -> go.requireComponent(Living.class))
+                            .ifPresentOrElse(
+                                    living -> {
+                                        living.die();
+                                        // 死亡通知
+                                        Optional.ofNullable(client.getOrAddComponent(MessagerHolder.class, () -> new MessagerHolder(new DefaultMessager())))
+                                                .ifPresent(messagerHolder ->
+                                                        messagerHolder.getMessager().broadcast(Messages.MESSAGE_COMBATER_DIE, defenderEntityId, entityId)
+                                                );
+                                    },
+                                    () -> log.warn("Living component not found on defender {} for death trigger", defenderEntityId)
+                            );
+                });
+    }
+
     @Override
     public Mono<Void> takeHeal(Entity client, String entityId, Heal heal) {
         return Mono.fromRunnable(() -> {
@@ -47,7 +70,6 @@ public class CombatServiceImpl implements CombatService {
                     }, () -> log.warn("CombatService.takeHeal: entity not found {}", entityId));
         });
     }
-
 
     @Override
     public Flux<AttackResult> attack(Entity client, String entityId, String[] targetIds, AttackContext context) {
@@ -64,7 +86,7 @@ public class CombatServiceImpl implements CombatService {
 //            sender.send(Events.deadEvent(entityId, DeadReason.KILLED, entityId)).subscribe();
 //        },()->log.error("no componnt fiond"));
 
-        return Flux.defer(()->{
+        return Flux.defer(() -> {
             EntityManager entityMgr = client.requireComponent(EntityManager.class);
             Optional<GameObject> attackerOpt = entityMgr.getEntity(entityId);
 
@@ -103,7 +125,7 @@ public class CombatServiceImpl implements CombatService {
 
                         // 应用层组装完整 DamageResult
                         AttackResult result = new AttackResult(defenderEntityId, detail.value(), detail.type(),
-                                DamageResultStatus.None,detail.isCritical(), entityId, detail.killed());
+                                DamageResultStatus.None, detail.isCritical(), entityId, detail.killed());
                         results.add(result);
 
                         if (defenderGo.containsComponent(GenericCharacter.class)) {
@@ -121,28 +143,5 @@ public class CombatServiceImpl implements CombatService {
                 return Flux.empty();
             });
         });
-    }
-
-    private static void checkLivingObject(Entity client, String entityId, String defenderEntityId,
-                                          Combater defenderCombater, GameObject defenderGo) {
-        Optional.ofNullable(defenderCombater)
-                .map(Combater::getCombatData)
-                .filter(combatData -> combatData.health() <= 0)
-                .ifPresent(combatData -> {
-                    Optional.ofNullable(defenderGo)
-                            .filter(go -> go.containsComponent(Living.class))
-                            .map(go -> go.requireComponent(Living.class))
-                            .ifPresentOrElse(
-                                    living -> {
-                                        living.die();
-                                        // 死亡通知
-                                        Optional.ofNullable(client.getOrAddComponent(MessagerHolder.class, ()->new MessagerHolder(new DefaultMessager())))
-                                                .ifPresent(messagerHolder ->
-                                                        messagerHolder.getMessager().broadcast(Messages.MESSAGE_COMBATER_DIE, defenderEntityId, entityId)
-                                                );
-                                    },
-                                    () -> log.warn("Living component not found on defender {} for death trigger", defenderEntityId)
-                            );
-                });
     }
 }

@@ -7,7 +7,7 @@ import lombok.Getter;
 
 @Getter
 @AllArgsConstructor
-public class RigidBodyDescImpl implements RigidBodyDesc{
+public class RigidBodyDescImpl implements RigidBodyDesc {
     private CollisionShapeModel shapeDesc;
     private Transform transform;
     private float mass;

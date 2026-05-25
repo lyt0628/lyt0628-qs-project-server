@@ -65,7 +65,7 @@ public class EntityManagerImpl implements EntityManager, EcsComponentManager {
             GameObject old = entityIdMap.get(entityId);
             if (entity.getGameObject() == old) {
                 log.warn("dulplicate register. with same gameobject.");
-            }else {
+            } else {
                 log.error("dulplicate register. with different gameobject.");
                 // 从旧索引中移除
 
@@ -110,7 +110,7 @@ public class EntityManagerImpl implements EntityManager, EcsComponentManager {
 
     @Override
     public GameObject unregister(String entityId) {
-        var gameObject =  entityIdMap.remove(entityId);
+        var gameObject = entityIdMap.remove(entityId);
         var entity = gameObject.requireComponent(Entity.class);
         safeRemoveFromList(entityRidMap, entity.getEntityRid(), gameObject);
         safeRemoveFromList(entityTypeMap, entity.getEntityType(), gameObject);

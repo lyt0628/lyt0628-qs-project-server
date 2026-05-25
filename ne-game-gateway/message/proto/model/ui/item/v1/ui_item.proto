@@ -1,4 +1,3 @@
-
 package proto.model.ui.item.v1;
 
 import "model/item/v1/item_type.proto";

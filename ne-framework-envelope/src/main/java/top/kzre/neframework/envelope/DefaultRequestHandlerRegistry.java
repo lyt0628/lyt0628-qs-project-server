@@ -9,7 +9,9 @@ import java.util.concurrent.ConcurrentHashMap;
 public class DefaultRequestHandlerRegistry implements RequestHandlerRegistry {
     private final Map<Integer, RequestHandlerEntry> entries = new ConcurrentHashMap<>();
 
-    /** 注册单次响应处理器 */
+    /**
+     * 注册单次响应处理器
+     */
     @Override
     public <TReq, TResp> void register(int messageType,
                                        IServerRequestHandler<TReq, TResp> handler,
@@ -46,6 +48,26 @@ public class DefaultRequestHandlerRegistry implements RequestHandlerRegistry {
         return entries.get(messageType);
     }
 
+    @FunctionalInterface
+    interface HandleFunction {
+        Mono<Object> handle(Object req, RequestContext ctx);
+    }
+
+    @FunctionalInterface
+    interface StreamHandleFunction {
+        Flux<Object> handle(Object req, RequestContext ctx);
+    }
+
+    @FunctionalInterface
+    interface SerializeFunction {
+        byte[] serialize(Object obj);
+    }
+
+    @FunctionalInterface
+    interface DeserializeFunction {
+        Object deserialize(byte[] body);
+    }
+
     static class RequestHandlerEntry {
         final HandleFunction singleHandler;
         final SerializeFunction serialize;
@@ -66,13 +88,4 @@ public class DefaultRequestHandlerRegistry implements RequestHandlerRegistry {
             this.streamHandler = sh;
         }
     }
-
-    @FunctionalInterface
-    interface HandleFunction { Mono<Object> handle(Object req, RequestContext ctx); }
-    @FunctionalInterface
-    interface StreamHandleFunction { Flux<Object> handle(Object req, RequestContext ctx); }
-    @FunctionalInterface
-    interface SerializeFunction { byte[] serialize(Object obj); }
-    @FunctionalInterface
-    interface DeserializeFunction { Object deserialize(byte[] body); }
 }

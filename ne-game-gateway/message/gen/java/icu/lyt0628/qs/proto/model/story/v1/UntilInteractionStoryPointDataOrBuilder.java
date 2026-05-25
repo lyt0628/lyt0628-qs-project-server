@@ -7,31 +7,38 @@ package icu.lyt0628.qs.proto.model.story.v1;
 
 @com.google.protobuf.Generated
 public interface UntilInteractionStoryPointDataOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.story.v1.UntilInteractionStoryPointData)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.story.v1.UntilInteractionStoryPointData)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>repeated string interaction_ids = 1 [json_name = "interactionIds"];</code>
-   * @return A list containing the interactionIds.
-   */
-  java.util.List<java.lang.String>
-      getInteractionIdsList();
-  /**
-   * <code>repeated string interaction_ids = 1 [json_name = "interactionIds"];</code>
-   * @return The count of interactionIds.
-   */
-  int getInteractionIdsCount();
-  /**
-   * <code>repeated string interaction_ids = 1 [json_name = "interactionIds"];</code>
-   * @param index The index of the element to return.
-   * @return The interactionIds at the given index.
-   */
-  java.lang.String getInteractionIds(int index);
-  /**
-   * <code>repeated string interaction_ids = 1 [json_name = "interactionIds"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the interactionIds at the given index.
-   */
-  com.google.protobuf.ByteString
-      getInteractionIdsBytes(int index);
+    /**
+     * <code>repeated string interaction_ids = 1 [json_name = "interactionIds"];</code>
+     *
+     * @return A list containing the interactionIds.
+     */
+    java.util.List<java.lang.String>
+    getInteractionIdsList();
+
+    /**
+     * <code>repeated string interaction_ids = 1 [json_name = "interactionIds"];</code>
+     *
+     * @return The count of interactionIds.
+     */
+    int getInteractionIdsCount();
+
+    /**
+     * <code>repeated string interaction_ids = 1 [json_name = "interactionIds"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The interactionIds at the given index.
+     */
+    java.lang.String getInteractionIds(int index);
+
+    /**
+     * <code>repeated string interaction_ids = 1 [json_name = "interactionIds"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the interactionIds at the given index.
+     */
+    com.google.protobuf.ByteString
+    getInteractionIdsBytes(int index);
 }

@@ -10,7 +10,6 @@ import top.kzre.neframework.envelope.RequestContext;
 import top.kzre.neframework.envelope.Session;
 import top.kzre.neframework.envelope.spring.annotation.EnvelopeHandler;
 import top.kzre.negame.constant.SessionAttrKeys;
-import top.kzre.negame.gateway.util.SimpleOutBoundProtoMessageMapper;
 import top.kzre.negame.gateway.world.service.WorldService;
 import top.kzre.negame.messages.MessageType;
 import top.kzre.negame.messages.msg.world.v1.EnterWorldRequest;
@@ -36,7 +35,7 @@ public class EnterWorldRequestHandler implements IServerRequestHandler<EnterWorl
         log.info("enter world");
         Session session = context.getSession();
         Optional<Entity> entity = session.attr(SessionAttrKeys.CLIENT).get();
-        if(entity.isEmpty()){
+        if (entity.isEmpty()) {
             return Mono.error(new IllegalStateException("客户端不存在"));
         }
         Entity client = entity.get();
@@ -47,8 +46,7 @@ public class EnterWorldRequestHandler implements IServerRequestHandler<EnterWorl
                         .build()));
     }
 
-    public static class MessageMapper implements IMessageMapper<EnterWorldResponse, EnterWorldRequest>
-    {
+    public static class MessageMapper implements IMessageMapper<EnterWorldResponse, EnterWorldRequest> {
 
         @Override
         public byte[] serializeOutMessage(EnterWorldResponse message) {

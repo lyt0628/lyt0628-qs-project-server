@@ -10,7 +10,6 @@ local UNEQUIP_FREEZE_TIME = 1.0
 
 local M = {}
 
-
 local State = {
     UNSPECIFIED = "unspecified",
     EQUIP = "equip",
@@ -27,7 +26,6 @@ function M:new(sandbox)
 
     return o
 end
-
 
 function M:update()
     if self._sword_state == State.EQUIP then
@@ -75,8 +73,8 @@ end
 
 function M:isLocomotionGrounded()
     return self.sandbox:getState() == character_constants.CHARACTER_STATE_LOCOMOTION
-        and self.sandbox:isGrounded()
-        and self.sandbox:isInControl()
+            and self.sandbox:isGrounded()
+            and self.sandbox:isInControl()
 end
 
 return M

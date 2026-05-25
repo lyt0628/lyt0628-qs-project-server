@@ -8,11 +8,10 @@ import reactor.core.publisher.Mono;
 
 /**
  * 定时更姓
- *
  */
 @Service
 public class InteractableNpcServiceImpl
-    implements InteractableNpcService{
+        implements InteractableNpcService {
     private final InteractableNpcRepo interactableNpcRepo;
 
     public InteractableNpcServiceImpl(InteractableNpcRepo interactableNpcRepo) {

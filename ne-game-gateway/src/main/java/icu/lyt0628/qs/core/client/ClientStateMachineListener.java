@@ -19,7 +19,8 @@ import top.kzre.neframework.core.Entity;
 public class ClientStateMachineListener {
 
     private final ApplicationContext context;
-    public ClientStateMachineListener(ApplicationContext context){
+
+    public ClientStateMachineListener(ApplicationContext context) {
         this.context = context;
     }
 
@@ -27,15 +28,13 @@ public class ClientStateMachineListener {
      * 当客户端成功连接服务器, 我就可以开始订阅它的登录消息了
      */
     @OnTransition
-    public void onClientConnected()
-    {
+    public void onClientConnected() {
         // 确认了是什么客户端
         log.info("Client Connected");
     }
 
     @OnTransition(source = "HasConnected", target = "HasLogin")
-    public void onClientLogin(ExtendedState extendedState)
-    {
+    public void onClientLogin(ExtendedState extendedState) {
         Entity cli = (Entity) extendedState.getVariables().get(Constants.CLIENT_STATE_MACHINE_EXTENDED_CONTEXT_CLIENT_ENTRY);
 
         // 确定了是哪个 Player
@@ -113,10 +112,8 @@ public class ClientStateMachineListener {
 //    }
 
 
-
     @OnStateChanged
-    public void onStateChanged()
-    {
+    public void onStateChanged() {
         log.info("XXXXXXXXXXXXXXXXXXXXXXXXXXX");
     }
 
@@ -141,7 +138,7 @@ public class ClientStateMachineListener {
     /**
      * 当意外断线或者是,正常从彩电界面退出
      */
-    public void onShutdown(){
+    public void onShutdown() {
 
     }
 }

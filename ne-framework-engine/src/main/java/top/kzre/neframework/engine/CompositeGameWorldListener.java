@@ -3,16 +3,17 @@ package top.kzre.neframework.engine;
 import java.util.ArrayList;
 import java.util.List;
 
-public class CompositeGameWorldListener implements GameWorldListener{
+public class CompositeGameWorldListener implements GameWorldListener {
     private final List<GameWorldListener> listeners = new ArrayList<>();
 
-    public void register(GameWorldListener listener){
-        if(listener != null){
+    public void register(GameWorldListener listener) {
+        if (listener != null) {
             this.listeners.add(listener);
         }
     }
-    public void unregister(GameWorldListener listener){
-        if(listener != null){
+
+    public void unregister(GameWorldListener listener) {
+        if (listener != null) {
             this.listeners.remove(listener);
         }
     }

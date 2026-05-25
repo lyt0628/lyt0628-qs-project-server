@@ -33,9 +33,8 @@ public class PlayerEventStateLifecyclesServiceImpl implements PlayerEventStateLi
 
     @Override
     public Mono<Void> startEvent(Entity client, String eventId) {
-        return getOrCreateEventState(client,eventId).then();
+        return getOrCreateEventState(client, eventId).then();
     }
-
 
 
     private Mono<PlayerEventState> getOrCreateEventState(Entity client, String eventId) {
@@ -53,7 +52,7 @@ public class PlayerEventStateLifecyclesServiceImpl implements PlayerEventStateLi
 
     @Override
     public Mono<Void> startEventStoryPoint(Entity client, String eventId, String storyPointId) {
-        return getOrCreateEventState(client,  eventId)
+        return getOrCreateEventState(client, eventId)
                 .flatMap(eventState -> {
                     SpawnService spawnService = client.requireComponent(SpawnService.class);
                     eventState.setCurrent(storyPointId);
@@ -67,15 +66,15 @@ public class PlayerEventStateLifecyclesServiceImpl implements PlayerEventStateLi
 
     @Override
     public Mono<Void> completeEventStoryPoint(Entity client, String eventId, String storyPointId) {
-        return getOrCreateEventState(client,  eventId)
+        return getOrCreateEventState(client, eventId)
                 .flatMap(eventState -> {
                     SpawnService spawnService = client.requireComponent(SpawnService.class);
                     String current = eventState.getCurrent();
                     assert Objects.equals(current, storyPointId);
                     eventState.getHistory().add(current);
                     saveEventState(client, eventState);
-                    return exitStoryPoint(client,eventId, storyPointId)
-                            .then(Mono.defer((()->{
+                    return exitStoryPoint(client, eventId, storyPointId)
+                            .then(Mono.defer((() -> {
                                 StoryUtils.updateTimestamp(client);
                                 return spawnService.flush();
                             })));
@@ -119,12 +118,11 @@ public class PlayerEventStateLifecyclesServiceImpl implements PlayerEventStateLi
 
     @Override
     public Mono<PlayerEventState> completeEvent(Entity client, String eventId) {
-        return Mono.defer(()->{
+        return Mono.defer(() -> {
             StoryRuntime storyRuntime = ClientEntityUtils.getStoryRuntime(client);
             return Mono.just(storyRuntime.getEventStateMap().remove(eventId));
         });
     }
-
 
 
     private Mono<Void> updateControlEntities(Entity client, String eventId, List<String> entities) {

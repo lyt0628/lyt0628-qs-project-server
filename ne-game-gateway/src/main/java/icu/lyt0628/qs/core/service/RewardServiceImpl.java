@@ -17,7 +17,7 @@ import java.util.List;
 import java.util.Optional;
 
 @Service
-public class RewardServiceImpl implements RewardService{
+public class RewardServiceImpl implements RewardService {
     private final PlayerInventoryService playerInventoryService;
 
     public RewardServiceImpl(PlayerInventoryService playerInventoryService) {
@@ -27,16 +27,16 @@ public class RewardServiceImpl implements RewardService{
     @Override
     public Mono<Void> grantReward(Entity client, RewardCollection rewards) {
         return Flux.fromIterable(rewards.getRewards())
-                .groupBy(r->getRewardGroup(r.type()))
-                .flatMap(f-> f.collectList()
-                        .flatMap(r->handleRewardList(r, client)))
+                .groupBy(r -> getRewardGroup(r.type()))
+                .flatMap(f -> f.collectList()
+                        .flatMap(r -> handleRewardList(r, client)))
                 .then();
 
     }
 
-    RewardGroup getRewardGroup(RewardType type){
+    RewardGroup getRewardGroup(RewardType type) {
         switch (type) {
-            case PROP, WEAPON,EQUIPMENT_MATERIAL, CHARACTER_MATERIAL -> {
+            case PROP, WEAPON, EQUIPMENT_MATERIAL, CHARACTER_MATERIAL -> {
                 return RewardGroup.INVENTORY;
             }
             case null, default -> {
@@ -45,8 +45,8 @@ public class RewardServiceImpl implements RewardService{
         return RewardGroup.INVENTORY;
     }
 
-    private Mono<Void> handleRewardList(List<Reward> rewards, Entity client){
-        if(rewards.isEmpty()){
+    private Mono<Void> handleRewardList(List<Reward> rewards, Entity client) {
+        if (rewards.isEmpty()) {
             return Mono.empty();
         }
         Reward first = rewards.getFirst();
@@ -54,36 +54,36 @@ public class RewardServiceImpl implements RewardService{
         return dispatchRewardList(group, rewards, client);
     }
 
-    private Mono<Void> dispatchRewardList(RewardGroup group, List<Reward> rewards, Entity client){
-        if(group == RewardGroup.INVENTORY){
+    private Mono<Void> dispatchRewardList(RewardGroup group, List<Reward> rewards, Entity client) {
+        if (group == RewardGroup.INVENTORY) {
             return handleInventoryReward(rewards, client);
-        }else {
+        } else {
             throw new NotImplementedException();
         }
     }
 
-    private Mono<Void> handleInventoryReward(List<Reward> rewards, Entity client){
+    private Mono<Void> handleInventoryReward(List<Reward> rewards, Entity client) {
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         List<ItemStack> itemStacks = rewards.stream().map(this::rewardToItemPackage).toList();
         return playerInventoryService.addItemPackages(playerId, itemStacks);
     }
 
-    private ItemStack rewardToItemPackage(Reward reward){
+    private ItemStack rewardToItemPackage(Reward reward) {
         RewardType rewardType = reward.type();
-        if(rewardType== RewardType.WEAPON){
+        if (rewardType == RewardType.WEAPON) {
             return new ItemStack(reward.referenceId(), null, ItemType.WEAPON, reward.amount(), null);
-        }else if(rewardType == RewardType.NEW_WEAPON){
+        } else if (rewardType == RewardType.NEW_WEAPON) {
             return new ItemStack(null, reward.referenceId(), ItemType.WEAPON, reward.amount(), null);
-        }else {
+        } else {
             throw new NotImplementedException();
         }
     }
 
-    private enum RewardGroup{
+    private enum RewardGroup {
         /// 涉及仓库处理的奖励
         INVENTORY
     }

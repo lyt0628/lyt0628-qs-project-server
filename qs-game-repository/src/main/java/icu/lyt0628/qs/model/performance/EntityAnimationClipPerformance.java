@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class EntityAnimationClipPerformance extends Performance{
+public class EntityAnimationClipPerformance extends Performance {
     /**
      * 进行表演的实体id
      */

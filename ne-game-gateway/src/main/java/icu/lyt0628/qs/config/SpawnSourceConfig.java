@@ -12,7 +12,7 @@ public class SpawnSourceConfig {
 
     @Bean
     public SpawnSource monsterSpawnSource(SpawnConfigRepo configRepo,
-                                          EntityService entityService){
+                                          EntityService entityService) {
 //        LayeredSpawnSource layeredSpawnSource = new LayeredSpawnSource(); // TODO 后续可以层化默认配置
 
         return new SpawnConfigSpawnSource("monster", configRepo, entityService);

@@ -10,122 +10,128 @@ package icu.lyt0628.qs.proto.model.item.v1;
  */
 @com.google.protobuf.Generated
 public enum ItemType
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <code>ITEM_TYPE_UNSPECIFIED = 0;</code>
-   */
-  ITEM_TYPE_UNSPECIFIED(0),
-  /**
-   * <code>ITEM_TYPE_WEAPON = 1;</code>
-   */
-  ITEM_TYPE_WEAPON(1),
-  /**
-   * <code>ITEM_TYPE_PROP = 2;</code>
-   */
-  ITEM_TYPE_PROP(2),
-  /**
-   * <code>ITEM_TYPE_ARMOR = 3;</code>
-   */
-  ITEM_TYPE_ARMOR(3),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>ITEM_TYPE_UNSPECIFIED = 0;</code>
+     */
+    ITEM_TYPE_UNSPECIFIED(0),
+    /**
+     * <code>ITEM_TYPE_WEAPON = 1;</code>
+     */
+    ITEM_TYPE_WEAPON(1),
+    /**
+     * <code>ITEM_TYPE_PROP = 2;</code>
+     */
+    ITEM_TYPE_PROP(2),
+    /**
+     * <code>ITEM_TYPE_ARMOR = 3;</code>
+     */
+    ITEM_TYPE_ARMOR(3),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "ItemType");
-  }
-  /**
-   * <code>ITEM_TYPE_UNSPECIFIED = 0;</code>
-   */
-  public static final int ITEM_TYPE_UNSPECIFIED_VALUE = 0;
-  /**
-   * <code>ITEM_TYPE_WEAPON = 1;</code>
-   */
-  public static final int ITEM_TYPE_WEAPON_VALUE = 1;
-  /**
-   * <code>ITEM_TYPE_PROP = 2;</code>
-   */
-  public static final int ITEM_TYPE_PROP_VALUE = 2;
-  /**
-   * <code>ITEM_TYPE_ARMOR = 3;</code>
-   */
-  public static final int ITEM_TYPE_ARMOR_VALUE = 3;
+    /**
+     * <code>ITEM_TYPE_UNSPECIFIED = 0;</code>
+     */
+    public static final int ITEM_TYPE_UNSPECIFIED_VALUE = 0;
+    /**
+     * <code>ITEM_TYPE_WEAPON = 1;</code>
+     */
+    public static final int ITEM_TYPE_WEAPON_VALUE = 1;
+    /**
+     * <code>ITEM_TYPE_PROP = 2;</code>
+     */
+    public static final int ITEM_TYPE_PROP_VALUE = 2;
+    /**
+     * <code>ITEM_TYPE_ARMOR = 3;</code>
+     */
+    public static final int ITEM_TYPE_ARMOR_VALUE = 3;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            ItemType> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<ItemType>() {
+                public ItemType findValueByNumber(int number) {
+                    return ItemType.forNumber(number);
+                }
+            };
+    private static final ItemType[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static ItemType valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static ItemType forNumber(int value) {
-    switch (value) {
-      case 0: return ITEM_TYPE_UNSPECIFIED;
-      case 1: return ITEM_TYPE_WEAPON;
-      case 2: return ITEM_TYPE_PROP;
-      case 3: return ITEM_TYPE_ARMOR;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "ItemType");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<ItemType>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      ItemType> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<ItemType>() {
-          public ItemType findValueByNumber(int number) {
-            return ItemType.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.item.v1.ItemTypeProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final ItemType[] VALUES = values();
-
-  public static ItemType valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private ItemType(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static ItemType valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private ItemType(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static ItemType forNumber(int value) {
+        switch (value) {
+            case 0:
+                return ITEM_TYPE_UNSPECIFIED;
+            case 1:
+                return ITEM_TYPE_WEAPON;
+            case 2:
+                return ITEM_TYPE_PROP;
+            case 3:
+                return ITEM_TYPE_ARMOR;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.item.v1.ItemType)
+    public static com.google.protobuf.Internal.EnumLiteMap<ItemType>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.item.v1.ItemTypeProto.getDescriptor().getEnumType(0);
+    }
+
+    public static ItemType valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.item.v1.ItemType)
 }
 

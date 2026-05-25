@@ -7,30 +7,34 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface CS_PerformanceRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_PerformanceResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.CS_PerformanceResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.model.v1.Performance> 
-      getPerformancesList();
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.Performance getPerformances(int index);
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  int getPerformancesCount();
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder> 
-      getPerformancesOrBuilderList();
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder getPerformancesOrBuilder(
-      int index);
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.model.v1.Performance>
+    getPerformancesList();
+
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.Performance getPerformances(int index);
+
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
+    int getPerformancesCount();
+
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder>
+    getPerformancesOrBuilderList();
+
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder getPerformancesOrBuilder(
+            int index);
 }

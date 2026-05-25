@@ -16,7 +16,9 @@ public record AttackResult(
         String sourceId,                // 攻击来源实体 ID（可为 null）
         boolean killed                  // 本次攻击是否导致目标死亡
 ) {
-    /** 便捷构造器：默认状态为 None，非暴击，未杀伤，无来源 */
+    /**
+     * 便捷构造器：默认状态为 None，非暴击，未杀伤，无来源
+     */
     public AttackResult(String targetId, int value, DamageType type) {
         this(targetId, value, type, DamageResultStatus.None, false, null, false);
     }

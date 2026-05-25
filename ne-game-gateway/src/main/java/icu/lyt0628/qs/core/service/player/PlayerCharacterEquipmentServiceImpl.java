@@ -41,7 +41,7 @@ public class PlayerCharacterEquipmentServiceImpl implements PlayerCharacterEquip
     @Override
     public Mono<Void> setCharacterArmor(Entity client, ArmorSlot slot, String characterId, String armorId) {
         Optional<String> playerIdOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerIdOpt.isEmpty()){
+        if (playerIdOpt.isEmpty()) {
             return Mono.error(new IllegalArgumentException());
         }
         String playerId = playerIdOpt.get();

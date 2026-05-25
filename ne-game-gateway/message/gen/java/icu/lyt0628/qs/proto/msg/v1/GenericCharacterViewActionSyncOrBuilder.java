@@ -7,100 +7,115 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface GenericCharacterViewActionSyncOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.GenericCharacterViewActionSync)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.GenericCharacterViewActionSync)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
-   * @return Whether the type field is set.
-   */
-  boolean hasType();
-  /**
-   * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
-   * @return The type.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction getType();
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
+     *
+     * @return Whether the type field is set.
+     */
+    boolean hasType();
 
-  /**
-   * <pre>
-   * 移动指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-   * @return Whether the moveCommand field is set.
-   */
-  boolean hasMoveCommand();
-  /**
-   * <pre>
-   * 移动指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-   * @return The moveCommand.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.MoveCommand getMoveCommand();
-  /**
-   * <pre>
-   * 移动指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
-   */
-  icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder getMoveCommandOrBuilder();
+    /**
+     * <code>optional .proto.model.character.v1.GenericCharacterViewAction type = 1 [json_name = "type"];</code>
+     *
+     * @return The type.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewAction getType();
 
-  /**
-   * <pre>
-   * 使用武器技能指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-   * @return Whether the useWeaponSkillA field is set.
-   */
-  boolean hasUseWeaponSkillA();
-  /**
-   * <pre>
-   * 使用武器技能指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-   * @return The useWeaponSkillA.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand getUseWeaponSkillA();
-  /**
-   * <pre>
-   * 使用武器技能指令
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
-   */
-  icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder getUseWeaponSkillAOrBuilder();
+    /**
+     * <pre>
+     * 移动指令
+     * </pre>
+     *
+     * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+     *
+     * @return Whether the moveCommand field is set.
+     */
+    boolean hasMoveCommand();
 
-  /**
-   * <pre>
-   * 死亡或者是复活消息
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-   * @return Whether the setDeadAction field is set.
-   */
-  boolean hasSetDeadAction();
-  /**
-   * <pre>
-   * 死亡或者是复活消息
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-   * @return The setDeadAction.
-   */
-  icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction getSetDeadAction();
-  /**
-   * <pre>
-   * 死亡或者是复活消息
-   * </pre>
-   *
-   * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
-   */
-  icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder getSetDeadActionOrBuilder();
+    /**
+     * <pre>
+     * 移动指令
+     * </pre>
+     *
+     * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+     *
+     * @return The moveCommand.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.MoveCommand getMoveCommand();
 
-  icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.PayloadCase getPayloadCase();
+    /**
+     * <pre>
+     * 移动指令
+     * </pre>
+     *
+     * <code>.proto.model.character.v1.MoveCommand move_command = 20 [json_name = "moveCommand"];</code>
+     */
+    icu.lyt0628.qs.proto.model.character.v1.MoveCommandOrBuilder getMoveCommandOrBuilder();
+
+    /**
+     * <pre>
+     * 使用武器技能指令
+     * </pre>
+     *
+     * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+     *
+     * @return Whether the useWeaponSkillA field is set.
+     */
+    boolean hasUseWeaponSkillA();
+
+    /**
+     * <pre>
+     * 使用武器技能指令
+     * </pre>
+     *
+     * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+     *
+     * @return The useWeaponSkillA.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.UseSkillCommand getUseWeaponSkillA();
+
+    /**
+     * <pre>
+     * 使用武器技能指令
+     * </pre>
+     *
+     * <code>.proto.model.character.v1.UseSkillCommand use_weapon_skill_a = 30 [json_name = "useWeaponSkillA"];</code>
+     */
+    icu.lyt0628.qs.proto.model.character.v1.UseSkillCommandOrBuilder getUseWeaponSkillAOrBuilder();
+
+    /**
+     * <pre>
+     * 死亡或者是复活消息
+     * </pre>
+     *
+     * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+     *
+     * @return Whether the setDeadAction field is set.
+     */
+    boolean hasSetDeadAction();
+
+    /**
+     * <pre>
+     * 死亡或者是复活消息
+     * </pre>
+     *
+     * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+     *
+     * @return The setDeadAction.
+     */
+    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadAction getSetDeadAction();
+
+    /**
+     * <pre>
+     * 死亡或者是复活消息
+     * </pre>
+     *
+     * <code>.proto.model.character.v1.GenericCharacterViewSetDeadAction set_dead_action = 40 [json_name = "setDeadAction"];</code>
+     */
+    icu.lyt0628.qs.proto.model.character.v1.GenericCharacterViewSetDeadActionOrBuilder getSetDeadActionOrBuilder();
+
+    icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.PayloadCase getPayloadCase();
 }

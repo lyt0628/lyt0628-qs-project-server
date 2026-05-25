@@ -18,7 +18,7 @@ import java.util.Map;
  * 进入，取消位置同步，
  * 退出，设置退出位置
  */
-public class UntilPositionStoryPoint extends AbstractStoryPoint{
+public class UntilPositionStoryPoint extends AbstractStoryPoint {
     private final Vector3 position;
     private final float distance;
 
@@ -31,11 +31,11 @@ public class UntilPositionStoryPoint extends AbstractStoryPoint{
 
     @Override
     public Mono<Boolean> verifyComplete(StoryPointContext context) {
-        return Mono.defer(()->{
+        return Mono.defer(() -> {
             Entity client = context.getClient();
             EntityManager entityManager = client.requireComponent(EntityManager.class);
             GameObject go = entityManager.getEntityx(Constants.PLAYER_ENTITY_ID);
-            if(go == null){
+            if (go == null) {
                 return Mono.just(false);
             }
             Vector3 current = go.getTransform().getPosition();

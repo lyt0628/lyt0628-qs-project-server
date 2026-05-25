@@ -7,5 +7,6 @@ import reactor.core.publisher.Mono;
 
 public interface PlayerDailyQuestStateRepo extends ReactiveMongoRepository<PlayerDailyQuestState, String> {
     Flux<PlayerDailyQuestState> findAllByPlayerId(String playerId);
+
     Mono<Void> deleteAllByPlayerId(String playerId);
 }

@@ -10,120 +10,124 @@ package icu.lyt0628.qs.proto.model.item.v1;
  */
 @com.google.protobuf.Generated
 public enum WeaponType
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <pre>
-   * 未指定武器类型
-   * </pre>
-   *
-   * <code>WEAPON_TYPE_UNSPECIFIED = 0;</code>
-   */
-  WEAPON_TYPE_UNSPECIFIED(0),
-  /**
-   * <pre>
-   * 刀剑类型武器
-   * </pre>
-   *
-   * <code>WEAPON_TYPE_SWORD = 1;</code>
-   */
-  WEAPON_TYPE_SWORD(1),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <pre>
+     * 未指定武器类型
+     * </pre>
+     *
+     * <code>WEAPON_TYPE_UNSPECIFIED = 0;</code>
+     */
+    WEAPON_TYPE_UNSPECIFIED(0),
+    /**
+     * <pre>
+     * 刀剑类型武器
+     * </pre>
+     *
+     * <code>WEAPON_TYPE_SWORD = 1;</code>
+     */
+    WEAPON_TYPE_SWORD(1),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "WeaponType");
-  }
-  /**
-   * <pre>
-   * 未指定武器类型
-   * </pre>
-   *
-   * <code>WEAPON_TYPE_UNSPECIFIED = 0;</code>
-   */
-  public static final int WEAPON_TYPE_UNSPECIFIED_VALUE = 0;
-  /**
-   * <pre>
-   * 刀剑类型武器
-   * </pre>
-   *
-   * <code>WEAPON_TYPE_SWORD = 1;</code>
-   */
-  public static final int WEAPON_TYPE_SWORD_VALUE = 1;
+    /**
+     * <pre>
+     * 未指定武器类型
+     * </pre>
+     *
+     * <code>WEAPON_TYPE_UNSPECIFIED = 0;</code>
+     */
+    public static final int WEAPON_TYPE_UNSPECIFIED_VALUE = 0;
+    /**
+     * <pre>
+     * 刀剑类型武器
+     * </pre>
+     *
+     * <code>WEAPON_TYPE_SWORD = 1;</code>
+     */
+    public static final int WEAPON_TYPE_SWORD_VALUE = 1;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            WeaponType> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<WeaponType>() {
+                public WeaponType findValueByNumber(int number) {
+                    return WeaponType.forNumber(number);
+                }
+            };
+    private static final WeaponType[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static WeaponType valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static WeaponType forNumber(int value) {
-    switch (value) {
-      case 0: return WEAPON_TYPE_UNSPECIFIED;
-      case 1: return WEAPON_TYPE_SWORD;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "WeaponType");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<WeaponType>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      WeaponType> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<WeaponType>() {
-          public WeaponType findValueByNumber(int number) {
-            return WeaponType.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.item.v1.WeaponTypeProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final WeaponType[] VALUES = values();
-
-  public static WeaponType valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private WeaponType(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static WeaponType valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private WeaponType(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static WeaponType forNumber(int value) {
+        switch (value) {
+            case 0:
+                return WEAPON_TYPE_UNSPECIFIED;
+            case 1:
+                return WEAPON_TYPE_SWORD;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.item.v1.WeaponType)
+    public static com.google.protobuf.Internal.EnumLiteMap<WeaponType>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.item.v1.WeaponTypeProto.getDescriptor().getEnumType(0);
+    }
+
+    public static WeaponType valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.item.v1.WeaponType)
 }
 

@@ -2,6 +2,6 @@
 
 package proto.msg.v1;
 
-message DialogReq{
+message DialogReq {
     required string dialog_id = 1;
 }

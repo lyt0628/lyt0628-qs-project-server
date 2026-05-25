@@ -25,11 +25,11 @@ public class LevelCombatDataCharacterInitializer implements CharacterInitializer
     @Override
     public Mono<Void> initialize(GameObject go) {
         Optional<GameCharacter> characterOptional = go.findComponent(GameCharacter.class);
-        if(characterOptional.isEmpty()){
+        if (characterOptional.isEmpty()) {
             return Mono.error(new RuntimeException());
         }
         Optional<Leveling> levelingOptional = go.findComponent(Leveling.class);
-        if(levelingOptional.isEmpty()){
+        if (levelingOptional.isEmpty()) {
             return Mono.error(new RuntimeException());
         }
         String characterId = characterOptional.get().getCharacterId();
@@ -50,10 +50,10 @@ public class LevelCombatDataCharacterInitializer implements CharacterInitializer
 
 
                     Optional<Combater> combaterOptional = go.findComponent(Combater.class);
-                    if(combaterOptional.isEmpty()){
+                    if (combaterOptional.isEmpty()) {
                         CombaterBehaviour combaterBehaviour = new CombaterBehaviour(snapshot);
                         go.addComponent(combaterBehaviour);
-                    }else {
+                    } else {
                         Combater combater = combaterOptional.get();
                         combater.setBaseCombatData(snapshot);
                     }

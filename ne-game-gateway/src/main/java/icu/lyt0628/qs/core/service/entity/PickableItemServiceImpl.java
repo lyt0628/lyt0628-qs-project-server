@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
 @Service
-public class PickableItemServiceImpl implements PickableItemService{
+public class PickableItemServiceImpl implements PickableItemService {
     private final PickableItemRepo pickableItemRepo;
 
     public PickableItemServiceImpl(PickableItemRepo pickableItemRepo) {

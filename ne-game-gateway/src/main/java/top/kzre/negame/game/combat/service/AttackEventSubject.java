@@ -47,7 +47,8 @@ public class AttackEventSubject implements CombatEventSource {
         attackEventBus.attackEvents()
                 .flatMap(this::handleAttackEvent)
                 .subscribe(
-                        event -> {}, // 结果已在 handleAttackEvent 中处理
+                        event -> {
+                        }, // 结果已在 handleAttackEvent 中处理
                         error -> log.error("Fatal error in attack event stream", error)
                 );
     }

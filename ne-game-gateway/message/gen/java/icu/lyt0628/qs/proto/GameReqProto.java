@@ -7,150 +7,154 @@ package icu.lyt0628.qs.proto;
 
 @com.google.protobuf.Generated
 public final class GameReqProto extends com.google.protobuf.GeneratedFile {
-  private GameReqProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GameReqProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_GameReq_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_GameReq_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_GameReq_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_GameReq_ReqHeader_descriptor;
-  static final 
+            internal_static_proto_GameReq_fieldAccessorTable;
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_GameReq_ReqHeader_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_GameReq_ReqHeader_fieldAccessorTable;
+            internal_static_proto_GameReq_ReqHeader_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\rGameReq.proto\022\005proto\032,model/character/" +
-      "v1/level_character_key.proto\032\037msg/v1/cha" +
-      "pter_events_req.proto\032(msg/v1/cs_generic" +
-      "_character_action.proto\032-msg/v1/cs_gener" +
-      "ic_character_view_action.proto\032\'msg/v1/c" +
-      "s_player_equipment_action.proto\032\'msg/v1/" +
-      "cs_player_inventory_action.proto\032#msg/v1" +
-      "/cs_player_quest_action.proto\032\034msg/v1/cs" +
-      "_story_action.proto\032\027msg/v1/dialog_req.p" +
-      "roto\032\025msg/v1/envelope.proto\032#msg/v1/even" +
-      "t_story_points_req.proto\032\026msg/v1/login_r" +
-      "eq.proto\032\025msg/v1/move_req.proto\032\034msg/v1/" +
-      "performance_req.proto\032\036msg/v1/spawn_conf" +
-      "irm_req.proto\"\370\013\n\007GameReq\0220\n\006header\030\002 \001(" +
-      "\0132\030.proto.GameReq.ReqHeaderR\006header\022\034\n\tr" +
-      "eference\030\n \001(\tR\treference\022\036\n\nreferences\030" +
-      "\024 \003(\tR\nreferences\022+\n\004move\0302 \001(\0132\025.proto." +
-      "msg.v1.MoveReqH\000R\004move\022f\n\032cs_player_equi" +
-      "pment_action\030\350\007 \001(\0132&.proto.msg.v1.CS_Pl" +
-      "ayerEquipmentActionH\000R\027csPlayerEquipment" +
-      "Action\022e\n\032cs_player_inventory_action\030\351\007 " +
-      "\001(\0132%.proto.msg.v1.CsPlayerInventoryActi" +
-      "onH\000R\027csPlayerInventoryAction\022v\n cs_gene" +
-      "ric_character_view_action\030\362\007 \001(\0132+.proto" +
-      ".msg.v1.CS_GenericCharacterViewActionH\000R" +
-      "\034csGenericCharacterViewAction\022i\n\033cs_gene" +
-      "ric_character_action\030\374\007 \001(\0132\'.proto.msg." +
-      "v1.CS_GenericCharacterActionH\000R\030csGeneri" +
-      "cCharacterAction\022G\n\017cs_story_action\030\206\010 \001" +
-      "(\0132\034.proto.msg.v1.CS_StoryActionH\000R\rcsSt" +
-      "oryAction\022Y\n\026cs_player_quest_action\030\207\010 \001" +
-      "(\0132!.proto.msg.v1.CsPlayerQuestActionH\000R" +
-      "\023csPlayerQuestAction\022M\n\021spawn_confirm_re" +
-      "q\030\332\206\003 \001(\0132\035.proto.msg.v1.SpawnConfirmReq" +
-      "H\000R\017spawnConfirmReq\022Z\n\026event_story_point" +
-      "s_req\030\356\206\003 \001(\0132!.proto.msg.v1.EventStoryP" +
-      "ointsReqH\000R\023eventStoryPointsReq\022I\n\017perfo" +
-      "rmance_req\030\370\206\003 \001(\0132\034.proto.msg.v1.Perfor" +
-      "manceReqH\000R\016performanceReq\022P\n\022chapter_ev" +
-      "ents_req\030\202\207\003 \001(\0132\036.proto.msg.v1.ChapterE" +
-      "ventsReqH\000R\020chapterEventsReq\022:\n\ndialog_r" +
-      "eq\030\214\207\003 \001(\0132\027.proto.msg.v1.DialogReqH\000R\td" +
-      "ialogReq\022_\n\023level_character_key\030\215\207\003 \001(\0132" +
-      "+.proto.model.character.v1.LevelCharacte" +
-      "rKeyH\000R\021levelCharacterKey\022<\n\013certificate" +
-      "\030\252\215\006 \001(\0132\026.proto.msg.v1.LoginReqH\000R\013cert" +
-      "ificate\0222\n\010envelope\030d \001(\0132\026.proto.msg.v1" +
-      ".EnvelopeR\010envelope\032\227\001\n\tReqHeader\022\022\n\004pat" +
-      "h\030\001 \001(\tR\004path\022\020\n\003tag\030\002 \001(\tR\003tag\022\034\n\ttimes" +
-      "tamp\030\003 \001(\003R\ttimestamp\022\"\n\004type\030\004 \001(\0162\016.pr" +
-      "oto.ReqTypeR\004type\022\"\n\rend_of_stream\030\005 \001(\010" +
-      "R\013endOfStreamB\t\n\007payload*]\n\007ReqType\022\030\n\024R" +
-      "EQ_TYPE_UNSPECIFIED\020\000\022\020\n\014REQ_TYPE_REQ\020\001\022" +
-      "\021\n\rREQ_TYPE_RESP\020\002\022\023\n\017REQ_TYPE_STREAM\020\003B" +
-      "^\n\024icu.lyt0628.qs.protoB\014GameReqProtoP\001\242" +
-      "\002\003PXX\252\002\013QS.IO.Proto\312\002\005Proto\342\002\021Proto\\GPBM" +
-      "etadata\352\002\005Proto"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.character.v1.LevelCharacterKeyProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsGenericCharacterActionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsGenericCharacterViewActionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsPlayerEquipmentActionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsPlayerInventoryActionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsPlayerQuestActionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.CsStoryActionProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.DialogReqProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.EnvelopeProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.EventStoryPointsReqProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.LoginReqProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.MoveReqProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.PerformanceReqProto.getDescriptor(),
-          icu.lyt0628.qs.proto.msg.v1.SpawnConfirmReqProto.getDescriptor(),
-        });
-    internal_static_proto_GameReq_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_GameReq_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_GameReq_descriptor,
-        new java.lang.String[] { "Header", "Reference", "References", "Move", "CsPlayerEquipmentAction", "CsPlayerInventoryAction", "CsGenericCharacterViewAction", "CsGenericCharacterAction", "CsStoryAction", "CsPlayerQuestAction", "SpawnConfirmReq", "EventStoryPointsReq", "PerformanceReq", "ChapterEventsReq", "DialogReq", "LevelCharacterKey", "Certificate", "Envelope", "Payload", });
-    internal_static_proto_GameReq_ReqHeader_descriptor =
-      internal_static_proto_GameReq_descriptor.getNestedType(0);
-    internal_static_proto_GameReq_ReqHeader_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_GameReq_ReqHeader_descriptor,
-        new java.lang.String[] { "Path", "Tag", "Timestamp", "Type", "EndOfStream", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.character.v1.LevelCharacterKeyProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsGenericCharacterActionProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsGenericCharacterViewActionProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsPlayerEquipmentActionProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsPlayerInventoryActionProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsPlayerQuestActionProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.CsStoryActionProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.DialogReqProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.EnvelopeProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.EventStoryPointsReqProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.LoginReqProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.MoveReqProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.PerformanceReqProto.getDescriptor();
-    icu.lyt0628.qs.proto.msg.v1.SpawnConfirmReqProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GameReqProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\rGameReq.proto\022\005proto\032,model/character/" +
+                        "v1/level_character_key.proto\032\037msg/v1/cha" +
+                        "pter_events_req.proto\032(msg/v1/cs_generic" +
+                        "_character_action.proto\032-msg/v1/cs_gener" +
+                        "ic_character_view_action.proto\032\'msg/v1/c" +
+                        "s_player_equipment_action.proto\032\'msg/v1/" +
+                        "cs_player_inventory_action.proto\032#msg/v1" +
+                        "/cs_player_quest_action.proto\032\034msg/v1/cs" +
+                        "_story_action.proto\032\027msg/v1/dialog_req.p" +
+                        "roto\032\025msg/v1/envelope.proto\032#msg/v1/even" +
+                        "t_story_points_req.proto\032\026msg/v1/login_r" +
+                        "eq.proto\032\025msg/v1/move_req.proto\032\034msg/v1/" +
+                        "performance_req.proto\032\036msg/v1/spawn_conf" +
+                        "irm_req.proto\"\370\013\n\007GameReq\0220\n\006header\030\002 \001(" +
+                        "\0132\030.proto.GameReq.ReqHeaderR\006header\022\034\n\tr" +
+                        "eference\030\n \001(\tR\treference\022\036\n\nreferences\030" +
+                        "\024 \003(\tR\nreferences\022+\n\004move\0302 \001(\0132\025.proto." +
+                        "msg.v1.MoveReqH\000R\004move\022f\n\032cs_player_equi" +
+                        "pment_action\030\350\007 \001(\0132&.proto.msg.v1.CS_Pl" +
+                        "ayerEquipmentActionH\000R\027csPlayerEquipment" +
+                        "Action\022e\n\032cs_player_inventory_action\030\351\007 " +
+                        "\001(\0132%.proto.msg.v1.CsPlayerInventoryActi" +
+                        "onH\000R\027csPlayerInventoryAction\022v\n cs_gene" +
+                        "ric_character_view_action\030\362\007 \001(\0132+.proto" +
+                        ".msg.v1.CS_GenericCharacterViewActionH\000R" +
+                        "\034csGenericCharacterViewAction\022i\n\033cs_gene" +
+                        "ric_character_action\030\374\007 \001(\0132\'.proto.msg." +
+                        "v1.CS_GenericCharacterActionH\000R\030csGeneri" +
+                        "cCharacterAction\022G\n\017cs_story_action\030\206\010 \001" +
+                        "(\0132\034.proto.msg.v1.CS_StoryActionH\000R\rcsSt" +
+                        "oryAction\022Y\n\026cs_player_quest_action\030\207\010 \001" +
+                        "(\0132!.proto.msg.v1.CsPlayerQuestActionH\000R" +
+                        "\023csPlayerQuestAction\022M\n\021spawn_confirm_re" +
+                        "q\030\332\206\003 \001(\0132\035.proto.msg.v1.SpawnConfirmReq" +
+                        "H\000R\017spawnConfirmReq\022Z\n\026event_story_point" +
+                        "s_req\030\356\206\003 \001(\0132!.proto.msg.v1.EventStoryP" +
+                        "ointsReqH\000R\023eventStoryPointsReq\022I\n\017perfo" +
+                        "rmance_req\030\370\206\003 \001(\0132\034.proto.msg.v1.Perfor" +
+                        "manceReqH\000R\016performanceReq\022P\n\022chapter_ev" +
+                        "ents_req\030\202\207\003 \001(\0132\036.proto.msg.v1.ChapterE" +
+                        "ventsReqH\000R\020chapterEventsReq\022:\n\ndialog_r" +
+                        "eq\030\214\207\003 \001(\0132\027.proto.msg.v1.DialogReqH\000R\td" +
+                        "ialogReq\022_\n\023level_character_key\030\215\207\003 \001(\0132" +
+                        "+.proto.model.character.v1.LevelCharacte" +
+                        "rKeyH\000R\021levelCharacterKey\022<\n\013certificate" +
+                        "\030\252\215\006 \001(\0132\026.proto.msg.v1.LoginReqH\000R\013cert" +
+                        "ificate\0222\n\010envelope\030d \001(\0132\026.proto.msg.v1" +
+                        ".EnvelopeR\010envelope\032\227\001\n\tReqHeader\022\022\n\004pat" +
+                        "h\030\001 \001(\tR\004path\022\020\n\003tag\030\002 \001(\tR\003tag\022\034\n\ttimes" +
+                        "tamp\030\003 \001(\003R\ttimestamp\022\"\n\004type\030\004 \001(\0162\016.pr" +
+                        "oto.ReqTypeR\004type\022\"\n\rend_of_stream\030\005 \001(\010" +
+                        "R\013endOfStreamB\t\n\007payload*]\n\007ReqType\022\030\n\024R" +
+                        "EQ_TYPE_UNSPECIFIED\020\000\022\020\n\014REQ_TYPE_REQ\020\001\022" +
+                        "\021\n\rREQ_TYPE_RESP\020\002\022\023\n\017REQ_TYPE_STREAM\020\003B" +
+                        "^\n\024icu.lyt0628.qs.protoB\014GameReqProtoP\001\242" +
+                        "\002\003PXX\252\002\013QS.IO.Proto\312\002\005Proto\342\002\021Proto\\GPBM" +
+                        "etadata\352\002\005Proto"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.character.v1.LevelCharacterKeyProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsGenericCharacterActionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsGenericCharacterViewActionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsPlayerEquipmentActionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsPlayerInventoryActionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsPlayerQuestActionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.CsStoryActionProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.DialogReqProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.EnvelopeProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.EventStoryPointsReqProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.LoginReqProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.MoveReqProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.PerformanceReqProto.getDescriptor(),
+                                icu.lyt0628.qs.proto.msg.v1.SpawnConfirmReqProto.getDescriptor(),
+                        });
+        internal_static_proto_GameReq_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_GameReq_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_GameReq_descriptor,
+                new java.lang.String[]{"Header", "Reference", "References", "Move", "CsPlayerEquipmentAction", "CsPlayerInventoryAction", "CsGenericCharacterViewAction", "CsGenericCharacterAction", "CsStoryAction", "CsPlayerQuestAction", "SpawnConfirmReq", "EventStoryPointsReq", "PerformanceReq", "ChapterEventsReq", "DialogReq", "LevelCharacterKey", "Certificate", "Envelope", "Payload",});
+        internal_static_proto_GameReq_ReqHeader_descriptor =
+                internal_static_proto_GameReq_descriptor.getNestedType(0);
+        internal_static_proto_GameReq_ReqHeader_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_GameReq_ReqHeader_descriptor,
+                new java.lang.String[]{"Path", "Tag", "Timestamp", "Type", "EndOfStream",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.character.v1.LevelCharacterKeyProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.ChapterEventsReqProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsGenericCharacterActionProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsGenericCharacterViewActionProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsPlayerEquipmentActionProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsPlayerInventoryActionProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsPlayerQuestActionProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.CsStoryActionProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.DialogReqProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.EnvelopeProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.EventStoryPointsReqProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.LoginReqProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.MoveReqProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.PerformanceReqProto.getDescriptor();
+        icu.lyt0628.qs.proto.msg.v1.SpawnConfirmReqProto.getDescriptor();
+    }
+    private GameReqProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

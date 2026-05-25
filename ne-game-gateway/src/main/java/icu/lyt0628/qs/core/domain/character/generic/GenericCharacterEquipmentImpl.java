@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Data
 public class GenericCharacterEquipmentImpl
-    implements GenericCharacterEquipment{
+        implements GenericCharacterEquipment {
     private Weapon weapon;
     private Armor headArmor;
     private Armor bodyArmor;

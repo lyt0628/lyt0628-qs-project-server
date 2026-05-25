@@ -1,7 +1,5 @@
 package top.kzre.negame.world.config;
 
-import icu.lyt0628.image.DefaultImageReaderFactory;
-import icu.lyt0628.image.ImageReaderFactory;
 import icu.lyt0628.physics.api.PhysicWorld;
 import icu.lyt0628.physics.api.PhysicsDomainFactory;
 import icu.lyt0628.physics.jbullet.JBulletDomainFactory;

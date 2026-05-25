@@ -7,63 +7,67 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class EventStoryPointsRespProto extends com.google.protobuf.GeneratedFile {
-  private EventStoryPointsRespProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "EventStoryPointsRespProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_EventStoryPointsResp_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_EventStoryPointsResp_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_EventStoryPointsResp_fieldAccessorTable;
+            internal_static_proto_msg_v1_EventStoryPointsResp_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n$msg/v1/event_story_points_resp.proto\022\014" +
-      "proto.msg.v1\032 model/story/v1/story_point" +
-      ".proto\"[\n\024EventStoryPointsResp\022C\n\014story_" +
-      "points\030\001 \003(\0132 .proto.model.story.v1.Stor" +
-      "yPointR\013storyPointsB\220\001\n\033icu.lyt0628.qs.p" +
-      "roto.msg.v1B\031EventStoryPointsRespProtoP\001" +
-      "\242\002\003PMX\252\002\022QS.IO.Proto.Msg.V1\312\002\014Proto\\Msg\\" +
-      "V1\342\002\030Proto\\Msg\\V1\\GPBMetadata\352\002\016Proto::M" +
-      "sg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.getDescriptor(),
-        });
-    internal_static_proto_msg_v1_EventStoryPointsResp_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_EventStoryPointsResp_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_EventStoryPointsResp_descriptor,
-        new java.lang.String[] { "StoryPoints", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "EventStoryPointsRespProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n$msg/v1/event_story_points_resp.proto\022\014" +
+                        "proto.msg.v1\032 model/story/v1/story_point" +
+                        ".proto\"[\n\024EventStoryPointsResp\022C\n\014story_" +
+                        "points\030\001 \003(\0132 .proto.model.story.v1.Stor" +
+                        "yPointR\013storyPointsB\220\001\n\033icu.lyt0628.qs.p" +
+                        "roto.msg.v1B\031EventStoryPointsRespProtoP\001" +
+                        "\242\002\003PMX\252\002\022QS.IO.Proto.Msg.V1\312\002\014Proto\\Msg\\" +
+                        "V1\342\002\030Proto\\Msg\\V1\\GPBMetadata\352\002\016Proto::M" +
+                        "sg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.getDescriptor(),
+                        });
+        internal_static_proto_msg_v1_EventStoryPointsResp_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_EventStoryPointsResp_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_EventStoryPointsResp_descriptor,
+                new java.lang.String[]{"StoryPoints",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.story.v1.StoryPointProto.getDescriptor();
+    }
+    private EventStoryPointsRespProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

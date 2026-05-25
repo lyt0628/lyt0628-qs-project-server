@@ -11,7 +11,7 @@ import top.kzre.neframework.engine.GameObject;
  */
 @Data
 @AllArgsConstructor
-public class PropFactoryContextAdapter implements PropFactoryContext{
+public class PropFactoryContextAdapter implements PropFactoryContext {
     private GameObject gameObject;
     private String propId;
     private PropImplementType implementType;

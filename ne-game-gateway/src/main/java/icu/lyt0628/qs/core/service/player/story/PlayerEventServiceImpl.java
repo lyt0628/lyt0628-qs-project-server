@@ -36,7 +36,7 @@ public class PlayerEventServiceImpl implements PlayerEventService {
         }
         String playerId = playerOpt.get();
         return playerEventStateLifecyclesService.completeEvent(client, eventId)
-                .flatMap(runtimeState->
+                .flatMap(runtimeState ->
                         completeEvent(eventId, playerId, runtimeState.getHistory()));
     }
 
@@ -68,7 +68,7 @@ public class PlayerEventServiceImpl implements PlayerEventService {
     @Override
     public Mono<Void> resetEvent(Entity client, String eventId) {
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()) {
+        if (playerOpt.isEmpty()) {
             return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();

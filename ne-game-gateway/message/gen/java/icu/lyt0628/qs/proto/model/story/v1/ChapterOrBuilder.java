@@ -7,35 +7,40 @@ package icu.lyt0628.qs.proto.model.story.v1;
 
 @com.google.protobuf.Generated
 public interface ChapterOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.story.v1.Chapter)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.story.v1.Chapter)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 事件i
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  boolean hasId();
-  /**
-   * <pre>
-   * 事件i
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The id.
-   */
-  java.lang.String getId();
-  /**
-   * <pre>
-   * 事件i
-   * </pre>
-   *
-   * <code>optional string id = 1 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  com.google.protobuf.ByteString
-      getIdBytes();
+    /**
+     * <pre>
+     * 事件i
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return Whether the id field is set.
+     */
+    boolean hasId();
+
+    /**
+     * <pre>
+     * 事件i
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return The id.
+     */
+    java.lang.String getId();
+
+    /**
+     * <pre>
+     * 事件i
+     * </pre>
+     *
+     * <code>optional string id = 1 [json_name = "id"];</code>
+     *
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+    getIdBytes();
 }

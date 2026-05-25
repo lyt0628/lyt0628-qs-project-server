@@ -89,8 +89,8 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
         Objects.requireNonNull(client, "client must not be null");
         Objects.requireNonNull(eventId, "eventId must not be null");
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         return eventService.getById(eventId)
@@ -107,7 +107,7 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
 
     private Mono<Void> startStoryEvent(Entity client, String chapterId, String eventId, String playerId) {
         Mono<Void> contextUpdateMono = chapterService.getById(chapterId)
-               .flatMap(chapter -> {
+                .flatMap(chapter -> {
                     String storyId = chapter.getStoryId();
                     if (StringUtils.isBlank(storyId)) {
                         log.debug("Chapter {} has no associated story, skipping PlayerStoryContext update", chapterId);
@@ -122,7 +122,7 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
                 .then(contextUpdateMono); // 更新故事上下文快照
     }
 
-    private Mono<Void> startQuestEvent(Entity client,String eventId, String playerId) {
+    private Mono<Void> startQuestEvent(Entity client, String eventId, String playerId) {
         return eventRuntimeService.startEvent(client, eventId)
                 .then(playerStoryTriggerQuestService.onEventStarted(client, playerId, eventId));
     }
@@ -138,8 +138,8 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
                 .switchIfEmpty(Mono.error(new IllegalArgumentException("Event not found: " + eventId)))
                 .flatMap(event -> {
                     Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-                    if(playerOpt.isEmpty()){
-                        return Mono.error(new IllegalStateException()   );
+                    if (playerOpt.isEmpty()) {
+                        return Mono.error(new IllegalStateException());
                     }
                     String playerId = playerOpt.get();
 
@@ -166,7 +166,7 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
                 .then();
         return playerEventService.completeEvent(client, eventId) // runtime 的也由它一并处理的
                 .then(playerChapterService.completeChapterEvent(chapterId, playerId, eventId))
-                .then(playerStoryTriggerQuestService.onEventCompleted(client,playerId, eventId))
+                .then(playerStoryTriggerQuestService.onEventCompleted(client, playerId, eventId))
                 .then(contextUpdateMono);
     }
 
@@ -182,8 +182,8 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
         Objects.requireNonNull(client, "client must not be null");
         Objects.requireNonNull(chapterId, "chapterId must not be null");
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         return chapterService.getById(chapterId)
@@ -197,8 +197,8 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
         Objects.requireNonNull(client, "client must not be null");
         Objects.requireNonNull(chapterId, "chapterId must not be null");
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         return chapterService.getById(chapterId)
@@ -224,8 +224,8 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
         Objects.requireNonNull(storyId, "storyId must not be null");
         Objects.requireNonNull(actId, "actId must not be null");
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         return actService.getById(actId)
@@ -241,8 +241,8 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
         Objects.requireNonNull(storyId, "storyId must not be null");
         Objects.requireNonNull(actId, "actId must not be null");
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         return actService.getById(actId)
@@ -259,8 +259,8 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
         Objects.requireNonNull(client, "client must not be null");
         Objects.requireNonNull(storyId, "storyId must not be null");
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         return playerStoryContextService.getByStoryIdAndPlayerId(storyId, playerId)
@@ -273,8 +273,8 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
         Objects.requireNonNull(client, "client must not be null");
         Objects.requireNonNull(storyId, "storyId must not be null");
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         return playerStoryContextService.markAsCompleted(storyId, playerId)
@@ -282,7 +282,6 @@ public class PlayerStoryServiceImpl implements PlayerStoryLifecyclesService {
     }
 
     // ==================== 辅助方法 ====================
-
 
 
 }

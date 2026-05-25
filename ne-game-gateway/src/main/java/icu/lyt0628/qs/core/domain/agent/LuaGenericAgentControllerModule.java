@@ -23,8 +23,7 @@ public class LuaGenericAgentControllerModule extends GenericAgentControllerModul
     private final LuaValue luaUpdate;
     private CompletableFuture<Void> initialization;
 
-    public LuaGenericAgentControllerModule(String moduleId, LuaEnvHolder luaEnvHolder, WeaponFactoryFacade weaponFactoryFacade, PlayerSession playerData)
-    {
+    public LuaGenericAgentControllerModule(String moduleId, LuaEnvHolder luaEnvHolder, WeaponFactoryFacade weaponFactoryFacade, PlayerSession playerData) {
         super(weaponFactoryFacade, playerData);
 
         this.moduleId = moduleId;
@@ -54,10 +53,10 @@ public class LuaGenericAgentControllerModule extends GenericAgentControllerModul
 
     @Override
     public void update() {
-        if(initialization == null || !initialization.isDone()){
+        if (initialization == null || !initialization.isDone()) {
             return;
         }
-        if(luaUpdate != null){
+        if (luaUpdate != null) {
             luaUpdate.call(module);
         }
     }
@@ -67,11 +66,11 @@ public class LuaGenericAgentControllerModule extends GenericAgentControllerModul
     public CompletableFuture<Void> initialize() {
 
         var initFuture = doInitialize();
-        if(luaStart != null){
-            initialization = initFuture.thenAccept((ignored)->{
-               luaStart.call(module);
+        if (luaStart != null) {
+            initialization = initFuture.thenAccept((ignored) -> {
+                luaStart.call(module);
             });
-        }else {
+        } else {
             initialization = initFuture;
         }
 

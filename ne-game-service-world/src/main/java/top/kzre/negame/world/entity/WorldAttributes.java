@@ -17,5 +17,7 @@ public final class WorldAttributes {
     public static final AttributeKey<Messager> MESSAGER = AttributeKey.valueOf("world.messager");
     public static final AttributeKey<WorldInstance> WORLD_INSTANCE =
             AttributeKey.valueOf("world.instance");
-    private WorldAttributes() {}
+
+    private WorldAttributes() {
+    }
 }

@@ -20,6 +20,7 @@ public interface WorldManager {
      * 销毁大世界
      */
     void destroyWorld(String worldId);
+
     void destroyWorld(GameWorld world);
 
     long getTimeStep();

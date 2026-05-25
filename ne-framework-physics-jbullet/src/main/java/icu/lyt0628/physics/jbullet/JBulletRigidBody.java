@@ -8,12 +8,12 @@ import icu.lyt0628.physics.api.rigid.RigidBody;
 public class JBulletRigidBody implements RigidBody {
     private final com.bulletphysics.dynamics.RigidBody internal;
 
-    public com.bulletphysics.dynamics.RigidBody getInternal() {
-        return internal;
-    }
-
     public JBulletRigidBody(com.bulletphysics.dynamics.RigidBody internal) {
         this.internal = internal;
+    }
+
+    public com.bulletphysics.dynamics.RigidBody getInternal() {
+        return internal;
     }
 
     @Override
@@ -26,15 +26,16 @@ public class JBulletRigidBody implements RigidBody {
 
     @Override
     public void setTransform(Transform transform) {
-        if(internal.isKinematicObject()){
+        if (internal.isKinematicObject()) {
             internal.setWorldTransform(JBulletUtils.convert(transform));
-        }else {
+        } else {
             internal.proceedToTransform(JBulletUtils.convert(transform));
             internal.activate();
         }
     }
+
     @Override
-    public Object getUserData(){
+    public Object getUserData() {
         return internal.getUserPointer();
     }
 
@@ -45,9 +46,9 @@ public class JBulletRigidBody implements RigidBody {
 
     @Override
     public void setKinematic(boolean b) {
-        if(b){
+        if (b) {
             internal.setCollisionFlags(internal.getCollisionFlags() | CollisionFlags.KINEMATIC_OBJECT);
-        }else {
+        } else {
             internal.setCollisionFlags(internal.getCollisionFlags() & ~CollisionFlags.KINEMATIC_OBJECT);
         }
 
@@ -60,9 +61,9 @@ public class JBulletRigidBody implements RigidBody {
 
     @Override
     public void setTrigger(boolean b) {
-        if(b){
+        if (b) {
             internal.setCollisionFlags(internal.getCollisionFlags() | CollisionFlags.NO_CONTACT_RESPONSE);
-        }else {
+        } else {
             internal.setCollisionFlags(internal.getCollisionFlags() & ~CollisionFlags.NO_CONTACT_RESPONSE);
         }
     }
@@ -74,9 +75,9 @@ public class JBulletRigidBody implements RigidBody {
 
     @Override
     public void setStatic(boolean b) {
-        if(b){
+        if (b) {
             internal.setCollisionFlags(internal.getCollisionFlags() | CollisionFlags.STATIC_OBJECT);
-        }else {
+        } else {
             internal.setCollisionFlags(internal.getCollisionFlags() & ~CollisionFlags.STATIC_OBJECT);
         }
     }

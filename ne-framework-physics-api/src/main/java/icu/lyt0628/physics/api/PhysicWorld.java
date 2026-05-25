@@ -11,13 +11,21 @@ import icu.lyt0628.physics.api.rigid.RigidBodyDesc;
  */
 public interface PhysicWorld {
     SceneQuery getScene();
+
     void update(float deltaTime);
+
     RigidBody createRigidBody(RigidBodyDesc desc);
+
     RigidBody createRigidBody(RigidBodyDesc desc, boolean autoAdd);
+
     void removeRigidBody(RigidBody rigidBody);
-    void  addRigidBody(RigidBody body);
+
+    void addRigidBody(RigidBody body);
+
     void setGravity(Vector3 gravity);
+
     void addCollisionListener(CollisionListener listener);
+
     void removeCollisionListener(CollisionListener listener);
 
     /**

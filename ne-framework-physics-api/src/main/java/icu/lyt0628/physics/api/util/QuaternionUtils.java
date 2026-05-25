@@ -4,7 +4,7 @@ import icu.lyt0628.physics.api.math.Quaternion;
 
 
 public class QuaternionUtils {
-    public static Quaternion lerp(Quaternion start, Quaternion end, float t){
+    public static Quaternion lerp(Quaternion start, Quaternion end, float t) {
         t = Math.clamp(t, 0, 1);
         float x = start.getX() + (end.getX() - start.getX()) * t;
         float y = start.getY() + (end.getY() - start.getY()) * t;

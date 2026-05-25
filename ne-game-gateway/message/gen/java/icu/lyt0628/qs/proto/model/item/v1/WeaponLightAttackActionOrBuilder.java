@@ -7,25 +7,28 @@ package icu.lyt0628.qs.proto.model.item.v1;
 
 @com.google.protobuf.Generated
 public interface WeaponLightAttackActionOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.item.v1.WeaponLightAttackAction)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.item.v1.WeaponLightAttackAction)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 使用武器技能阶段
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.UseWeaponSkillStage stage = 1 [json_name = "stage"];</code>
-   * @return Whether the stage field is set.
-   */
-  boolean hasStage();
-  /**
-   * <pre>
-   * 使用武器技能阶段
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.UseWeaponSkillStage stage = 1 [json_name = "stage"];</code>
-   * @return The stage.
-   */
-  icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStage getStage();
+    /**
+     * <pre>
+     * 使用武器技能阶段
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.UseWeaponSkillStage stage = 1 [json_name = "stage"];</code>
+     *
+     * @return Whether the stage field is set.
+     */
+    boolean hasStage();
+
+    /**
+     * <pre>
+     * 使用武器技能阶段
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.UseWeaponSkillStage stage = 1 [json_name = "stage"];</code>
+     *
+     * @return The stage.
+     */
+    icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStage getStage();
 }

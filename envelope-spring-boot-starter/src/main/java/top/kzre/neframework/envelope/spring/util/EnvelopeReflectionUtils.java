@@ -16,7 +16,8 @@ import java.lang.reflect.Type;
 @Slf4j
 public final class EnvelopeReflectionUtils {
 
-    private EnvelopeReflectionUtils() {}
+    private EnvelopeReflectionUtils() {
+    }
 
     /**
      * 解析 bean 类型所实现的指定接口的泛型参数。

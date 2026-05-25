@@ -7,7 +7,7 @@ import icu.lyt0628.physics.api.math.Vector3;
  * 非定义的计算，移动到 Utils 实现
  */
 public class Vector3Utils {
-    public static Vector3 lerp(Vector3 start, Vector3 end, float t){
+    public static Vector3 lerp(Vector3 start, Vector3 end, float t) {
         t = Math.clamp(t, 0, 1);
         float x = start.getX() + (end.getX() - start.getX()) * t;
         float y = start.getY() + (end.getY() - start.getY()) * t;

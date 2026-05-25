@@ -7,5 +7,6 @@ import reactor.core.publisher.Mono;
 
 public interface WeaponService {
     Mono<WeaponInstance> getWeaponInstance(String weaponId);
+
     Mono<WeaponModel> getWeaponModel(String classId);
 }

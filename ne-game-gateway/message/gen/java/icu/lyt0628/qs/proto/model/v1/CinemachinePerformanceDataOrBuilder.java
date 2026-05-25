@@ -7,136 +7,162 @@ package icu.lyt0628.qs.proto.model.v1;
 
 @com.google.protobuf.Generated
 public interface CinemachinePerformanceDataOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.v1.CinemachinePerformanceData)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.v1.CinemachinePerformanceData)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional string virtual_camera = 1 [json_name = "virtualCamera"];</code>
-   * @return Whether the virtualCamera field is set.
-   */
-  boolean hasVirtualCamera();
-  /**
-   * <code>optional string virtual_camera = 1 [json_name = "virtualCamera"];</code>
-   * @return The virtualCamera.
-   */
-  java.lang.String getVirtualCamera();
-  /**
-   * <code>optional string virtual_camera = 1 [json_name = "virtualCamera"];</code>
-   * @return The bytes for virtualCamera.
-   */
-  com.google.protobuf.ByteString
-      getVirtualCameraBytes();
+    /**
+     * <code>optional string virtual_camera = 1 [json_name = "virtualCamera"];</code>
+     *
+     * @return Whether the virtualCamera field is set.
+     */
+    boolean hasVirtualCamera();
 
-  /**
-   * <code>optional float duration = 2 [json_name = "duration"];</code>
-   * @return Whether the duration field is set.
-   */
-  boolean hasDuration();
-  /**
-   * <code>optional float duration = 2 [json_name = "duration"];</code>
-   * @return The duration.
-   */
-  float getDuration();
+    /**
+     * <code>optional string virtual_camera = 1 [json_name = "virtualCamera"];</code>
+     *
+     * @return The virtualCamera.
+     */
+    java.lang.String getVirtualCamera();
 
-  /**
-   * <pre>
-   * 位置和旋转先使用 资源和资源变体看看
-   * </pre>
-   *
-   * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.model.v1.EntityBinding> 
-      getEntityBindingsList();
-  /**
-   * <pre>
-   * 位置和旋转先使用 资源和资源变体看看
-   * </pre>
-   *
-   * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.EntityBinding getEntityBindings(int index);
-  /**
-   * <pre>
-   * 位置和旋转先使用 资源和资源变体看看
-   * </pre>
-   *
-   * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
-   */
-  int getEntityBindingsCount();
-  /**
-   * <pre>
-   * 位置和旋转先使用 资源和资源变体看看
-   * </pre>
-   *
-   * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.model.v1.EntityBindingOrBuilder> 
-      getEntityBindingsOrBuilderList();
-  /**
-   * <pre>
-   * 位置和旋转先使用 资源和资源变体看看
-   * </pre>
-   *
-   * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.EntityBindingOrBuilder getEntityBindingsOrBuilder(
-      int index);
+    /**
+     * <code>optional string virtual_camera = 1 [json_name = "virtualCamera"];</code>
+     *
+     * @return The bytes for virtualCamera.
+     */
+    com.google.protobuf.ByteString
+    getVirtualCameraBytes();
 
-  /**
-   * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
-   */
-  java.util.List<icu.lyt0628.qs.proto.model.v1.ContextBinding> 
-      getContextBindingsList();
-  /**
-   * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.ContextBinding getContextBindings(int index);
-  /**
-   * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
-   */
-  int getContextBindingsCount();
-  /**
-   * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
-   */
-  java.util.List<? extends icu.lyt0628.qs.proto.model.v1.ContextBindingOrBuilder> 
-      getContextBindingsOrBuilderList();
-  /**
-   * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
-   */
-  icu.lyt0628.qs.proto.model.v1.ContextBindingOrBuilder getContextBindingsOrBuilder(
-      int index);
+    /**
+     * <code>optional float duration = 2 [json_name = "duration"];</code>
+     *
+     * @return Whether the duration field is set.
+     */
+    boolean hasDuration();
 
-  /**
-   * <code>optional string follow = 10 [json_name = "follow"];</code>
-   * @return Whether the follow field is set.
-   */
-  boolean hasFollow();
-  /**
-   * <code>optional string follow = 10 [json_name = "follow"];</code>
-   * @return The follow.
-   */
-  java.lang.String getFollow();
-  /**
-   * <code>optional string follow = 10 [json_name = "follow"];</code>
-   * @return The bytes for follow.
-   */
-  com.google.protobuf.ByteString
-      getFollowBytes();
+    /**
+     * <code>optional float duration = 2 [json_name = "duration"];</code>
+     *
+     * @return The duration.
+     */
+    float getDuration();
 
-  /**
-   * <code>optional string look_at = 11 [json_name = "lookAt"];</code>
-   * @return Whether the lookAt field is set.
-   */
-  boolean hasLookAt();
-  /**
-   * <code>optional string look_at = 11 [json_name = "lookAt"];</code>
-   * @return The lookAt.
-   */
-  java.lang.String getLookAt();
-  /**
-   * <code>optional string look_at = 11 [json_name = "lookAt"];</code>
-   * @return The bytes for lookAt.
-   */
-  com.google.protobuf.ByteString
-      getLookAtBytes();
+    /**
+     * <pre>
+     * 位置和旋转先使用 资源和资源变体看看
+     * </pre>
+     *
+     * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.model.v1.EntityBinding>
+    getEntityBindingsList();
+
+    /**
+     * <pre>
+     * 位置和旋转先使用 资源和资源变体看看
+     * </pre>
+     *
+     * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.EntityBinding getEntityBindings(int index);
+
+    /**
+     * <pre>
+     * 位置和旋转先使用 资源和资源变体看看
+     * </pre>
+     *
+     * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
+     */
+    int getEntityBindingsCount();
+
+    /**
+     * <pre>
+     * 位置和旋转先使用 资源和资源变体看看
+     * </pre>
+     *
+     * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.model.v1.EntityBindingOrBuilder>
+    getEntityBindingsOrBuilderList();
+
+    /**
+     * <pre>
+     * 位置和旋转先使用 资源和资源变体看看
+     * </pre>
+     *
+     * <code>repeated .proto.model.v1.EntityBinding entity_bindings = 5 [json_name = "entityBindings"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.EntityBindingOrBuilder getEntityBindingsOrBuilder(
+            int index);
+
+    /**
+     * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
+     */
+    java.util.List<icu.lyt0628.qs.proto.model.v1.ContextBinding>
+    getContextBindingsList();
+
+    /**
+     * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.ContextBinding getContextBindings(int index);
+
+    /**
+     * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
+     */
+    int getContextBindingsCount();
+
+    /**
+     * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
+     */
+    java.util.List<? extends icu.lyt0628.qs.proto.model.v1.ContextBindingOrBuilder>
+    getContextBindingsOrBuilderList();
+
+    /**
+     * <code>repeated .proto.model.v1.ContextBinding context_bindings = 6 [json_name = "contextBindings"];</code>
+     */
+    icu.lyt0628.qs.proto.model.v1.ContextBindingOrBuilder getContextBindingsOrBuilder(
+            int index);
+
+    /**
+     * <code>optional string follow = 10 [json_name = "follow"];</code>
+     *
+     * @return Whether the follow field is set.
+     */
+    boolean hasFollow();
+
+    /**
+     * <code>optional string follow = 10 [json_name = "follow"];</code>
+     *
+     * @return The follow.
+     */
+    java.lang.String getFollow();
+
+    /**
+     * <code>optional string follow = 10 [json_name = "follow"];</code>
+     *
+     * @return The bytes for follow.
+     */
+    com.google.protobuf.ByteString
+    getFollowBytes();
+
+    /**
+     * <code>optional string look_at = 11 [json_name = "lookAt"];</code>
+     *
+     * @return Whether the lookAt field is set.
+     */
+    boolean hasLookAt();
+
+    /**
+     * <code>optional string look_at = 11 [json_name = "lookAt"];</code>
+     *
+     * @return The lookAt.
+     */
+    java.lang.String getLookAt();
+
+    /**
+     * <code>optional string look_at = 11 [json_name = "lookAt"];</code>
+     *
+     * @return The bytes for lookAt.
+     */
+    com.google.protobuf.ByteString
+    getLookAtBytes();
 }

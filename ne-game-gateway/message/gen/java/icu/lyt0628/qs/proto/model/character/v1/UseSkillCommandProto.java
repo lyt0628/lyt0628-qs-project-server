@@ -7,66 +7,70 @@ package icu.lyt0628.qs.proto.model.character.v1;
 
 @com.google.protobuf.Generated
 public final class UseSkillCommandProto extends com.google.protobuf.GeneratedFile {
-  private UseSkillCommandProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "UseSkillCommandProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_character_v1_UseSkillCommand_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_character_v1_UseSkillCommand_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_character_v1_UseSkillCommand_fieldAccessorTable;
+            internal_static_proto_model_character_v1_UseSkillCommand_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n*model/character/v1/use_skill_command.p" +
-      "roto\022\030proto.model.character.v1\032*model/it" +
-      "em/v1/use_weapon_skill_stage.proto\"\215\001\n\017U" +
-      "seSkillCommand\022]\n\026use_weapon_skill_stage" +
-      "\030\n \001(\0162(.proto.model.item.v1.UseWeaponSk" +
-      "illStageR\023useWeaponSkillStage\022\033\n\ttarget_" +
-      "id\030\024 \003(\tR\010targetIdB\310\001\n\'icu.lyt0628.qs.pr" +
-      "oto.model.character.v1B\024UseSkillCommandP" +
-      "rotoP\001\242\002\003PMC\252\002\036QS.IO.Proto.Model.Charact" +
-      "er.V1\312\002\030Proto\\Model\\Character\\V1\342\002$Proto" +
-      "\\Model\\Character\\V1\\GPBMetadata\352\002\033Proto:" +
-      ":Model::Character::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStageProto.getDescriptor(),
-        });
-    internal_static_proto_model_character_v1_UseSkillCommand_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_character_v1_UseSkillCommand_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_character_v1_UseSkillCommand_descriptor,
-        new java.lang.String[] { "UseWeaponSkillStage", "TargetId", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStageProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "UseSkillCommandProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n*model/character/v1/use_skill_command.p" +
+                        "roto\022\030proto.model.character.v1\032*model/it" +
+                        "em/v1/use_weapon_skill_stage.proto\"\215\001\n\017U" +
+                        "seSkillCommand\022]\n\026use_weapon_skill_stage" +
+                        "\030\n \001(\0162(.proto.model.item.v1.UseWeaponSk" +
+                        "illStageR\023useWeaponSkillStage\022\033\n\ttarget_" +
+                        "id\030\024 \003(\tR\010targetIdB\310\001\n\'icu.lyt0628.qs.pr" +
+                        "oto.model.character.v1B\024UseSkillCommandP" +
+                        "rotoP\001\242\002\003PMC\252\002\036QS.IO.Proto.Model.Charact" +
+                        "er.V1\312\002\030Proto\\Model\\Character\\V1\342\002$Proto" +
+                        "\\Model\\Character\\V1\\GPBMetadata\352\002\033Proto:" +
+                        ":Model::Character::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStageProto.getDescriptor(),
+                        });
+        internal_static_proto_model_character_v1_UseSkillCommand_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_character_v1_UseSkillCommand_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_character_v1_UseSkillCommand_descriptor,
+                new java.lang.String[]{"UseWeaponSkillStage", "TargetId",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.item.v1.UseWeaponSkillStageProto.getDescriptor();
+    }
+    private UseSkillCommandProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

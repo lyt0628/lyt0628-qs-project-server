@@ -7,62 +7,66 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class CsPerformanceRespProto extends com.google.protobuf.GeneratedFile {
-  private CsPerformanceRespProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CsPerformanceRespProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_CS_PerformanceResp_fieldAccessorTable;
+            internal_static_proto_msg_v1_CS_PerformanceResp_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n msg/v1/cs_performance_resp.proto\022\014prot" +
-      "o.msg.v1\032\032model/v1/performance.proto\"U\n\022" +
-      "CS_PerformanceResp\022?\n\014performances\030\001 \003(\013" +
-      "2\033.proto.model.v1.PerformanceR\014performan" +
-      "cesB\215\001\n\033icu.lyt0628.qs.proto.msg.v1B\026CsP" +
-      "erformanceRespProtoP\001\242\002\003PMX\252\002\022QS.IO.Prot" +
-      "o.Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\G" +
-      "PBMetadata\352\002\016Proto::Msg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.v1.PerformanceProto.getDescriptor(),
-        });
-    internal_static_proto_msg_v1_CS_PerformanceResp_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_CS_PerformanceResp_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_CS_PerformanceResp_descriptor,
-        new java.lang.String[] { "Performances", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.v1.PerformanceProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CsPerformanceRespProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n msg/v1/cs_performance_resp.proto\022\014prot" +
+                        "o.msg.v1\032\032model/v1/performance.proto\"U\n\022" +
+                        "CS_PerformanceResp\022?\n\014performances\030\001 \003(\013" +
+                        "2\033.proto.model.v1.PerformanceR\014performan" +
+                        "cesB\215\001\n\033icu.lyt0628.qs.proto.msg.v1B\026CsP" +
+                        "erformanceRespProtoP\001\242\002\003PMX\252\002\022QS.IO.Prot" +
+                        "o.Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\G" +
+                        "PBMetadata\352\002\016Proto::Msg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.v1.PerformanceProto.getDescriptor(),
+                        });
+        internal_static_proto_msg_v1_CS_PerformanceResp_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_CS_PerformanceResp_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_CS_PerformanceResp_descriptor,
+                new java.lang.String[]{"Performances",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.v1.PerformanceProto.getDescriptor();
+    }
+    private CsPerformanceRespProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

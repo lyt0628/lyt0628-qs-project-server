@@ -15,18 +15,18 @@ import java.util.Optional;
 
 @Slf4j
 @Service
-public class PlayerInputHandler
-{
+public class PlayerInputHandler {
     private final GlobalPlayerManager playerManager;
     private final WorldManager worldManager;
+
     public PlayerInputHandler(GlobalPlayerManager playerManager, WorldManager worldManager) {
         this.playerManager = playerManager;
         this.worldManager = worldManager;
     }
 
-    public void playerMove(String playerId, PlayerMoveIntent intent){
+    public void playerMove(String playerId, PlayerMoveIntent intent) {
         if (!playerManager.existsPlayer(playerId)) {
-           log.warn("invalid player");
+            log.warn("invalid player");
             return;
         }
         Optional<String> playerWorldId = playerManager.getPlayerWorldId(playerId);
@@ -37,7 +37,7 @@ public class PlayerInputHandler
         String worldId = playerWorldId.get();
         WorldInstance world = worldManager.getWorld(worldId);
         Optional<String> playerEntityId = world.getPlayerManager().getPlayerEntityId(playerId);
-        if(playerEntityId.isEmpty()){
+        if (playerEntityId.isEmpty()) {
             log.warn("player has no valid avatarOpt.");
             return;
         }

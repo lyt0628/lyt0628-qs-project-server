@@ -15,7 +15,6 @@ public class EntityBuilderDispatcher implements EntityBuilder, EntityFactoryRegi
     private final ConcurrentHashMap<String, EntityBuilder> factoryMap = new ConcurrentHashMap<>();
 
 
-
 //    private void prepareEntityEnvironment(GameEntity e,EntityContext meta) {
 //        GameObject go = e.getGameObject();
 //        // 也有可能已经在前面就装配的组件，这里的代码只是做一个补全
@@ -38,7 +37,7 @@ public class EntityBuilderDispatcher implements EntityBuilder, EntityFactoryRegi
 //                .doOnNext(transform -> transform.getGameObject().start());
 
         return Mono.justOrEmpty(factoryMap.get(meta.getEntityType()))
-                .flatMap(factory->factory.createEntity(meta));
+                .flatMap(factory -> factory.createEntity(meta));
 //                .switchIfEmpty(Mono.error(new NoSuchEntityFactoryException(meta.getEntityType())));
     }
 

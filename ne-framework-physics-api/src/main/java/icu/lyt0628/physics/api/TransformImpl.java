@@ -11,18 +11,18 @@ import lombok.With;
 @AllArgsConstructor
 @Getter
 @With
-public class TransformImpl implements Transform{
+public class TransformImpl implements Transform {
     Vector3 position;
     Quaternion rotation;
     Vector3 scale;
 
-    public TransformImpl(){
+    public TransformImpl() {
         position = Vector3.zero;
         rotation = Quaternion.identity;
         scale = Vector3.one;
     }
 
-    public TransformImpl(Vector3 v){
+    public TransformImpl(Vector3 v) {
         position = v;
         rotation = Quaternion.identity;
         scale = Vector3.one;

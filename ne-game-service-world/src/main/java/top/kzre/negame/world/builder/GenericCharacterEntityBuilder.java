@@ -6,7 +6,6 @@ import top.kzre.neframework.engine.GameObject;
 import top.kzre.negame.world.domain.genericcharacter.GenericCharacterInitializer;
 
 
-
 @Component
 public final class GenericCharacterEntityBuilder implements EntityBuilder {
     private final EntityBuilder prefabEntityBuilder;

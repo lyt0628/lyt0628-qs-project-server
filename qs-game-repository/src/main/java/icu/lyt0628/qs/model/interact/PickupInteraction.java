@@ -9,7 +9,7 @@ import lombok.EqualsAndHashCode;
  */
 @EqualsAndHashCode(callSuper = true)
 @Data
-public class PickupInteraction extends Interaction{
+public class PickupInteraction extends Interaction {
     // 需要两个数据， 物体类型，实例id
     private ItemType itemType;
     /**

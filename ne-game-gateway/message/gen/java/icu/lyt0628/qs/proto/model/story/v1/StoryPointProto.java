@@ -7,156 +7,160 @@ package icu.lyt0628.qs.proto.model.story.v1;
 
 @com.google.protobuf.Generated
 public final class StoryPointProto extends com.google.protobuf.GeneratedFile {
-  private StoryPointProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "StoryPointProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_story_v1_StoryPoint_descriptor;
+    static final
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internal_static_proto_model_story_v1_StoryPoint_fieldAccessorTable;
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_descriptor;
+    static final
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_fieldAccessorTable;
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_descriptor;
+    static final
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_fieldAccessorTable;
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
+    static final
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internal_static_proto_model_story_v1_UntilDefeatStoryPointData_fieldAccessorTable;
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_story_v1_UntilInteractionStoryPointData_descriptor;
+    static final
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internal_static_proto_model_story_v1_UntilInteractionStoryPointData_fieldAccessorTable;
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_story_v1_UntilPositionStoryPointData_descriptor;
+    static final
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internal_static_proto_model_story_v1_UntilPositionStoryPointData_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_story_v1_StoryPoint_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_story_v1_StoryPoint_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_story_v1_UntilDefeatStoryPointData_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_story_v1_UntilInteractionStoryPointData_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_story_v1_UntilInteractionStoryPointData_fieldAccessorTable;
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_story_v1_UntilPositionStoryPointData_descriptor;
-  static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_story_v1_UntilPositionStoryPointData_fieldAccessorTable;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "StoryPointProto");
+    }
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n model/story/v1/story_point.proto\022\024prot" +
-      "o.model.story.v1\032\036model/physics/v1/vecto" +
-      "r3.proto\032\030model/v1/transform.proto\"\307\t\n\nS" +
-      "toryPoint\022\016\n\002id\030\001 \001(\tR\002id\022C\n\004type\030\002 \001(\0162" +
-      "/.proto.model.story.v1.StoryPoint.StoryP" +
-      "ointTypeR\004type\022*\n\021adjacent_node_ids\030\003 \003(" +
-      "\tR\017adjacentNodeIds\022]\n\017init_transforms\030\n " +
-      "\003(\01324.proto.model.story.v1.StoryPoint.In" +
-      "itTransformsEntryR\016initTransforms\022`\n\020fin" +
-      "al_transforms\030\013 \003(\01325.proto.model.story." +
-      "v1.StoryPoint.FinalTransformsEntryR\017fina" +
-      "lTransforms\022)\n\020control_entities\030\014 \003(\tR\017c" +
-      "ontrolEntities\022\'\n\016performance_id\0302 \001(\tH\000" +
-      "R\rperformanceId\022\"\n\014perf_tree_id\0303 \001(\tH\000R" +
-      "\nperfTreeId\022s\n\035until_defeat_story_point_" +
-      "data\030< \001(\0132/.proto.model.story.v1.UntilD" +
-      "efeatStoryPointDataH\000R\031untilDefeatStoryP" +
-      "ointData\022\202\001\n\"until_interaction_story_poi" +
-      "nt_data\030F \001(\01324.proto.model.story.v1.Unt" +
-      "ilInteractionStoryPointDataH\000R\036untilInte" +
-      "ractionStoryPointData\022y\n\037until_position_" +
-      "story_point_data\030P \001(\01321.proto.model.sto" +
-      "ry.v1.UntilPositionStoryPointDataH\000R\033unt" +
-      "ilPositionStoryPointData\032\\\n\023InitTransfor" +
-      "msEntry\022\020\n\003key\030\001 \001(\tR\003key\022/\n\005value\030\002 \001(\013" +
-      "2\031.proto.model.v1.TransformR\005value:\0028\001\032]" +
-      "\n\024FinalTransformsEntry\022\020\n\003key\030\001 \001(\tR\003key" +
-      "\022/\n\005value\030\002 \001(\0132\031.proto.model.v1.Transfo" +
-      "rmR\005value:\0028\001\"\304\001\n\016StoryPointType\022 \n\034STOR" +
-      "Y_POINT_TYPE_UNSPECIFIED\020\000\022 \n\034STORY_POIN" +
-      "T_TYPE_PERFORMANCE\020\001\022!\n\035STORY_POINT_TYPE" +
-      "_UNTIL_DEFEAT\020\002\022&\n\"STORY_POINT_TYPE_UNTI" +
-      "L_INTERACTION\020\003\022#\n\037STORY_POINT_TYPE_UNTI" +
-      "L_POSITION\020\004B\006\n\004data\":\n\031UntilDefeatStory" +
-      "PointData\022\035\n\ntarget_ids\030\001 \003(\tR\ttargetIds" +
-      "\"I\n\036UntilInteractionStoryPointData\022\'\n\017in" +
-      "teraction_ids\030\001 \003(\tR\016interactionIds\"v\n\033U" +
-      "ntilPositionStoryPointData\022;\n\010position\030\001" +
-      " \001(\0132\037.proto.model.physics.v1.Vector3R\010p" +
-      "osition\022\032\n\010distance\030\002 \001(\002R\010distanceB\257\001\n#" +
-      "icu.lyt0628.qs.proto.model.story.v1B\017Sto" +
-      "ryPointProtoP\001\242\002\003PMS\252\002\032QS.IO.Proto.Model" +
-      ".Story.V1\312\002\024Proto\\Model\\Story\\V1\342\002 Proto" +
-      "\\Model\\Story\\V1\\GPBMetadata\352\002\027Proto::Mod" +
-      "el::Story::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.physics.v1.Vector3Proto.getDescriptor(),
-          icu.lyt0628.qs.proto.model.v1.TransformProto.getDescriptor(),
-        });
-    internal_static_proto_model_story_v1_StoryPoint_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_story_v1_StoryPoint_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_story_v1_StoryPoint_descriptor,
-        new java.lang.String[] { "Id", "Type", "AdjacentNodeIds", "InitTransforms", "FinalTransforms", "ControlEntities", "PerformanceId", "PerfTreeId", "UntilDefeatStoryPointData", "UntilInteractionStoryPointData", "UntilPositionStoryPointData", "Data", });
-    internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_descriptor =
-      internal_static_proto_model_story_v1_StoryPoint_descriptor.getNestedType(0);
-    internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_descriptor,
-        new java.lang.String[] { "Key", "Value", });
-    internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_descriptor =
-      internal_static_proto_model_story_v1_StoryPoint_descriptor.getNestedType(1);
-    internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_descriptor,
-        new java.lang.String[] { "Key", "Value", });
-    internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor =
-      getDescriptor().getMessageType(1);
-    internal_static_proto_model_story_v1_UntilDefeatStoryPointData_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor,
-        new java.lang.String[] { "TargetIds", });
-    internal_static_proto_model_story_v1_UntilInteractionStoryPointData_descriptor =
-      getDescriptor().getMessageType(2);
-    internal_static_proto_model_story_v1_UntilInteractionStoryPointData_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_story_v1_UntilInteractionStoryPointData_descriptor,
-        new java.lang.String[] { "InteractionIds", });
-    internal_static_proto_model_story_v1_UntilPositionStoryPointData_descriptor =
-      getDescriptor().getMessageType(3);
-    internal_static_proto_model_story_v1_UntilPositionStoryPointData_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_story_v1_UntilPositionStoryPointData_descriptor,
-        new java.lang.String[] { "Position", "Distance", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.physics.v1.Vector3Proto.getDescriptor();
-    icu.lyt0628.qs.proto.model.v1.TransformProto.getDescriptor();
-  }
+    static {
+        java.lang.String[] descriptorData = {
+                "\n model/story/v1/story_point.proto\022\024prot" +
+                        "o.model.story.v1\032\036model/physics/v1/vecto" +
+                        "r3.proto\032\030model/v1/transform.proto\"\307\t\n\nS" +
+                        "toryPoint\022\016\n\002id\030\001 \001(\tR\002id\022C\n\004type\030\002 \001(\0162" +
+                        "/.proto.model.story.v1.StoryPoint.StoryP" +
+                        "ointTypeR\004type\022*\n\021adjacent_node_ids\030\003 \003(" +
+                        "\tR\017adjacentNodeIds\022]\n\017init_transforms\030\n " +
+                        "\003(\01324.proto.model.story.v1.StoryPoint.In" +
+                        "itTransformsEntryR\016initTransforms\022`\n\020fin" +
+                        "al_transforms\030\013 \003(\01325.proto.model.story." +
+                        "v1.StoryPoint.FinalTransformsEntryR\017fina" +
+                        "lTransforms\022)\n\020control_entities\030\014 \003(\tR\017c" +
+                        "ontrolEntities\022\'\n\016performance_id\0302 \001(\tH\000" +
+                        "R\rperformanceId\022\"\n\014perf_tree_id\0303 \001(\tH\000R" +
+                        "\nperfTreeId\022s\n\035until_defeat_story_point_" +
+                        "data\030< \001(\0132/.proto.model.story.v1.UntilD" +
+                        "efeatStoryPointDataH\000R\031untilDefeatStoryP" +
+                        "ointData\022\202\001\n\"until_interaction_story_poi" +
+                        "nt_data\030F \001(\01324.proto.model.story.v1.Unt" +
+                        "ilInteractionStoryPointDataH\000R\036untilInte" +
+                        "ractionStoryPointData\022y\n\037until_position_" +
+                        "story_point_data\030P \001(\01321.proto.model.sto" +
+                        "ry.v1.UntilPositionStoryPointDataH\000R\033unt" +
+                        "ilPositionStoryPointData\032\\\n\023InitTransfor" +
+                        "msEntry\022\020\n\003key\030\001 \001(\tR\003key\022/\n\005value\030\002 \001(\013" +
+                        "2\031.proto.model.v1.TransformR\005value:\0028\001\032]" +
+                        "\n\024FinalTransformsEntry\022\020\n\003key\030\001 \001(\tR\003key" +
+                        "\022/\n\005value\030\002 \001(\0132\031.proto.model.v1.Transfo" +
+                        "rmR\005value:\0028\001\"\304\001\n\016StoryPointType\022 \n\034STOR" +
+                        "Y_POINT_TYPE_UNSPECIFIED\020\000\022 \n\034STORY_POIN" +
+                        "T_TYPE_PERFORMANCE\020\001\022!\n\035STORY_POINT_TYPE" +
+                        "_UNTIL_DEFEAT\020\002\022&\n\"STORY_POINT_TYPE_UNTI" +
+                        "L_INTERACTION\020\003\022#\n\037STORY_POINT_TYPE_UNTI" +
+                        "L_POSITION\020\004B\006\n\004data\":\n\031UntilDefeatStory" +
+                        "PointData\022\035\n\ntarget_ids\030\001 \003(\tR\ttargetIds" +
+                        "\"I\n\036UntilInteractionStoryPointData\022\'\n\017in" +
+                        "teraction_ids\030\001 \003(\tR\016interactionIds\"v\n\033U" +
+                        "ntilPositionStoryPointData\022;\n\010position\030\001" +
+                        " \001(\0132\037.proto.model.physics.v1.Vector3R\010p" +
+                        "osition\022\032\n\010distance\030\002 \001(\002R\010distanceB\257\001\n#" +
+                        "icu.lyt0628.qs.proto.model.story.v1B\017Sto" +
+                        "ryPointProtoP\001\242\002\003PMS\252\002\032QS.IO.Proto.Model" +
+                        ".Story.V1\312\002\024Proto\\Model\\Story\\V1\342\002 Proto" +
+                        "\\Model\\Story\\V1\\GPBMetadata\352\002\027Proto::Mod" +
+                        "el::Story::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.physics.v1.Vector3Proto.getDescriptor(),
+                                icu.lyt0628.qs.proto.model.v1.TransformProto.getDescriptor(),
+                        });
+        internal_static_proto_model_story_v1_StoryPoint_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_story_v1_StoryPoint_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_story_v1_StoryPoint_descriptor,
+                new java.lang.String[]{"Id", "Type", "AdjacentNodeIds", "InitTransforms", "FinalTransforms", "ControlEntities", "PerformanceId", "PerfTreeId", "UntilDefeatStoryPointData", "UntilInteractionStoryPointData", "UntilPositionStoryPointData", "Data",});
+        internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_descriptor =
+                internal_static_proto_model_story_v1_StoryPoint_descriptor.getNestedType(0);
+        internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_story_v1_StoryPoint_InitTransformsEntry_descriptor,
+                new java.lang.String[]{"Key", "Value",});
+        internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_descriptor =
+                internal_static_proto_model_story_v1_StoryPoint_descriptor.getNestedType(1);
+        internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_story_v1_StoryPoint_FinalTransformsEntry_descriptor,
+                new java.lang.String[]{"Key", "Value",});
+        internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor =
+                getDescriptor().getMessageType(1);
+        internal_static_proto_model_story_v1_UntilDefeatStoryPointData_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_story_v1_UntilDefeatStoryPointData_descriptor,
+                new java.lang.String[]{"TargetIds",});
+        internal_static_proto_model_story_v1_UntilInteractionStoryPointData_descriptor =
+                getDescriptor().getMessageType(2);
+        internal_static_proto_model_story_v1_UntilInteractionStoryPointData_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_story_v1_UntilInteractionStoryPointData_descriptor,
+                new java.lang.String[]{"InteractionIds",});
+        internal_static_proto_model_story_v1_UntilPositionStoryPointData_descriptor =
+                getDescriptor().getMessageType(3);
+        internal_static_proto_model_story_v1_UntilPositionStoryPointData_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_story_v1_UntilPositionStoryPointData_descriptor,
+                new java.lang.String[]{"Position", "Distance",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.physics.v1.Vector3Proto.getDescriptor();
+        icu.lyt0628.qs.proto.model.v1.TransformProto.getDescriptor();
+    }
+    private StoryPointProto() {
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

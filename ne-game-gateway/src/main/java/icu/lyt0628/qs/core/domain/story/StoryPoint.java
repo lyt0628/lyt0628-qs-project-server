@@ -9,6 +9,7 @@ import java.util.List;
  */
 public interface StoryPoint {
     List<String> getControlEntities();
+
     /**
      * 进入该故事层次
      */

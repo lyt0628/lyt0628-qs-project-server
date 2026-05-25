@@ -7,62 +7,66 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class DialogNpcRespProto extends com.google.protobuf.GeneratedFile {
-  private DialogNpcRespProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "DialogNpcRespProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_DialogNPCResp_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_DialogNPCResp_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_DialogNPCResp_fieldAccessorTable;
+            internal_static_proto_msg_v1_DialogNPCResp_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\034msg/v1/dialog_npc_resp.proto\022\014proto.ms" +
-      "g.v1\032 model/dialog/v1/dialog_npc.proto\"C" +
-      "\n\rDialogNPCResp\0222\n\003npc\030\001 \002(\0132 .proto.mod" +
-      "el.dialog.v1.DialogNPCR\003npcB\211\001\n\033icu.lyt0" +
-      "628.qs.proto.msg.v1B\022DialogNpcRespProtoP" +
-      "\001\242\002\003PMX\252\002\022QS.IO.Proto.Msg.V1\312\002\014Proto\\Msg" +
-      "\\V1\342\002\030Proto\\Msg\\V1\\GPBMetadata\352\002\016Proto::" +
-      "Msg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.getDescriptor(),
-        });
-    internal_static_proto_msg_v1_DialogNPCResp_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_DialogNPCResp_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_DialogNPCResp_descriptor,
-        new java.lang.String[] { "Npc", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "DialogNpcRespProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\034msg/v1/dialog_npc_resp.proto\022\014proto.ms" +
+                        "g.v1\032 model/dialog/v1/dialog_npc.proto\"C" +
+                        "\n\rDialogNPCResp\0222\n\003npc\030\001 \002(\0132 .proto.mod" +
+                        "el.dialog.v1.DialogNPCR\003npcB\211\001\n\033icu.lyt0" +
+                        "628.qs.proto.msg.v1B\022DialogNpcRespProtoP" +
+                        "\001\242\002\003PMX\252\002\022QS.IO.Proto.Msg.V1\312\002\014Proto\\Msg" +
+                        "\\V1\342\002\030Proto\\Msg\\V1\\GPBMetadata\352\002\016Proto::" +
+                        "Msg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.getDescriptor(),
+                        });
+        internal_static_proto_msg_v1_DialogNPCResp_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_DialogNPCResp_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_DialogNPCResp_descriptor,
+                new java.lang.String[]{"Npc",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.dialog.v1.DialogNpcProto.getDescriptor();
+    }
+    private DialogNpcRespProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

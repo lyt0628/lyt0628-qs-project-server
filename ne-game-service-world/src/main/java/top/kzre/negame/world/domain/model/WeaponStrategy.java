@@ -5,7 +5,10 @@ package top.kzre.negame.world.domain.model;
  */
 public interface WeaponStrategy {
     void lightAttack();
+
     void heavyAttack();
+
     void onEquip();
+
     void onUnequip();
 }

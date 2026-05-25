@@ -7,73 +7,84 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface LoadWorldProgressRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.LoadWorldProgressResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.LoadWorldProgressResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 进度条的百分比
-   * </pre>
-   *
-   * <code>optional float progress = 1 [json_name = "progress"];</code>
-   * @return Whether the progress field is set.
-   */
-  boolean hasProgress();
-  /**
-   * <pre>
-   * 进度条的百分比
-   * </pre>
-   *
-   * <code>optional float progress = 1 [json_name = "progress"];</code>
-   * @return The progress.
-   */
-  float getProgress();
+    /**
+     * <pre>
+     * 进度条的百分比
+     * </pre>
+     *
+     * <code>optional float progress = 1 [json_name = "progress"];</code>
+     *
+     * @return Whether the progress field is set.
+     */
+    boolean hasProgress();
 
-  /**
-   * <pre>
-   * 进度条的描述信息
-   * </pre>
-   *
-   * <code>optional string description = 2 [json_name = "description"];</code>
-   * @return Whether the description field is set.
-   */
-  boolean hasDescription();
-  /**
-   * <pre>
-   * 进度条的描述信息
-   * </pre>
-   *
-   * <code>optional string description = 2 [json_name = "description"];</code>
-   * @return The description.
-   */
-  java.lang.String getDescription();
-  /**
-   * <pre>
-   * 进度条的描述信息
-   * </pre>
-   *
-   * <code>optional string description = 2 [json_name = "description"];</code>
-   * @return The bytes for description.
-   */
-  com.google.protobuf.ByteString
-      getDescriptionBytes();
+    /**
+     * <pre>
+     * 进度条的百分比
+     * </pre>
+     *
+     * <code>optional float progress = 1 [json_name = "progress"];</code>
+     *
+     * @return The progress.
+     */
+    float getProgress();
 
-  /**
-   * <pre>
-   * 世界加载状态
-   * </pre>
-   *
-   * <code>optional .proto.msg.v1.LoadWorldState state = 3 [json_name = "state"];</code>
-   * @return Whether the state field is set.
-   */
-  boolean hasState();
-  /**
-   * <pre>
-   * 世界加载状态
-   * </pre>
-   *
-   * <code>optional .proto.msg.v1.LoadWorldState state = 3 [json_name = "state"];</code>
-   * @return The state.
-   */
-  icu.lyt0628.qs.proto.msg.v1.LoadWorldState getState();
+    /**
+     * <pre>
+     * 进度条的描述信息
+     * </pre>
+     *
+     * <code>optional string description = 2 [json_name = "description"];</code>
+     *
+     * @return Whether the description field is set.
+     */
+    boolean hasDescription();
+
+    /**
+     * <pre>
+     * 进度条的描述信息
+     * </pre>
+     *
+     * <code>optional string description = 2 [json_name = "description"];</code>
+     *
+     * @return The description.
+     */
+    java.lang.String getDescription();
+
+    /**
+     * <pre>
+     * 进度条的描述信息
+     * </pre>
+     *
+     * <code>optional string description = 2 [json_name = "description"];</code>
+     *
+     * @return The bytes for description.
+     */
+    com.google.protobuf.ByteString
+    getDescriptionBytes();
+
+    /**
+     * <pre>
+     * 世界加载状态
+     * </pre>
+     *
+     * <code>optional .proto.msg.v1.LoadWorldState state = 3 [json_name = "state"];</code>
+     *
+     * @return Whether the state field is set.
+     */
+    boolean hasState();
+
+    /**
+     * <pre>
+     * 世界加载状态
+     * </pre>
+     *
+     * <code>optional .proto.msg.v1.LoadWorldState state = 3 [json_name = "state"];</code>
+     *
+     * @return The state.
+     */
+    icu.lyt0628.qs.proto.msg.v1.LoadWorldState getState();
 }

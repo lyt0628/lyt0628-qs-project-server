@@ -6,7 +6,7 @@ import lombok.Setter;
 
 @Getter
 @Setter
-public class JBulletSceneQuery  {
+public class JBulletSceneQuery {
     CollisionWorld world;
 
 //    @Override
@@ -25,8 +25,7 @@ public class JBulletSceneQuery  {
 //    }
 
 
-    static class RaycastQueryCallBack extends CollisionWorld.RayResultCallback
-    {
+    static class RaycastQueryCallBack extends CollisionWorld.RayResultCallback {
 
         @Override
         public float addSingleResult(CollisionWorld.LocalRayResult localRayResult, boolean b) {

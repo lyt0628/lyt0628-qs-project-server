@@ -37,26 +37,25 @@ public class UntilDefeatStoryPoint extends AbstractStoryPoint {
         // 监听消息
 
         return super.entry(context)
-                .then(Mono.fromRunnable(()->{
-                    disposable = messager.<String, String>addListener(Messages.MESSAGE_COMBATER_DIE, (targetId, killerId)->{
+                .then(Mono.fromRunnable(() -> {
+                    disposable = messager.<String, String>addListener(Messages.MESSAGE_COMBATER_DIE, (targetId, killerId) -> {
                         targetIds.remove(targetId);
                     });
-        }));
+                }));
     }
 
     @Override
     public Mono<Boolean> verifyComplete(StoryPointContext context) {
         // 验证击败
         return super.exit(context)
-                .then(Mono.defer(()->{
+                .then(Mono.defer(() -> {
                     var b = targetIds.isEmpty();
-                    if(b){
+                    if (b) {
                         disposable.dispose();
                     }
                     return Mono.just(b);
                 }));
     }
-
 
 
 }

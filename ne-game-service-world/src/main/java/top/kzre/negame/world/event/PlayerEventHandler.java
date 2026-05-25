@@ -16,7 +16,7 @@ public class PlayerEventHandler {
 
 
     @EventListener
-    public void onPlayerEnterWorld(PlayerEnterWorldEvent event){
+    public void onPlayerEnterWorld(PlayerEnterWorldEvent event) {
         String playerId = event.getPlayerId();
         String worldId = event.getWorldId();
 
@@ -25,7 +25,7 @@ public class PlayerEventHandler {
     }
 
     @EventListener
-    public void onPlayerLeaveWorld(PlayerLeaveWorldEvent event){
+    public void onPlayerLeaveWorld(PlayerLeaveWorldEvent event) {
         String playerId = event.getPlayerId();
         globalPlayerManager.unbindWorld(playerId);
     }

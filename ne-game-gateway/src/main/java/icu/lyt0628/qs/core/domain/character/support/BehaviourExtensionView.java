@@ -27,19 +27,17 @@ import java.util.List;
 @Component
 @Scope("prototype")
 public class BehaviourExtensionView extends ObjectBehaviourBase
-    implements BehaviourView, BehaviourModuleProvider {
+        implements BehaviourView, BehaviourModuleProvider {
 
     public static final String STATE_BEHAVIOUR_EXTENSION = "STATE_BEHAVIOUR_EXTENSION";
     public static final String EVENT_BEHAVIOUR_EXTENSION_BEGIN_CONTROL = "EVENT_BEHAVIOUR_EXTENSION_BEGIN_CONTROL";
-
+    private final List<BehaviourModule> behaviourModules = new ArrayList<>();
+    private final ApplicationContext applicationContext;
     private Transform transform;
     private KinematicCharacterController characterController;
     private GameEntity entity;
     private StateMachine<String, String> stateMachine;
-
-    private final List<BehaviourModule> behaviourModules = new ArrayList<>();
     private LuaEnvHolder luaEnvHolder;
-    private final ApplicationContext applicationContext;
 
     public BehaviourExtensionView(ApplicationContext applicationContext) {
         this.applicationContext = applicationContext;
@@ -70,7 +68,7 @@ public class BehaviourExtensionView extends ObjectBehaviourBase
         // 唯独 client 是在一开始就必须注入的
         ClientHolder clientHolder = gameObject.requireComponent(ClientHolder.class);
         Entity client = clientHolder.getClient();
-        luaEnvHolder = client.getOrAddComponent(LuaEnvHolder.class, ()->{
+        luaEnvHolder = client.getOrAddComponent(LuaEnvHolder.class, () -> {
             LuaEnvHolder luaEnv = applicationContext.getBean(LuaEnvHolder.class);
             luaEnv.initialize().subscribe();
             return luaEnv;
@@ -100,7 +98,7 @@ public class BehaviourExtensionView extends ObjectBehaviourBase
 
 
     public void removeBehaviourModule(BehaviourModuleSpec module) {
-        if(module instanceof BehaviourModule behaviourModule){
+        if (module instanceof BehaviourModule behaviourModule) {
             behaviourModules.remove(behaviourModule);
         }
     }

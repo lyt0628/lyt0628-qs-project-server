@@ -5,7 +5,9 @@ package icu.lyt0628.image;
  */
 public interface Image {
     int width();
+
     int height();
+
     Color[] pixels();
 
     Color getPixel(int w, int h);

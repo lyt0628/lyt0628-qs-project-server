@@ -68,7 +68,7 @@ public class QuestStorySpawnSource implements SpawnSource {
                 Instant.now().toEpochMilli());
 
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
+        if (playerOpt.isEmpty()) {
             return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
@@ -102,8 +102,8 @@ public class QuestStorySpawnSource implements SpawnSource {
     // 处理章节类型任务：获取章节，再根据进度找到事件，然后合并生成
     private Mono<SpawnResult> handleChapter(String chapterId, Entity client) {
         Optional<String> playerOpt = ClientEntityUtils.findPlayerId(client);
-        if(playerOpt.isEmpty()){
-            return Mono.error(new IllegalStateException()   );
+        if (playerOpt.isEmpty()) {
+            return Mono.error(new IllegalStateException());
         }
         String playerId = playerOpt.get();
         return chapterService.getById(chapterId)

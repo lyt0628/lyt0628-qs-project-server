@@ -7,6 +7,6 @@ package proto.msg.v1;
 import "model/story/v1/event.proto";
 
 
-message ChapterEventsResp{
+message ChapterEventsResp {
     repeated proto.model.story.v1.Event events = 1;
 }

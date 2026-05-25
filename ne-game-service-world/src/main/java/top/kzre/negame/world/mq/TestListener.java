@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class TestListener {
     @KafkaListener(topics = "test")
-    public void onTestTopicMessage(String worldPlayer){
-      log.info("receive test topic message={}", worldPlayer);
+    public void onTestTopicMessage(String worldPlayer) {
+        log.info("receive test topic message={}", worldPlayer);
     }
 }

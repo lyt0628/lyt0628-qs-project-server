@@ -6,8 +6,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Getter
-public class RewardCollectionImpl implements RewardCollection{
-     private final List<Reward> rewards;
+public class RewardCollectionImpl implements RewardCollection {
+    private final List<Reward> rewards;
 
     public RewardCollectionImpl(List<Reward> rewards) {
         this.rewards = rewards;

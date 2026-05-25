@@ -8,6 +8,7 @@ public interface HeightMap {
      * 要求地形网格一定是 正方形，宽度高度都等于分辨率
      */
     int getResolution();
+
     float[] getData();
 
     /**

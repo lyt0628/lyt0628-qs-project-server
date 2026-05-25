@@ -7,54 +7,62 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface SC_WeaponActionOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.SC_WeaponAction)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.SC_WeaponAction)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return Whether the entityId field is set.
-   */
-  boolean hasEntityId();
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The entityId.
-   */
-  java.lang.String getEntityId();
-  /**
-   * <pre>
-   * 实体ID
-   * </pre>
-   *
-   * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
-   * @return The bytes for entityId.
-   */
-  com.google.protobuf.ByteString
-      getEntityIdBytes();
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return Whether the entityId field is set.
+     */
+    boolean hasEntityId();
 
-  /**
-   * <pre>
-   * 武器行动类型
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
-   * @return Whether the action field is set.
-   */
-  boolean hasAction();
-  /**
-   * <pre>
-   * 武器行动类型
-   * </pre>
-   *
-   * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
-   * @return The action.
-   */
-  icu.lyt0628.qs.proto.model.item.v1.WeaponAction getAction();
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The entityId.
+     */
+    java.lang.String getEntityId();
+
+    /**
+     * <pre>
+     * 实体ID
+     * </pre>
+     *
+     * <code>optional string entity_id = 1 [json_name = "entityId"];</code>
+     *
+     * @return The bytes for entityId.
+     */
+    com.google.protobuf.ByteString
+    getEntityIdBytes();
+
+    /**
+     * <pre>
+     * 武器行动类型
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
+     *
+     * @return Whether the action field is set.
+     */
+    boolean hasAction();
+
+    /**
+     * <pre>
+     * 武器行动类型
+     * </pre>
+     *
+     * <code>optional .proto.model.item.v1.WeaponAction action = 2 [json_name = "action"];</code>
+     *
+     * @return The action.
+     */
+    icu.lyt0628.qs.proto.model.item.v1.WeaponAction getAction();
 }

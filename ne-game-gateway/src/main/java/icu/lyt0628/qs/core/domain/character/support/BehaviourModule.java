@@ -25,14 +25,14 @@ import java.util.Objects;
  * 已经不适合使用接口了
  * 子类沙盒模式
  */
-public abstract class BehaviourModule implements BehaviourModuleSpec{
+public abstract class BehaviourModule implements BehaviourModuleSpec {
     public final GameObject gameObject;
     protected final GameEntity entity;
     protected final Transform transform;
     protected final KinematicCharacterController characterController;
     protected final StateMachine<String, String> stateMachine;
     protected final BehaviourExtensionView behaviourExtensionView;
-    private final Dictionary<Object, Object> extendedState =new Hashtable<>();
+    private final Dictionary<Object, Object> extendedState = new Hashtable<>();
     private final GameWorld world;
     private boolean disposedValue;
 
@@ -57,20 +57,21 @@ public abstract class BehaviourModule implements BehaviourModuleSpec{
         this.behaviourExtensionView = behaviourExtensionView;
         this.world = world;
     }
-    public void enable(){
+
+    public void enable() {
         enabled = true;
 
     }
 
-    public void resetTimer(){
+    public void resetTimer() {
         elapsedTime = 0f;
     }
 
-    public String getEntityId(){
+    public String getEntityId() {
         return entity.getEntityId();
     }
 
-    public void disable(){
+    public void disable() {
         enabled = false;
     }
 
@@ -81,7 +82,7 @@ public abstract class BehaviourModule implements BehaviourModuleSpec{
 
     // 服务器的行为模组没有外部资源，不需要异步启动
 
-    public void onModuleUpdate(){
+    public void onModuleUpdate() {
         float dt = world.getDeltaTime();
         elapsedTime += dt;
     }
@@ -89,21 +90,21 @@ public abstract class BehaviourModule implements BehaviourModuleSpec{
     /**
      * 获取当前角色状态的id
      */
-    public String getState(){
+    public String getState() {
         return stateMachine.getState().getId();
     }
 
-    public boolean isGrounded()
-    {
+    public boolean isGrounded() {
         return characterController.isGrounded();
     }
 
     /**
      * 接管角色控制
+     *
      * @return 是否成功接管角色控制
      */
-    public boolean beginControl(){
-        if(inModuleControl()){
+    public boolean beginControl() {
+        if (inModuleControl()) {
             return false;
         }
 
@@ -114,7 +115,7 @@ public abstract class BehaviourModule implements BehaviourModuleSpec{
         return inControl;
     }
 
-    private boolean inModuleControl(){
+    private boolean inModuleControl() {
         return Objects.equals(getState(), BehaviourExtensionView.STATE_BEHAVIOUR_EXTENSION);
     }
 
@@ -123,11 +124,9 @@ public abstract class BehaviourModule implements BehaviourModuleSpec{
         dispose(true);
     }
 
-    private void dispose(boolean disposing){
-        if (!disposedValue)
-        {
-            if (disposing)
-            {
+    private void dispose(boolean disposing) {
+        if (!disposedValue) {
+            if (disposing) {
                 // TODO: 释放托管状态(托管对象)
                 behaviourExtensionView.removeBehaviourModule(this);
                 shutdownModule();
@@ -143,17 +142,17 @@ public abstract class BehaviourModule implements BehaviourModuleSpec{
     /**
      * 结束角色控制
      */
-    public void endControl(String targetState){
-        if(!inControl){
+    public void endControl(String targetState) {
+        if (!inControl) {
             return;
         }
 
         stateMachine.sendEvent(Mono.just(MessageBuilder
-                .withPayload(targetState).build()))
+                        .withPayload(targetState).build()))
                 .subscribe();
 
         inControl = inModuleControl();
-        if(inControl){
+        if (inControl) {
             throw new RuntimeException();
             // 我们展示忽略异常处理，因为很麻烦，后面再来处理
             // 退出状态不支持异常的处理办法是，不处理，测试阶段直接解决
@@ -192,7 +191,7 @@ public abstract class BehaviourModule implements BehaviourModuleSpec{
 
     }
 
-    protected void shutdownModule(){
+    protected void shutdownModule() {
 
     }
 
@@ -201,8 +200,8 @@ public abstract class BehaviourModule implements BehaviourModuleSpec{
         return extendedState;
     }
 
-    public void setMoveDirection(float x, float y, float z){
-        if(characterController == null){
+    public void setMoveDirection(float x, float y, float z) {
+        if (characterController == null) {
             return;
         }
         characterController.setMoveDirection(new Vector3(x, y, z));

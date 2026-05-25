@@ -6,5 +6,6 @@ import java.util.Map;
 
 public interface PlayerAoiCacheManager {
     Map<String, Vector3> getOrCreateKnownPositions(String playerId);
+
     void removeKnownPositions(String playerId);
 }

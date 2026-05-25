@@ -7,7 +7,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @Data
 public class GenericCharacterMagicImpl
-    implements GenericCharacterMagic {
+        implements GenericCharacterMagic {
     private Magic magic1;
 
     @Override

@@ -7,99 +7,122 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface SpawnSyncOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.SpawnSync)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.SpawnSync)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-   * @return Whether the entryId field is set.
-   */
-  boolean hasEntryId();
-  /**
-   * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-   * @return The entryId.
-   */
-  java.lang.String getEntryId();
-  /**
-   * <code>required string entry_id = 1 [json_name = "entryId"];</code>
-   * @return The bytes for entryId.
-   */
-  com.google.protobuf.ByteString
-      getEntryIdBytes();
+    /**
+     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+     *
+     * @return Whether the entryId field is set.
+     */
+    boolean hasEntryId();
 
-  /**
-   * <code>required string address = 2 [json_name = "address"];</code>
-   * @return Whether the address field is set.
-   */
-  boolean hasAddress();
-  /**
-   * <code>required string address = 2 [json_name = "address"];</code>
-   * @return The address.
-   */
-  java.lang.String getAddress();
-  /**
-   * <code>required string address = 2 [json_name = "address"];</code>
-   * @return The bytes for address.
-   */
-  com.google.protobuf.ByteString
-      getAddressBytes();
+    /**
+     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+     *
+     * @return The entryId.
+     */
+    java.lang.String getEntryId();
 
-  /**
-   * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-   * @return Whether the position field is set.
-   */
-  boolean hasPosition();
-  /**
-   * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-   * @return The position.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition();
-  /**
-   * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder();
+    /**
+     * <code>required string entry_id = 1 [json_name = "entryId"];</code>
+     *
+     * @return The bytes for entryId.
+     */
+    com.google.protobuf.ByteString
+    getEntryIdBytes();
 
-  /**
-   * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-   * @return Whether the rotation field is set.
-   */
-  boolean hasRotation();
-  /**
-   * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-   * @return The rotation.
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation();
-  /**
-   * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
-   */
-  icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder();
+    /**
+     * <code>required string address = 2 [json_name = "address"];</code>
+     *
+     * @return Whether the address field is set.
+     */
+    boolean hasAddress();
 
-  /**
-   * <pre>
-   * SpawnSync 附带额外的构造元信息
-   * </pre>
-   *
-   * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-   * @return Whether the resourceTag field is set.
-   */
-  boolean hasResourceTag();
-  /**
-   * <pre>
-   * SpawnSync 附带额外的构造元信息
-   * </pre>
-   *
-   * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-   * @return The resourceTag.
-   */
-  java.lang.String getResourceTag();
-  /**
-   * <pre>
-   * SpawnSync 附带额外的构造元信息
-   * </pre>
-   *
-   * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
-   * @return The bytes for resourceTag.
-   */
-  com.google.protobuf.ByteString
-      getResourceTagBytes();
+    /**
+     * <code>required string address = 2 [json_name = "address"];</code>
+     *
+     * @return The address.
+     */
+    java.lang.String getAddress();
+
+    /**
+     * <code>required string address = 2 [json_name = "address"];</code>
+     *
+     * @return The bytes for address.
+     */
+    com.google.protobuf.ByteString
+    getAddressBytes();
+
+    /**
+     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+     *
+     * @return Whether the position field is set.
+     */
+    boolean hasPosition();
+
+    /**
+     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+     *
+     * @return The position.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3 getPosition();
+
+    /**
+     * <code>required .proto.model.physics.v1.Vector3 position = 3 [json_name = "position"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Vector3OrBuilder getPositionOrBuilder();
+
+    /**
+     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+     *
+     * @return Whether the rotation field is set.
+     */
+    boolean hasRotation();
+
+    /**
+     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+     *
+     * @return The rotation.
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.Quaternion getRotation();
+
+    /**
+     * <code>required .proto.model.physics.v1.Quaternion rotation = 4 [json_name = "rotation"];</code>
+     */
+    icu.lyt0628.qs.proto.model.physics.v1.QuaternionOrBuilder getRotationOrBuilder();
+
+    /**
+     * <pre>
+     * SpawnSync 附带额外的构造元信息
+     * </pre>
+     *
+     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+     *
+     * @return Whether the resourceTag field is set.
+     */
+    boolean hasResourceTag();
+
+    /**
+     * <pre>
+     * SpawnSync 附带额外的构造元信息
+     * </pre>
+     *
+     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+     *
+     * @return The resourceTag.
+     */
+    java.lang.String getResourceTag();
+
+    /**
+     * <pre>
+     * SpawnSync 附带额外的构造元信息
+     * </pre>
+     *
+     * <code>required string resource_tag = 5 [json_name = "resourceTag"];</code>
+     *
+     * @return The bytes for resourceTag.
+     */
+    com.google.protobuf.ByteString
+    getResourceTagBytes();
 }

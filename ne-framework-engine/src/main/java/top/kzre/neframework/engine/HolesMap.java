@@ -13,6 +13,7 @@ public interface HolesMap {
 
     /**
      * 获取指定像素位置的孔洞值。
+     *
      * @param x 列索引（0 ~ resolution-1）
      * @param y 行索引（0 ~ resolution-1）
      * @return true=有地面， false=孔洞

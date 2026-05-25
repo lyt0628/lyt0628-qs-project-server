@@ -7,23 +7,28 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface DialogReqOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.DialogReq)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.DialogReq)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>required string dialog_id = 1 [json_name = "dialogId"];</code>
-   * @return Whether the dialogId field is set.
-   */
-  boolean hasDialogId();
-  /**
-   * <code>required string dialog_id = 1 [json_name = "dialogId"];</code>
-   * @return The dialogId.
-   */
-  java.lang.String getDialogId();
-  /**
-   * <code>required string dialog_id = 1 [json_name = "dialogId"];</code>
-   * @return The bytes for dialogId.
-   */
-  com.google.protobuf.ByteString
-      getDialogIdBytes();
+    /**
+     * <code>required string dialog_id = 1 [json_name = "dialogId"];</code>
+     *
+     * @return Whether the dialogId field is set.
+     */
+    boolean hasDialogId();
+
+    /**
+     * <code>required string dialog_id = 1 [json_name = "dialogId"];</code>
+     *
+     * @return The dialogId.
+     */
+    java.lang.String getDialogId();
+
+    /**
+     * <code>required string dialog_id = 1 [json_name = "dialogId"];</code>
+     *
+     * @return The bytes for dialogId.
+     */
+    com.google.protobuf.ByteString
+    getDialogIdBytes();
 }

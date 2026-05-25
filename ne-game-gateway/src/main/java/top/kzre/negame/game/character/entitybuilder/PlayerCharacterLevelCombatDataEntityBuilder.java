@@ -6,9 +6,10 @@ import top.kzre.neframework.engine.GameObject;
 import top.kzre.negame.game.entity.config.EntityMapping;
 
 @EntityMapping(EntityTypes.PLAYER_CHARACTER)
-public class PlayerCharacterLevelCombatDataEntityBuilder implements EntityBuilder{
+public class PlayerCharacterLevelCombatDataEntityBuilder implements EntityBuilder {
     private final PlayerCharacterEntityBuilder playerCharacterEntityBuilder;
     private final LevelCombatDataCharacterInitializer levelCombatDataCharacterInitializer;
+
     public PlayerCharacterLevelCombatDataEntityBuilder(PlayerCharacterEntityBuilder playerCharacterEntityBuilder, LevelCombatDataCharacterInitializer levelCombatDataCharacterInitializer) {
         this.playerCharacterEntityBuilder = playerCharacterEntityBuilder;
         this.levelCombatDataCharacterInitializer = levelCombatDataCharacterInitializer;

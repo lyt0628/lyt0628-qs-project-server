@@ -10,813 +10,856 @@ package icu.lyt0628.qs.proto.model.player.v1;
  */
 @com.google.protobuf.Generated
 public final class PlayerInventory extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.model.player.v1.PlayerInventory)
-    PlayerInventoryOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "PlayerInventory");
-  }
-  // Use PlayerInventory.newBuilder() to construct.
-  private PlayerInventory(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private PlayerInventory() {
-    playerInventoryItems_ = java.util.Collections.emptyList();
-  }
-
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.class, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder.class);
-  }
-
-  public static final int PLAYER_INVENTORY_ITEMS_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> playerInventoryItems_;
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> getPlayerInventoryItemsList() {
-    return playerInventoryItems_;
-  }
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<? extends icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder> 
-      getPlayerInventoryItemsOrBuilderList() {
-    return playerInventoryItems_;
-  }
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  @java.lang.Override
-  public int getPlayerInventoryItemsCount() {
-    return playerInventoryItems_.size();
-  }
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem getPlayerInventoryItems(int index) {
-    return playerInventoryItems_.get(index);
-  }
-  /**
-   * <pre>
-   * 玩家仓库数据
-   * </pre>
-   *
-   * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder getPlayerInventoryItemsOrBuilder(
-      int index) {
-    return playerInventoryItems_.get(index);
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    for (int i = 0; i < playerInventoryItems_.size(); i++) {
-      output.writeMessage(1, playerInventoryItems_.get(i));
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-
-        {
-          final int count = playerInventoryItems_.size();
-          for (int i = 0; i < count; i++) {
-            size += com.google.protobuf.CodedOutputStream
-              .computeMessageSizeNoTag(playerInventoryItems_.get(i));
-          }
-          size += 1 * count;
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.model.player.v1.PlayerInventory)
+        PlayerInventoryOrBuilder {
+    public static final int PLAYER_INVENTORY_ITEMS_FIELD_NUMBER = 1;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.model.player.v1.PlayerInventory)
+    private static final icu.lyt0628.qs.proto.model.player.v1.PlayerInventory DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<PlayerInventory>
+            PARSER = new com.google.protobuf.AbstractParser<PlayerInventory>() {
+        @java.lang.Override
+        public PlayerInventory parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
         }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
+    };
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "PlayerInventory");
     }
-    if (!(obj instanceof icu.lyt0628.qs.proto.model.player.v1.PlayerInventory)) {
-      return super.equals(obj);
+
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.player.v1.PlayerInventory();
     }
-    icu.lyt0628.qs.proto.model.player.v1.PlayerInventory other = (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) obj;
 
-    if (!getPlayerInventoryItemsList()
-        .equals(other.getPlayerInventoryItemsList())) return false;
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
+    @SuppressWarnings("serial")
+    private java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> playerInventoryItems_;
+    private byte memoizedIsInitialized = -1;
+    // Use PlayerInventory.newBuilder() to construct.
+    private PlayerInventory(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (getPlayerInventoryItemsCount() > 0) {
-      hash = (37 * hash) + PLAYER_INVENTORY_ITEMS_FIELD_NUMBER;
-      hash = (53 * hash) + getPlayerInventoryItemsList().hashCode();
+
+    private PlayerInventory() {
+        playerInventoryItems_ = java.util.Collections.emptyList();
     }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
 
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.model.player.v1.PlayerInventory}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.model.player.v1.PlayerInventory)
-      icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<PlayerInventory> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.class, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.class, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      if (playerInventoryItemsBuilder_ == null) {
-        playerInventoryItems_ = java.util.Collections.emptyList();
-      } else {
-        playerInventoryItems_ = null;
-        playerInventoryItemsBuilder_.clear();
-      }
-      bitField0_ = (bitField0_ & ~0x00000001);
-      return this;
+    public java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> getPlayerInventoryItemsList() {
+        return playerInventoryItems_;
     }
 
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_descriptor;
+    public java.util.List<? extends icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder>
+    getPlayerInventoryItemsOrBuilderList() {
+        return playerInventoryItems_;
     }
 
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
+    public int getPlayerInventoryItemsCount() {
+        return playerInventoryItems_.size();
     }
 
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory build() {
-      icu.lyt0628.qs.proto.model.player.v1.PlayerInventory result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
+    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem getPlayerInventoryItems(int index) {
+        return playerInventoryItems_.get(index);
     }
 
+    /**
+     * <pre>
+     * 玩家仓库数据
+     * </pre>
+     *
+     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory buildPartial() {
-      icu.lyt0628.qs.proto.model.player.v1.PlayerInventory result = new icu.lyt0628.qs.proto.model.player.v1.PlayerInventory(this);
-      buildPartialRepeatedFields(result);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory result) {
-      if (playerInventoryItemsBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0)) {
-          playerInventoryItems_ = java.util.Collections.unmodifiableList(playerInventoryItems_);
-          bitField0_ = (bitField0_ & ~0x00000001);
-        }
-        result.playerInventoryItems_ = playerInventoryItems_;
-      } else {
-        result.playerInventoryItems_ = playerInventoryItemsBuilder_.build();
-      }
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory result) {
-      int from_bitField0_ = bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) {
-        return mergeFrom((icu.lyt0628.qs.proto.model.player.v1.PlayerInventory)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory other) {
-      if (other == icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance()) return this;
-      if (playerInventoryItemsBuilder_ == null) {
-        if (!other.playerInventoryItems_.isEmpty()) {
-          if (playerInventoryItems_.isEmpty()) {
-            playerInventoryItems_ = other.playerInventoryItems_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-          } else {
-            ensurePlayerInventoryItemsIsMutable();
-            playerInventoryItems_.addAll(other.playerInventoryItems_);
-          }
-          onChanged();
-        }
-      } else {
-        if (!other.playerInventoryItems_.isEmpty()) {
-          if (playerInventoryItemsBuilder_.isEmpty()) {
-            playerInventoryItemsBuilder_.dispose();
-            playerInventoryItemsBuilder_ = null;
-            playerInventoryItems_ = other.playerInventoryItems_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-            playerInventoryItemsBuilder_ = 
-              com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                 internalGetPlayerInventoryItemsFieldBuilder() : null;
-          } else {
-            playerInventoryItemsBuilder_.addAllMessages(other.playerInventoryItems_);
-          }
-        }
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder getPlayerInventoryItemsOrBuilder(
+            int index) {
+        return playerInventoryItems_.get(index);
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      return true;
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
     }
 
     @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem m =
-                  input.readMessage(
-                      icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.parser(),
-                      extensionRegistry);
-              if (playerInventoryItemsBuilder_ == null) {
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        for (int i = 0; i < playerInventoryItems_.size(); i++) {
+            output.writeMessage(1, playerInventoryItems_.get(i));
+        }
+        getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+
+        {
+            final int count = playerInventoryItems_.size();
+            for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                        .computeMessageSizeNoTag(playerInventoryItems_.get(i));
+            }
+            size += 1 * count;
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.model.player.v1.PlayerInventory)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.model.player.v1.PlayerInventory other = (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) obj;
+
+        if (!getPlayerInventoryItemsList()
+                .equals(other.getPlayerInventoryItemsList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getPlayerInventoryItemsCount() > 0) {
+            hash = (37 * hash) + PLAYER_INVENTORY_ITEMS_FIELD_NUMBER;
+            hash = (53 * hash) + getPlayerInventoryItemsList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PlayerInventory> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * Protobuf type {@code proto.model.player.v1.PlayerInventory}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.model.player.v1.PlayerInventory)
+            icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder {
+        private int bitField0_;
+        private java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> playerInventoryItems_ =
+                java.util.Collections.emptyList();
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder> playerInventoryItemsBuilder_;
+
+        // Construct using icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.class, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            if (playerInventoryItemsBuilder_ == null) {
+                playerInventoryItems_ = java.util.Collections.emptyList();
+            } else {
+                playerInventoryItems_ = null;
+                playerInventoryItemsBuilder_.clear();
+            }
+            bitField0_ = (bitField0_ & ~0x00000001);
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryProto.internal_static_proto_model_player_v1_PlayerInventory_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory build() {
+            icu.lyt0628.qs.proto.model.player.v1.PlayerInventory result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory buildPartial() {
+            icu.lyt0628.qs.proto.model.player.v1.PlayerInventory result = new icu.lyt0628.qs.proto.model.player.v1.PlayerInventory(this);
+            buildPartialRepeatedFields(result);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory result) {
+            if (playerInventoryItemsBuilder_ == null) {
+                if (((bitField0_ & 0x00000001) != 0)) {
+                    playerInventoryItems_ = java.util.Collections.unmodifiableList(playerInventoryItems_);
+                    bitField0_ = (bitField0_ & ~0x00000001);
+                }
+                result.playerInventoryItems_ = playerInventoryItems_;
+            } else {
+                result.playerInventoryItems_ = playerInventoryItemsBuilder_.build();
+            }
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory result) {
+            int from_bitField0_ = bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) {
+                return mergeFrom((icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory other) {
+            if (other == icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance()) return this;
+            if (playerInventoryItemsBuilder_ == null) {
+                if (!other.playerInventoryItems_.isEmpty()) {
+                    if (playerInventoryItems_.isEmpty()) {
+                        playerInventoryItems_ = other.playerInventoryItems_;
+                        bitField0_ = (bitField0_ & ~0x00000001);
+                    } else {
+                        ensurePlayerInventoryItemsIsMutable();
+                        playerInventoryItems_.addAll(other.playerInventoryItems_);
+                    }
+                    onChanged();
+                }
+            } else {
+                if (!other.playerInventoryItems_.isEmpty()) {
+                    if (playerInventoryItemsBuilder_.isEmpty()) {
+                        playerInventoryItemsBuilder_.dispose();
+                        playerInventoryItemsBuilder_ = null;
+                        playerInventoryItems_ = other.playerInventoryItems_;
+                        bitField0_ = (bitField0_ & ~0x00000001);
+                        playerInventoryItemsBuilder_ =
+                                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                                        internalGetPlayerInventoryItemsFieldBuilder() : null;
+                    } else {
+                        playerInventoryItemsBuilder_.addAllMessages(other.playerInventoryItems_);
+                    }
+                }
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem m =
+                                    input.readMessage(
+                                            icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.parser(),
+                                            extensionRegistry);
+                            if (playerInventoryItemsBuilder_ == null) {
+                                ensurePlayerInventoryItemsIsMutable();
+                                playerInventoryItems_.add(m);
+                            } else {
+                                playerInventoryItemsBuilder_.addMessage(m);
+                            }
+                            break;
+                        } // case 10
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        private void ensurePlayerInventoryItemsIsMutable() {
+            if (!((bitField0_ & 0x00000001) != 0)) {
+                playerInventoryItems_ = new java.util.ArrayList<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem>(playerInventoryItems_);
+                bitField0_ |= 0x00000001;
+            }
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> getPlayerInventoryItemsList() {
+            if (playerInventoryItemsBuilder_ == null) {
+                return java.util.Collections.unmodifiableList(playerInventoryItems_);
+            } else {
+                return playerInventoryItemsBuilder_.getMessageList();
+            }
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public int getPlayerInventoryItemsCount() {
+            if (playerInventoryItemsBuilder_ == null) {
+                return playerInventoryItems_.size();
+            } else {
+                return playerInventoryItemsBuilder_.getCount();
+            }
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem getPlayerInventoryItems(int index) {
+            if (playerInventoryItemsBuilder_ == null) {
+                return playerInventoryItems_.get(index);
+            } else {
+                return playerInventoryItemsBuilder_.getMessage(index);
+            }
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public Builder setPlayerInventoryItems(
+                int index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem value) {
+            if (playerInventoryItemsBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
                 ensurePlayerInventoryItemsIsMutable();
-                playerInventoryItems_.add(m);
-              } else {
-                playerInventoryItemsBuilder_.addMessage(m);
-              }
-              break;
-            } // case 10
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> playerInventoryItems_ =
-      java.util.Collections.emptyList();
-    private void ensurePlayerInventoryItemsIsMutable() {
-      if (!((bitField0_ & 0x00000001) != 0)) {
-        playerInventoryItems_ = new java.util.ArrayList<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem>(playerInventoryItems_);
-        bitField0_ |= 0x00000001;
-       }
-    }
-
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder> playerInventoryItemsBuilder_;
-
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> getPlayerInventoryItemsList() {
-      if (playerInventoryItemsBuilder_ == null) {
-        return java.util.Collections.unmodifiableList(playerInventoryItems_);
-      } else {
-        return playerInventoryItemsBuilder_.getMessageList();
-      }
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public int getPlayerInventoryItemsCount() {
-      if (playerInventoryItemsBuilder_ == null) {
-        return playerInventoryItems_.size();
-      } else {
-        return playerInventoryItemsBuilder_.getCount();
-      }
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem getPlayerInventoryItems(int index) {
-      if (playerInventoryItemsBuilder_ == null) {
-        return playerInventoryItems_.get(index);
-      } else {
-        return playerInventoryItemsBuilder_.getMessage(index);
-      }
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public Builder setPlayerInventoryItems(
-        int index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem value) {
-      if (playerInventoryItemsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+                playerInventoryItems_.set(index, value);
+                onChanged();
+            } else {
+                playerInventoryItemsBuilder_.setMessage(index, value);
+            }
+            return this;
         }
-        ensurePlayerInventoryItemsIsMutable();
-        playerInventoryItems_.set(index, value);
-        onChanged();
-      } else {
-        playerInventoryItemsBuilder_.setMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public Builder setPlayerInventoryItems(
-        int index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder builderForValue) {
-      if (playerInventoryItemsBuilder_ == null) {
-        ensurePlayerInventoryItemsIsMutable();
-        playerInventoryItems_.set(index, builderForValue.build());
-        onChanged();
-      } else {
-        playerInventoryItemsBuilder_.setMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public Builder addPlayerInventoryItems(icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem value) {
-      if (playerInventoryItemsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public Builder setPlayerInventoryItems(
+                int index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder builderForValue) {
+            if (playerInventoryItemsBuilder_ == null) {
+                ensurePlayerInventoryItemsIsMutable();
+                playerInventoryItems_.set(index, builderForValue.build());
+                onChanged();
+            } else {
+                playerInventoryItemsBuilder_.setMessage(index, builderForValue.build());
+            }
+            return this;
         }
-        ensurePlayerInventoryItemsIsMutable();
-        playerInventoryItems_.add(value);
-        onChanged();
-      } else {
-        playerInventoryItemsBuilder_.addMessage(value);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public Builder addPlayerInventoryItems(
-        int index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem value) {
-      if (playerInventoryItemsBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public Builder addPlayerInventoryItems(icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem value) {
+            if (playerInventoryItemsBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensurePlayerInventoryItemsIsMutable();
+                playerInventoryItems_.add(value);
+                onChanged();
+            } else {
+                playerInventoryItemsBuilder_.addMessage(value);
+            }
+            return this;
         }
-        ensurePlayerInventoryItemsIsMutable();
-        playerInventoryItems_.add(index, value);
-        onChanged();
-      } else {
-        playerInventoryItemsBuilder_.addMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public Builder addPlayerInventoryItems(
-        icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder builderForValue) {
-      if (playerInventoryItemsBuilder_ == null) {
-        ensurePlayerInventoryItemsIsMutable();
-        playerInventoryItems_.add(builderForValue.build());
-        onChanged();
-      } else {
-        playerInventoryItemsBuilder_.addMessage(builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public Builder addPlayerInventoryItems(
-        int index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder builderForValue) {
-      if (playerInventoryItemsBuilder_ == null) {
-        ensurePlayerInventoryItemsIsMutable();
-        playerInventoryItems_.add(index, builderForValue.build());
-        onChanged();
-      } else {
-        playerInventoryItemsBuilder_.addMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public Builder addAllPlayerInventoryItems(
-        java.lang.Iterable<? extends icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> values) {
-      if (playerInventoryItemsBuilder_ == null) {
-        ensurePlayerInventoryItemsIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, playerInventoryItems_);
-        onChanged();
-      } else {
-        playerInventoryItemsBuilder_.addAllMessages(values);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public Builder clearPlayerInventoryItems() {
-      if (playerInventoryItemsBuilder_ == null) {
-        playerInventoryItems_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-      } else {
-        playerInventoryItemsBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public Builder removePlayerInventoryItems(int index) {
-      if (playerInventoryItemsBuilder_ == null) {
-        ensurePlayerInventoryItemsIsMutable();
-        playerInventoryItems_.remove(index);
-        onChanged();
-      } else {
-        playerInventoryItemsBuilder_.remove(index);
-      }
-      return this;
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder getPlayerInventoryItemsBuilder(
-        int index) {
-      return internalGetPlayerInventoryItemsFieldBuilder().getBuilder(index);
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder getPlayerInventoryItemsOrBuilder(
-        int index) {
-      if (playerInventoryItemsBuilder_ == null) {
-        return playerInventoryItems_.get(index);  } else {
-        return playerInventoryItemsBuilder_.getMessageOrBuilder(index);
-      }
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public java.util.List<? extends icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder> 
-         getPlayerInventoryItemsOrBuilderList() {
-      if (playerInventoryItemsBuilder_ != null) {
-        return playerInventoryItemsBuilder_.getMessageOrBuilderList();
-      } else {
-        return java.util.Collections.unmodifiableList(playerInventoryItems_);
-      }
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder addPlayerInventoryItemsBuilder() {
-      return internalGetPlayerInventoryItemsFieldBuilder().addBuilder(
-          icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.getDefaultInstance());
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder addPlayerInventoryItemsBuilder(
-        int index) {
-      return internalGetPlayerInventoryItemsFieldBuilder().addBuilder(
-          index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.getDefaultInstance());
-    }
-    /**
-     * <pre>
-     * 玩家仓库数据
-     * </pre>
-     *
-     * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
-     */
-    public java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder> 
-         getPlayerInventoryItemsBuilderList() {
-      return internalGetPlayerInventoryItemsFieldBuilder().getBuilderList();
-    }
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder> 
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public Builder addPlayerInventoryItems(
+                int index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem value) {
+            if (playerInventoryItemsBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensurePlayerInventoryItemsIsMutable();
+                playerInventoryItems_.add(index, value);
+                onChanged();
+            } else {
+                playerInventoryItemsBuilder_.addMessage(index, value);
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public Builder addPlayerInventoryItems(
+                icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder builderForValue) {
+            if (playerInventoryItemsBuilder_ == null) {
+                ensurePlayerInventoryItemsIsMutable();
+                playerInventoryItems_.add(builderForValue.build());
+                onChanged();
+            } else {
+                playerInventoryItemsBuilder_.addMessage(builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public Builder addPlayerInventoryItems(
+                int index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder builderForValue) {
+            if (playerInventoryItemsBuilder_ == null) {
+                ensurePlayerInventoryItemsIsMutable();
+                playerInventoryItems_.add(index, builderForValue.build());
+                onChanged();
+            } else {
+                playerInventoryItemsBuilder_.addMessage(index, builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public Builder addAllPlayerInventoryItems(
+                java.lang.Iterable<? extends icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem> values) {
+            if (playerInventoryItemsBuilder_ == null) {
+                ensurePlayerInventoryItemsIsMutable();
+                com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                        values, playerInventoryItems_);
+                onChanged();
+            } else {
+                playerInventoryItemsBuilder_.addAllMessages(values);
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public Builder clearPlayerInventoryItems() {
+            if (playerInventoryItemsBuilder_ == null) {
+                playerInventoryItems_ = java.util.Collections.emptyList();
+                bitField0_ = (bitField0_ & ~0x00000001);
+                onChanged();
+            } else {
+                playerInventoryItemsBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public Builder removePlayerInventoryItems(int index) {
+            if (playerInventoryItemsBuilder_ == null) {
+                ensurePlayerInventoryItemsIsMutable();
+                playerInventoryItems_.remove(index);
+                onChanged();
+            } else {
+                playerInventoryItemsBuilder_.remove(index);
+            }
+            return this;
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder getPlayerInventoryItemsBuilder(
+                int index) {
+            return internalGetPlayerInventoryItemsFieldBuilder().getBuilder(index);
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder getPlayerInventoryItemsOrBuilder(
+                int index) {
+            if (playerInventoryItemsBuilder_ == null) {
+                return playerInventoryItems_.get(index);
+            } else {
+                return playerInventoryItemsBuilder_.getMessageOrBuilder(index);
+            }
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public java.util.List<? extends icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder>
+        getPlayerInventoryItemsOrBuilderList() {
+            if (playerInventoryItemsBuilder_ != null) {
+                return playerInventoryItemsBuilder_.getMessageOrBuilderList();
+            } else {
+                return java.util.Collections.unmodifiableList(playerInventoryItems_);
+            }
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder addPlayerInventoryItemsBuilder() {
+            return internalGetPlayerInventoryItemsFieldBuilder().addBuilder(
+                    icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.getDefaultInstance());
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder addPlayerInventoryItemsBuilder(
+                int index) {
+            return internalGetPlayerInventoryItemsFieldBuilder().addBuilder(
+                    index, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.getDefaultInstance());
+        }
+
+        /**
+         * <pre>
+         * 玩家仓库数据
+         * </pre>
+         *
+         * <code>repeated .proto.model.player.v1.PlayerInventoryItem player_inventory_items = 1 [json_name = "playerInventoryItems"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder>
+        getPlayerInventoryItemsBuilderList() {
+            return internalGetPlayerInventoryItemsFieldBuilder().getBuilderList();
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder>
         internalGetPlayerInventoryItemsFieldBuilder() {
-      if (playerInventoryItemsBuilder_ == null) {
-        playerInventoryItemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-            icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder>(
-                playerInventoryItems_,
-                ((bitField0_ & 0x00000001) != 0),
-                getParentForChildren(),
-                isClean());
-        playerInventoryItems_ = null;
-      }
-      return playerInventoryItemsBuilder_;
+            if (playerInventoryItemsBuilder_ == null) {
+                playerInventoryItemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                        icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItem.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryItemOrBuilder>(
+                        playerInventoryItems_,
+                        ((bitField0_ & 0x00000001) != 0),
+                        getParentForChildren(),
+                        isClean());
+                playerInventoryItems_ = null;
+            }
+            return playerInventoryItemsBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.model.player.v1.PlayerInventory)
     }
-
-    // @@protoc_insertion_point(builder_scope:proto.model.player.v1.PlayerInventory)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.model.player.v1.PlayerInventory)
-  private static final icu.lyt0628.qs.proto.model.player.v1.PlayerInventory DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.model.player.v1.PlayerInventory();
-  }
-
-  public static icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<PlayerInventory>
-      PARSER = new com.google.protobuf.AbstractParser<PlayerInventory>() {
-    @java.lang.Override
-    public PlayerInventory parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
-    }
-  };
-
-  public static com.google.protobuf.Parser<PlayerInventory> parser() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Parser<PlayerInventory> getParserForType() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
 
 }
 

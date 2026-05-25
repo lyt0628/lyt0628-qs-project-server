@@ -10,193 +10,206 @@ package icu.lyt0628.qs.proto.model.story.v1;
  */
 @com.google.protobuf.Generated
 public enum StoryAction
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <pre>
-   * 未指定
-   * </pre>
-   *
-   * <code>STORY_ACTION_UNSPECIFIED = 0;</code>
-   */
-  STORY_ACTION_UNSPECIFIED(0),
-  /**
-   * <code>STORY_ACTION_ENTRY_STORY = 1;</code>
-   */
-  STORY_ACTION_ENTRY_STORY(1),
-  /**
-   * <code>STORY_ACTION_COMPLETE_STORY = 2;</code>
-   */
-  STORY_ACTION_COMPLETE_STORY(2),
-  /**
-   * <code>STORY_ACTION_ENTRY_ACT = 3;</code>
-   */
-  STORY_ACTION_ENTRY_ACT(3),
-  /**
-   * <code>STORY_ACTION_COMPLETE_ACT = 4;</code>
-   */
-  STORY_ACTION_COMPLETE_ACT(4),
-  /**
-   * <code>STORY_ACTION_ENTRY_CHAPTER = 5;</code>
-   */
-  STORY_ACTION_ENTRY_CHAPTER(5),
-  /**
-   * <code>STORY_ACTION_COMPLETE_CHAPTER = 6;</code>
-   */
-  STORY_ACTION_COMPLETE_CHAPTER(6),
-  /**
-   * <code>STORY_ACTION_ENTRY_EVENT = 7;</code>
-   */
-  STORY_ACTION_ENTRY_EVENT(7),
-  /**
-   * <code>STORY_ACTION_COMPLETE_EVENT = 8;</code>
-   */
-  STORY_ACTION_COMPLETE_EVENT(8),
-  /**
-   * <code>StORY_ACTION_ENTRY_STORY_POINT = 9;</code>
-   */
-  StORY_ACTION_ENTRY_STORY_POINT(9),
-  /**
-   * <code>STORY_ACTION_COMPLETE_STORY_POINT = 10;</code>
-   */
-  STORY_ACTION_COMPLETE_STORY_POINT(10),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <pre>
+     * 未指定
+     * </pre>
+     *
+     * <code>STORY_ACTION_UNSPECIFIED = 0;</code>
+     */
+    STORY_ACTION_UNSPECIFIED(0),
+    /**
+     * <code>STORY_ACTION_ENTRY_STORY = 1;</code>
+     */
+    STORY_ACTION_ENTRY_STORY(1),
+    /**
+     * <code>STORY_ACTION_COMPLETE_STORY = 2;</code>
+     */
+    STORY_ACTION_COMPLETE_STORY(2),
+    /**
+     * <code>STORY_ACTION_ENTRY_ACT = 3;</code>
+     */
+    STORY_ACTION_ENTRY_ACT(3),
+    /**
+     * <code>STORY_ACTION_COMPLETE_ACT = 4;</code>
+     */
+    STORY_ACTION_COMPLETE_ACT(4),
+    /**
+     * <code>STORY_ACTION_ENTRY_CHAPTER = 5;</code>
+     */
+    STORY_ACTION_ENTRY_CHAPTER(5),
+    /**
+     * <code>STORY_ACTION_COMPLETE_CHAPTER = 6;</code>
+     */
+    STORY_ACTION_COMPLETE_CHAPTER(6),
+    /**
+     * <code>STORY_ACTION_ENTRY_EVENT = 7;</code>
+     */
+    STORY_ACTION_ENTRY_EVENT(7),
+    /**
+     * <code>STORY_ACTION_COMPLETE_EVENT = 8;</code>
+     */
+    STORY_ACTION_COMPLETE_EVENT(8),
+    /**
+     * <code>StORY_ACTION_ENTRY_STORY_POINT = 9;</code>
+     */
+    StORY_ACTION_ENTRY_STORY_POINT(9),
+    /**
+     * <code>STORY_ACTION_COMPLETE_STORY_POINT = 10;</code>
+     */
+    STORY_ACTION_COMPLETE_STORY_POINT(10),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "StoryAction");
-  }
-  /**
-   * <pre>
-   * 未指定
-   * </pre>
-   *
-   * <code>STORY_ACTION_UNSPECIFIED = 0;</code>
-   */
-  public static final int STORY_ACTION_UNSPECIFIED_VALUE = 0;
-  /**
-   * <code>STORY_ACTION_ENTRY_STORY = 1;</code>
-   */
-  public static final int STORY_ACTION_ENTRY_STORY_VALUE = 1;
-  /**
-   * <code>STORY_ACTION_COMPLETE_STORY = 2;</code>
-   */
-  public static final int STORY_ACTION_COMPLETE_STORY_VALUE = 2;
-  /**
-   * <code>STORY_ACTION_ENTRY_ACT = 3;</code>
-   */
-  public static final int STORY_ACTION_ENTRY_ACT_VALUE = 3;
-  /**
-   * <code>STORY_ACTION_COMPLETE_ACT = 4;</code>
-   */
-  public static final int STORY_ACTION_COMPLETE_ACT_VALUE = 4;
-  /**
-   * <code>STORY_ACTION_ENTRY_CHAPTER = 5;</code>
-   */
-  public static final int STORY_ACTION_ENTRY_CHAPTER_VALUE = 5;
-  /**
-   * <code>STORY_ACTION_COMPLETE_CHAPTER = 6;</code>
-   */
-  public static final int STORY_ACTION_COMPLETE_CHAPTER_VALUE = 6;
-  /**
-   * <code>STORY_ACTION_ENTRY_EVENT = 7;</code>
-   */
-  public static final int STORY_ACTION_ENTRY_EVENT_VALUE = 7;
-  /**
-   * <code>STORY_ACTION_COMPLETE_EVENT = 8;</code>
-   */
-  public static final int STORY_ACTION_COMPLETE_EVENT_VALUE = 8;
-  /**
-   * <code>StORY_ACTION_ENTRY_STORY_POINT = 9;</code>
-   */
-  public static final int StORY_ACTION_ENTRY_STORY_POINT_VALUE = 9;
-  /**
-   * <code>STORY_ACTION_COMPLETE_STORY_POINT = 10;</code>
-   */
-  public static final int STORY_ACTION_COMPLETE_STORY_POINT_VALUE = 10;
+    /**
+     * <pre>
+     * 未指定
+     * </pre>
+     *
+     * <code>STORY_ACTION_UNSPECIFIED = 0;</code>
+     */
+    public static final int STORY_ACTION_UNSPECIFIED_VALUE = 0;
+    /**
+     * <code>STORY_ACTION_ENTRY_STORY = 1;</code>
+     */
+    public static final int STORY_ACTION_ENTRY_STORY_VALUE = 1;
+    /**
+     * <code>STORY_ACTION_COMPLETE_STORY = 2;</code>
+     */
+    public static final int STORY_ACTION_COMPLETE_STORY_VALUE = 2;
+    /**
+     * <code>STORY_ACTION_ENTRY_ACT = 3;</code>
+     */
+    public static final int STORY_ACTION_ENTRY_ACT_VALUE = 3;
+    /**
+     * <code>STORY_ACTION_COMPLETE_ACT = 4;</code>
+     */
+    public static final int STORY_ACTION_COMPLETE_ACT_VALUE = 4;
+    /**
+     * <code>STORY_ACTION_ENTRY_CHAPTER = 5;</code>
+     */
+    public static final int STORY_ACTION_ENTRY_CHAPTER_VALUE = 5;
+    /**
+     * <code>STORY_ACTION_COMPLETE_CHAPTER = 6;</code>
+     */
+    public static final int STORY_ACTION_COMPLETE_CHAPTER_VALUE = 6;
+    /**
+     * <code>STORY_ACTION_ENTRY_EVENT = 7;</code>
+     */
+    public static final int STORY_ACTION_ENTRY_EVENT_VALUE = 7;
+    /**
+     * <code>STORY_ACTION_COMPLETE_EVENT = 8;</code>
+     */
+    public static final int STORY_ACTION_COMPLETE_EVENT_VALUE = 8;
+    /**
+     * <code>StORY_ACTION_ENTRY_STORY_POINT = 9;</code>
+     */
+    public static final int StORY_ACTION_ENTRY_STORY_POINT_VALUE = 9;
+    /**
+     * <code>STORY_ACTION_COMPLETE_STORY_POINT = 10;</code>
+     */
+    public static final int STORY_ACTION_COMPLETE_STORY_POINT_VALUE = 10;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            StoryAction> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<StoryAction>() {
+                public StoryAction findValueByNumber(int number) {
+                    return StoryAction.forNumber(number);
+                }
+            };
+    private static final StoryAction[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static StoryAction valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static StoryAction forNumber(int value) {
-    switch (value) {
-      case 0: return STORY_ACTION_UNSPECIFIED;
-      case 1: return STORY_ACTION_ENTRY_STORY;
-      case 2: return STORY_ACTION_COMPLETE_STORY;
-      case 3: return STORY_ACTION_ENTRY_ACT;
-      case 4: return STORY_ACTION_COMPLETE_ACT;
-      case 5: return STORY_ACTION_ENTRY_CHAPTER;
-      case 6: return STORY_ACTION_COMPLETE_CHAPTER;
-      case 7: return STORY_ACTION_ENTRY_EVENT;
-      case 8: return STORY_ACTION_COMPLETE_EVENT;
-      case 9: return StORY_ACTION_ENTRY_STORY_POINT;
-      case 10: return STORY_ACTION_COMPLETE_STORY_POINT;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "StoryAction");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<StoryAction>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      StoryAction> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<StoryAction>() {
-          public StoryAction findValueByNumber(int number) {
-            return StoryAction.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.story.v1.StoryActionProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final StoryAction[] VALUES = values();
-
-  public static StoryAction valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private StoryAction(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static StoryAction valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private StoryAction(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static StoryAction forNumber(int value) {
+        switch (value) {
+            case 0:
+                return STORY_ACTION_UNSPECIFIED;
+            case 1:
+                return STORY_ACTION_ENTRY_STORY;
+            case 2:
+                return STORY_ACTION_COMPLETE_STORY;
+            case 3:
+                return STORY_ACTION_ENTRY_ACT;
+            case 4:
+                return STORY_ACTION_COMPLETE_ACT;
+            case 5:
+                return STORY_ACTION_ENTRY_CHAPTER;
+            case 6:
+                return STORY_ACTION_COMPLETE_CHAPTER;
+            case 7:
+                return STORY_ACTION_ENTRY_EVENT;
+            case 8:
+                return STORY_ACTION_COMPLETE_EVENT;
+            case 9:
+                return StORY_ACTION_ENTRY_STORY_POINT;
+            case 10:
+                return STORY_ACTION_COMPLETE_STORY_POINT;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.story.v1.StoryAction)
+    public static com.google.protobuf.Internal.EnumLiteMap<StoryAction>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.story.v1.StoryActionProto.getDescriptor().getEnumType(0);
+    }
+
+    public static StoryAction valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.story.v1.StoryAction)
 }
 

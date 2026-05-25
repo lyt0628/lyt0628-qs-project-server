@@ -7,7 +7,7 @@ import lombok.Value;
 
 @Value
 @AllArgsConstructor
-public class CollisionImpl implements Collision{
+public class CollisionImpl implements Collision {
     RigidBody bodyA;
     RigidBody bodyB;
     Vector3 contactPoint;

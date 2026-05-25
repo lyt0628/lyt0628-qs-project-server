@@ -11,6 +11,10 @@ import java.util.function.Supplier;
 
 public final class GrpcReactorUtils {
 
+    // 私有构造，防止实例化
+    private GrpcReactorUtils() {
+    }
+
     /**
      * 适用于服务端会返回单个消息的 gRPC 调用（一元或服务端流式只取首个）。
      * onNext 时触发 Mono 成功，onError 触发错误，onCompleted 无额外操作。
@@ -84,7 +88,4 @@ public final class GrpcReactorUtils {
         return Mono.fromCallable(blockingCall::get)
                 .subscribeOn(Schedulers.boundedElastic());
     }
-
-    // 私有构造，防止实例化
-    private GrpcReactorUtils() {}
 }

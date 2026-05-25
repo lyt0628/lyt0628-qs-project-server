@@ -4,7 +4,7 @@ import icu.lyt0628.qs.model.item.PropImplementType;
 import lombok.Getter;
 
 @Getter
-public class HpEffectPropModel extends PropModelAdapter implements HpEffectPropData{
+public class HpEffectPropModel extends PropModelAdapter implements HpEffectPropData {
     private final float hpRatio;
     private final float hpDelta;
 

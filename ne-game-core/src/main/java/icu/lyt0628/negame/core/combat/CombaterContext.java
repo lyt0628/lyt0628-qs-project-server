@@ -6,8 +6,7 @@ import java.util.Collection;
  * 战斗者所处的上下文, 除了 combater 的核心数据外，
  * 还包括了 像是武器，防具这种对战斗产生影响的抽象
  */
-public interface CombaterContext
-{
+public interface CombaterContext {
     Combater combater();
 
     /**

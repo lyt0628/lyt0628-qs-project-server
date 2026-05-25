@@ -6,6 +6,7 @@ import reactor.core.publisher.Mono;
 
 public interface ChapterService {
     Mono<Chapter> getById(String id);
+
     Flux<Chapter> getAllByActId(String actId);
 //    Flux<Chapter> getAllBySourceId(String chapterId);
 //    Flux<Pair<String, String>> getEdgesBySourceId(String chapterId);

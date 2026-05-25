@@ -7,59 +7,63 @@ package icu.lyt0628.qs.proto.model.story.v1;
 
 @com.google.protobuf.Generated
 public final class ChapterProto extends com.google.protobuf.GeneratedFile {
-  private ChapterProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "ChapterProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_story_v1_Chapter_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_story_v1_Chapter_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_story_v1_Chapter_fieldAccessorTable;
+            internal_static_proto_model_story_v1_Chapter_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\034model/story/v1/chapter.proto\022\024proto.mo" +
-      "del.story.v1\"\031\n\007Chapter\022\016\n\002id\030\001 \001(\tR\002idB" +
-      "\254\001\n#icu.lyt0628.qs.proto.model.story.v1B" +
-      "\014ChapterProtoP\001\242\002\003PMS\252\002\032QS.IO.Proto.Mode" +
-      "l.Story.V1\312\002\024Proto\\Model\\Story\\V1\342\002 Prot" +
-      "o\\Model\\Story\\V1\\GPBMetadata\352\002\027Proto::Mo" +
-      "del::Story::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_model_story_v1_Chapter_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_story_v1_Chapter_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_story_v1_Chapter_descriptor,
-        new java.lang.String[] { "Id", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "ChapterProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\034model/story/v1/chapter.proto\022\024proto.mo" +
+                        "del.story.v1\"\031\n\007Chapter\022\016\n\002id\030\001 \001(\tR\002idB" +
+                        "\254\001\n#icu.lyt0628.qs.proto.model.story.v1B" +
+                        "\014ChapterProtoP\001\242\002\003PMS\252\002\032QS.IO.Proto.Mode" +
+                        "l.Story.V1\312\002\024Proto\\Model\\Story\\V1\342\002 Prot" +
+                        "o\\Model\\Story\\V1\\GPBMetadata\352\002\027Proto::Mo" +
+                        "del::Story::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_model_story_v1_Chapter_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_story_v1_Chapter_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_story_v1_Chapter_descriptor,
+                new java.lang.String[]{"Id",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private ChapterProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

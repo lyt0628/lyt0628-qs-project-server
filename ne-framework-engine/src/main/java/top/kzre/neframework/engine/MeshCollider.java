@@ -8,7 +8,7 @@ import icu.lyt0628.physics.api.collision.shape.CollisionShapeModel;
  * 我们现在的游戏对象
  */
 
-public class MeshCollider extends Collider{
+public class MeshCollider extends Collider {
     @Override
     protected CollisionShapeModel getShape() {
         MeshHolder meshHolder = getGameObject().requireComponent(MeshHolder.class);

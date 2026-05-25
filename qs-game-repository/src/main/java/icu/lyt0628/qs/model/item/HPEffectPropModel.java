@@ -5,7 +5,7 @@ import lombok.EqualsAndHashCode;
 
 @EqualsAndHashCode(callSuper = true)
 @Data
-public class HPEffectPropModel extends PropModel{
+public class HPEffectPropModel extends PropModel {
     private float radio;
     private float delta;
 

@@ -7,64 +7,68 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class ScCombaterSyncProto extends com.google.protobuf.GeneratedFile {
-  private ScCombaterSyncProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "ScCombaterSyncProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_SC_CombaterSync_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_SC_CombaterSync_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_SC_CombaterSync_fieldAccessorTable;
+            internal_static_proto_msg_v1_SC_CombaterSync_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\035msg/v1/sc_combater_sync.proto\022\014proto.m" +
-      "sg.v1\"\226\002\n\017SC_CombaterSync\022\032\n\010entityId\030\001 " +
-      "\001(\tR\010entityId\022\026\n\006health\030\n \001(\002R\006health\022\022\n" +
-      "\004mana\030\013 \001(\002R\004mana\022!\n\014attack_power\030\014 \001(\002R" +
-      "\013attackPower\022\037\n\013magic_power\030\r \001(\002R\nmagic" +
-      "Power\022\030\n\007defence\030\016 \001(\002R\007defence\022#\n\rmagic" +
-      "_defence\030\017 \001(\002R\014magicDefence\022\035\n\nmax_heal" +
-      "th\0302 \001(\002R\tmaxHealth\022\031\n\010max_mana\0303 \001(\002R\007m" +
-      "axManaB\212\001\n\033icu.lyt0628.qs.proto.msg.v1B\023" +
-      "ScCombaterSyncProtoP\001\242\002\003PMX\252\002\022QS.IO.Prot" +
-      "o.Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\G" +
-      "PBMetadata\352\002\016Proto::Msg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_msg_v1_SC_CombaterSync_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_SC_CombaterSync_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_SC_CombaterSync_descriptor,
-        new java.lang.String[] { "EntityId", "Health", "Mana", "AttackPower", "MagicPower", "Defence", "MagicDefence", "MaxHealth", "MaxMana", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "ScCombaterSyncProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\035msg/v1/sc_combater_sync.proto\022\014proto.m" +
+                        "sg.v1\"\226\002\n\017SC_CombaterSync\022\032\n\010entityId\030\001 " +
+                        "\001(\tR\010entityId\022\026\n\006health\030\n \001(\002R\006health\022\022\n" +
+                        "\004mana\030\013 \001(\002R\004mana\022!\n\014attack_power\030\014 \001(\002R" +
+                        "\013attackPower\022\037\n\013magic_power\030\r \001(\002R\nmagic" +
+                        "Power\022\030\n\007defence\030\016 \001(\002R\007defence\022#\n\rmagic" +
+                        "_defence\030\017 \001(\002R\014magicDefence\022\035\n\nmax_heal" +
+                        "th\0302 \001(\002R\tmaxHealth\022\031\n\010max_mana\0303 \001(\002R\007m" +
+                        "axManaB\212\001\n\033icu.lyt0628.qs.proto.msg.v1B\023" +
+                        "ScCombaterSyncProtoP\001\242\002\003PMX\252\002\022QS.IO.Prot" +
+                        "o.Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\G" +
+                        "PBMetadata\352\002\016Proto::Msg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_msg_v1_SC_CombaterSync_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_SC_CombaterSync_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_SC_CombaterSync_descriptor,
+                new java.lang.String[]{"EntityId", "Health", "Mana", "AttackPower", "MagicPower", "Defence", "MagicDefence", "MaxHealth", "MaxMana",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private ScCombaterSyncProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

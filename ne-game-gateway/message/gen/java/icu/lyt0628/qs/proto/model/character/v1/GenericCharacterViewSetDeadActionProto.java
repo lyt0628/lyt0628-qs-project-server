@@ -7,62 +7,66 @@ package icu.lyt0628.qs.proto.model.character.v1;
 
 @com.google.protobuf.Generated
 public final class GenericCharacterViewSetDeadActionProto extends com.google.protobuf.GeneratedFile {
-  private GenericCharacterViewSetDeadActionProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GenericCharacterViewSetDeadActionProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_fieldAccessorTable;
+            internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n?model/character/v1/generic_character_v" +
-      "iew_set_dead_action.proto\022\030proto.model.c" +
-      "haracter.v1\"<\n!GenericCharacterViewSetDe" +
-      "adAction\022\027\n\007is_dead\030\001 \001(\010R\006isDeadB\332\001\n\'ic" +
-      "u.lyt0628.qs.proto.model.character.v1B&G" +
-      "enericCharacterViewSetDeadActionProtoP\001\242" +
-      "\002\003PMC\252\002\036QS.IO.Proto.Model.Character.V1\312\002" +
-      "\030Proto\\Model\\Character\\V1\342\002$Proto\\Model\\" +
-      "Character\\V1\\GPBMetadata\352\002\033Proto::Model:" +
-      ":Character::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_descriptor,
-        new java.lang.String[] { "IsDead", });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GenericCharacterViewSetDeadActionProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n?model/character/v1/generic_character_v" +
+                        "iew_set_dead_action.proto\022\030proto.model.c" +
+                        "haracter.v1\"<\n!GenericCharacterViewSetDe" +
+                        "adAction\022\027\n\007is_dead\030\001 \001(\010R\006isDeadB\332\001\n\'ic" +
+                        "u.lyt0628.qs.proto.model.character.v1B&G" +
+                        "enericCharacterViewSetDeadActionProtoP\001\242" +
+                        "\002\003PMC\252\002\036QS.IO.Proto.Model.Character.V1\312\002" +
+                        "\030Proto\\Model\\Character\\V1\342\002$Proto\\Model\\" +
+                        "Character\\V1\\GPBMetadata\352\002\033Proto::Model:" +
+                        ":Character::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_model_character_v1_GenericCharacterViewSetDeadAction_descriptor,
+                new java.lang.String[]{"IsDead",});
+        descriptor.resolveAllFeaturesImmutable();
+    }
+    private GenericCharacterViewSetDeadActionProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

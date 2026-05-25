@@ -12,7 +12,7 @@ import top.kzre.negame.abstraction.entity.DeadEntityEventBus;
  */
 @Service
 public class DeadCharacterSubject {
-    private  final DeadEventBus deadEventBus;
+    private final DeadEventBus deadEventBus;
     private final DeadEntityEventBus deadEntityEventBus;
 
     public DeadCharacterSubject(DeadEventBus deadEventBus, DeadEntityEventBus deadEntityEventBus) {
@@ -21,7 +21,7 @@ public class DeadCharacterSubject {
     }
 
     @PostConstruct
-    public void init(){
+    public void init() {
 //        deadEventBus.deadEvents()
 //                .filter(deadEventContextEvent -> {
 //                    Entity client = deadEventContextEvent.getContext();

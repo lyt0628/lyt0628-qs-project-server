@@ -3,7 +3,7 @@ package proto.msg.v1;
 import "model/player/v1/player_inventory_action.proto";
 
 
-message CsPlayerInventoryAction{
+message CsPlayerInventoryAction {
     optional proto.model.player.v1.PlayerInventoryAction action = 2;
     optional string item_id = 3; // 操作的道具id
     optional string item_class_id = 4; // action 有足够的上下文了。

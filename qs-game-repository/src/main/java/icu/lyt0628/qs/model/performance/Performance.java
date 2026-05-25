@@ -13,7 +13,6 @@ import java.util.List;
 /**
  * 表演，主要的数据是元素，树形结构.
  * 单个表演层级简单，使用 父引用 来储存
- *
  */
 @Data
 @AllArgsConstructor
@@ -39,21 +38,20 @@ public abstract class Performance {
     private float offset;
     private boolean fillParent;
     private boolean wrapContent;
-
-    public Performance(){
-        position = PerformancePosition.START;
-    }
-
-
     /**
      * 不用嵌套表演，因为维护起来很麻烦
      */
     @Transient
     private transient List<Performance> children = new ArrayList<>();
 
-    public List<Performance> getChildren(){
+
+    public Performance() {
+        position = PerformancePosition.START;
+    }
+
+    public List<Performance> getChildren() {
         // 自动地赋予子表演 parentId 的值
-        children.forEach(c->c.parentId = this.id);
+        children.forEach(c -> c.parentId = this.id);
 
         return children;
     }
@@ -63,7 +61,7 @@ public abstract class Performance {
      */
     public abstract PerformanceType getType();
 
-    public boolean isRoot(){
+    public boolean isRoot() {
         return Strings.isBlank(parentId);
     }
 }

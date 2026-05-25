@@ -8,7 +8,9 @@ import icu.lyt0628.negame.core.combat.DamageFunc;
  */
 public class DamageFuncs {
 
-    /** 攻击力百分比伤害 */
+    /**
+     * 攻击力百分比伤害
+     */
     public static DamageFunc attackPowerPercent(float multiplier) {
         return (att, def) -> {
             float raw = att.getCombatData().attackPower() * multiplier;
@@ -16,12 +18,16 @@ public class DamageFuncs {
         };
     }
 
-    /** 固定伤害值 */
+    /**
+     * 固定伤害值
+     */
     public static DamageFunc fixedDamage(float value) {
         return (att, def) -> new Damage(value);
     }
 
-    /** 攻击力 - 防御力（最低 1） */
+    /**
+     * 攻击力 - 防御力（最低 1）
+     */
     public static DamageFunc attackMinusDefense() {
         return (att, def) -> {
             float raw = att.getCombatData().attackPower() - def.getCombatData().defense();
@@ -29,7 +35,9 @@ public class DamageFuncs {
         };
     }
 
-    /** 基于目标最大生命值的百分比伤害 */
+    /**
+     * 基于目标最大生命值的百分比伤害
+     */
     public static DamageFunc maxHealthPercent(float multiplier) {
         return (att, def) -> {
             float raw = def.getCombatData().maxHealth() * multiplier;

@@ -16,7 +16,7 @@ import java.util.concurrent.ConcurrentHashMap;
 @Deprecated
 @Slf4j
 public class GameEventFacadeImpl
-    implements GameEventFacade{
+        implements GameEventFacade {
     private final ChannelHandlerContext context;
 
     private final ConcurrentHashMap<EventKey, Sinks.One<GameReq>> ackMap = new ConcurrentHashMap<>();
@@ -28,7 +28,7 @@ public class GameEventFacadeImpl
 
     @Override
     public <T, R> Mono<R> send(Mono<GameEvent<T, R>> reqMono) {
-        return reqMono.flatMap(req->{
+        return reqMono.flatMap(req -> {
             var convertor = req.getConvertor();
             T data = req.getData();
             String path = req.getPath();
@@ -37,39 +37,35 @@ public class GameEventFacadeImpl
             respBuilder = convertor.convert(respBuilder, data);
 
             respBuilder.setHeader(GameResp.RespHeader.newBuilder()
-                            .setPath(path)
-                            .setTag(tag)
-                            .setType(RespType.RESP_TYPE_REQ)
-                            .setTimestamp(Instant.now().toEpochMilli())
+                    .setPath(path)
+                    .setTag(tag)
+                    .setType(RespType.RESP_TYPE_REQ)
+                    .setTimestamp(Instant.now().toEpochMilli())
                     .build());
 
             Sinks.One<GameReq> emit = Sinks.one();
             Mono<R> retMono = emit.asMono().map(convertor::convert);
-            if(req.hasResponse()){
+            if (req.hasResponse()) {
                 ackMap.put(new EventKey(path, tag), emit);
             }
             GameResp resp = respBuilder.build();
             // 简单起见，每次调用都flush，确保消息即时发送
             // 如果是在 channel 进入的程序流调用不会有什么问题
             // 但是如果是在事件循环调度的程序流中执行的话，就容易造成消息滞留，发不出去
-            context.channel().eventLoop().execute(()-> context.writeAndFlush(resp));
+            context.channel().eventLoop().execute(() -> context.writeAndFlush(resp));
 
             return retMono;
         });
     }
 
-    public void onResponseMessage(GameReq req)
-    {
+    public void onResponseMessage(GameReq req) {
         var header = req.getHeader();
         var key = new EventKey(header.getPath(), header.getTag());
-        if (ackMap.containsKey(key))
-        {
+        if (ackMap.containsKey(key)) {
             log.info("Receive ack={}", key);
             Sinks.One<GameReq> ackEmit = ackMap.remove(key);
             ackEmit.tryEmitValue(req);
-        }
-        else
-        {
+        } else {
             throw new NotImplementedException("Unknown Response");
         }
     }

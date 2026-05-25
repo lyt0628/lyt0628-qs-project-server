@@ -9,11 +9,12 @@ import top.kzre.neframework.engine.GameObject;
  * 对于关键状态对客户端进行同步
  */
 public class GenericCharacterClientView {
-    private GenericCharacterModel model;
     private final ClientSyncGenericCharacterModelListener modelListener = new ClientSyncGenericCharacterModelListener();
     private final GameObject characterGo;
     private final String entityId;
-//    private final GameEventFacade eventFacade;
+    private GenericCharacterModel model;
+
+    //    private final GameEventFacade eventFacade;
     public GenericCharacterClientView(GenericCharacterModel model, GameObject characterGo) {
         this.characterGo = characterGo;
         GameEntity gameEntity = characterGo.requireComponent(GameEntity.class);
@@ -22,17 +23,17 @@ public class GenericCharacterClientView {
         setModel(model);
     }
 
-    public void setModel(GenericCharacterModel model){
-        if(this.model != null){
+    public void setModel(GenericCharacterModel model) {
+        if (this.model != null) {
             this.model.removeListener(modelListener);
         }
         this.model = model;
-        if(this.model != null){
+        if (this.model != null) {
             model.addListener(modelListener);
         }
     }
 
-    private void handleCharacterDie(){
+    private void handleCharacterDie() {
         var data = new GenericCharacterViewActionEventDto();
         data.setEntityId(entityId);
         data.setAction(GenericCharacterViewAction.SET_DEAD);
@@ -41,11 +42,11 @@ public class GenericCharacterClientView {
 //        eventFacade.send(Mono.just(new GenericCharacterViewActionEvent(data))).subscribe();
     }
 
-    private class ClientSyncGenericCharacterModelListener implements GenericCharacterModelListener{
+    private class ClientSyncGenericCharacterModelListener implements GenericCharacterModelListener {
 
         @Override
         public void onEvent(GenericCharacterModelEvent e, GenericCharacterModel model) {
-            if(e == GenericCharacterModelEvent.CHARACTER_DIE){
+            if (e == GenericCharacterModelEvent.CHARACTER_DIE) {
                 GenericCharacterClientView.this.handleCharacterDie();
             }
         }

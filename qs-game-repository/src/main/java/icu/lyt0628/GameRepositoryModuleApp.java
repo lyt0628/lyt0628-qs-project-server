@@ -9,10 +9,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
  * 定义 了 数据模型 和 repository api
  */
 @SpringBootApplication
-public class GameRepositoryModuleApp
-{
-    public static void main( String[] args )
-    {
+public class GameRepositoryModuleApp {
+    public static void main(String[] args) {
         SpringApplication.run(GameRepositoryModuleApp.class, args);
     }
 }

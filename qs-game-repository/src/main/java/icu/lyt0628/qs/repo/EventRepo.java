@@ -6,8 +6,9 @@ import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
 public interface EventRepo
-    extends ReactiveMongoRepository<Event, String> {
+        extends ReactiveMongoRepository<Event, String> {
     Mono<Event> findByStartPointId(String rootPointId);
+
     Flux<Event> findAllByAdjacentIdsContaining(String eventId);
 
 }

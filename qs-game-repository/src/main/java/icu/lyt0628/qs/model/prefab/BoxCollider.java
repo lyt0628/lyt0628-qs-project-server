@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @EqualsAndHashCode(callSuper = true)
 @Data
-public class BoxCollider extends BehaviourModel{
+public class BoxCollider extends BehaviourModel {
     private Vector3 halfExtents;
 
     @Override

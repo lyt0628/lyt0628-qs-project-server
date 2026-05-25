@@ -6,10 +6,10 @@ import icu.lyt0628.qs.model.item.WeaponType;
  * 现阶段，我们伤害检测的策略是由客户端主导，向上汇报受到攻击的对象
  * 不过在服务器，是由 ECS 的 S 完成的交互，因此只要完全的暴露出数值就好
  * 考虑到后续拓展，这里还是将 Model 和 Domain 分开表示
- *
+ * <p>
  * 来考虑武器设计成什么样子,
  * 伤害计算系统和 武器是 依赖的关系
- *
+ * <p>
  * 武器依赖于伤害系统，也就是说武器 实现了伤害系统的接口
  * 防具也是同理
  * 武器是一种战斗因素
@@ -29,6 +29,7 @@ public interface Weapon extends Item {
 
 
     void unequip();
+
     /**
      * 使用武器的轻攻击技能.
      */
@@ -43,6 +44,7 @@ public interface Weapon extends Item {
      * 武器类型的id
      */
     String getClassId();
+
     // 武器的属性
     int getLevel();
 
@@ -50,6 +52,7 @@ public interface Weapon extends Item {
      * 武器经验值
      */
     int getExp();
+
     /**
      * 基础攻击力
      */

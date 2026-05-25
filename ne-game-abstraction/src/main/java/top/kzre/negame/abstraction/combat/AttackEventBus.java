@@ -6,5 +6,6 @@ import top.kzre.negame.abstraction.combat.event.AttackEvent;
 
 public interface AttackEventBus {
     Flux<ContextEvent<AttackEvent>> attackEvents();
+
     void push(ContextEvent<AttackEvent> contextEvent);
 }

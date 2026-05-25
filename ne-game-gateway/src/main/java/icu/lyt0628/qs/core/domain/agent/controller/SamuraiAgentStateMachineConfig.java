@@ -6,6 +6,6 @@ import org.springframework.statemachine.config.StateMachineConfigurerAdapter;
 
 @EnableStateMachineFactory(name = "samuraiAgentStateMachineFactory", contextEvents = false)
 public class SamuraiAgentStateMachineConfig
-extends StateMachineConfigurerAdapter<SamuraiAgentState, SamuraiAgentEvent> {
+        extends StateMachineConfigurerAdapter<SamuraiAgentState, SamuraiAgentEvent> {
 
 }

@@ -6,5 +6,7 @@ import java.util.List;
 
 public record SpawnContextImpl(List<Vector3> positions) implements SpawnContext {
     @Override
-    public List<Vector3> getConcernPositions() { return positions; }
+    public List<Vector3> getConcernPositions() {
+        return positions;
+    }
 }

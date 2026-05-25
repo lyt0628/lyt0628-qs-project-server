@@ -13,22 +13,22 @@ import reactor.core.publisher.Mono;
 @Slf4j
 @Component
 @Scope("prototype")
-public class CharacterExternalView implements BehaviourView{
+public class CharacterExternalView implements BehaviourView {
     public static final String STATE_EXTERNAL = "STATE_EXTERNAL";
     public static final String EVENT_EXTERNAL_ENTER = "EVENT_EXTERNAL_ENTER";
     public static final String EVENT_EXTERNAL_EXIT = "EVENT_EXTERNAL_EXIT";
 
     private StateMachine<String, String> stateMachine;
 
-    public void beginControl(){
-        if(stateMachine != null){
+    public void beginControl() {
+        if (stateMachine != null) {
             stateMachine.sendEvent(Mono.just(MessageBuilder
                     .withPayload(EVENT_EXTERNAL_ENTER).build())).subscribe();
         }
     }
 
-    public void endControl(){
-        if(stateMachine != null){
+    public void endControl() {
+        if (stateMachine != null) {
             stateMachine.sendEvent(Mono.just(MessageBuilder
                     .withPayload(EVENT_EXTERNAL_EXIT).build())).subscribe();
         }

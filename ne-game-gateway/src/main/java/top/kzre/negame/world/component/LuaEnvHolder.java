@@ -51,6 +51,7 @@ public class LuaEnvHolder extends ComponentBase {
     private final LuaValue luaCombatSystem;
     private ExternalFileResourceFinder scriptFinder;
     private top.kzre.neframework.core.Entity client;
+
     /**
      * 构造器注入 Lua 环境
      */
@@ -62,14 +63,23 @@ public class LuaEnvHolder extends ComponentBase {
         luaCombatSystem = CoerceJavaToLua.coerce(combatService);
     }
 
+    private static String buildLuaLogString(Varargs args) {
+        StringBuilder sb = new StringBuilder();
+        for (int i = 1; i <= args.narg(); i++) {
+            sb.append(args.arg(i).toString());
+            if (i < args.narg()) sb.append(" ");
+        }
+        return sb.toString();
+    }
+
     /**
      * 初始化 Lua 环境。 加载 全局 Lua 模块 之类的。
      * 需要读取外部脚本文件，所以异步
      */
-    public Mono<Void> initialize(){
+    public Mono<Void> initialize() {
 
         // 指定到哪里查找 Lua 模块
-        return Mono.fromRunnable(()->{
+        return Mono.fromRunnable(() -> {
 
             bindLogFunction();
             scriptFinder = new ExternalFileResourceFinder(config.getLuaScriptPath());
@@ -98,11 +108,11 @@ public class LuaEnvHolder extends ComponentBase {
         this.client = getEntity();
     }
 
-    public InputStream getScript(String module){
-        String filename ;
-        if(!module.endsWith(".lua")){
+    public InputStream getScript(String module) {
+        String filename;
+        if (!module.endsWith(".lua")) {
             filename = module + ".lua";
-        }else {
+        } else {
             filename = module;
         }
         return scriptFinder.findResource(filename);
@@ -110,16 +120,16 @@ public class LuaEnvHolder extends ComponentBase {
 
     private void setupCombatModule() {
 
-        top.kzre.neframework.core.Entity client =  getEntity();
+        top.kzre.neframework.core.Entity client = getEntity();
 
         /// 获取当前帧与上一帧的时间差距，如果无法获取时间差，返回 0
         luaEnv.set(LuaGlobalNames.FUNC_S_GET_DELTA_TIME, new ZeroArgFunction() {
             @Override
             public LuaValue call() {
-                if(client.containsComponent(GameWorldHolder.class)){
+                if (client.containsComponent(GameWorldHolder.class)) {
                     GameWorldHolder worldHolder = client.requireComponent(GameWorldHolder.class);
                     GameWorld world = worldHolder.getWorld();
-                    if(world!=null) {
+                    if (world != null) {
                         return LuaValue.valueOf(world.getDeltaTime());
                     }
                 }
@@ -143,13 +153,13 @@ public class LuaEnvHolder extends ComponentBase {
         });
 
 
-        LuaTable  ne = new LuaTable();
+        LuaTable ne = new LuaTable();
         luaEnv.set("ne", ne);
         // 获取或创建 combat 模块
         LuaTable combat = new LuaTable();
         ne.set("combat", combat);
         // 创建 api 子表（用于存放函数）
-        LuaTable  combatApi = new LuaTable();
+        LuaTable combatApi = new LuaTable();
         combat.set("api", combatApi);
 
         // 攻击（自动使用当前客户端连接）
@@ -234,8 +244,6 @@ public class LuaEnvHolder extends ComponentBase {
         });
 
 
-
-
     }
 
     private void bindLogFunction() {
@@ -279,15 +287,6 @@ public class LuaEnvHolder extends ComponentBase {
 
         // 将log表注册到全局环境
         luaEnv.set("log", logTable);
-    }
-
-    private static String buildLuaLogString(Varargs args) {
-        StringBuilder sb = new StringBuilder();
-        for (int i = 1; i <= args.narg(); i++) {
-            sb.append(args.arg(i).toString());
-            if (i < args.narg()) sb.append(" ");
-        }
-        return sb.toString();
     }
 
     /**

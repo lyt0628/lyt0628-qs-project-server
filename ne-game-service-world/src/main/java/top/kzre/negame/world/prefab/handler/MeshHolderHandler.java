@@ -7,7 +7,9 @@ import top.kzre.negame.world.prefab.model.BehaviourType;
 
 public class MeshHolderHandler implements ComponentHandler {
     @Override
-    public BehaviourType handledType() { return BehaviourType.MESH_HOLDER; }
+    public BehaviourType handledType() {
+        return BehaviourType.MESH_HOLDER;
+    }
 
     @Override
     public void apply(GameObject go, BehaviourModel model) {

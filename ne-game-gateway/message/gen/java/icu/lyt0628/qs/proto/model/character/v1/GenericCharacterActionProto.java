@@ -7,51 +7,56 @@ package icu.lyt0628.qs.proto.model.character.v1;
 
 @com.google.protobuf.Generated
 public final class GenericCharacterActionProto extends com.google.protobuf.GeneratedFile {
-  private GenericCharacterActionProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GenericCharacterActionProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GenericCharacterActionProto");
+    }
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n1model/character/v1/generic_character_a" +
-      "ction.proto\022\030proto.model.character.v1*o\n" +
-      "\026GenericCharacterAction\022*\n&GENERIC_CHARA" +
-      "CTER_ACTION_UNSPECIFICAED\020\000\022)\n%GENERIC_C" +
-      "HARACTER_ACTION_LIGHT_ATTACK\020\001B\317\001\n\'icu.l" +
-      "yt0628.qs.proto.model.character.v1B\033Gene" +
-      "ricCharacterActionProtoP\001\242\002\003PMC\252\002\036QS.IO." +
-      "Proto.Model.Character.V1\312\002\030Proto\\Model\\C" +
-      "haracter\\V1\342\002$Proto\\Model\\Character\\V1\\G" +
-      "PBMetadata\352\002\033Proto::Model::Character::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-        });
-    descriptor.resolveAllFeaturesImmutable();
-  }
+    static {
+        java.lang.String[] descriptorData = {
+                "\n1model/character/v1/generic_character_a" +
+                        "ction.proto\022\030proto.model.character.v1*o\n" +
+                        "\026GenericCharacterAction\022*\n&GENERIC_CHARA" +
+                        "CTER_ACTION_UNSPECIFICAED\020\000\022)\n%GENERIC_C" +
+                        "HARACTER_ACTION_LIGHT_ATTACK\020\001B\317\001\n\'icu.l" +
+                        "yt0628.qs.proto.model.character.v1B\033Gene" +
+                        "ricCharacterActionProtoP\001\242\002\003PMC\252\002\036QS.IO." +
+                        "Proto.Model.Character.V1\312\002\030Proto\\Model\\C" +
+                        "haracter\\V1\342\002$Proto\\Model\\Character\\V1\\G" +
+                        "PBMetadata\352\002\033Proto::Model::Character::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                        });
+        descriptor.resolveAllFeaturesImmutable();
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    private GenericCharacterActionProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

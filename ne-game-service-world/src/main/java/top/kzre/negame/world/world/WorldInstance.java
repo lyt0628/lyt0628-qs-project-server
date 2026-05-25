@@ -10,13 +10,18 @@ import top.kzre.negame.worldgrpc.proto.WorldEvent;
 
 public interface WorldInstance {
     void startUpdateLoop();
+
     void destroy();
 
     // 玩家管理
     boolean isOwner(String playerId);
+
     void addPlayer(String playerId, StreamObserver<WorldEvent> observer);
+
     void removePlayer(String playerId);
+
     void addPendingPlayer(String playerId);
+
     void performInitialSpawn(String playerId);
 
     // 死亡通知

@@ -35,37 +35,37 @@ public abstract class AbstractStoryPoint implements StoryPoint {
     public Mono<Void> entry(StoryPointContext context) {
         // 刷新实体spawn 不能放这里，那是基于记录的更新，这里完全没有操作
 
-        return Mono.defer(()->{
+        return Mono.defer(() -> {
             Entity client = context.getClient();
             EntityManager entityManager = client.requireComponent(EntityManager.class);
 
-           // 规范实体位置
-           initTransform.forEach((entityId, transform)->{
-               var go = entityManager.getEntityx(entityId);
-               Transform trans = go.getTransform();
-               trans.setPosition(ModelUtils.convert(transform.getPos()));
-               trans.setRotation(ModelUtils.convert(transform.getRot()));
-           }); // 立即同步
+            // 规范实体位置
+            initTransform.forEach((entityId, transform) -> {
+                var go = entityManager.getEntityx(entityId);
+                Transform trans = go.getTransform();
+                trans.setPosition(ModelUtils.convert(transform.getPos()));
+                trans.setRotation(ModelUtils.convert(transform.getRot()));
+            }); // 立即同步
             // 更新故事控制实体
-           return Mono.empty();
-       });
+            return Mono.empty();
+        });
     }
 
     @Override
     public Mono<Void> exit(StoryPointContext context) {
 
-        return Mono.fromRunnable(()->{
+        return Mono.fromRunnable(() -> {
             Entity client = context.getClient();
             EntityManager entityManager = client.requireComponent(EntityManager.class);
 
             // 规范实体位置
-            finalTransform.forEach((entityId, transform)->{
+            finalTransform.forEach((entityId, transform) -> {
                 var go = entityManager.getEntityx(entityId);
                 Transform trans = go.getTransform();
                 trans.setPosition(ModelUtils.convert(transform.getPos()));
                 trans.setRotation(ModelUtils.convert(transform.getRot()));
                 // 这个设置是具体有限的，没必要封装，utilize 就好
-                if(go.containsComponent(KinematicCharacterController.class)){
+                if (go.containsComponent(KinematicCharacterController.class)) {
                     KinematicCharacterController characterController = go.requireComponent(KinematicCharacterController.class);
                     characterController.setCurrentPosition(trans.getPosition());
                 }

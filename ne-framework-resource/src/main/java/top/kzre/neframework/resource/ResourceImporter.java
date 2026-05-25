@@ -17,18 +17,11 @@ public abstract class ResourceImporter {
     /**
      * 注册资源导入器
      */
-    public static void register(ResourceImporter importer){
+    public static void register(ResourceImporter importer) {
         importers.add(importer);
     }
 
-    protected abstract  <T> Mono<T> loadResource(String ext, InputStream inputStream, String typeName);
-
-    /**
-     * 这个导入器支持的拓展名
-     */
-    public abstract String[] getExtends();
-
-    public static <T> Mono<T> importResource(String ext, InputStream inputStream, String typeName){
+    public static <T> Mono<T> importResource(String ext, InputStream inputStream, String typeName) {
 
         return Flux.fromIterable(importers)
                 .filter(i -> Arrays.asList(i.getExtends()).contains(ext))
@@ -36,4 +29,11 @@ public abstract class ResourceImporter {
                 .next() // 获取第一个资源
                 .switchIfEmpty(Mono.error(new Exception("Failed to import resource.")));
     }
+
+    protected abstract <T> Mono<T> loadResource(String ext, InputStream inputStream, String typeName);
+
+    /**
+     * 这个导入器支持的拓展名
+     */
+    public abstract String[] getExtends();
 }

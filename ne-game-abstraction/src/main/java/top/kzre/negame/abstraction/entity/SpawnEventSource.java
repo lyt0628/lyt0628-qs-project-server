@@ -10,5 +10,6 @@ import top.kzre.negame.abstraction.entity.event.SpawnEvent;
  */
 public interface SpawnEventSource {
     Flux<ContextEvent<SpawnEvent>> spawnEvents();
+
     Flux<ContextEvent<DespawnEvent>> despawnEvents();
 }

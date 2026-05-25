@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
 @Service
-public class StoryPointServiceImpl implements StoryPointService{
+public class StoryPointServiceImpl implements StoryPointService {
     private final StoryPointRepo storyPointRepo;
 
     public StoryPointServiceImpl(StoryPointRepo storyPointRepo) {

@@ -1,12 +1,11 @@
-
 package proto.msg.v1;
 
 import "model/v1/util.proto";
 
 // 因为是根据id获取子级数据，所以本身的id早就被知道了，无需返回
 message CS_ActResp {
-  repeated ChapterGraph chapter_graphs = 2;
-  repeated string chapters = 3;
+    repeated ChapterGraph chapter_graphs = 2;
+    repeated string chapters = 3;
     optional bool is_end = 4;
 }
 

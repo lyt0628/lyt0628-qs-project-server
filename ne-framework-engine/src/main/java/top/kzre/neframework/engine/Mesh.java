@@ -1,4 +1,5 @@
 package top.kzre.neframework.engine;
+
 import icu.lyt0628.physics.api.math.Vector3;
 
 import java.util.ArrayList;
@@ -23,23 +24,24 @@ public class Mesh {
     /**
      * 通过参数传入集合的形式，可以明确表明不会产生副作用.
      */
-    public void getVertices(List<Vector3> vertices){
+    public void getVertices(List<Vector3> vertices) {
         vertices.addAll(this.vertices);
     }
+
     /**
      * 这种设置方式不会留下副作用
      */
-    public void setVertices(List<Vector3> vertices){
+    public void setVertices(List<Vector3> vertices) {
         this.vertices.clear();
         this.vertices.addAll(vertices);
     }
 
 
-    public void getIndices(List<Integer> indices){
+    public void getIndices(List<Integer> indices) {
         indices.addAll(this.indices);
     }
 
-    public void setIndices(List<Integer> indices){
+    public void setIndices(List<Integer> indices) {
         this.indices.clear();
         this.indices.addAll(indices);
     }

@@ -11,7 +11,7 @@ import org.springframework.data.mongodb.core.mapping.Document;
  * 这个是专门为 Player 持久化设计的实体类， domain 不应该直接接触到它
  * Character 维持了它的位置后，玩家还训词维持位置吗.
  * 需要，说不定我们什么时候需要支持多角色呢
- *
+ * <p>
  * 玩家状态对常用的全局状态做一个缓存记录
  */
 @Document

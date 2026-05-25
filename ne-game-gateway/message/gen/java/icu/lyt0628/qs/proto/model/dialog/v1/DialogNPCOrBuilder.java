@@ -7,60 +7,72 @@ package icu.lyt0628.qs.proto.model.dialog.v1;
 
 @com.google.protobuf.Generated
 public interface DialogNPCOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.model.dialog.v1.DialogNPC)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.model.dialog.v1.DialogNPC)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <pre>
-   * 返回的值类型需不需要做 id 呢
-   * </pre>
-   *
-   * <code>required string id = 1 [json_name = "id"];</code>
-   * @return Whether the id field is set.
-   */
-  boolean hasId();
-  /**
-   * <pre>
-   * 返回的值类型需不需要做 id 呢
-   * </pre>
-   *
-   * <code>required string id = 1 [json_name = "id"];</code>
-   * @return The id.
-   */
-  java.lang.String getId();
-  /**
-   * <pre>
-   * 返回的值类型需不需要做 id 呢
-   * </pre>
-   *
-   * <code>required string id = 1 [json_name = "id"];</code>
-   * @return The bytes for id.
-   */
-  com.google.protobuf.ByteString
-      getIdBytes();
+    /**
+     * <pre>
+     * 返回的值类型需不需要做 id 呢
+     * </pre>
+     *
+     * <code>required string id = 1 [json_name = "id"];</code>
+     *
+     * @return Whether the id field is set.
+     */
+    boolean hasId();
 
-  /**
-   * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-   * @return A list containing the displayName.
-   */
-  java.util.List<java.lang.String>
-      getDisplayNameList();
-  /**
-   * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-   * @return The count of displayName.
-   */
-  int getDisplayNameCount();
-  /**
-   * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-   * @param index The index of the element to return.
-   * @return The displayName at the given index.
-   */
-  java.lang.String getDisplayName(int index);
-  /**
-   * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
-   * @param index The index of the value to return.
-   * @return The bytes of the displayName at the given index.
-   */
-  com.google.protobuf.ByteString
-      getDisplayNameBytes(int index);
+    /**
+     * <pre>
+     * 返回的值类型需不需要做 id 呢
+     * </pre>
+     *
+     * <code>required string id = 1 [json_name = "id"];</code>
+     *
+     * @return The id.
+     */
+    java.lang.String getId();
+
+    /**
+     * <pre>
+     * 返回的值类型需不需要做 id 呢
+     * </pre>
+     *
+     * <code>required string id = 1 [json_name = "id"];</code>
+     *
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+    getIdBytes();
+
+    /**
+     * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+     *
+     * @return A list containing the displayName.
+     */
+    java.util.List<java.lang.String>
+    getDisplayNameList();
+
+    /**
+     * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+     *
+     * @return The count of displayName.
+     */
+    int getDisplayNameCount();
+
+    /**
+     * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+     *
+     * @param index The index of the element to return.
+     * @return The displayName at the given index.
+     */
+    java.lang.String getDisplayName(int index);
+
+    /**
+     * <code>repeated string display_name = 2 [json_name = "displayName"];</code>
+     *
+     * @param index The index of the value to return.
+     * @return The bytes of the displayName at the given index.
+     */
+    com.google.protobuf.ByteString
+    getDisplayNameBytes(int index);
 }

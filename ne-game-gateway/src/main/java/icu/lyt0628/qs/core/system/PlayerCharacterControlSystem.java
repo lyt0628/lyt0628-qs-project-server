@@ -9,5 +9,6 @@ import top.kzre.neframework.core.Entity;
  */
 public interface PlayerCharacterControlSystem {
     Mono<Void> setMoveDirection(Entity client, String entityId, Vector2Interface moveDir, boolean run);
+
     Mono<Void> dodge(Entity client, String entityId, Vector2Interface direction);
 }

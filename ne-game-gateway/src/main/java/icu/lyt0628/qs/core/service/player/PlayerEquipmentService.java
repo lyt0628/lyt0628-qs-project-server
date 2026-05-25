@@ -11,9 +11,10 @@ public interface PlayerEquipmentService {
     Mono<PlayerEquipment> getPlayerEquipment(String playerId);
 
 
-
     Mono<Void> equipWeapon(Entity client, int slot, String weaponId);
+
     Mono<Void> switchWeapon(Entity client);
+
     /**
      * 玩家卸装武器
      */

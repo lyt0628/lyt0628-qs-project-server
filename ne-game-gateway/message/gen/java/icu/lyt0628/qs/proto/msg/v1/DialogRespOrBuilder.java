@@ -7,21 +7,25 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public interface DialogRespOrBuilder extends
-    // @@protoc_insertion_point(interface_extends:proto.msg.v1.DialogResp)
-    com.google.protobuf.MessageOrBuilder {
+        // @@protoc_insertion_point(interface_extends:proto.msg.v1.DialogResp)
+        com.google.protobuf.MessageOrBuilder {
 
-  /**
-   * <code>optional .proto.model.dialog.v1.Dialog dialog = 1 [json_name = "dialog"];</code>
-   * @return Whether the dialog field is set.
-   */
-  boolean hasDialog();
-  /**
-   * <code>optional .proto.model.dialog.v1.Dialog dialog = 1 [json_name = "dialog"];</code>
-   * @return The dialog.
-   */
-  icu.lyt0628.qs.proto.model.dialog.v1.Dialog getDialog();
-  /**
-   * <code>optional .proto.model.dialog.v1.Dialog dialog = 1 [json_name = "dialog"];</code>
-   */
-  icu.lyt0628.qs.proto.model.dialog.v1.DialogOrBuilder getDialogOrBuilder();
+    /**
+     * <code>optional .proto.model.dialog.v1.Dialog dialog = 1 [json_name = "dialog"];</code>
+     *
+     * @return Whether the dialog field is set.
+     */
+    boolean hasDialog();
+
+    /**
+     * <code>optional .proto.model.dialog.v1.Dialog dialog = 1 [json_name = "dialog"];</code>
+     *
+     * @return The dialog.
+     */
+    icu.lyt0628.qs.proto.model.dialog.v1.Dialog getDialog();
+
+    /**
+     * <code>optional .proto.model.dialog.v1.Dialog dialog = 1 [json_name = "dialog"];</code>
+     */
+    icu.lyt0628.qs.proto.model.dialog.v1.DialogOrBuilder getDialogOrBuilder();
 }

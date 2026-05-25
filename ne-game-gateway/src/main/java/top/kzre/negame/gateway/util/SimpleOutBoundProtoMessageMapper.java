@@ -3,8 +3,7 @@ package top.kzre.negame.gateway.util;
 import com.google.protobuf.AbstractMessageLite;
 import top.kzre.neframework.envelope.IMessageMapper;
 
-public class SimpleOutBoundProtoMessageMapper implements IMessageMapper<AbstractMessageLite, Void>
-{
+public class SimpleOutBoundProtoMessageMapper implements IMessageMapper<AbstractMessageLite, Void> {
 
     @Override
     public byte[] serializeOutMessage(AbstractMessageLite message) {
@@ -13,6 +12,6 @@ public class SimpleOutBoundProtoMessageMapper implements IMessageMapper<Abstract
 
     @Override
     public Void deserializeInMessage(byte[] body) {
-       throw new RuntimeException();
+        throw new RuntimeException();
     }
 }

@@ -15,8 +15,9 @@ import lombok.extern.slf4j.Slf4j;
  */
 @Slf4j
 public class SimpleModuleWeapon extends WeaponBase {
-    private static final String EXTENDED_STATE_HIT_TARGETS= "targets";
+    private static final String EXTENDED_STATE_HIT_TARGETS = "targets";
     private final BehaviourModuleSpec module;
+
     // 行为模组内部的容器，用于解藕 Domain 和 逻辑
     public SimpleModuleWeapon(String id, WeaponModel model, BehaviourModuleSpec module) {
         super(id, model);
@@ -30,14 +31,13 @@ public class SimpleModuleWeapon extends WeaponBase {
         // TODO 提供强制装备武器的接口，无需检查
         module.action1();
         Boolean isOk = (Boolean) module.getExtendedState().get("ok");
-        if(isOk){
+        if (isOk) {
             return true;
-        }else {
+        } else {
             log.info("equip weapon failed. entityId={}", getId());
         }
         return false;
     }
-
 
 
     @Override
@@ -48,18 +48,17 @@ public class SimpleModuleWeapon extends WeaponBase {
     /**
      * 代价扣除什么的应当是脚本的行动,因为太细节了.
      * 另外的方案是外部的处理器来解决.
-
      */
     @Override
     public void lightAttack(WeaponSkillContext context) {
         // 需要把 Context 传递进去
-        if(context.getStage() == UseWeaponSkillStage.COMMIT){
+        if (context.getStage() == UseWeaponSkillStage.COMMIT) {
             // 向行为模组提交伤害检测结果，TODO，用服务器检测替代
             module.getExtendedState().put(EXTENDED_STATE_HIT_TARGETS,
                     context.getTargets().stream().map(GameEntity::getEntityId).toList());
 
             module.action6();
-        }else {
+        } else {
             module.action3();
 
         }
@@ -71,17 +70,19 @@ public class SimpleModuleWeapon extends WeaponBase {
     /**
      * 对受击单位造成攻击力的 n% 的伤害.
      * 这种描述的攻击方式
+     *
      * @param percent 攻击比例
      */
-    public void attackPercent(float percent){
+    public void attackPercent(float percent) {
 
     }
 
     /**
      * 固定伤害攻击.
+     *
      * @param damage 伤害值
      */
-    public void attackFix(float damage){
+    public void attackFix(float damage) {
 
     }
 }

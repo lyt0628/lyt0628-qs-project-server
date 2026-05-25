@@ -14,7 +14,7 @@ public class WeaponInstance implements Weapon {
     @Override
     public void lightAttack() {
         WeaponStrategy strategy = weaponClass.getStrategy();
-        if(strategy == null){
+        if (strategy == null) {
             log.error("weapon strategy is null.");
             return;
         }

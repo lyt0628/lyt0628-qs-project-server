@@ -6,11 +6,12 @@ import reactor.core.publisher.Mono;
 import top.kzre.neframework.engine.GameObject;
 
 public interface GenericCharacterService {
-    
+
     Mono<GenericCharacter> getGenericCharacterByEntityRid(String entityId);
 
     /**
      * 判断对象是否是 genericCharacter
+     *
      * @param go
      * @return
      */
@@ -18,6 +19,7 @@ public interface GenericCharacterService {
 
     /**
      * 获取角色装备的武器
+     *
      * @param go
      * @return
      */

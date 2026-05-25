@@ -8,12 +8,13 @@ import lombok.EqualsAndHashCode;
  */
 @EqualsAndHashCode(callSuper = true)
 @Data
-public class Terrain extends BehaviourModel{
+public class Terrain extends BehaviourModel {
     private String heightMap;
     private float terrainWidth;
     private float terrainLength;
     private float terrainHeight;
     private int meshResolution;
+
     @Override
     public BehaviourType getType() {
         return BehaviourType.TERRAIN;

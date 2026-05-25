@@ -2,7 +2,6 @@ package icu.lyt0628.qs.core.domain.agent;
 
 import icu.lyt0628.physics.api.math.Vector2;
 import icu.lyt0628.physics.api.math.Vector3;
-import icu.lyt0628.physics.api.math.Vector3;
 import icu.lyt0628.qs.core.domain.GameEntity;
 import icu.lyt0628.qs.core.domain.agent.actions.GenericCharacterMoveAction;
 import icu.lyt0628.qs.core.domain.character.generic.GenericCharacter;
@@ -33,27 +32,28 @@ public abstract class GenericAgentControllerModule extends ObjectBehaviourBase {
         this.weaponFactoryFacade = weaponFactoryFacade;
         this.playerData = playerData;
     }
+
     public abstract CompletableFuture<Void> initialize();
 
 
-    private HashMap<String, Weapon> getWeaponMap(){
-        if(weaponMap == null){
+    private HashMap<String, Weapon> getWeaponMap() {
+        if (weaponMap == null) {
             weaponMap = new HashMap<>();
         }
         return weaponMap;
     }
 
-    public GenericAgent getAgent(){
-        if(agent == null){
+    public GenericAgent getAgent() {
+        if (agent == null) {
             GameObject go = getGameObject();
             agent = go.requireComponent(GenericAgentBehaviour.class);
         }
         return agent;
     }
 
-    public void addGenericCharacterMoveAction(float x, float z){
+    public void addGenericCharacterMoveAction(float x, float z) {
         GameObject go = getGameObject();
-        if(!go.containsComponent(GenericAgentBehaviour.class)){
+        if (!go.containsComponent(GenericAgentBehaviour.class)) {
             return;
         }
         GenericCharacter controller = go.requireComponent(GenericCharacter.class);
@@ -66,7 +66,7 @@ public abstract class GenericAgentControllerModule extends ObjectBehaviourBase {
     /**
      * 我们约定，命名为 direction 的时候表示没有 归一化， 命名为 dir 的时候有归一化
      */
-    public Vector3 direction2Player(){
+    public Vector3 direction2Player() {
 
 //        GameObject playerCharacter = playerData.getCharacter();
 //        if(playerCharacter == null){
@@ -82,36 +82,36 @@ public abstract class GenericAgentControllerModule extends ObjectBehaviourBase {
         return Vector3.zero;
     }
 
-    public void genericCharacterLightAttack(){
+    public void genericCharacterLightAttack() {
         GameObject go = getGameObject();
-        if(go.containsComponent(GenericCharacter.class)){
+        if (go.containsComponent(GenericCharacter.class)) {
             GenericCharacter controller = go.requireComponent(GenericCharacter.class);
 
 //            controller.lightAttack();
         }
     }
 
-    public CompletableFuture<Void> createWeapon(String weaponId){
+    public CompletableFuture<Void> createWeapon(String weaponId) {
         HashMap<String, Weapon> weapons = getWeaponMap();
-        if(weapons.containsKey(weaponId)){
+        if (weapons.containsKey(weaponId)) {
             return CompletableFuture.completedFuture(null);
         }
         GameObject go = getGameObject();
         return weaponFactoryFacade.getWeaponInstance(weaponId, go).toFuture()
-                .thenAccept((weapon)->{
+                .thenAccept((weapon) -> {
                     weapons.put(weaponId, weapon);
                 });
     }
 
-    public void equipWeapon(String weaponId){
-        if(!weaponMap.containsKey(weaponId)){
+    public void equipWeapon(String weaponId) {
+        if (!weaponMap.containsKey(weaponId)) {
             GameObject go = getGameObject();
             GameEntity entity = go.requireComponent(GameEntity.class);
             log.warn("Try to equip unknown weapon. entityId={}, weaponId={}.", entity.getEntityId(), weaponId);
             return;
         }
         GameObject go = getGameObject();
-        if(go.containsComponent(GenericCharacter.class)){
+        if (go.containsComponent(GenericCharacter.class)) {
             GenericCharacter genericCharacter = go.requireComponent(GenericCharacter.class);
 
             Weapon weapon = weaponMap.get(weaponId);
@@ -123,10 +123,10 @@ public abstract class GenericAgentControllerModule extends ObjectBehaviourBase {
     @Override
     public void onDestroy() {
         // 释放所有武器
-        if(weaponMap == null || weaponMap.isEmpty()){
+        if (weaponMap == null || weaponMap.isEmpty()) {
             return;
         }
-        weaponMap.forEach((k, v)->{
+        weaponMap.forEach((k, v) -> {
             v.dispose();
         });
     }

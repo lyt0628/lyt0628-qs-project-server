@@ -7,7 +7,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Getter
-public class CapsuleModelImpl implements CapsuleModel{
+public class CapsuleModelImpl implements CapsuleModel {
     private float radius;
     private float height;
 

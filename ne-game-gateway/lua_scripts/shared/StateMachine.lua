@@ -6,12 +6,12 @@ StateMachine.__index = StateMachine
 
 function StateMachine:new()
     local sm = {
-        _states = {},           -- 状态名 -> { enter, update, exit }
-        _transitions = {},      -- 源状态 -> { 事件名 -> { target, guard, onBefore, onAfter } }
-        _current = nil,         -- 当前状态名
-        _context = nil,         -- 上下文对象
-        _isActive = false,      -- 状态机是否已启动
-        _initialState = nil,    -- 记录初始状态，用于 reset
+        _states = {}, -- 状态名 -> { enter, update, exit }
+        _transitions = {}, -- 源状态 -> { 事件名 -> { target, guard, onBefore, onAfter } }
+        _current = nil, -- 当前状态名
+        _context = nil, -- 上下文对象
+        _isActive = false, -- 状态机是否已启动
+        _initialState = nil, -- 记录初始状态，用于 reset
     }
     setmetatable(sm, self)
     return sm

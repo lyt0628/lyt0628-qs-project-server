@@ -10,7 +10,7 @@ import top.kzre.negame.gateway.util.ClientEntityUtils;
 import java.util.Map;
 
 @Service
-public class PlayerEventStateQueryServiceImpl implements PlayerEventStateQueryService{
+public class PlayerEventStateQueryServiceImpl implements PlayerEventStateQueryService {
     @Override
     public Mono<PlayerEventState> findEventState(Entity client, String eventId) {
         StoryRuntime storyRuntime = ClientEntityUtils.getStoryRuntime(client);

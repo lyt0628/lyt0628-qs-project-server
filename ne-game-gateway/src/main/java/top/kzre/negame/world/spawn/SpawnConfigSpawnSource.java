@@ -69,7 +69,7 @@ public class SpawnConfigSpawnSource implements SpawnSource {
                 .collect(Collectors.toList());
 
         return spawnTasks.collectList()
-                .map(tasks -> (SpawnResult)new SpawnResult(tasks, despawns))
+                .map(tasks -> (SpawnResult) new SpawnResult(tasks, despawns))
                 .switchIfEmpty(Mono.just(new SpawnResult(List.of(), despawns)));
     }
 

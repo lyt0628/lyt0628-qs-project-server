@@ -33,12 +33,12 @@ public class EnvelopeServerAutoConfiguration {
      * 显式注册处理器后置处理器，确保它被 Spring 容器管理。
      */
     @Bean
-    public static  EnvelopeHandlerPostProcessor envelopeHandlerPostProcessor() {
+    public static EnvelopeHandlerPostProcessor envelopeHandlerPostProcessor() {
         return new EnvelopeHandlerPostProcessor();
     }
 
     @Bean
-    public static RequestMessageBeanPostProcessor requestMessageBeanPostProcessor(){
+    public static RequestMessageBeanPostProcessor requestMessageBeanPostProcessor() {
         return new RequestMessageBeanPostProcessor();
     }
 
@@ -60,7 +60,7 @@ public class EnvelopeServerAutoConfiguration {
     }
 
     @Bean
-    public DefaultRequestRegistry requestRegistry(){
+    public DefaultRequestRegistry requestRegistry() {
         return new DefaultRequestRegistry();
     }
 
@@ -69,17 +69,18 @@ public class EnvelopeServerAutoConfiguration {
      */
     @Bean(initMethod = "start", destroyMethod = "stop")
     public EnvelopeNettyServer envelopeNettyServer(ApplicationContext context) {
-        return new EnvelopeNettyServer(properties,context );
+        return new EnvelopeNettyServer(properties, context);
     }
 
     // 内部类，封装 Netty 生命周期
     public static class EnvelopeNettyServer {
         private final EnvelopeServerProperties props;
-//        private final ServerDispatchHandler dispatchHandler;
+        private final ApplicationContext context;
+        //        private final ServerDispatchHandler dispatchHandler;
         private EventLoopGroup bossGroup;
         private EventLoopGroup workerGroup;
         private ChannelFuture channelFuture;
-        private final ApplicationContext context;
+
         public EnvelopeNettyServer(EnvelopeServerProperties props, ApplicationContext context) {
             this.props = props;
 //            this.dispatchHandler = dispatchHandler;

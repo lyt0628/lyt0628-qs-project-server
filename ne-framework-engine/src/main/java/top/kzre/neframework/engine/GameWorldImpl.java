@@ -1,4 +1,3 @@
-
 package top.kzre.neframework.engine;
 
 import icu.lyt0628.physics.api.PhysicWorld;
@@ -20,19 +19,17 @@ import java.util.concurrent.atomic.AtomicLong;
 @Slf4j
 @Getter
 public final class GameWorldImpl implements GameWorld {
-    @Getter @Setter
-    private String worldId;
-
     private final PhysicWorld world;
-
     private final float gravity;
     private final List<GameObject> gameObjects;
     private final Map<AttributeKey<?>, Attribute<?>> attributes = new ConcurrentHashMap<>();
-
     private final AtomicLong time = new AtomicLong(0);
     private final AtomicLong lastTime = new AtomicLong(0);
-
     private final CompositeGameWorldListener listener = new CompositeGameWorldListener();
+    @Getter
+    @Setter
+    private String worldId;
+
     public GameWorldImpl(PhysicWorld world, float gravity) {
         this.world = world;
 
@@ -42,6 +39,7 @@ public final class GameWorldImpl implements GameWorld {
         world.setGravity(new Vector3(0, gravity, 0));
 
     }
+
     /**
      * 更新时间步，毫秒，
      * 一般是 16 ms, 即 60fps
@@ -74,18 +72,26 @@ public final class GameWorldImpl implements GameWorld {
     @Override
     public void destroyAllGameObjects() {
         for (GameObject gameObject : gameObjects) {
-            if(gameObject != null){
+            if (gameObject != null) {
                 gameObject.destroy();
             }
         }
     }
 
     @Override
-    public float getTime() { return time.get() / 1000f; }
+    public float getTime() {
+        return time.get() / 1000f;
+    }
+
     @Override
-    public long getTimeMillis() { return time.get(); }
+    public long getTimeMillis() {
+        return time.get();
+    }
+
     @Override
-    public float getDeltaTime() { return (time.get() - lastTime.get()) / 1000f; }
+    public float getDeltaTime() {
+        return (time.get() - lastTime.get()) / 1000f;
+    }
 
     @Override
     public void addListener(GameWorldListener listener) {
@@ -110,6 +116,7 @@ public final class GameWorldImpl implements GameWorld {
         }
         return attr;
     }
+
     @Override
     public <T> boolean hasAttr(AttributeKey<T> key) {
         return attributes.containsKey(key);

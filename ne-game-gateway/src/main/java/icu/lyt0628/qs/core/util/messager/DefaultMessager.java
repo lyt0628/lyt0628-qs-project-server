@@ -9,15 +9,15 @@ import java.util.HashMap;
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 
-public class DefaultMessager implements Messager{
+public class DefaultMessager implements Messager {
     private final HashMap<String, CompositeMessageListener> listenerMap = new HashMap<>();
 
     @Override
     public void addListener(String topic, MessageListener listener) {
         CompositeMessageListener l;
-        if(listenerMap.containsKey(topic)){
+        if (listenerMap.containsKey(topic)) {
             l = listenerMap.get(topic);
-        }else {
+        } else {
             l = new CompositeMessageListener();
             listenerMap.put(topic, l);
         }
@@ -26,7 +26,7 @@ public class DefaultMessager implements Messager{
 
     @Override
     public void removeListener(String topic, MessageListener listener) {
-        if(listenerMap.containsKey(topic)){
+        if (listenerMap.containsKey(topic)) {
             CompositeMessageListener l = listenerMap.get(topic);
             l.unregister(listener);
         }
@@ -82,15 +82,14 @@ public class DefaultMessager implements Messager{
     }
 
     @Override
-    public <T, R, U, V> Disposable addListener(String topic, QuadConsumer<T, R,U,V> action) {
+    public <T, R, U, V> Disposable addListener(String topic, QuadConsumer<T, R, U, V> action) {
         var listener = new FourArgsMessageListener<>(action);
         addListener(topic, listener);
         return new DisposableListener(this, topic, listener);
     }
 
     @RequiredArgsConstructor
-    private static class DisposableListener implements Disposable
-    {
+    private static class DisposableListener implements Disposable {
         private final Messager messager;
         private final String topic;
         private final MessageListener listener;

@@ -10,134 +10,140 @@ package icu.lyt0628.qs.proto;
  */
 @com.google.protobuf.Generated
 public enum RespType
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <code>RESP_TYPE_UNSPECIFIED = 0;</code>
-   */
-  RESP_TYPE_UNSPECIFIED(0),
-  /**
-   * <code>RESP_TYPE_REQ = 1;</code>
-   */
-  RESP_TYPE_REQ(1),
-  /**
-   * <code>RESP_TYPE_RESP = 2;</code>
-   */
-  RESP_TYPE_RESP(2),
-  /**
-   * <code>RESP_TYPE_STREAM = 3;</code>
-   */
-  RESP_TYPE_STREAM(3),
-  UNRECOGNIZED(-1),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>RESP_TYPE_UNSPECIFIED = 0;</code>
+     */
+    RESP_TYPE_UNSPECIFIED(0),
+    /**
+     * <code>RESP_TYPE_REQ = 1;</code>
+     */
+    RESP_TYPE_REQ(1),
+    /**
+     * <code>RESP_TYPE_RESP = 2;</code>
+     */
+    RESP_TYPE_RESP(2),
+    /**
+     * <code>RESP_TYPE_STREAM = 3;</code>
+     */
+    RESP_TYPE_STREAM(3),
+    UNRECOGNIZED(-1),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "RespType");
-  }
-  /**
-   * <code>RESP_TYPE_UNSPECIFIED = 0;</code>
-   */
-  public static final int RESP_TYPE_UNSPECIFIED_VALUE = 0;
-  /**
-   * <code>RESP_TYPE_REQ = 1;</code>
-   */
-  public static final int RESP_TYPE_REQ_VALUE = 1;
-  /**
-   * <code>RESP_TYPE_RESP = 2;</code>
-   */
-  public static final int RESP_TYPE_RESP_VALUE = 2;
-  /**
-   * <code>RESP_TYPE_STREAM = 3;</code>
-   */
-  public static final int RESP_TYPE_STREAM_VALUE = 3;
+    /**
+     * <code>RESP_TYPE_UNSPECIFIED = 0;</code>
+     */
+    public static final int RESP_TYPE_UNSPECIFIED_VALUE = 0;
+    /**
+     * <code>RESP_TYPE_REQ = 1;</code>
+     */
+    public static final int RESP_TYPE_REQ_VALUE = 1;
+    /**
+     * <code>RESP_TYPE_RESP = 2;</code>
+     */
+    public static final int RESP_TYPE_RESP_VALUE = 2;
+    /**
+     * <code>RESP_TYPE_STREAM = 3;</code>
+     */
+    public static final int RESP_TYPE_STREAM_VALUE = 3;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            RespType> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<RespType>() {
+                public RespType findValueByNumber(int number) {
+                    return RespType.forNumber(number);
+                }
+            };
+    private static final RespType[] VALUES = values();
 
-
-  public final int getNumber() {
-    if (this == UNRECOGNIZED) {
-      throw new java.lang.IllegalArgumentException(
-          "Can't get the number of an unknown enum value.");
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "RespType");
     }
-    return value;
-  }
 
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static RespType valueOf(int value) {
-    return forNumber(value);
-  }
+    private final int value;
 
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static RespType forNumber(int value) {
-    switch (value) {
-      case 0: return RESP_TYPE_UNSPECIFIED;
-      case 1: return RESP_TYPE_REQ;
-      case 2: return RESP_TYPE_RESP;
-      case 3: return RESP_TYPE_STREAM;
-      default: return null;
+    private RespType(int value) {
+        this.value = value;
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<RespType>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      RespType> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<RespType>() {
-          public RespType findValueByNumber(int number) {
-            return RespType.forNumber(number);
-          }
-        };
-
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    if (this == UNRECOGNIZED) {
-      throw new java.lang.IllegalStateException(
-          "Can't get the descriptor of an unrecognized enum value.");
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static RespType valueOf(int value) {
+        return forNumber(value);
     }
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.GameRespProto.getDescriptor().getEnumType(0);
-  }
 
-  private static final RespType[] VALUES = values();
-
-  public static RespType valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static RespType forNumber(int value) {
+        switch (value) {
+            case 0:
+                return RESP_TYPE_UNSPECIFIED;
+            case 1:
+                return RESP_TYPE_REQ;
+            case 2:
+                return RESP_TYPE_RESP;
+            case 3:
+                return RESP_TYPE_STREAM;
+            default:
+                return null;
+        }
     }
-    if (desc.getIndex() == -1) {
-      return UNRECOGNIZED;
+
+    public static com.google.protobuf.Internal.EnumLiteMap<RespType>
+    internalGetValueMap() {
+        return internalValueMap;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.GameRespProto.getDescriptor().getEnumType(0);
+    }
 
-  private RespType(int value) {
-    this.value = value;
-  }
+    public static RespType valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        if (desc.getIndex() == -1) {
+            return UNRECOGNIZED;
+        }
+        return VALUES[desc.getIndex()];
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.RespType)
+    public final int getNumber() {
+        if (this == UNRECOGNIZED) {
+            throw new java.lang.IllegalArgumentException(
+                    "Can't get the number of an unknown enum value.");
+        }
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        if (this == UNRECOGNIZED) {
+            throw new java.lang.IllegalStateException(
+                    "Can't get the descriptor of an unrecognized enum value.");
+        }
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.RespType)
 }
 

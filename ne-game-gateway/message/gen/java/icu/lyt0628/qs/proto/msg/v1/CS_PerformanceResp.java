@@ -9,741 +9,784 @@ package icu.lyt0628.qs.proto.msg.v1;
  * <pre>
  * 根据约定，可能是一根或多个的表演树
  * </pre>
- *
+ * <p>
  * Protobuf type {@code proto.msg.v1.CS_PerformanceResp}
  */
 @com.google.protobuf.Generated
 public final class CS_PerformanceResp extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_PerformanceResp)
-    CS_PerformanceRespOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CS_PerformanceResp");
-  }
-  // Use CS_PerformanceResp.newBuilder() to construct.
-  private CS_PerformanceResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private CS_PerformanceResp() {
-    performances_ = java.util.Collections.emptyList();
-  }
-
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.class, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder.class);
-  }
-
-  public static final int PERFORMANCES_FIELD_NUMBER = 1;
-  @SuppressWarnings("serial")
-  private java.util.List<icu.lyt0628.qs.proto.model.v1.Performance> performances_;
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<icu.lyt0628.qs.proto.model.v1.Performance> getPerformancesList() {
-    return performances_;
-  }
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  @java.lang.Override
-  public java.util.List<? extends icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder> 
-      getPerformancesOrBuilderList() {
-    return performances_;
-  }
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  @java.lang.Override
-  public int getPerformancesCount() {
-    return performances_.size();
-  }
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.v1.Performance getPerformances(int index) {
-    return performances_.get(index);
-  }
-  /**
-   * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder getPerformancesOrBuilder(
-      int index) {
-    return performances_.get(index);
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    for (int i = 0; i < getPerformancesCount(); i++) {
-      if (!getPerformances(i).isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    for (int i = 0; i < performances_.size(); i++) {
-      output.writeMessage(1, performances_.get(i));
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-
-        {
-          final int count = performances_.size();
-          for (int i = 0; i < count; i++) {
-            size += com.google.protobuf.CodedOutputStream
-              .computeMessageSizeNoTag(performances_.get(i));
-          }
-          size += 1 * count;
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.msg.v1.CS_PerformanceResp)
+        CS_PerformanceRespOrBuilder {
+    public static final int PERFORMANCES_FIELD_NUMBER = 1;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_PerformanceResp)
+    private static final icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<CS_PerformanceResp>
+            PARSER = new com.google.protobuf.AbstractParser<CS_PerformanceResp>() {
+        @java.lang.Override
+        public CS_PerformanceResp parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
         }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
+    };
 
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CS_PerformanceResp");
     }
-    if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp)) {
-      return super.equals(obj);
+
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp();
     }
-    icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp other = (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) obj;
 
-    if (!getPerformancesList()
-        .equals(other.getPerformancesList())) return false;
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
+    @SuppressWarnings("serial")
+    private java.util.List<icu.lyt0628.qs.proto.model.v1.Performance> performances_;
+    private byte memoizedIsInitialized = -1;
+    // Use CS_PerformanceResp.newBuilder() to construct.
+    private CS_PerformanceResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
     }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (getPerformancesCount() > 0) {
-      hash = (37 * hash) + PERFORMANCES_FIELD_NUMBER;
-      hash = (53 * hash) + getPerformancesList().hashCode();
+
+    private CS_PerformanceResp() {
+        performances_ = java.util.Collections.emptyList();
     }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
 
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * <pre>
-   * 根据约定，可能是一根或多个的表演树
-   * </pre>
-   *
-   * Protobuf type {@code proto.msg.v1.CS_PerformanceResp}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_PerformanceResp)
-      icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder {
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<CS_PerformanceResp> parser() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.class, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.class, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder.class);
     }
 
-    // Construct using icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.newBuilder()
-    private Builder() {
-
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-
-    }
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
     @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      if (performancesBuilder_ == null) {
-        performances_ = java.util.Collections.emptyList();
-      } else {
-        performances_ = null;
-        performancesBuilder_.clear();
-      }
-      bitField0_ = (bitField0_ & ~0x00000001);
-      return this;
+    public java.util.List<icu.lyt0628.qs.proto.model.v1.Performance> getPerformancesList() {
+        return performances_;
     }
 
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
     @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
+    public java.util.List<? extends icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder>
+    getPerformancesOrBuilderList() {
+        return performances_;
     }
 
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
+    public int getPerformancesCount() {
+        return performances_.size();
     }
 
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp build() {
-      icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
+    public icu.lyt0628.qs.proto.model.v1.Performance getPerformances(int index) {
+        return performances_.get(index);
     }
 
+    /**
+     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+     */
     @java.lang.Override
-    public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp buildPartial() {
-      icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp result = new icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp(this);
-      buildPartialRepeatedFields(result);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp result) {
-      if (performancesBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0)) {
-          performances_ = java.util.Collections.unmodifiableList(performances_);
-          bitField0_ = (bitField0_ & ~0x00000001);
-        }
-        result.performances_ = performances_;
-      } else {
-        result.performances_ = performancesBuilder_.build();
-      }
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp result) {
-      int from_bitField0_ = bitField0_;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) {
-        return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp other) {
-      if (other == icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance()) return this;
-      if (performancesBuilder_ == null) {
-        if (!other.performances_.isEmpty()) {
-          if (performances_.isEmpty()) {
-            performances_ = other.performances_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-          } else {
-            ensurePerformancesIsMutable();
-            performances_.addAll(other.performances_);
-          }
-          onChanged();
-        }
-      } else {
-        if (!other.performances_.isEmpty()) {
-          if (performancesBuilder_.isEmpty()) {
-            performancesBuilder_.dispose();
-            performancesBuilder_ = null;
-            performances_ = other.performances_;
-            bitField0_ = (bitField0_ & ~0x00000001);
-            performancesBuilder_ = 
-              com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                 internalGetPerformancesFieldBuilder() : null;
-          } else {
-            performancesBuilder_.addAllMessages(other.performances_);
-          }
-        }
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
+    public icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder getPerformancesOrBuilder(
+            int index) {
+        return performances_.get(index);
     }
 
     @java.lang.Override
     public final boolean isInitialized() {
-      for (int i = 0; i < getPerformancesCount(); i++) {
-        if (!getPerformances(i).isInitialized()) {
-          return false;
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        for (int i = 0; i < getPerformancesCount(); i++) {
+            if (!getPerformances(i).isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
         }
-      }
-      return true;
+        memoizedIsInitialized = 1;
+        return true;
     }
 
     @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 10: {
-              icu.lyt0628.qs.proto.model.v1.Performance m =
-                  input.readMessage(
-                      icu.lyt0628.qs.proto.model.v1.Performance.parser(),
-                      extensionRegistry);
-              if (performancesBuilder_ == null) {
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        for (int i = 0; i < performances_.size(); i++) {
+            output.writeMessage(1, performances_.get(i));
+        }
+        getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+
+        {
+            final int count = performances_.size();
+            for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                        .computeMessageSizeNoTag(performances_.get(i));
+            }
+            size += 1 * count;
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp other = (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) obj;
+
+        if (!getPerformancesList()
+                .equals(other.getPerformancesList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getPerformancesCount() > 0) {
+            hash = (37 * hash) + PERFORMANCES_FIELD_NUMBER;
+            hash = (53 * hash) + getPerformancesList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CS_PerformanceResp> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    /**
+     * <pre>
+     * 根据约定，可能是一根或多个的表演树
+     * </pre>
+     * <p>
+     * Protobuf type {@code proto.msg.v1.CS_PerformanceResp}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.msg.v1.CS_PerformanceResp)
+            icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder {
+        private int bitField0_;
+        private java.util.List<icu.lyt0628.qs.proto.model.v1.Performance> performances_ =
+                java.util.Collections.emptyList();
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.model.v1.Performance, icu.lyt0628.qs.proto.model.v1.Performance.Builder, icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder> performancesBuilder_;
+
+        // Construct using icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.class, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder.class);
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            if (performancesBuilder_ == null) {
+                performances_ = java.util.Collections.emptyList();
+            } else {
+                performances_ = null;
+                performancesBuilder_.clear();
+            }
+            bitField0_ = (bitField0_ & ~0x00000001);
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CsPerformanceRespProto.internal_static_proto_msg_v1_CS_PerformanceResp_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp build() {
+            icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp buildPartial() {
+            icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp result = new icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp(this);
+            buildPartialRepeatedFields(result);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartialRepeatedFields(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp result) {
+            if (performancesBuilder_ == null) {
+                if (((bitField0_ & 0x00000001) != 0)) {
+                    performances_ = java.util.Collections.unmodifiableList(performances_);
+                    bitField0_ = (bitField0_ & ~0x00000001);
+                }
+                result.performances_ = performances_;
+            } else {
+                result.performances_ = performancesBuilder_.build();
+            }
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp result) {
+            int from_bitField0_ = bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) {
+                return mergeFrom((icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp other) {
+            if (other == icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance()) return this;
+            if (performancesBuilder_ == null) {
+                if (!other.performances_.isEmpty()) {
+                    if (performances_.isEmpty()) {
+                        performances_ = other.performances_;
+                        bitField0_ = (bitField0_ & ~0x00000001);
+                    } else {
+                        ensurePerformancesIsMutable();
+                        performances_.addAll(other.performances_);
+                    }
+                    onChanged();
+                }
+            } else {
+                if (!other.performances_.isEmpty()) {
+                    if (performancesBuilder_.isEmpty()) {
+                        performancesBuilder_.dispose();
+                        performancesBuilder_ = null;
+                        performances_ = other.performances_;
+                        bitField0_ = (bitField0_ & ~0x00000001);
+                        performancesBuilder_ =
+                                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                                        internalGetPerformancesFieldBuilder() : null;
+                    } else {
+                        performancesBuilder_.addAllMessages(other.performances_);
+                    }
+                }
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            for (int i = 0; i < getPerformancesCount(); i++) {
+                if (!getPerformances(i).isInitialized()) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 10: {
+                            icu.lyt0628.qs.proto.model.v1.Performance m =
+                                    input.readMessage(
+                                            icu.lyt0628.qs.proto.model.v1.Performance.parser(),
+                                            extensionRegistry);
+                            if (performancesBuilder_ == null) {
+                                ensurePerformancesIsMutable();
+                                performances_.add(m);
+                            } else {
+                                performancesBuilder_.addMessage(m);
+                            }
+                            break;
+                        } // case 10
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        private void ensurePerformancesIsMutable() {
+            if (!((bitField0_ & 0x00000001) != 0)) {
+                performances_ = new java.util.ArrayList<icu.lyt0628.qs.proto.model.v1.Performance>(performances_);
+                bitField0_ |= 0x00000001;
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.model.v1.Performance> getPerformancesList() {
+            if (performancesBuilder_ == null) {
+                return java.util.Collections.unmodifiableList(performances_);
+            } else {
+                return performancesBuilder_.getMessageList();
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public int getPerformancesCount() {
+            if (performancesBuilder_ == null) {
+                return performances_.size();
+            } else {
+                return performancesBuilder_.getCount();
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.Performance getPerformances(int index) {
+            if (performancesBuilder_ == null) {
+                return performances_.get(index);
+            } else {
+                return performancesBuilder_.getMessage(index);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public Builder setPerformances(
+                int index, icu.lyt0628.qs.proto.model.v1.Performance value) {
+            if (performancesBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
                 ensurePerformancesIsMutable();
-                performances_.add(m);
-              } else {
-                performancesBuilder_.addMessage(m);
-              }
-              break;
-            } // case 10
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int bitField0_;
-
-    private java.util.List<icu.lyt0628.qs.proto.model.v1.Performance> performances_ =
-      java.util.Collections.emptyList();
-    private void ensurePerformancesIsMutable() {
-      if (!((bitField0_ & 0x00000001) != 0)) {
-        performances_ = new java.util.ArrayList<icu.lyt0628.qs.proto.model.v1.Performance>(performances_);
-        bitField0_ |= 0x00000001;
-       }
-    }
-
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.model.v1.Performance, icu.lyt0628.qs.proto.model.v1.Performance.Builder, icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder> performancesBuilder_;
-
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public java.util.List<icu.lyt0628.qs.proto.model.v1.Performance> getPerformancesList() {
-      if (performancesBuilder_ == null) {
-        return java.util.Collections.unmodifiableList(performances_);
-      } else {
-        return performancesBuilder_.getMessageList();
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public int getPerformancesCount() {
-      if (performancesBuilder_ == null) {
-        return performances_.size();
-      } else {
-        return performancesBuilder_.getCount();
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.Performance getPerformances(int index) {
-      if (performancesBuilder_ == null) {
-        return performances_.get(index);
-      } else {
-        return performancesBuilder_.getMessage(index);
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public Builder setPerformances(
-        int index, icu.lyt0628.qs.proto.model.v1.Performance value) {
-      if (performancesBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+                performances_.set(index, value);
+                onChanged();
+            } else {
+                performancesBuilder_.setMessage(index, value);
+            }
+            return this;
         }
-        ensurePerformancesIsMutable();
-        performances_.set(index, value);
-        onChanged();
-      } else {
-        performancesBuilder_.setMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public Builder setPerformances(
-        int index, icu.lyt0628.qs.proto.model.v1.Performance.Builder builderForValue) {
-      if (performancesBuilder_ == null) {
-        ensurePerformancesIsMutable();
-        performances_.set(index, builderForValue.build());
-        onChanged();
-      } else {
-        performancesBuilder_.setMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public Builder addPerformances(icu.lyt0628.qs.proto.model.v1.Performance value) {
-      if (performancesBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public Builder setPerformances(
+                int index, icu.lyt0628.qs.proto.model.v1.Performance.Builder builderForValue) {
+            if (performancesBuilder_ == null) {
+                ensurePerformancesIsMutable();
+                performances_.set(index, builderForValue.build());
+                onChanged();
+            } else {
+                performancesBuilder_.setMessage(index, builderForValue.build());
+            }
+            return this;
         }
-        ensurePerformancesIsMutable();
-        performances_.add(value);
-        onChanged();
-      } else {
-        performancesBuilder_.addMessage(value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public Builder addPerformances(
-        int index, icu.lyt0628.qs.proto.model.v1.Performance value) {
-      if (performancesBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public Builder addPerformances(icu.lyt0628.qs.proto.model.v1.Performance value) {
+            if (performancesBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensurePerformancesIsMutable();
+                performances_.add(value);
+                onChanged();
+            } else {
+                performancesBuilder_.addMessage(value);
+            }
+            return this;
         }
-        ensurePerformancesIsMutable();
-        performances_.add(index, value);
-        onChanged();
-      } else {
-        performancesBuilder_.addMessage(index, value);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public Builder addPerformances(
-        icu.lyt0628.qs.proto.model.v1.Performance.Builder builderForValue) {
-      if (performancesBuilder_ == null) {
-        ensurePerformancesIsMutable();
-        performances_.add(builderForValue.build());
-        onChanged();
-      } else {
-        performancesBuilder_.addMessage(builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public Builder addPerformances(
-        int index, icu.lyt0628.qs.proto.model.v1.Performance.Builder builderForValue) {
-      if (performancesBuilder_ == null) {
-        ensurePerformancesIsMutable();
-        performances_.add(index, builderForValue.build());
-        onChanged();
-      } else {
-        performancesBuilder_.addMessage(index, builderForValue.build());
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public Builder addAllPerformances(
-        java.lang.Iterable<? extends icu.lyt0628.qs.proto.model.v1.Performance> values) {
-      if (performancesBuilder_ == null) {
-        ensurePerformancesIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, performances_);
-        onChanged();
-      } else {
-        performancesBuilder_.addAllMessages(values);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public Builder clearPerformances() {
-      if (performancesBuilder_ == null) {
-        performances_ = java.util.Collections.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-      } else {
-        performancesBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public Builder removePerformances(int index) {
-      if (performancesBuilder_ == null) {
-        ensurePerformancesIsMutable();
-        performances_.remove(index);
-        onChanged();
-      } else {
-        performancesBuilder_.remove(index);
-      }
-      return this;
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.Performance.Builder getPerformancesBuilder(
-        int index) {
-      return internalGetPerformancesFieldBuilder().getBuilder(index);
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder getPerformancesOrBuilder(
-        int index) {
-      if (performancesBuilder_ == null) {
-        return performances_.get(index);  } else {
-        return performancesBuilder_.getMessageOrBuilder(index);
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public java.util.List<? extends icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder> 
-         getPerformancesOrBuilderList() {
-      if (performancesBuilder_ != null) {
-        return performancesBuilder_.getMessageOrBuilderList();
-      } else {
-        return java.util.Collections.unmodifiableList(performances_);
-      }
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.Performance.Builder addPerformancesBuilder() {
-      return internalGetPerformancesFieldBuilder().addBuilder(
-          icu.lyt0628.qs.proto.model.v1.Performance.getDefaultInstance());
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.v1.Performance.Builder addPerformancesBuilder(
-        int index) {
-      return internalGetPerformancesFieldBuilder().addBuilder(
-          index, icu.lyt0628.qs.proto.model.v1.Performance.getDefaultInstance());
-    }
-    /**
-     * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
-     */
-    public java.util.List<icu.lyt0628.qs.proto.model.v1.Performance.Builder> 
-         getPerformancesBuilderList() {
-      return internalGetPerformancesFieldBuilder().getBuilderList();
-    }
-    private com.google.protobuf.RepeatedFieldBuilder<
-        icu.lyt0628.qs.proto.model.v1.Performance, icu.lyt0628.qs.proto.model.v1.Performance.Builder, icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder> 
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public Builder addPerformances(
+                int index, icu.lyt0628.qs.proto.model.v1.Performance value) {
+            if (performancesBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                ensurePerformancesIsMutable();
+                performances_.add(index, value);
+                onChanged();
+            } else {
+                performancesBuilder_.addMessage(index, value);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public Builder addPerformances(
+                icu.lyt0628.qs.proto.model.v1.Performance.Builder builderForValue) {
+            if (performancesBuilder_ == null) {
+                ensurePerformancesIsMutable();
+                performances_.add(builderForValue.build());
+                onChanged();
+            } else {
+                performancesBuilder_.addMessage(builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public Builder addPerformances(
+                int index, icu.lyt0628.qs.proto.model.v1.Performance.Builder builderForValue) {
+            if (performancesBuilder_ == null) {
+                ensurePerformancesIsMutable();
+                performances_.add(index, builderForValue.build());
+                onChanged();
+            } else {
+                performancesBuilder_.addMessage(index, builderForValue.build());
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public Builder addAllPerformances(
+                java.lang.Iterable<? extends icu.lyt0628.qs.proto.model.v1.Performance> values) {
+            if (performancesBuilder_ == null) {
+                ensurePerformancesIsMutable();
+                com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                        values, performances_);
+                onChanged();
+            } else {
+                performancesBuilder_.addAllMessages(values);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public Builder clearPerformances() {
+            if (performancesBuilder_ == null) {
+                performances_ = java.util.Collections.emptyList();
+                bitField0_ = (bitField0_ & ~0x00000001);
+                onChanged();
+            } else {
+                performancesBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public Builder removePerformances(int index) {
+            if (performancesBuilder_ == null) {
+                ensurePerformancesIsMutable();
+                performances_.remove(index);
+                onChanged();
+            } else {
+                performancesBuilder_.remove(index);
+            }
+            return this;
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.Performance.Builder getPerformancesBuilder(
+                int index) {
+            return internalGetPerformancesFieldBuilder().getBuilder(index);
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder getPerformancesOrBuilder(
+                int index) {
+            if (performancesBuilder_ == null) {
+                return performances_.get(index);
+            } else {
+                return performancesBuilder_.getMessageOrBuilder(index);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public java.util.List<? extends icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder>
+        getPerformancesOrBuilderList() {
+            if (performancesBuilder_ != null) {
+                return performancesBuilder_.getMessageOrBuilderList();
+            } else {
+                return java.util.Collections.unmodifiableList(performances_);
+            }
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.Performance.Builder addPerformancesBuilder() {
+            return internalGetPerformancesFieldBuilder().addBuilder(
+                    icu.lyt0628.qs.proto.model.v1.Performance.getDefaultInstance());
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.v1.Performance.Builder addPerformancesBuilder(
+                int index) {
+            return internalGetPerformancesFieldBuilder().addBuilder(
+                    index, icu.lyt0628.qs.proto.model.v1.Performance.getDefaultInstance());
+        }
+
+        /**
+         * <code>repeated .proto.model.v1.Performance performances = 1 [json_name = "performances"];</code>
+         */
+        public java.util.List<icu.lyt0628.qs.proto.model.v1.Performance.Builder>
+        getPerformancesBuilderList() {
+            return internalGetPerformancesFieldBuilder().getBuilderList();
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+                icu.lyt0628.qs.proto.model.v1.Performance, icu.lyt0628.qs.proto.model.v1.Performance.Builder, icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder>
         internalGetPerformancesFieldBuilder() {
-      if (performancesBuilder_ == null) {
-        performancesBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-            icu.lyt0628.qs.proto.model.v1.Performance, icu.lyt0628.qs.proto.model.v1.Performance.Builder, icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder>(
-                performances_,
-                ((bitField0_ & 0x00000001) != 0),
-                getParentForChildren(),
-                isClean());
-        performances_ = null;
-      }
-      return performancesBuilder_;
+            if (performancesBuilder_ == null) {
+                performancesBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                        icu.lyt0628.qs.proto.model.v1.Performance, icu.lyt0628.qs.proto.model.v1.Performance.Builder, icu.lyt0628.qs.proto.model.v1.PerformanceOrBuilder>(
+                        performances_,
+                        ((bitField0_ & 0x00000001) != 0),
+                        getParentForChildren(),
+                        isClean());
+                performances_ = null;
+            }
+            return performancesBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_PerformanceResp)
     }
-
-    // @@protoc_insertion_point(builder_scope:proto.msg.v1.CS_PerformanceResp)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.msg.v1.CS_PerformanceResp)
-  private static final icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp();
-  }
-
-  public static icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<CS_PerformanceResp>
-      PARSER = new com.google.protobuf.AbstractParser<CS_PerformanceResp>() {
-    @java.lang.Override
-    public CS_PerformanceResp parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
-    }
-  };
-
-  public static com.google.protobuf.Parser<CS_PerformanceResp> parser() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public com.google.protobuf.Parser<CS_PerformanceResp> getParserForType() {
-    return PARSER;
-  }
-
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
 
 }
 

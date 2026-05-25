@@ -19,17 +19,17 @@ public class PlayerEquipmentServiceCompatImpl implements PlayerEquipmentServiceC
         this.playerEquipmentRepo = playerEquipmentRepo;
     }
 
+    private static PlayerEquipment defaultPlayerEquipment(String playerId) {
+        PlayerEquipment equipment = new PlayerEquipment();
+        equipment.setPlayerId(playerId);
+        return equipment;
+    }
+
     @Override
     public Mono<PlayerEquipment> getPlayerEquipment(String playerId) {
         // TODO 获取时候进行数据修正，如果玩家没有持有则删除引用
 
         return playerEquipmentRepo.findByPlayerId(playerId)
                 .switchIfEmpty(Mono.just(defaultPlayerEquipment(playerId)));
-    }
-
-    private static PlayerEquipment defaultPlayerEquipment(String playerId) {
-        PlayerEquipment equipment = new PlayerEquipment();
-        equipment.setPlayerId(playerId);
-        return equipment;
     }
 }

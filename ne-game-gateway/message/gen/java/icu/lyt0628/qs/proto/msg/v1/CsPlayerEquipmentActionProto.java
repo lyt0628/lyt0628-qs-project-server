@@ -7,65 +7,69 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class CsPlayerEquipmentActionProto extends com.google.protobuf.GeneratedFile {
-  private CsPlayerEquipmentActionProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CsPlayerEquipmentActionProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_CS_PlayerEquipmentAction_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_CS_PlayerEquipmentAction_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_CS_PlayerEquipmentAction_fieldAccessorTable;
+            internal_static_proto_msg_v1_CS_PlayerEquipmentAction_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\'msg/v1/cs_player_equipment_action.prot" +
-      "o\022\014proto.msg.v1\032-model/player/v1/player_" +
-      "equipment_action.proto\"\252\001\n\030CS_PlayerEqui" +
-      "pmentAction\022\033\n\tentity_id\030\001 \001(\tR\010entityId" +
-      "\022D\n\006action\030\002 \001(\0162,.proto.model.player.v1" +
-      ".PlayerEquipmentActionR\006action\022\027\n\007item_i" +
-      "d\030\003 \001(\tR\006itemId\022\022\n\004slot\030\004 \001(\005R\004slotB\223\001\n\033" +
-      "icu.lyt0628.qs.proto.msg.v1B\034CsPlayerEqu" +
-      "ipmentActionProtoP\001\242\002\003PMX\252\002\022QS.IO.Proto." +
-      "Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\GPB" +
-      "Metadata\352\002\016Proto::Msg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.player.v1.PlayerEquipmentActionProto.getDescriptor(),
-        });
-    internal_static_proto_msg_v1_CS_PlayerEquipmentAction_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_CS_PlayerEquipmentAction_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_CS_PlayerEquipmentAction_descriptor,
-        new java.lang.String[] { "EntityId", "Action", "ItemId", "Slot", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.player.v1.PlayerEquipmentActionProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CsPlayerEquipmentActionProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\'msg/v1/cs_player_equipment_action.prot" +
+                        "o\022\014proto.msg.v1\032-model/player/v1/player_" +
+                        "equipment_action.proto\"\252\001\n\030CS_PlayerEqui" +
+                        "pmentAction\022\033\n\tentity_id\030\001 \001(\tR\010entityId" +
+                        "\022D\n\006action\030\002 \001(\0162,.proto.model.player.v1" +
+                        ".PlayerEquipmentActionR\006action\022\027\n\007item_i" +
+                        "d\030\003 \001(\tR\006itemId\022\022\n\004slot\030\004 \001(\005R\004slotB\223\001\n\033" +
+                        "icu.lyt0628.qs.proto.msg.v1B\034CsPlayerEqu" +
+                        "ipmentActionProtoP\001\242\002\003PMX\252\002\022QS.IO.Proto." +
+                        "Msg.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\GPB" +
+                        "Metadata\352\002\016Proto::Msg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.player.v1.PlayerEquipmentActionProto.getDescriptor(),
+                        });
+        internal_static_proto_msg_v1_CS_PlayerEquipmentAction_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_CS_PlayerEquipmentAction_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_CS_PlayerEquipmentAction_descriptor,
+                new java.lang.String[]{"EntityId", "Action", "ItemId", "Slot",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.player.v1.PlayerEquipmentActionProto.getDescriptor();
+    }
+    private CsPlayerEquipmentActionProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

@@ -7,10 +7,10 @@ import reactor.core.publisher.Mono;
 import top.kzre.neframework.engine.GameObject;
 
 @Component
-public class SimpleModulePropFactory implements PropFactory{
+public class SimpleModulePropFactory implements PropFactory {
     @Override
     public Mono<Prop> getProp(PropFactoryContext context) {
-        return Mono.defer(()->{
+        return Mono.defer(() -> {
             GameObject go = context.getGameObject();
             BehaviourModuleProvider moduleProvider = go.requireComponent(BehaviourModuleProvider.class);
             BehaviourModuleSpec module = moduleProvider.getBehaviourModule(context.getModule());
@@ -20,8 +20,6 @@ public class SimpleModulePropFactory implements PropFactory{
             return Mono.just(new SimpleModuleProp(model, module));
         });
     }
-
-
 
 
 }

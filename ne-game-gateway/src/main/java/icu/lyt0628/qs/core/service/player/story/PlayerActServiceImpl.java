@@ -14,6 +14,7 @@ public class PlayerActServiceImpl implements PlayerActService {
     private final ActService actService;
     private final ChapterService chapterService;
     private final PlayerChapterService playerChapterService;
+
     public PlayerActServiceImpl(PlayerActStateRepo playerActStateRepo, ActService actService, ChapterService chapterService, PlayerChapterService playerChapterService) {
         this.playerActStateRepo = playerActStateRepo;
 
@@ -31,16 +32,16 @@ public class PlayerActServiceImpl implements PlayerActService {
     @Override
     public Mono<Void> completeAct(String actId, String playerId) {
         return actService.getById(actId)
-                .flatMap(act-> chapterService.getAllByActId(actId)
+                .flatMap(act -> chapterService.getAllByActId(actId)
                         .flatMap(chapter -> playerChapterService.getChapterState(chapter.getId(), playerId))
-                        .all(PlayerChapterState::isCompleted)).flatMap(canCompleted->{
-                    if(canCompleted){ // 所有事件都完成了允许幕完成
+                        .all(PlayerChapterState::isCompleted)).flatMap(canCompleted -> {
+                    if (canCompleted) { // 所有事件都完成了允许幕完成
                         return playerActStateRepo.findByActIdAndPlayerId(actId, playerId)
-                                .flatMap(actService->{
+                                .flatMap(actService -> {
                                     actService.setCompleted(true);
                                     return playerActStateRepo.save(actService);
                                 });
-                    }else {
+                    } else {
                         return Mono.error(new Exception());
                     }
                 })
@@ -48,13 +49,13 @@ public class PlayerActServiceImpl implements PlayerActService {
 
     }
 
-    private Mono<PlayerActState> createState(PlayerActState state){
+    private Mono<PlayerActState> createState(PlayerActState state) {
         // TODO 检查数据是否合法
 
         return playerActStateRepo.save(state);
     }
 
-    private PlayerActState emptyState(String actId, String playerId){
+    private PlayerActState emptyState(String actId, String playerId) {
         PlayerActState playerActState = new PlayerActState();
 
         playerActState.setActId(actId);

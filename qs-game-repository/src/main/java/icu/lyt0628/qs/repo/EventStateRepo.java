@@ -5,5 +5,5 @@ import org.springframework.data.mongodb.repository.ReactiveMongoRepository;
 
 
 public interface EventStateRepo
-    extends ReactiveMongoRepository<PlayerEventState, Long> {
+        extends ReactiveMongoRepository<PlayerEventState, Long> {
 }

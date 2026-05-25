@@ -10,9887 +10,10627 @@ package icu.lyt0628.qs.proto;
  */
 @com.google.protobuf.Generated
 public final class GameResp extends
-    com.google.protobuf.GeneratedMessage implements
-    // @@protoc_insertion_point(message_implements:proto.GameResp)
-    GameRespOrBuilder {
-private static final long serialVersionUID = 0L;
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "GameResp");
-  }
-  // Use GameResp.newBuilder() to construct.
-  private GameResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-    super(builder);
-  }
-  private GameResp() {
-    reference_ = "";
-  }
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:proto.GameResp)
+        GameRespOrBuilder {
+    public static final int HEADER_FIELD_NUMBER = 2;
+    public static final int REFERENCE_FIELD_NUMBER = 10;
+    public static final int SPAWN_FIELD_NUMBER = 16;
+    public static final int MOVE_FIELD_NUMBER = 17;
+    public static final int DESPAWN_FIELD_NUMBER = 30;
+    public static final int SC_SPAWN_EVENT_FIELD_NUMBER = 101;
+    public static final int WEAPON_INSTANCE_FIELD_NUMBER = 1000;
+    public static final int WEAPON_FIELD_NUMBER = 1010;
+    public static final int CS_PERFORMANCE_RESP_FIELD_NUMBER = 1020;
+    public static final int CS_GAME_STORY_RESP_FIELD_NUMBER = 1030;
+    public static final int CS_ACT_RESP_FIELD_NUMBER = 1040;
+    public static final int CS_CHAPTER_RESP_FIELD_NUMBER = 1050;
+    public static final int CS_EVENT_RESP_FIELD_NUMBER = 1060;
 
-  public static final com.google.protobuf.Descriptors.Descriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_descriptor;
-  }
+    ;
+    public static final int PROP_FIELD_NUMBER = 1070;
+    public static final int CS_PICKABLE_ITEM_FIELD_NUMBER = 1080;
+    public static final int QUEST_LIST_FIELD_NUMBER = 1081;
+    public static final int PLAYER_QUEST_STATE_LIST_FIELD_NUMBER = 1082;
+    public static final int PLAYER_STORY_CONTEXT_FIELD_NUMBER = 1083;
+    public static final int QUEST_FIELD_NUMBER = 1084;
+    public static final int COMBAT_DATA_SNAPSHOT_FIELD_NUMBER = 1085;
+    public static final int PLAYER_CHARACTER_FIELD_NUMBER = 1086;
+    public static final int AGENT_CHARACTER_FIELD_NUMBER = 1087;
+    public static final int ARMOR_INSTANCE_FIELD_NUMBER = 1088;
+    public static final int DAMAGE_RESULT_FIELD_NUMBER = 1089;
+    public static final int SC_GENERIC_CHARACTER_VIEW_ACTION_FIELD_NUMBER = 2000;
+    public static final int SC_GENERIC_CHARACTER_ACTION_FIELD_NUMBER = 2010;
+    public static final int SC_PLAYER_QUEST_ACTION_RESULT_FIELD_NUMBER = 2011;
+    public static final int SC_COMBATER_SYNC_FIELD_NUMBER = 3000;
+    public static final int SC_TRANSFORM_SYNC_FIELD_NUMBER = 3010;
+    public static final int PLAYER_INVENTORY_FIELD_NUMBER = 4000;
+    public static final int EVENT_STORY_POINTS_RESP_FIELD_NUMBER = 50;
+    public static final int CHAPTER_EVENTS_RESP_FIELD_NUMBER = 51;
+    public static final int COMBATER_STATUS_SYNC_FIELD_NUMBER = 52;
+    public static final int GENERIC_CHARACTER_ACTION_RESULT_FIELD_NUMBER = 50020;
+    public static final int DIALOG_RESP_FIELD_NUMBER = 50030;
+    public static final int INTERACTABLE_NPC_RESP_FIELD_NUMBER = 50040;
+    public static final int GENERIC_CHARACTER_RESP_FIELD_NUMBER = 50050;
+    public static final int GENERIC_CHARACTER_VIEW_ACTION_SYNC_FIELD_NUMBER = 50060;
+    public static final int LOGIN_RESP_FIELD_NUMBER = 100010;
+    public static final int LOAD_WORLD_PROGRESS_RESP_FIELD_NUMBER = 100020;
+    public static final int ENVELOPE_FIELD_NUMBER = 100;
+    private static final long serialVersionUID = 0L;
+    // @@protoc_insertion_point(class_scope:proto.GameResp)
+    private static final icu.lyt0628.qs.proto.GameResp DEFAULT_INSTANCE;
+    private static final com.google.protobuf.Parser<GameResp>
+            PARSER = new com.google.protobuf.AbstractParser<GameResp>() {
+        @java.lang.Override
+        public GameResp parsePartialFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            Builder builder = newBuilder();
+            try {
+                builder.mergeFrom(input, extensionRegistry);
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.setUnfinishedMessage(builder.buildPartial());
+            } catch (com.google.protobuf.UninitializedMessageException e) {
+                throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+            } catch (java.io.IOException e) {
+                throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                        .setUnfinishedMessage(builder.buildPartial());
+            }
+            return builder.buildPartial();
+        }
+    };
 
-  @java.lang.Override
-  public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-    return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_descriptor;
-  }
-
-  @java.lang.Override
-  protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internalGetFieldAccessorTable() {
-    return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_fieldAccessorTable
-        .ensureFieldAccessorsInitialized(
-            icu.lyt0628.qs.proto.GameResp.class, icu.lyt0628.qs.proto.GameResp.Builder.class);
-  }
-
-  public interface RespHeaderOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:proto.GameResp.RespHeader)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>string path = 1 [json_name = "path"];</code>
-     * @return The path.
-     */
-    java.lang.String getPath();
-    /**
-     * <code>string path = 1 [json_name = "path"];</code>
-     * @return The bytes for path.
-     */
-    com.google.protobuf.ByteString
-        getPathBytes();
-
-    /**
-     * <code>string tag = 2 [json_name = "tag"];</code>
-     * @return The tag.
-     */
-    java.lang.String getTag();
-    /**
-     * <code>string tag = 2 [json_name = "tag"];</code>
-     * @return The bytes for tag.
-     */
-    com.google.protobuf.ByteString
-        getTagBytes();
-
-    /**
-     * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
-     * @return The timestamp.
-     */
-    long getTimestamp();
-
-    /**
-     * <code>.proto.RespType type = 4 [json_name = "type"];</code>
-     * @return The enum numeric value on the wire for type.
-     */
-    int getTypeValue();
-    /**
-     * <code>.proto.RespType type = 4 [json_name = "type"];</code>
-     * @return The type.
-     */
-    icu.lyt0628.qs.proto.RespType getType();
-
-    /**
-     * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
-     * @return The endOfStream.
-     */
-    boolean getEndOfStream();
-  }
-  /**
-   * Protobuf type {@code proto.GameResp.RespHeader}
-   */
-  public static final class RespHeader extends
-      com.google.protobuf.GeneratedMessage implements
-      // @@protoc_insertion_point(message_implements:proto.GameResp.RespHeader)
-      RespHeaderOrBuilder {
-  private static final long serialVersionUID = 0L;
     static {
-      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-        /* major= */ 4,
-        /* minor= */ 34,
-        /* patch= */ 1,
-        /* suffix= */ "",
-        "RespHeader");
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "GameResp");
     }
-    // Use RespHeader.newBuilder() to construct.
-    private RespHeader(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-      super(builder);
+
+    static {
+        DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.GameResp();
     }
-    private RespHeader() {
-      path_ = "";
-      tag_ = "";
-      type_ = 0;
+
+    private int bitField0_;
+    private int payloadCase_ = 0;
+    @SuppressWarnings("serial")
+    private java.lang.Object payload_;
+    private icu.lyt0628.qs.proto.GameResp.RespHeader header_;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object reference_ = "";
+    private icu.lyt0628.qs.proto.msg.v1.Envelope envelope_;
+    private byte memoizedIsInitialized = -1;
+
+    // Use GameResp.newBuilder() to construct.
+    private GameResp(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+    }
+
+    private GameResp() {
+        reference_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_descriptor;
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_descriptor;
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(
+            java.nio.ByteBuffer data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(
+            java.nio.ByteBuffer data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(
+            com.google.protobuf.ByteString data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(
+            com.google.protobuf.ByteString data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(byte[] data)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(
+            byte[] data,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseDelimitedFrom(java.io.InputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseDelimitedFrom(
+            java.io.InputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(
+            com.google.protobuf.CodedInputStream input)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp parseFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+                .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+    }
+
+    public static Builder newBuilder(icu.lyt0628.qs.proto.GameResp prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+
+    public static icu.lyt0628.qs.proto.GameResp getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public static com.google.protobuf.Parser<GameResp> parser() {
+        return PARSER;
     }
 
     @java.lang.Override
     public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-      return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_descriptor;
+        return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.GameResp.RespHeader.class, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder.class);
+    internalGetFieldAccessorTable() {
+        return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_fieldAccessorTable
+                .ensureFieldAccessorsInitialized(
+                        icu.lyt0628.qs.proto.GameResp.class, icu.lyt0628.qs.proto.GameResp.Builder.class);
     }
 
-    public static final int PATH_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object path_ = "";
-    /**
-     * <code>string path = 1 [json_name = "path"];</code>
-     * @return The path.
-     */
-    @java.lang.Override
-    public java.lang.String getPath() {
-      java.lang.Object ref = path_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        path_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string path = 1 [json_name = "path"];</code>
-     * @return The bytes for path.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPathBytes() {
-      java.lang.Object ref = path_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        path_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int TAG_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object tag_ = "";
-    /**
-     * <code>string tag = 2 [json_name = "tag"];</code>
-     * @return The tag.
-     */
-    @java.lang.Override
-    public java.lang.String getTag() {
-      java.lang.Object ref = tag_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        tag_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string tag = 2 [json_name = "tag"];</code>
-     * @return The bytes for tag.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTagBytes() {
-      java.lang.Object ref = tag_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        tag_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int TIMESTAMP_FIELD_NUMBER = 3;
-    private long timestamp_ = 0L;
-    /**
-     * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
-     * @return The timestamp.
-     */
-    @java.lang.Override
-    public long getTimestamp() {
-      return timestamp_;
-    }
-
-    public static final int TYPE_FIELD_NUMBER = 4;
-    private int type_ = 0;
-    /**
-     * <code>.proto.RespType type = 4 [json_name = "type"];</code>
-     * @return The enum numeric value on the wire for type.
-     */
-    @java.lang.Override public int getTypeValue() {
-      return type_;
-    }
-    /**
-     * <code>.proto.RespType type = 4 [json_name = "type"];</code>
-     * @return The type.
-     */
-    @java.lang.Override public icu.lyt0628.qs.proto.RespType getType() {
-      icu.lyt0628.qs.proto.RespType result = icu.lyt0628.qs.proto.RespType.forNumber(type_);
-      return result == null ? icu.lyt0628.qs.proto.RespType.UNRECOGNIZED : result;
-    }
-
-    public static final int END_OF_STREAM_FIELD_NUMBER = 5;
-    private boolean endOfStream_ = false;
-    /**
-     * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
-     * @return The endOfStream.
-     */
-    @java.lang.Override
-    public boolean getEndOfStream() {
-      return endOfStream_;
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(path_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 1, path_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(tag_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, tag_);
-      }
-      if (timestamp_ != 0L) {
-        output.writeInt64(3, timestamp_);
-      }
-      if (type_ != icu.lyt0628.qs.proto.RespType.RESP_TYPE_UNSPECIFIED.getNumber()) {
-        output.writeEnum(4, type_);
-      }
-      if (endOfStream_ != false) {
-        output.writeBool(5, endOfStream_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(path_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, path_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(tag_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, tag_);
-      }
-      if (timestamp_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, timestamp_);
-      }
-      if (type_ != icu.lyt0628.qs.proto.RespType.RESP_TYPE_UNSPECIFIED.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(4, type_);
-      }
-      if (endOfStream_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, endOfStream_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof icu.lyt0628.qs.proto.GameResp.RespHeader)) {
-        return super.equals(obj);
-      }
-      icu.lyt0628.qs.proto.GameResp.RespHeader other = (icu.lyt0628.qs.proto.GameResp.RespHeader) obj;
-
-      if (!getPath()
-          .equals(other.getPath())) return false;
-      if (!getTag()
-          .equals(other.getTag())) return false;
-      if (getTimestamp()
-          != other.getTimestamp()) return false;
-      if (type_ != other.type_) return false;
-      if (getEndOfStream()
-          != other.getEndOfStream()) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PATH_FIELD_NUMBER;
-      hash = (53 * hash) + getPath().hashCode();
-      hash = (37 * hash) + TAG_FIELD_NUMBER;
-      hash = (53 * hash) + getTag().hashCode();
-      hash = (37 * hash) + TIMESTAMP_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTimestamp());
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + type_;
-      hash = (37 * hash) + END_OF_STREAM_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getEndOfStream());
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input);
-    }
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input);
-    }
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(icu.lyt0628.qs.proto.GameResp.RespHeader prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code proto.GameResp.RespHeader}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:proto.GameResp.RespHeader)
-        icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                icu.lyt0628.qs.proto.GameResp.RespHeader.class, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder.class);
-      }
-
-      // Construct using icu.lyt0628.qs.proto.GameResp.RespHeader.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        path_ = "";
-        tag_ = "";
-        timestamp_ = 0L;
-        type_ = 0;
-        endOfStream_ = false;
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_descriptor;
-      }
-
-      @java.lang.Override
-      public icu.lyt0628.qs.proto.GameResp.RespHeader getDefaultInstanceForType() {
-        return icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public icu.lyt0628.qs.proto.GameResp.RespHeader build() {
-        icu.lyt0628.qs.proto.GameResp.RespHeader result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public icu.lyt0628.qs.proto.GameResp.RespHeader buildPartial() {
-        icu.lyt0628.qs.proto.GameResp.RespHeader result = new icu.lyt0628.qs.proto.GameResp.RespHeader(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(icu.lyt0628.qs.proto.GameResp.RespHeader result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.path_ = path_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.tag_ = tag_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.timestamp_ = timestamp_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.type_ = type_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.endOfStream_ = endOfStream_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof icu.lyt0628.qs.proto.GameResp.RespHeader) {
-          return mergeFrom((icu.lyt0628.qs.proto.GameResp.RespHeader)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(icu.lyt0628.qs.proto.GameResp.RespHeader other) {
-        if (other == icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance()) return this;
-        if (!other.getPath().isEmpty()) {
-          path_ = other.path_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        if (!other.getTag().isEmpty()) {
-          tag_ = other.tag_;
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        if (other.getTimestamp() != 0L) {
-          setTimestamp(other.getTimestamp());
-        }
-        if (other.type_ != 0) {
-          setTypeValue(other.getTypeValue());
-        }
-        if (other.getEndOfStream() != false) {
-          setEndOfStream(other.getEndOfStream());
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                path_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
-              case 18: {
-                tag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 18
-              case 24: {
-                timestamp_ = input.readInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 32: {
-                type_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 40: {
-                endOfStream_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 40
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private java.lang.Object path_ = "";
-      /**
-       * <code>string path = 1 [json_name = "path"];</code>
-       * @return The path.
-       */
-      public java.lang.String getPath() {
-        java.lang.Object ref = path_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          path_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string path = 1 [json_name = "path"];</code>
-       * @return The bytes for path.
-       */
-      public com.google.protobuf.ByteString
-          getPathBytes() {
-        java.lang.Object ref = path_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          path_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string path = 1 [json_name = "path"];</code>
-       * @param value The path to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPath(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        path_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string path = 1 [json_name = "path"];</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPath() {
-        path_ = getDefaultInstance().getPath();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string path = 1 [json_name = "path"];</code>
-       * @param value The bytes for path to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPathBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        path_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object tag_ = "";
-      /**
-       * <code>string tag = 2 [json_name = "tag"];</code>
-       * @return The tag.
-       */
-      public java.lang.String getTag() {
-        java.lang.Object ref = tag_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          tag_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string tag = 2 [json_name = "tag"];</code>
-       * @return The bytes for tag.
-       */
-      public com.google.protobuf.ByteString
-          getTagBytes() {
-        java.lang.Object ref = tag_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          tag_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string tag = 2 [json_name = "tag"];</code>
-       * @param value The tag to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTag(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        tag_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string tag = 2 [json_name = "tag"];</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTag() {
-        tag_ = getDefaultInstance().getTag();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string tag = 2 [json_name = "tag"];</code>
-       * @param value The bytes for tag to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTagBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        tag_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private long timestamp_ ;
-      /**
-       * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
-       * @return The timestamp.
-       */
-      @java.lang.Override
-      public long getTimestamp() {
-        return timestamp_;
-      }
-      /**
-       * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
-       * @param value The timestamp to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTimestamp(long value) {
-
-        timestamp_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTimestamp() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        timestamp_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int type_ = 0;
-      /**
-       * <code>.proto.RespType type = 4 [json_name = "type"];</code>
-       * @return The enum numeric value on the wire for type.
-       */
-      @java.lang.Override public int getTypeValue() {
-        return type_;
-      }
-      /**
-       * <code>.proto.RespType type = 4 [json_name = "type"];</code>
-       * @param value The enum numeric value on the wire for type to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setTypeValue(int value) {
-        type_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.proto.RespType type = 4 [json_name = "type"];</code>
-       * @return The type.
-       */
-      @java.lang.Override
-      public icu.lyt0628.qs.proto.RespType getType() {
-        icu.lyt0628.qs.proto.RespType result = icu.lyt0628.qs.proto.RespType.forNumber(type_);
-        return result == null ? icu.lyt0628.qs.proto.RespType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.proto.RespType type = 4 [json_name = "type"];</code>
-       * @param value The type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setType(icu.lyt0628.qs.proto.RespType value) {
-        if (value == null) { throw new NullPointerException(); }
-        bitField0_ |= 0x00000008;
-        type_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.proto.RespType type = 4 [json_name = "type"];</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        type_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean endOfStream_ ;
-      /**
-       * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
-       * @return The endOfStream.
-       */
-      @java.lang.Override
-      public boolean getEndOfStream() {
-        return endOfStream_;
-      }
-      /**
-       * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
-       * @param value The endOfStream to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEndOfStream(boolean value) {
-
-        endOfStream_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEndOfStream() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        endOfStream_ = false;
-        onChanged();
-        return this;
-      }
-
-      // @@protoc_insertion_point(builder_scope:proto.GameResp.RespHeader)
-    }
-
-    // @@protoc_insertion_point(class_scope:proto.GameResp.RespHeader)
-    private static final icu.lyt0628.qs.proto.GameResp.RespHeader DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.GameResp.RespHeader();
-    }
-
-    public static icu.lyt0628.qs.proto.GameResp.RespHeader getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<RespHeader>
-        PARSER = new com.google.protobuf.AbstractParser<RespHeader>() {
-      @java.lang.Override
-      public RespHeader parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<RespHeader> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<RespHeader> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.GameResp.RespHeader getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  private int bitField0_;
-  private int payloadCase_ = 0;
-  @SuppressWarnings("serial")
-  private java.lang.Object payload_;
-  public enum PayloadCase
-      implements com.google.protobuf.Internal.EnumLite,
-          com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-    SPAWN(16),
-    MOVE(17),
-    DESPAWN(30),
-    SC_SPAWN_EVENT(101),
-    WEAPON_INSTANCE(1000),
-    WEAPON(1010),
-    CS_PERFORMANCE_RESP(1020),
-    CS_GAME_STORY_RESP(1030),
-    CS_ACT_RESP(1040),
-    CS_CHAPTER_RESP(1050),
-    CS_EVENT_RESP(1060),
-    PROP(1070),
-    CS_PICKABLE_ITEM(1080),
-    QUEST_LIST(1081),
-    PLAYER_QUEST_STATE_LIST(1082),
-    PLAYER_STORY_CONTEXT(1083),
-    QUEST(1084),
-    COMBAT_DATA_SNAPSHOT(1085),
-    PLAYER_CHARACTER(1086),
-    AGENT_CHARACTER(1087),
-    ARMOR_INSTANCE(1088),
-    DAMAGE_RESULT(1089),
-    SC_GENERIC_CHARACTER_VIEW_ACTION(2000),
-    SC_GENERIC_CHARACTER_ACTION(2010),
-    SC_PLAYER_QUEST_ACTION_RESULT(2011),
-    SC_COMBATER_SYNC(3000),
-    SC_TRANSFORM_SYNC(3010),
-    PLAYER_INVENTORY(4000),
-    EVENT_STORY_POINTS_RESP(50),
-    CHAPTER_EVENTS_RESP(51),
-    COMBATER_STATUS_SYNC(52),
-    GENERIC_CHARACTER_ACTION_RESULT(50020),
-    DIALOG_RESP(50030),
-    INTERACTABLE_NPC_RESP(50040),
-    GENERIC_CHARACTER_RESP(50050),
-    GENERIC_CHARACTER_VIEW_ACTION_SYNC(50060),
-    LOGIN_RESP(100010),
-    LOAD_WORLD_PROGRESS_RESP(100020),
-    PAYLOAD_NOT_SET(0);
-    private final int value;
-    private PayloadCase(int value) {
-      this.value = value;
-    }
-    /**
-     * @param value The number of the enum to look for.
-     * @return The enum associated with the given number.
-     * @deprecated Use {@link #forNumber(int)} instead.
-     */
-    @java.lang.Deprecated
-    public static PayloadCase valueOf(int value) {
-      return forNumber(value);
-    }
-
-    public static PayloadCase forNumber(int value) {
-      switch (value) {
-        case 16: return SPAWN;
-        case 17: return MOVE;
-        case 30: return DESPAWN;
-        case 101: return SC_SPAWN_EVENT;
-        case 1000: return WEAPON_INSTANCE;
-        case 1010: return WEAPON;
-        case 1020: return CS_PERFORMANCE_RESP;
-        case 1030: return CS_GAME_STORY_RESP;
-        case 1040: return CS_ACT_RESP;
-        case 1050: return CS_CHAPTER_RESP;
-        case 1060: return CS_EVENT_RESP;
-        case 1070: return PROP;
-        case 1080: return CS_PICKABLE_ITEM;
-        case 1081: return QUEST_LIST;
-        case 1082: return PLAYER_QUEST_STATE_LIST;
-        case 1083: return PLAYER_STORY_CONTEXT;
-        case 1084: return QUEST;
-        case 1085: return COMBAT_DATA_SNAPSHOT;
-        case 1086: return PLAYER_CHARACTER;
-        case 1087: return AGENT_CHARACTER;
-        case 1088: return ARMOR_INSTANCE;
-        case 1089: return DAMAGE_RESULT;
-        case 2000: return SC_GENERIC_CHARACTER_VIEW_ACTION;
-        case 2010: return SC_GENERIC_CHARACTER_ACTION;
-        case 2011: return SC_PLAYER_QUEST_ACTION_RESULT;
-        case 3000: return SC_COMBATER_SYNC;
-        case 3010: return SC_TRANSFORM_SYNC;
-        case 4000: return PLAYER_INVENTORY;
-        case 50: return EVENT_STORY_POINTS_RESP;
-        case 51: return CHAPTER_EVENTS_RESP;
-        case 52: return COMBATER_STATUS_SYNC;
-        case 50020: return GENERIC_CHARACTER_ACTION_RESULT;
-        case 50030: return DIALOG_RESP;
-        case 50040: return INTERACTABLE_NPC_RESP;
-        case 50050: return GENERIC_CHARACTER_RESP;
-        case 50060: return GENERIC_CHARACTER_VIEW_ACTION_SYNC;
-        case 100010: return LOGIN_RESP;
-        case 100020: return LOAD_WORLD_PROGRESS_RESP;
-        case 0: return PAYLOAD_NOT_SET;
-        default: return null;
-      }
-    }
-    public int getNumber() {
-      return this.value;
-    }
-  };
-
-  public PayloadCase
-  getPayloadCase() {
-    return PayloadCase.forNumber(
-        payloadCase_);
-  }
-
-  public static final int HEADER_FIELD_NUMBER = 2;
-  private icu.lyt0628.qs.proto.GameResp.RespHeader header_;
-  /**
-   * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-   * @return Whether the header field is set.
-   */
-  @java.lang.Override
-  public boolean hasHeader() {
-    return ((bitField0_ & 0x00000001) != 0);
-  }
-  /**
-   * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-   * @return The header.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.GameResp.RespHeader getHeader() {
-    return header_ == null ? icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance() : header_;
-  }
-  /**
-   * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder getHeaderOrBuilder() {
-    return header_ == null ? icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance() : header_;
-  }
-
-  public static final int REFERENCE_FIELD_NUMBER = 10;
-  @SuppressWarnings("serial")
-  private volatile java.lang.Object reference_ = "";
-  /**
-   * <code>string reference = 10 [json_name = "reference"];</code>
-   * @return The reference.
-   */
-  @java.lang.Override
-  public java.lang.String getReference() {
-    java.lang.Object ref = reference_;
-    if (ref instanceof java.lang.String) {
-      return (java.lang.String) ref;
-    } else {
-      com.google.protobuf.ByteString bs = 
-          (com.google.protobuf.ByteString) ref;
-      java.lang.String s = bs.toStringUtf8();
-      reference_ = s;
-      return s;
-    }
-  }
-  /**
-   * <code>string reference = 10 [json_name = "reference"];</code>
-   * @return The bytes for reference.
-   */
-  @java.lang.Override
-  public com.google.protobuf.ByteString
-      getReferenceBytes() {
-    java.lang.Object ref = reference_;
-    if (ref instanceof java.lang.String) {
-      com.google.protobuf.ByteString b = 
-          com.google.protobuf.ByteString.copyFromUtf8(
-              (java.lang.String) ref);
-      reference_ = b;
-      return b;
-    } else {
-      return (com.google.protobuf.ByteString) ref;
-    }
-  }
-
-  public static final int SPAWN_FIELD_NUMBER = 16;
-  /**
-   * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-   * @return Whether the spawn field is set.
-   */
-  @java.lang.Override
-  public boolean hasSpawn() {
-    return payloadCase_ == 16;
-  }
-  /**
-   * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-   * @return The spawn.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SpawnSync getSpawn() {
-    if (payloadCase_ == 16) {
-       return (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder getSpawnOrBuilder() {
-    if (payloadCase_ == 16) {
-       return (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
-  }
-
-  public static final int MOVE_FIELD_NUMBER = 17;
-  /**
-   * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-   * @return Whether the move field is set.
-   */
-  @java.lang.Override
-  public boolean hasMove() {
-    return payloadCase_ == 17;
-  }
-  /**
-   * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-   * @return The move.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.MoveSync getMove() {
-    if (payloadCase_ == 17) {
-       return (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder getMoveOrBuilder() {
-    if (payloadCase_ == 17) {
-       return (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
-  }
-
-  public static final int DESPAWN_FIELD_NUMBER = 30;
-  /**
-   * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-   * @return Whether the despawn field is set.
-   */
-  @java.lang.Override
-  public boolean hasDespawn() {
-    return payloadCase_ == 30;
-  }
-  /**
-   * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-   * @return The despawn.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.DespawnSync getDespawn() {
-    if (payloadCase_ == 30) {
-       return (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder getDespawnOrBuilder() {
-    if (payloadCase_ == 30) {
-       return (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
-  }
-
-  public static final int SC_SPAWN_EVENT_FIELD_NUMBER = 101;
-  /**
-   * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-   * @return Whether the scSpawnEvent field is set.
-   */
-  @java.lang.Override
-  public boolean hasScSpawnEvent() {
-    return payloadCase_ == 101;
-  }
-  /**
-   * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-   * @return The scSpawnEvent.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent getScSpawnEvent() {
-    if (payloadCase_ == 101) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder getScSpawnEventOrBuilder() {
-    if (payloadCase_ == 101) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
-  }
-
-  public static final int WEAPON_INSTANCE_FIELD_NUMBER = 1000;
-  /**
-   * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-   * @return Whether the weaponInstance field is set.
-   */
-  @java.lang.Override
-  public boolean hasWeaponInstance() {
-    return payloadCase_ == 1000;
-  }
-  /**
-   * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-   * @return The weaponInstance.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getWeaponInstance() {
-    if (payloadCase_ == 1000) {
-       return (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder getWeaponInstanceOrBuilder() {
-    if (payloadCase_ == 1000) {
-       return (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
-  }
-
-  public static final int WEAPON_FIELD_NUMBER = 1010;
-  /**
-   * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-   * @return Whether the weapon field is set.
-   */
-  @java.lang.Override
-  public boolean hasWeapon() {
-    return payloadCase_ == 1010;
-  }
-  /**
-   * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-   * @return The weapon.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.item.v1.Weapon getWeapon() {
-    if (payloadCase_ == 1010) {
-       return (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder getWeaponOrBuilder() {
-    if (payloadCase_ == 1010) {
-       return (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
-  }
-
-  public static final int CS_PERFORMANCE_RESP_FIELD_NUMBER = 1020;
-  /**
-   * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-   * @return Whether the csPerformanceResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasCsPerformanceResp() {
-    return payloadCase_ == 1020;
-  }
-  /**
-   * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-   * @return The csPerformanceResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getCsPerformanceResp() {
-    if (payloadCase_ == 1020) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder getCsPerformanceRespOrBuilder() {
-    if (payloadCase_ == 1020) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
-  }
-
-  public static final int CS_GAME_STORY_RESP_FIELD_NUMBER = 1030;
-  /**
-   * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-   * @return Whether the csGameStoryResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasCsGameStoryResp() {
-    return payloadCase_ == 1030;
-  }
-  /**
-   * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-   * @return The csGameStoryResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getCsGameStoryResp() {
-    if (payloadCase_ == 1030) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder getCsGameStoryRespOrBuilder() {
-    if (payloadCase_ == 1030) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
-  }
-
-  public static final int CS_ACT_RESP_FIELD_NUMBER = 1040;
-  /**
-   * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-   * @return Whether the csActResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasCsActResp() {
-    return payloadCase_ == 1040;
-  }
-  /**
-   * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-   * @return The csActResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_ActResp getCsActResp() {
-    if (payloadCase_ == 1040) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder getCsActRespOrBuilder() {
-    if (payloadCase_ == 1040) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
-  }
-
-  public static final int CS_CHAPTER_RESP_FIELD_NUMBER = 1050;
-  /**
-   * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-   * @return Whether the csChapterResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasCsChapterResp() {
-    return payloadCase_ == 1050;
-  }
-  /**
-   * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-   * @return The csChapterResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getCsChapterResp() {
-    if (payloadCase_ == 1050) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder getCsChapterRespOrBuilder() {
-    if (payloadCase_ == 1050) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
-  }
-
-  public static final int CS_EVENT_RESP_FIELD_NUMBER = 1060;
-  /**
-   * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-   * @return Whether the csEventResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasCsEventResp() {
-    return payloadCase_ == 1060;
-  }
-  /**
-   * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-   * @return The csEventResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_EventResp getCsEventResp() {
-    if (payloadCase_ == 1060) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder getCsEventRespOrBuilder() {
-    if (payloadCase_ == 1060) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
-  }
-
-  public static final int PROP_FIELD_NUMBER = 1070;
-  /**
-   * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-   * @return Whether the prop field is set.
-   */
-  @java.lang.Override
-  public boolean hasProp() {
-    return payloadCase_ == 1070;
-  }
-  /**
-   * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-   * @return The prop.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.item.v1.Prop getProp() {
-    if (payloadCase_ == 1070) {
-       return (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder getPropOrBuilder() {
-    if (payloadCase_ == 1070) {
-       return (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
-  }
-
-  public static final int CS_PICKABLE_ITEM_FIELD_NUMBER = 1080;
-  /**
-   * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-   * @return Whether the csPickableItem field is set.
-   */
-  @java.lang.Override
-  public boolean hasCsPickableItem() {
-    return payloadCase_ == 1080;
-  }
-  /**
-   * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-   * @return The csPickableItem.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_PickableItem getCsPickableItem() {
-    if (payloadCase_ == 1080) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder getCsPickableItemOrBuilder() {
-    if (payloadCase_ == 1080) {
-       return (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
-  }
-
-  public static final int QUEST_LIST_FIELD_NUMBER = 1081;
-  /**
-   * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-   * @return Whether the questList field is set.
-   */
-  @java.lang.Override
-  public boolean hasQuestList() {
-    return payloadCase_ == 1081;
-  }
-  /**
-   * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-   * @return The questList.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.quest.v1.QuestList getQuestList() {
-    if (payloadCase_ == 1081) {
-       return (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder getQuestListOrBuilder() {
-    if (payloadCase_ == 1081) {
-       return (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
-  }
-
-  public static final int PLAYER_QUEST_STATE_LIST_FIELD_NUMBER = 1082;
-  /**
-   * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-   * @return Whether the playerQuestStateList field is set.
-   */
-  @java.lang.Override
-  public boolean hasPlayerQuestStateList() {
-    return payloadCase_ == 1082;
-  }
-  /**
-   * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-   * @return The playerQuestStateList.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList getPlayerQuestStateList() {
-    if (payloadCase_ == 1082) {
-       return (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder getPlayerQuestStateListOrBuilder() {
-    if (payloadCase_ == 1082) {
-       return (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
-  }
-
-  public static final int PLAYER_STORY_CONTEXT_FIELD_NUMBER = 1083;
-  /**
-   * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-   * @return Whether the playerStoryContext field is set.
-   */
-  @java.lang.Override
-  public boolean hasPlayerStoryContext() {
-    return payloadCase_ == 1083;
-  }
-  /**
-   * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-   * @return The playerStoryContext.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext getPlayerStoryContext() {
-    if (payloadCase_ == 1083) {
-       return (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder getPlayerStoryContextOrBuilder() {
-    if (payloadCase_ == 1083) {
-       return (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
-  }
-
-  public static final int QUEST_FIELD_NUMBER = 1084;
-  /**
-   * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-   * @return Whether the quest field is set.
-   */
-  @java.lang.Override
-  public boolean hasQuest() {
-    return payloadCase_ == 1084;
-  }
-  /**
-   * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-   * @return The quest.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.quest.v1.Quest getQuest() {
-    if (payloadCase_ == 1084) {
-       return (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder getQuestOrBuilder() {
-    if (payloadCase_ == 1084) {
-       return (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
-  }
-
-  public static final int COMBAT_DATA_SNAPSHOT_FIELD_NUMBER = 1085;
-  /**
-   * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-   * @return Whether the combatDataSnapshot field is set.
-   */
-  @java.lang.Override
-  public boolean hasCombatDataSnapshot() {
-    return payloadCase_ == 1085;
-  }
-  /**
-   * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-   * @return The combatDataSnapshot.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot getCombatDataSnapshot() {
-    if (payloadCase_ == 1085) {
-       return (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder getCombatDataSnapshotOrBuilder() {
-    if (payloadCase_ == 1085) {
-       return (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
-  }
-
-  public static final int PLAYER_CHARACTER_FIELD_NUMBER = 1086;
-  /**
-   * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-   * @return Whether the playerCharacter field is set.
-   */
-  @java.lang.Override
-  public boolean hasPlayerCharacter() {
-    return payloadCase_ == 1086;
-  }
-  /**
-   * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-   * @return The playerCharacter.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter getPlayerCharacter() {
-    if (payloadCase_ == 1086) {
-       return (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder getPlayerCharacterOrBuilder() {
-    if (payloadCase_ == 1086) {
-       return (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
-  }
-
-  public static final int AGENT_CHARACTER_FIELD_NUMBER = 1087;
-  /**
-   * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-   * @return Whether the agentCharacter field is set.
-   */
-  @java.lang.Override
-  public boolean hasAgentCharacter() {
-    return payloadCase_ == 1087;
-  }
-  /**
-   * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-   * @return The agentCharacter.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.character.v1.AgentCharacter getAgentCharacter() {
-    if (payloadCase_ == 1087) {
-       return (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder getAgentCharacterOrBuilder() {
-    if (payloadCase_ == 1087) {
-       return (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
-  }
-
-  public static final int ARMOR_INSTANCE_FIELD_NUMBER = 1088;
-  /**
-   * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-   * @return Whether the armorInstance field is set.
-   */
-  @java.lang.Override
-  public boolean hasArmorInstance() {
-    return payloadCase_ == 1088;
-  }
-  /**
-   * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-   * @return The armorInstance.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.item.v1.ArmorInstance getArmorInstance() {
-    if (payloadCase_ == 1088) {
-       return (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder getArmorInstanceOrBuilder() {
-    if (payloadCase_ == 1088) {
-       return (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
-  }
-
-  public static final int DAMAGE_RESULT_FIELD_NUMBER = 1089;
-  /**
-   * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-   * @return Whether the damageResult field is set.
-   */
-  @java.lang.Override
-  public boolean hasDamageResult() {
-    return payloadCase_ == 1089;
-  }
-  /**
-   * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-   * @return The damageResult.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.combat.v1.DamageResult getDamageResult() {
-    if (payloadCase_ == 1089) {
-       return (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder getDamageResultOrBuilder() {
-    if (payloadCase_ == 1089) {
-       return (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
-  }
-
-  public static final int SC_GENERIC_CHARACTER_VIEW_ACTION_FIELD_NUMBER = 2000;
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-   * @return Whether the scGenericCharacterViewAction field is set.
-   */
-  @java.lang.Override
-  public boolean hasScGenericCharacterViewAction() {
-    return payloadCase_ == 2000;
-  }
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-   * @return The scGenericCharacterViewAction.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction getScGenericCharacterViewAction() {
-    if (payloadCase_ == 2000) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder getScGenericCharacterViewActionOrBuilder() {
-    if (payloadCase_ == 2000) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
-  }
-
-  public static final int SC_GENERIC_CHARACTER_ACTION_FIELD_NUMBER = 2010;
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-   * @return Whether the scGenericCharacterAction field is set.
-   */
-  @java.lang.Override
-  public boolean hasScGenericCharacterAction() {
-    return payloadCase_ == 2010;
-  }
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-   * @return The scGenericCharacterAction.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction getScGenericCharacterAction() {
-    if (payloadCase_ == 2010) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder getScGenericCharacterActionOrBuilder() {
-    if (payloadCase_ == 2010) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
-  }
-
-  public static final int SC_PLAYER_QUEST_ACTION_RESULT_FIELD_NUMBER = 2011;
-  /**
-   * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-   * @return Whether the scPlayerQuestActionResult field is set.
-   */
-  @java.lang.Override
-  public boolean hasScPlayerQuestActionResult() {
-    return payloadCase_ == 2011;
-  }
-  /**
-   * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-   * @return The scPlayerQuestActionResult.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult getScPlayerQuestActionResult() {
-    if (payloadCase_ == 2011) {
-       return (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder getScPlayerQuestActionResultOrBuilder() {
-    if (payloadCase_ == 2011) {
-       return (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
-  }
-
-  public static final int SC_COMBATER_SYNC_FIELD_NUMBER = 3000;
-  /**
-   * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-   * @return Whether the scCombaterSync field is set.
-   */
-  @java.lang.Override
-  public boolean hasScCombaterSync() {
-    return payloadCase_ == 3000;
-  }
-  /**
-   * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-   * @return The scCombaterSync.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync getScCombaterSync() {
-    if (payloadCase_ == 3000) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder getScCombaterSyncOrBuilder() {
-    if (payloadCase_ == 3000) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
-  }
-
-  public static final int SC_TRANSFORM_SYNC_FIELD_NUMBER = 3010;
-  /**
-   * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-   * @return Whether the scTransformSync field is set.
-   */
-  @java.lang.Override
-  public boolean hasScTransformSync() {
-    return payloadCase_ == 3010;
-  }
-  /**
-   * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-   * @return The scTransformSync.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_TransformSync getScTransformSync() {
-    if (payloadCase_ == 3010) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder getScTransformSyncOrBuilder() {
-    if (payloadCase_ == 3010) {
-       return (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
-  }
-
-  public static final int PLAYER_INVENTORY_FIELD_NUMBER = 4000;
-  /**
-   * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-   * @return Whether the playerInventory field is set.
-   */
-  @java.lang.Override
-  public boolean hasPlayerInventory() {
-    return payloadCase_ == 4000;
-  }
-  /**
-   * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-   * @return The playerInventory.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getPlayerInventory() {
-    if (payloadCase_ == 4000) {
-       return (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder getPlayerInventoryOrBuilder() {
-    if (payloadCase_ == 4000) {
-       return (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_;
-    }
-    return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
-  }
-
-  public static final int EVENT_STORY_POINTS_RESP_FIELD_NUMBER = 50;
-  /**
-   * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-   * @return Whether the eventStoryPointsResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasEventStoryPointsResp() {
-    return payloadCase_ == 50;
-  }
-  /**
-   * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-   * @return The eventStoryPointsResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp getEventStoryPointsResp() {
-    if (payloadCase_ == 50) {
-       return (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder getEventStoryPointsRespOrBuilder() {
-    if (payloadCase_ == 50) {
-       return (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
-  }
-
-  public static final int CHAPTER_EVENTS_RESP_FIELD_NUMBER = 51;
-  /**
-   * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-   * @return Whether the chapterEventsResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasChapterEventsResp() {
-    return payloadCase_ == 51;
-  }
-  /**
-   * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-   * @return The chapterEventsResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp getChapterEventsResp() {
-    if (payloadCase_ == 51) {
-       return (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder getChapterEventsRespOrBuilder() {
-    if (payloadCase_ == 51) {
-       return (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
-  }
-
-  public static final int COMBATER_STATUS_SYNC_FIELD_NUMBER = 52;
-  /**
-   * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-   * @return Whether the combaterStatusSync field is set.
-   */
-  @java.lang.Override
-  public boolean hasCombaterStatusSync() {
-    return payloadCase_ == 52;
-  }
-  /**
-   * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-   * @return The combaterStatusSync.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync getCombaterStatusSync() {
-    if (payloadCase_ == 52) {
-       return (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder getCombaterStatusSyncOrBuilder() {
-    if (payloadCase_ == 52) {
-       return (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
-  }
-
-  public static final int GENERIC_CHARACTER_ACTION_RESULT_FIELD_NUMBER = 50020;
-  /**
-   * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-   * @return Whether the genericCharacterActionResult field is set.
-   */
-  @java.lang.Override
-  public boolean hasGenericCharacterActionResult() {
-    return payloadCase_ == 50020;
-  }
-  /**
-   * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-   * @return The genericCharacterActionResult.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult getGenericCharacterActionResult() {
-    if (payloadCase_ == 50020) {
-       return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder getGenericCharacterActionResultOrBuilder() {
-    if (payloadCase_ == 50020) {
-       return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
-  }
-
-  public static final int DIALOG_RESP_FIELD_NUMBER = 50030;
-  /**
-   * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-   * @return Whether the dialogResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasDialogResp() {
-    return payloadCase_ == 50030;
-  }
-  /**
-   * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-   * @return The dialogResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.DialogResp getDialogResp() {
-    if (payloadCase_ == 50030) {
-       return (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder getDialogRespOrBuilder() {
-    if (payloadCase_ == 50030) {
-       return (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
-  }
-
-  public static final int INTERACTABLE_NPC_RESP_FIELD_NUMBER = 50040;
-  /**
-   * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-   * @return Whether the interactableNpcResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasInteractableNpcResp() {
-    return payloadCase_ == 50040;
-  }
-  /**
-   * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-   * @return The interactableNpcResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getInteractableNpcResp() {
-    if (payloadCase_ == 50040) {
-       return (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder getInteractableNpcRespOrBuilder() {
-    if (payloadCase_ == 50040) {
-       return (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
-  }
-
-  public static final int GENERIC_CHARACTER_RESP_FIELD_NUMBER = 50050;
-  /**
-   * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-   * @return Whether the genericCharacterResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasGenericCharacterResp() {
-    return payloadCase_ == 50050;
-  }
-  /**
-   * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-   * @return The genericCharacterResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp getGenericCharacterResp() {
-    if (payloadCase_ == 50050) {
-       return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder getGenericCharacterRespOrBuilder() {
-    if (payloadCase_ == 50050) {
-       return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
-  }
-
-  public static final int GENERIC_CHARACTER_VIEW_ACTION_SYNC_FIELD_NUMBER = 50060;
-  /**
-   * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-   * @return Whether the genericCharacterViewActionSync field is set.
-   */
-  @java.lang.Override
-  public boolean hasGenericCharacterViewActionSync() {
-    return payloadCase_ == 50060;
-  }
-  /**
-   * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-   * @return The genericCharacterViewActionSync.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getGenericCharacterViewActionSync() {
-    if (payloadCase_ == 50060) {
-       return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder getGenericCharacterViewActionSyncOrBuilder() {
-    if (payloadCase_ == 50060) {
-       return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
-  }
-
-  public static final int LOGIN_RESP_FIELD_NUMBER = 100010;
-  /**
-   * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-   * @return Whether the loginResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasLoginResp() {
-    return payloadCase_ == 100010;
-  }
-  /**
-   * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-   * @return The loginResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.LoginResp getLoginResp() {
-    if (payloadCase_ == 100010) {
-       return (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder getLoginRespOrBuilder() {
-    if (payloadCase_ == 100010) {
-       return (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
-  }
-
-  public static final int LOAD_WORLD_PROGRESS_RESP_FIELD_NUMBER = 100020;
-  /**
-   * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-   * @return Whether the loadWorldProgressResp field is set.
-   */
-  @java.lang.Override
-  public boolean hasLoadWorldProgressResp() {
-    return payloadCase_ == 100020;
-  }
-  /**
-   * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-   * @return The loadWorldProgressResp.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp getLoadWorldProgressResp() {
-    if (payloadCase_ == 100020) {
-       return (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
-  }
-  /**
-   * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder getLoadWorldProgressRespOrBuilder() {
-    if (payloadCase_ == 100020) {
-       return (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_;
-    }
-    return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
-  }
-
-  public static final int ENVELOPE_FIELD_NUMBER = 100;
-  private icu.lyt0628.qs.proto.msg.v1.Envelope envelope_;
-  /**
-   * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-   * @return Whether the envelope field is set.
-   */
-  @java.lang.Override
-  public boolean hasEnvelope() {
-    return ((bitField0_ & 0x00000002) != 0);
-  }
-  /**
-   * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-   * @return The envelope.
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.Envelope getEnvelope() {
-    return envelope_ == null ? icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance() : envelope_;
-  }
-  /**
-   * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-   */
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder getEnvelopeOrBuilder() {
-    return envelope_ == null ? icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance() : envelope_;
-  }
-
-  private byte memoizedIsInitialized = -1;
-  @java.lang.Override
-  public final boolean isInitialized() {
-    byte isInitialized = memoizedIsInitialized;
-    if (isInitialized == 1) return true;
-    if (isInitialized == 0) return false;
-
-    if (hasSpawn()) {
-      if (!getSpawn().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasMove()) {
-      if (!getMove().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasScSpawnEvent()) {
-      if (!getScSpawnEvent().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasCsPerformanceResp()) {
-      if (!getCsPerformanceResp().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasCsEventResp()) {
-      if (!getCsEventResp().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasScGenericCharacterViewAction()) {
-      if (!getScGenericCharacterViewAction().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasEventStoryPointsResp()) {
-      if (!getEventStoryPointsResp().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasChapterEventsResp()) {
-      if (!getChapterEventsResp().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasDialogResp()) {
-      if (!getDialogResp().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    if (hasGenericCharacterViewActionSync()) {
-      if (!getGenericCharacterViewActionSync().isInitialized()) {
-        memoizedIsInitialized = 0;
-        return false;
-      }
-    }
-    memoizedIsInitialized = 1;
-    return true;
-  }
-
-  @java.lang.Override
-  public void writeTo(com.google.protobuf.CodedOutputStream output)
-                      throws java.io.IOException {
-    if (((bitField0_ & 0x00000001) != 0)) {
-      output.writeMessage(2, getHeader());
-    }
-    if (!com.google.protobuf.GeneratedMessage.isStringEmpty(reference_)) {
-      com.google.protobuf.GeneratedMessage.writeString(output, 10, reference_);
-    }
-    if (payloadCase_ == 16) {
-      output.writeMessage(16, (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_);
-    }
-    if (payloadCase_ == 17) {
-      output.writeMessage(17, (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_);
-    }
-    if (payloadCase_ == 30) {
-      output.writeMessage(30, (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_);
-    }
-    if (payloadCase_ == 50) {
-      output.writeMessage(50, (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_);
-    }
-    if (payloadCase_ == 51) {
-      output.writeMessage(51, (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_);
-    }
-    if (payloadCase_ == 52) {
-      output.writeMessage(52, (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      output.writeMessage(100, getEnvelope());
-    }
-    if (payloadCase_ == 101) {
-      output.writeMessage(101, (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_);
-    }
-    if (payloadCase_ == 1000) {
-      output.writeMessage(1000, (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_);
-    }
-    if (payloadCase_ == 1010) {
-      output.writeMessage(1010, (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_);
-    }
-    if (payloadCase_ == 1020) {
-      output.writeMessage(1020, (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_);
-    }
-    if (payloadCase_ == 1030) {
-      output.writeMessage(1030, (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_);
-    }
-    if (payloadCase_ == 1040) {
-      output.writeMessage(1040, (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_);
-    }
-    if (payloadCase_ == 1050) {
-      output.writeMessage(1050, (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_);
-    }
-    if (payloadCase_ == 1060) {
-      output.writeMessage(1060, (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_);
-    }
-    if (payloadCase_ == 1070) {
-      output.writeMessage(1070, (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_);
-    }
-    if (payloadCase_ == 1080) {
-      output.writeMessage(1080, (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_);
-    }
-    if (payloadCase_ == 1081) {
-      output.writeMessage(1081, (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_);
-    }
-    if (payloadCase_ == 1082) {
-      output.writeMessage(1082, (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_);
-    }
-    if (payloadCase_ == 1083) {
-      output.writeMessage(1083, (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_);
-    }
-    if (payloadCase_ == 1084) {
-      output.writeMessage(1084, (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_);
-    }
-    if (payloadCase_ == 1085) {
-      output.writeMessage(1085, (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_);
-    }
-    if (payloadCase_ == 1086) {
-      output.writeMessage(1086, (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_);
-    }
-    if (payloadCase_ == 1087) {
-      output.writeMessage(1087, (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_);
-    }
-    if (payloadCase_ == 1088) {
-      output.writeMessage(1088, (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_);
-    }
-    if (payloadCase_ == 1089) {
-      output.writeMessage(1089, (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_);
-    }
-    if (payloadCase_ == 2000) {
-      output.writeMessage(2000, (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_);
-    }
-    if (payloadCase_ == 2010) {
-      output.writeMessage(2010, (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_);
-    }
-    if (payloadCase_ == 2011) {
-      output.writeMessage(2011, (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_);
-    }
-    if (payloadCase_ == 3000) {
-      output.writeMessage(3000, (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_);
-    }
-    if (payloadCase_ == 3010) {
-      output.writeMessage(3010, (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_);
-    }
-    if (payloadCase_ == 4000) {
-      output.writeMessage(4000, (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_);
-    }
-    if (payloadCase_ == 50020) {
-      output.writeMessage(50020, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_);
-    }
-    if (payloadCase_ == 50030) {
-      output.writeMessage(50030, (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_);
-    }
-    if (payloadCase_ == 50040) {
-      output.writeMessage(50040, (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_);
-    }
-    if (payloadCase_ == 50050) {
-      output.writeMessage(50050, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_);
-    }
-    if (payloadCase_ == 50060) {
-      output.writeMessage(50060, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_);
-    }
-    if (payloadCase_ == 100010) {
-      output.writeMessage(100010, (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_);
-    }
-    if (payloadCase_ == 100020) {
-      output.writeMessage(100020, (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_);
-    }
-    getUnknownFields().writeTo(output);
-  }
-
-  @java.lang.Override
-  public int getSerializedSize() {
-    int size = memoizedSize;
-    if (size != -1) return size;
-
-    size = 0;
-    if (((bitField0_ & 0x00000001) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2, getHeader());
-    }
-    if (!com.google.protobuf.GeneratedMessage.isStringEmpty(reference_)) {
-      size += com.google.protobuf.GeneratedMessage.computeStringSize(10, reference_);
-    }
-    if (payloadCase_ == 16) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(16, (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_);
-    }
-    if (payloadCase_ == 17) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(17, (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_);
-    }
-    if (payloadCase_ == 30) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(30, (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_);
-    }
-    if (payloadCase_ == 50) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(50, (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_);
-    }
-    if (payloadCase_ == 51) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(51, (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_);
-    }
-    if (payloadCase_ == 52) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(52, (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_);
-    }
-    if (((bitField0_ & 0x00000002) != 0)) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(100, getEnvelope());
-    }
-    if (payloadCase_ == 101) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(101, (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_);
-    }
-    if (payloadCase_ == 1000) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1000, (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_);
-    }
-    if (payloadCase_ == 1010) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1010, (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_);
-    }
-    if (payloadCase_ == 1020) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1020, (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_);
-    }
-    if (payloadCase_ == 1030) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1030, (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_);
-    }
-    if (payloadCase_ == 1040) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1040, (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_);
-    }
-    if (payloadCase_ == 1050) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1050, (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_);
-    }
-    if (payloadCase_ == 1060) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1060, (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_);
-    }
-    if (payloadCase_ == 1070) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1070, (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_);
-    }
-    if (payloadCase_ == 1080) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1080, (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_);
-    }
-    if (payloadCase_ == 1081) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1081, (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_);
-    }
-    if (payloadCase_ == 1082) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1082, (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_);
-    }
-    if (payloadCase_ == 1083) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1083, (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_);
-    }
-    if (payloadCase_ == 1084) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1084, (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_);
-    }
-    if (payloadCase_ == 1085) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1085, (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_);
-    }
-    if (payloadCase_ == 1086) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1086, (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_);
-    }
-    if (payloadCase_ == 1087) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1087, (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_);
-    }
-    if (payloadCase_ == 1088) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1088, (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_);
-    }
-    if (payloadCase_ == 1089) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(1089, (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_);
-    }
-    if (payloadCase_ == 2000) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2000, (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_);
-    }
-    if (payloadCase_ == 2010) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2010, (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_);
-    }
-    if (payloadCase_ == 2011) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(2011, (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_);
-    }
-    if (payloadCase_ == 3000) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3000, (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_);
-    }
-    if (payloadCase_ == 3010) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(3010, (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_);
-    }
-    if (payloadCase_ == 4000) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(4000, (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_);
-    }
-    if (payloadCase_ == 50020) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(50020, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_);
-    }
-    if (payloadCase_ == 50030) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(50030, (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_);
-    }
-    if (payloadCase_ == 50040) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(50040, (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_);
-    }
-    if (payloadCase_ == 50050) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(50050, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_);
-    }
-    if (payloadCase_ == 50060) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(50060, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_);
-    }
-    if (payloadCase_ == 100010) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(100010, (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_);
-    }
-    if (payloadCase_ == 100020) {
-      size += com.google.protobuf.CodedOutputStream
-        .computeMessageSize(100020, (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_);
-    }
-    size += getUnknownFields().getSerializedSize();
-    memoizedSize = size;
-    return size;
-  }
-
-  @java.lang.Override
-  public boolean equals(final java.lang.Object obj) {
-    if (obj == this) {
-     return true;
-    }
-    if (!(obj instanceof icu.lyt0628.qs.proto.GameResp)) {
-      return super.equals(obj);
-    }
-    icu.lyt0628.qs.proto.GameResp other = (icu.lyt0628.qs.proto.GameResp) obj;
-
-    if (hasHeader() != other.hasHeader()) return false;
-    if (hasHeader()) {
-      if (!getHeader()
-          .equals(other.getHeader())) return false;
-    }
-    if (!getReference()
-        .equals(other.getReference())) return false;
-    if (hasEnvelope() != other.hasEnvelope()) return false;
-    if (hasEnvelope()) {
-      if (!getEnvelope()
-          .equals(other.getEnvelope())) return false;
-    }
-    if (!getPayloadCase().equals(other.getPayloadCase())) return false;
-    switch (payloadCase_) {
-      case 16:
-        if (!getSpawn()
-            .equals(other.getSpawn())) return false;
-        break;
-      case 17:
-        if (!getMove()
-            .equals(other.getMove())) return false;
-        break;
-      case 30:
-        if (!getDespawn()
-            .equals(other.getDespawn())) return false;
-        break;
-      case 101:
-        if (!getScSpawnEvent()
-            .equals(other.getScSpawnEvent())) return false;
-        break;
-      case 1000:
-        if (!getWeaponInstance()
-            .equals(other.getWeaponInstance())) return false;
-        break;
-      case 1010:
-        if (!getWeapon()
-            .equals(other.getWeapon())) return false;
-        break;
-      case 1020:
-        if (!getCsPerformanceResp()
-            .equals(other.getCsPerformanceResp())) return false;
-        break;
-      case 1030:
-        if (!getCsGameStoryResp()
-            .equals(other.getCsGameStoryResp())) return false;
-        break;
-      case 1040:
-        if (!getCsActResp()
-            .equals(other.getCsActResp())) return false;
-        break;
-      case 1050:
-        if (!getCsChapterResp()
-            .equals(other.getCsChapterResp())) return false;
-        break;
-      case 1060:
-        if (!getCsEventResp()
-            .equals(other.getCsEventResp())) return false;
-        break;
-      case 1070:
-        if (!getProp()
-            .equals(other.getProp())) return false;
-        break;
-      case 1080:
-        if (!getCsPickableItem()
-            .equals(other.getCsPickableItem())) return false;
-        break;
-      case 1081:
-        if (!getQuestList()
-            .equals(other.getQuestList())) return false;
-        break;
-      case 1082:
-        if (!getPlayerQuestStateList()
-            .equals(other.getPlayerQuestStateList())) return false;
-        break;
-      case 1083:
-        if (!getPlayerStoryContext()
-            .equals(other.getPlayerStoryContext())) return false;
-        break;
-      case 1084:
-        if (!getQuest()
-            .equals(other.getQuest())) return false;
-        break;
-      case 1085:
-        if (!getCombatDataSnapshot()
-            .equals(other.getCombatDataSnapshot())) return false;
-        break;
-      case 1086:
-        if (!getPlayerCharacter()
-            .equals(other.getPlayerCharacter())) return false;
-        break;
-      case 1087:
-        if (!getAgentCharacter()
-            .equals(other.getAgentCharacter())) return false;
-        break;
-      case 1088:
-        if (!getArmorInstance()
-            .equals(other.getArmorInstance())) return false;
-        break;
-      case 1089:
-        if (!getDamageResult()
-            .equals(other.getDamageResult())) return false;
-        break;
-      case 2000:
-        if (!getScGenericCharacterViewAction()
-            .equals(other.getScGenericCharacterViewAction())) return false;
-        break;
-      case 2010:
-        if (!getScGenericCharacterAction()
-            .equals(other.getScGenericCharacterAction())) return false;
-        break;
-      case 2011:
-        if (!getScPlayerQuestActionResult()
-            .equals(other.getScPlayerQuestActionResult())) return false;
-        break;
-      case 3000:
-        if (!getScCombaterSync()
-            .equals(other.getScCombaterSync())) return false;
-        break;
-      case 3010:
-        if (!getScTransformSync()
-            .equals(other.getScTransformSync())) return false;
-        break;
-      case 4000:
-        if (!getPlayerInventory()
-            .equals(other.getPlayerInventory())) return false;
-        break;
-      case 50:
-        if (!getEventStoryPointsResp()
-            .equals(other.getEventStoryPointsResp())) return false;
-        break;
-      case 51:
-        if (!getChapterEventsResp()
-            .equals(other.getChapterEventsResp())) return false;
-        break;
-      case 52:
-        if (!getCombaterStatusSync()
-            .equals(other.getCombaterStatusSync())) return false;
-        break;
-      case 50020:
-        if (!getGenericCharacterActionResult()
-            .equals(other.getGenericCharacterActionResult())) return false;
-        break;
-      case 50030:
-        if (!getDialogResp()
-            .equals(other.getDialogResp())) return false;
-        break;
-      case 50040:
-        if (!getInteractableNpcResp()
-            .equals(other.getInteractableNpcResp())) return false;
-        break;
-      case 50050:
-        if (!getGenericCharacterResp()
-            .equals(other.getGenericCharacterResp())) return false;
-        break;
-      case 50060:
-        if (!getGenericCharacterViewActionSync()
-            .equals(other.getGenericCharacterViewActionSync())) return false;
-        break;
-      case 100010:
-        if (!getLoginResp()
-            .equals(other.getLoginResp())) return false;
-        break;
-      case 100020:
-        if (!getLoadWorldProgressResp()
-            .equals(other.getLoadWorldProgressResp())) return false;
-        break;
-      case 0:
-      default:
-    }
-    if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-    return true;
-  }
-
-  @java.lang.Override
-  public int hashCode() {
-    if (memoizedHashCode != 0) {
-      return memoizedHashCode;
-    }
-    int hash = 41;
-    hash = (19 * hash) + getDescriptor().hashCode();
-    if (hasHeader()) {
-      hash = (37 * hash) + HEADER_FIELD_NUMBER;
-      hash = (53 * hash) + getHeader().hashCode();
-    }
-    hash = (37 * hash) + REFERENCE_FIELD_NUMBER;
-    hash = (53 * hash) + getReference().hashCode();
-    if (hasEnvelope()) {
-      hash = (37 * hash) + ENVELOPE_FIELD_NUMBER;
-      hash = (53 * hash) + getEnvelope().hashCode();
-    }
-    switch (payloadCase_) {
-      case 16:
-        hash = (37 * hash) + SPAWN_FIELD_NUMBER;
-        hash = (53 * hash) + getSpawn().hashCode();
-        break;
-      case 17:
-        hash = (37 * hash) + MOVE_FIELD_NUMBER;
-        hash = (53 * hash) + getMove().hashCode();
-        break;
-      case 30:
-        hash = (37 * hash) + DESPAWN_FIELD_NUMBER;
-        hash = (53 * hash) + getDespawn().hashCode();
-        break;
-      case 101:
-        hash = (37 * hash) + SC_SPAWN_EVENT_FIELD_NUMBER;
-        hash = (53 * hash) + getScSpawnEvent().hashCode();
-        break;
-      case 1000:
-        hash = (37 * hash) + WEAPON_INSTANCE_FIELD_NUMBER;
-        hash = (53 * hash) + getWeaponInstance().hashCode();
-        break;
-      case 1010:
-        hash = (37 * hash) + WEAPON_FIELD_NUMBER;
-        hash = (53 * hash) + getWeapon().hashCode();
-        break;
-      case 1020:
-        hash = (37 * hash) + CS_PERFORMANCE_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getCsPerformanceResp().hashCode();
-        break;
-      case 1030:
-        hash = (37 * hash) + CS_GAME_STORY_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getCsGameStoryResp().hashCode();
-        break;
-      case 1040:
-        hash = (37 * hash) + CS_ACT_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getCsActResp().hashCode();
-        break;
-      case 1050:
-        hash = (37 * hash) + CS_CHAPTER_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getCsChapterResp().hashCode();
-        break;
-      case 1060:
-        hash = (37 * hash) + CS_EVENT_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getCsEventResp().hashCode();
-        break;
-      case 1070:
-        hash = (37 * hash) + PROP_FIELD_NUMBER;
-        hash = (53 * hash) + getProp().hashCode();
-        break;
-      case 1080:
-        hash = (37 * hash) + CS_PICKABLE_ITEM_FIELD_NUMBER;
-        hash = (53 * hash) + getCsPickableItem().hashCode();
-        break;
-      case 1081:
-        hash = (37 * hash) + QUEST_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getQuestList().hashCode();
-        break;
-      case 1082:
-        hash = (37 * hash) + PLAYER_QUEST_STATE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getPlayerQuestStateList().hashCode();
-        break;
-      case 1083:
-        hash = (37 * hash) + PLAYER_STORY_CONTEXT_FIELD_NUMBER;
-        hash = (53 * hash) + getPlayerStoryContext().hashCode();
-        break;
-      case 1084:
-        hash = (37 * hash) + QUEST_FIELD_NUMBER;
-        hash = (53 * hash) + getQuest().hashCode();
-        break;
-      case 1085:
-        hash = (37 * hash) + COMBAT_DATA_SNAPSHOT_FIELD_NUMBER;
-        hash = (53 * hash) + getCombatDataSnapshot().hashCode();
-        break;
-      case 1086:
-        hash = (37 * hash) + PLAYER_CHARACTER_FIELD_NUMBER;
-        hash = (53 * hash) + getPlayerCharacter().hashCode();
-        break;
-      case 1087:
-        hash = (37 * hash) + AGENT_CHARACTER_FIELD_NUMBER;
-        hash = (53 * hash) + getAgentCharacter().hashCode();
-        break;
-      case 1088:
-        hash = (37 * hash) + ARMOR_INSTANCE_FIELD_NUMBER;
-        hash = (53 * hash) + getArmorInstance().hashCode();
-        break;
-      case 1089:
-        hash = (37 * hash) + DAMAGE_RESULT_FIELD_NUMBER;
-        hash = (53 * hash) + getDamageResult().hashCode();
-        break;
-      case 2000:
-        hash = (37 * hash) + SC_GENERIC_CHARACTER_VIEW_ACTION_FIELD_NUMBER;
-        hash = (53 * hash) + getScGenericCharacterViewAction().hashCode();
-        break;
-      case 2010:
-        hash = (37 * hash) + SC_GENERIC_CHARACTER_ACTION_FIELD_NUMBER;
-        hash = (53 * hash) + getScGenericCharacterAction().hashCode();
-        break;
-      case 2011:
-        hash = (37 * hash) + SC_PLAYER_QUEST_ACTION_RESULT_FIELD_NUMBER;
-        hash = (53 * hash) + getScPlayerQuestActionResult().hashCode();
-        break;
-      case 3000:
-        hash = (37 * hash) + SC_COMBATER_SYNC_FIELD_NUMBER;
-        hash = (53 * hash) + getScCombaterSync().hashCode();
-        break;
-      case 3010:
-        hash = (37 * hash) + SC_TRANSFORM_SYNC_FIELD_NUMBER;
-        hash = (53 * hash) + getScTransformSync().hashCode();
-        break;
-      case 4000:
-        hash = (37 * hash) + PLAYER_INVENTORY_FIELD_NUMBER;
-        hash = (53 * hash) + getPlayerInventory().hashCode();
-        break;
-      case 50:
-        hash = (37 * hash) + EVENT_STORY_POINTS_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getEventStoryPointsResp().hashCode();
-        break;
-      case 51:
-        hash = (37 * hash) + CHAPTER_EVENTS_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getChapterEventsResp().hashCode();
-        break;
-      case 52:
-        hash = (37 * hash) + COMBATER_STATUS_SYNC_FIELD_NUMBER;
-        hash = (53 * hash) + getCombaterStatusSync().hashCode();
-        break;
-      case 50020:
-        hash = (37 * hash) + GENERIC_CHARACTER_ACTION_RESULT_FIELD_NUMBER;
-        hash = (53 * hash) + getGenericCharacterActionResult().hashCode();
-        break;
-      case 50030:
-        hash = (37 * hash) + DIALOG_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getDialogResp().hashCode();
-        break;
-      case 50040:
-        hash = (37 * hash) + INTERACTABLE_NPC_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getInteractableNpcResp().hashCode();
-        break;
-      case 50050:
-        hash = (37 * hash) + GENERIC_CHARACTER_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getGenericCharacterResp().hashCode();
-        break;
-      case 50060:
-        hash = (37 * hash) + GENERIC_CHARACTER_VIEW_ACTION_SYNC_FIELD_NUMBER;
-        hash = (53 * hash) + getGenericCharacterViewActionSync().hashCode();
-        break;
-      case 100010:
-        hash = (37 * hash) + LOGIN_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getLoginResp().hashCode();
-        break;
-      case 100020:
-        hash = (37 * hash) + LOAD_WORLD_PROGRESS_RESP_FIELD_NUMBER;
-        hash = (53 * hash) + getLoadWorldProgressResp().hashCode();
-        break;
-      case 0:
-      default:
-    }
-    hash = (29 * hash) + getUnknownFields().hashCode();
-    memoizedHashCode = hash;
-    return hash;
-  }
-
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(
-      java.nio.ByteBuffer data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(
-      java.nio.ByteBuffer data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(
-      com.google.protobuf.ByteString data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(
-      com.google.protobuf.ByteString data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(byte[] data)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data);
-  }
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(
-      byte[] data,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws com.google.protobuf.InvalidProtocolBufferException {
-    return PARSER.parseFrom(data, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  public static icu.lyt0628.qs.proto.GameResp parseDelimitedFrom(java.io.InputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input);
-  }
-
-  public static icu.lyt0628.qs.proto.GameResp parseDelimitedFrom(
-      java.io.InputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-  }
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(
-      com.google.protobuf.CodedInputStream input)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input);
-  }
-  public static icu.lyt0628.qs.proto.GameResp parseFrom(
-      com.google.protobuf.CodedInputStream input,
-      com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-      throws java.io.IOException {
-    return com.google.protobuf.GeneratedMessage
-        .parseWithIOException(PARSER, input, extensionRegistry);
-  }
-
-  @java.lang.Override
-  public Builder newBuilderForType() { return newBuilder(); }
-  public static Builder newBuilder() {
-    return DEFAULT_INSTANCE.toBuilder();
-  }
-  public static Builder newBuilder(icu.lyt0628.qs.proto.GameResp prototype) {
-    return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-  }
-  @java.lang.Override
-  public Builder toBuilder() {
-    return this == DEFAULT_INSTANCE
-        ? new Builder() : new Builder().mergeFrom(this);
-  }
-
-  @java.lang.Override
-  protected Builder newBuilderForType(
-      com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-    Builder builder = new Builder(parent);
-    return builder;
-  }
-  /**
-   * Protobuf type {@code proto.GameResp}
-   */
-  public static final class Builder extends
-      com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-      // @@protoc_insertion_point(builder_implements:proto.GameResp)
-      icu.lyt0628.qs.proto.GameRespOrBuilder {
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              icu.lyt0628.qs.proto.GameResp.class, icu.lyt0628.qs.proto.GameResp.Builder.class);
-    }
-
-    // Construct using icu.lyt0628.qs.proto.GameResp.newBuilder()
-    private Builder() {
-      maybeForceBuilderInitialization();
-    }
-
-    private Builder(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      super(parent);
-      maybeForceBuilderInitialization();
-    }
-    private void maybeForceBuilderInitialization() {
-      if (com.google.protobuf.GeneratedMessage
-              .alwaysUseFieldBuilders) {
-        internalGetHeaderFieldBuilder();
-        internalGetEnvelopeFieldBuilder();
-      }
-    }
-    @java.lang.Override
-    public Builder clear() {
-      super.clear();
-      bitField0_ = 0;
-      bitField1_ = 0;
-      header_ = null;
-      if (headerBuilder_ != null) {
-        headerBuilder_.dispose();
-        headerBuilder_ = null;
-      }
-      reference_ = "";
-      if (spawnBuilder_ != null) {
-        spawnBuilder_.clear();
-      }
-      if (moveBuilder_ != null) {
-        moveBuilder_.clear();
-      }
-      if (despawnBuilder_ != null) {
-        despawnBuilder_.clear();
-      }
-      if (scSpawnEventBuilder_ != null) {
-        scSpawnEventBuilder_.clear();
-      }
-      if (weaponInstanceBuilder_ != null) {
-        weaponInstanceBuilder_.clear();
-      }
-      if (weaponBuilder_ != null) {
-        weaponBuilder_.clear();
-      }
-      if (csPerformanceRespBuilder_ != null) {
-        csPerformanceRespBuilder_.clear();
-      }
-      if (csGameStoryRespBuilder_ != null) {
-        csGameStoryRespBuilder_.clear();
-      }
-      if (csActRespBuilder_ != null) {
-        csActRespBuilder_.clear();
-      }
-      if (csChapterRespBuilder_ != null) {
-        csChapterRespBuilder_.clear();
-      }
-      if (csEventRespBuilder_ != null) {
-        csEventRespBuilder_.clear();
-      }
-      if (propBuilder_ != null) {
-        propBuilder_.clear();
-      }
-      if (csPickableItemBuilder_ != null) {
-        csPickableItemBuilder_.clear();
-      }
-      if (questListBuilder_ != null) {
-        questListBuilder_.clear();
-      }
-      if (playerQuestStateListBuilder_ != null) {
-        playerQuestStateListBuilder_.clear();
-      }
-      if (playerStoryContextBuilder_ != null) {
-        playerStoryContextBuilder_.clear();
-      }
-      if (questBuilder_ != null) {
-        questBuilder_.clear();
-      }
-      if (combatDataSnapshotBuilder_ != null) {
-        combatDataSnapshotBuilder_.clear();
-      }
-      if (playerCharacterBuilder_ != null) {
-        playerCharacterBuilder_.clear();
-      }
-      if (agentCharacterBuilder_ != null) {
-        agentCharacterBuilder_.clear();
-      }
-      if (armorInstanceBuilder_ != null) {
-        armorInstanceBuilder_.clear();
-      }
-      if (damageResultBuilder_ != null) {
-        damageResultBuilder_.clear();
-      }
-      if (scGenericCharacterViewActionBuilder_ != null) {
-        scGenericCharacterViewActionBuilder_.clear();
-      }
-      if (scGenericCharacterActionBuilder_ != null) {
-        scGenericCharacterActionBuilder_.clear();
-      }
-      if (scPlayerQuestActionResultBuilder_ != null) {
-        scPlayerQuestActionResultBuilder_.clear();
-      }
-      if (scCombaterSyncBuilder_ != null) {
-        scCombaterSyncBuilder_.clear();
-      }
-      if (scTransformSyncBuilder_ != null) {
-        scTransformSyncBuilder_.clear();
-      }
-      if (playerInventoryBuilder_ != null) {
-        playerInventoryBuilder_.clear();
-      }
-      if (eventStoryPointsRespBuilder_ != null) {
-        eventStoryPointsRespBuilder_.clear();
-      }
-      if (chapterEventsRespBuilder_ != null) {
-        chapterEventsRespBuilder_.clear();
-      }
-      if (combaterStatusSyncBuilder_ != null) {
-        combaterStatusSyncBuilder_.clear();
-      }
-      if (genericCharacterActionResultBuilder_ != null) {
-        genericCharacterActionResultBuilder_.clear();
-      }
-      if (dialogRespBuilder_ != null) {
-        dialogRespBuilder_.clear();
-      }
-      if (interactableNpcRespBuilder_ != null) {
-        interactableNpcRespBuilder_.clear();
-      }
-      if (genericCharacterRespBuilder_ != null) {
-        genericCharacterRespBuilder_.clear();
-      }
-      if (genericCharacterViewActionSyncBuilder_ != null) {
-        genericCharacterViewActionSyncBuilder_.clear();
-      }
-      if (loginRespBuilder_ != null) {
-        loginRespBuilder_.clear();
-      }
-      if (loadWorldProgressRespBuilder_ != null) {
-        loadWorldProgressRespBuilder_.clear();
-      }
-      envelope_ = null;
-      if (envelopeBuilder_ != null) {
-        envelopeBuilder_.dispose();
-        envelopeBuilder_ = null;
-      }
-      payloadCase_ = 0;
-      payload_ = null;
-      return this;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor
-        getDescriptorForType() {
-      return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_descriptor;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.GameResp getDefaultInstanceForType() {
-      return icu.lyt0628.qs.proto.GameResp.getDefaultInstance();
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.GameResp build() {
-      icu.lyt0628.qs.proto.GameResp result = buildPartial();
-      if (!result.isInitialized()) {
-        throw newUninitializedMessageException(result);
-      }
-      return result;
-    }
-
-    @java.lang.Override
-    public icu.lyt0628.qs.proto.GameResp buildPartial() {
-      icu.lyt0628.qs.proto.GameResp result = new icu.lyt0628.qs.proto.GameResp(this);
-      if (bitField0_ != 0) { buildPartial0(result); }
-      if (bitField1_ != 0) { buildPartial1(result); }
-      buildPartialOneofs(result);
-      onBuilt();
-      return result;
-    }
-
-    private void buildPartial0(icu.lyt0628.qs.proto.GameResp result) {
-      int from_bitField0_ = bitField0_;
-      int to_bitField0_ = 0;
-      if (((from_bitField0_ & 0x00000001) != 0)) {
-        result.header_ = headerBuilder_ == null
-            ? header_
-            : headerBuilder_.build();
-        to_bitField0_ |= 0x00000001;
-      }
-      if (((from_bitField0_ & 0x00000002) != 0)) {
-        result.reference_ = reference_;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    private void buildPartial1(icu.lyt0628.qs.proto.GameResp result) {
-      int from_bitField1_ = bitField1_;
-      int to_bitField0_ = 0;
-      if (((from_bitField1_ & 0x00000100) != 0)) {
-        result.envelope_ = envelopeBuilder_ == null
-            ? envelope_
-            : envelopeBuilder_.build();
-        to_bitField0_ |= 0x00000002;
-      }
-      result.bitField0_ |= to_bitField0_;
-    }
-
-    private void buildPartialOneofs(icu.lyt0628.qs.proto.GameResp result) {
-      result.payloadCase_ = payloadCase_;
-      result.payload_ = this.payload_;
-      if (payloadCase_ == 16 &&
-          spawnBuilder_ != null) {
-        result.payload_ = spawnBuilder_.build();
-      }
-      if (payloadCase_ == 17 &&
-          moveBuilder_ != null) {
-        result.payload_ = moveBuilder_.build();
-      }
-      if (payloadCase_ == 30 &&
-          despawnBuilder_ != null) {
-        result.payload_ = despawnBuilder_.build();
-      }
-      if (payloadCase_ == 101 &&
-          scSpawnEventBuilder_ != null) {
-        result.payload_ = scSpawnEventBuilder_.build();
-      }
-      if (payloadCase_ == 1000 &&
-          weaponInstanceBuilder_ != null) {
-        result.payload_ = weaponInstanceBuilder_.build();
-      }
-      if (payloadCase_ == 1010 &&
-          weaponBuilder_ != null) {
-        result.payload_ = weaponBuilder_.build();
-      }
-      if (payloadCase_ == 1020 &&
-          csPerformanceRespBuilder_ != null) {
-        result.payload_ = csPerformanceRespBuilder_.build();
-      }
-      if (payloadCase_ == 1030 &&
-          csGameStoryRespBuilder_ != null) {
-        result.payload_ = csGameStoryRespBuilder_.build();
-      }
-      if (payloadCase_ == 1040 &&
-          csActRespBuilder_ != null) {
-        result.payload_ = csActRespBuilder_.build();
-      }
-      if (payloadCase_ == 1050 &&
-          csChapterRespBuilder_ != null) {
-        result.payload_ = csChapterRespBuilder_.build();
-      }
-      if (payloadCase_ == 1060 &&
-          csEventRespBuilder_ != null) {
-        result.payload_ = csEventRespBuilder_.build();
-      }
-      if (payloadCase_ == 1070 &&
-          propBuilder_ != null) {
-        result.payload_ = propBuilder_.build();
-      }
-      if (payloadCase_ == 1080 &&
-          csPickableItemBuilder_ != null) {
-        result.payload_ = csPickableItemBuilder_.build();
-      }
-      if (payloadCase_ == 1081 &&
-          questListBuilder_ != null) {
-        result.payload_ = questListBuilder_.build();
-      }
-      if (payloadCase_ == 1082 &&
-          playerQuestStateListBuilder_ != null) {
-        result.payload_ = playerQuestStateListBuilder_.build();
-      }
-      if (payloadCase_ == 1083 &&
-          playerStoryContextBuilder_ != null) {
-        result.payload_ = playerStoryContextBuilder_.build();
-      }
-      if (payloadCase_ == 1084 &&
-          questBuilder_ != null) {
-        result.payload_ = questBuilder_.build();
-      }
-      if (payloadCase_ == 1085 &&
-          combatDataSnapshotBuilder_ != null) {
-        result.payload_ = combatDataSnapshotBuilder_.build();
-      }
-      if (payloadCase_ == 1086 &&
-          playerCharacterBuilder_ != null) {
-        result.payload_ = playerCharacterBuilder_.build();
-      }
-      if (payloadCase_ == 1087 &&
-          agentCharacterBuilder_ != null) {
-        result.payload_ = agentCharacterBuilder_.build();
-      }
-      if (payloadCase_ == 1088 &&
-          armorInstanceBuilder_ != null) {
-        result.payload_ = armorInstanceBuilder_.build();
-      }
-      if (payloadCase_ == 1089 &&
-          damageResultBuilder_ != null) {
-        result.payload_ = damageResultBuilder_.build();
-      }
-      if (payloadCase_ == 2000 &&
-          scGenericCharacterViewActionBuilder_ != null) {
-        result.payload_ = scGenericCharacterViewActionBuilder_.build();
-      }
-      if (payloadCase_ == 2010 &&
-          scGenericCharacterActionBuilder_ != null) {
-        result.payload_ = scGenericCharacterActionBuilder_.build();
-      }
-      if (payloadCase_ == 2011 &&
-          scPlayerQuestActionResultBuilder_ != null) {
-        result.payload_ = scPlayerQuestActionResultBuilder_.build();
-      }
-      if (payloadCase_ == 3000 &&
-          scCombaterSyncBuilder_ != null) {
-        result.payload_ = scCombaterSyncBuilder_.build();
-      }
-      if (payloadCase_ == 3010 &&
-          scTransformSyncBuilder_ != null) {
-        result.payload_ = scTransformSyncBuilder_.build();
-      }
-      if (payloadCase_ == 4000 &&
-          playerInventoryBuilder_ != null) {
-        result.payload_ = playerInventoryBuilder_.build();
-      }
-      if (payloadCase_ == 50 &&
-          eventStoryPointsRespBuilder_ != null) {
-        result.payload_ = eventStoryPointsRespBuilder_.build();
-      }
-      if (payloadCase_ == 51 &&
-          chapterEventsRespBuilder_ != null) {
-        result.payload_ = chapterEventsRespBuilder_.build();
-      }
-      if (payloadCase_ == 52 &&
-          combaterStatusSyncBuilder_ != null) {
-        result.payload_ = combaterStatusSyncBuilder_.build();
-      }
-      if (payloadCase_ == 50020 &&
-          genericCharacterActionResultBuilder_ != null) {
-        result.payload_ = genericCharacterActionResultBuilder_.build();
-      }
-      if (payloadCase_ == 50030 &&
-          dialogRespBuilder_ != null) {
-        result.payload_ = dialogRespBuilder_.build();
-      }
-      if (payloadCase_ == 50040 &&
-          interactableNpcRespBuilder_ != null) {
-        result.payload_ = interactableNpcRespBuilder_.build();
-      }
-      if (payloadCase_ == 50050 &&
-          genericCharacterRespBuilder_ != null) {
-        result.payload_ = genericCharacterRespBuilder_.build();
-      }
-      if (payloadCase_ == 50060 &&
-          genericCharacterViewActionSyncBuilder_ != null) {
-        result.payload_ = genericCharacterViewActionSyncBuilder_.build();
-      }
-      if (payloadCase_ == 100010 &&
-          loginRespBuilder_ != null) {
-        result.payload_ = loginRespBuilder_.build();
-      }
-      if (payloadCase_ == 100020 &&
-          loadWorldProgressRespBuilder_ != null) {
-        result.payload_ = loadWorldProgressRespBuilder_.build();
-      }
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(com.google.protobuf.Message other) {
-      if (other instanceof icu.lyt0628.qs.proto.GameResp) {
-        return mergeFrom((icu.lyt0628.qs.proto.GameResp)other);
-      } else {
-        super.mergeFrom(other);
-        return this;
-      }
-    }
-
-    public Builder mergeFrom(icu.lyt0628.qs.proto.GameResp other) {
-      if (other == icu.lyt0628.qs.proto.GameResp.getDefaultInstance()) return this;
-      if (other.hasHeader()) {
-        mergeHeader(other.getHeader());
-      }
-      if (!other.getReference().isEmpty()) {
-        reference_ = other.reference_;
-        bitField0_ |= 0x00000002;
-        onChanged();
-      }
-      if (other.hasEnvelope()) {
-        mergeEnvelope(other.getEnvelope());
-      }
-      switch (other.getPayloadCase()) {
-        case SPAWN: {
-          mergeSpawn(other.getSpawn());
-          break;
-        }
-        case MOVE: {
-          mergeMove(other.getMove());
-          break;
-        }
-        case DESPAWN: {
-          mergeDespawn(other.getDespawn());
-          break;
-        }
-        case SC_SPAWN_EVENT: {
-          mergeScSpawnEvent(other.getScSpawnEvent());
-          break;
-        }
-        case WEAPON_INSTANCE: {
-          mergeWeaponInstance(other.getWeaponInstance());
-          break;
-        }
-        case WEAPON: {
-          mergeWeapon(other.getWeapon());
-          break;
-        }
-        case CS_PERFORMANCE_RESP: {
-          mergeCsPerformanceResp(other.getCsPerformanceResp());
-          break;
-        }
-        case CS_GAME_STORY_RESP: {
-          mergeCsGameStoryResp(other.getCsGameStoryResp());
-          break;
-        }
-        case CS_ACT_RESP: {
-          mergeCsActResp(other.getCsActResp());
-          break;
-        }
-        case CS_CHAPTER_RESP: {
-          mergeCsChapterResp(other.getCsChapterResp());
-          break;
-        }
-        case CS_EVENT_RESP: {
-          mergeCsEventResp(other.getCsEventResp());
-          break;
-        }
-        case PROP: {
-          mergeProp(other.getProp());
-          break;
-        }
-        case CS_PICKABLE_ITEM: {
-          mergeCsPickableItem(other.getCsPickableItem());
-          break;
-        }
-        case QUEST_LIST: {
-          mergeQuestList(other.getQuestList());
-          break;
-        }
-        case PLAYER_QUEST_STATE_LIST: {
-          mergePlayerQuestStateList(other.getPlayerQuestStateList());
-          break;
-        }
-        case PLAYER_STORY_CONTEXT: {
-          mergePlayerStoryContext(other.getPlayerStoryContext());
-          break;
-        }
-        case QUEST: {
-          mergeQuest(other.getQuest());
-          break;
-        }
-        case COMBAT_DATA_SNAPSHOT: {
-          mergeCombatDataSnapshot(other.getCombatDataSnapshot());
-          break;
-        }
-        case PLAYER_CHARACTER: {
-          mergePlayerCharacter(other.getPlayerCharacter());
-          break;
-        }
-        case AGENT_CHARACTER: {
-          mergeAgentCharacter(other.getAgentCharacter());
-          break;
-        }
-        case ARMOR_INSTANCE: {
-          mergeArmorInstance(other.getArmorInstance());
-          break;
-        }
-        case DAMAGE_RESULT: {
-          mergeDamageResult(other.getDamageResult());
-          break;
-        }
-        case SC_GENERIC_CHARACTER_VIEW_ACTION: {
-          mergeScGenericCharacterViewAction(other.getScGenericCharacterViewAction());
-          break;
-        }
-        case SC_GENERIC_CHARACTER_ACTION: {
-          mergeScGenericCharacterAction(other.getScGenericCharacterAction());
-          break;
-        }
-        case SC_PLAYER_QUEST_ACTION_RESULT: {
-          mergeScPlayerQuestActionResult(other.getScPlayerQuestActionResult());
-          break;
-        }
-        case SC_COMBATER_SYNC: {
-          mergeScCombaterSync(other.getScCombaterSync());
-          break;
-        }
-        case SC_TRANSFORM_SYNC: {
-          mergeScTransformSync(other.getScTransformSync());
-          break;
-        }
-        case PLAYER_INVENTORY: {
-          mergePlayerInventory(other.getPlayerInventory());
-          break;
-        }
-        case EVENT_STORY_POINTS_RESP: {
-          mergeEventStoryPointsResp(other.getEventStoryPointsResp());
-          break;
-        }
-        case CHAPTER_EVENTS_RESP: {
-          mergeChapterEventsResp(other.getChapterEventsResp());
-          break;
-        }
-        case COMBATER_STATUS_SYNC: {
-          mergeCombaterStatusSync(other.getCombaterStatusSync());
-          break;
-        }
-        case GENERIC_CHARACTER_ACTION_RESULT: {
-          mergeGenericCharacterActionResult(other.getGenericCharacterActionResult());
-          break;
-        }
-        case DIALOG_RESP: {
-          mergeDialogResp(other.getDialogResp());
-          break;
-        }
-        case INTERACTABLE_NPC_RESP: {
-          mergeInteractableNpcResp(other.getInteractableNpcResp());
-          break;
-        }
-        case GENERIC_CHARACTER_RESP: {
-          mergeGenericCharacterResp(other.getGenericCharacterResp());
-          break;
-        }
-        case GENERIC_CHARACTER_VIEW_ACTION_SYNC: {
-          mergeGenericCharacterViewActionSync(other.getGenericCharacterViewActionSync());
-          break;
-        }
-        case LOGIN_RESP: {
-          mergeLoginResp(other.getLoginResp());
-          break;
-        }
-        case LOAD_WORLD_PROGRESS_RESP: {
-          mergeLoadWorldProgressResp(other.getLoadWorldProgressResp());
-          break;
-        }
-        case PAYLOAD_NOT_SET: {
-          break;
-        }
-      }
-      this.mergeUnknownFields(other.getUnknownFields());
-      onChanged();
-      return this;
-    }
-
-    @java.lang.Override
-    public final boolean isInitialized() {
-      if (hasSpawn()) {
-        if (!getSpawn().isInitialized()) {
-          return false;
-        }
-      }
-      if (hasMove()) {
-        if (!getMove().isInitialized()) {
-          return false;
-        }
-      }
-      if (hasScSpawnEvent()) {
-        if (!getScSpawnEvent().isInitialized()) {
-          return false;
-        }
-      }
-      if (hasCsPerformanceResp()) {
-        if (!getCsPerformanceResp().isInitialized()) {
-          return false;
-        }
-      }
-      if (hasCsEventResp()) {
-        if (!getCsEventResp().isInitialized()) {
-          return false;
-        }
-      }
-      if (hasScGenericCharacterViewAction()) {
-        if (!getScGenericCharacterViewAction().isInitialized()) {
-          return false;
-        }
-      }
-      if (hasEventStoryPointsResp()) {
-        if (!getEventStoryPointsResp().isInitialized()) {
-          return false;
-        }
-      }
-      if (hasChapterEventsResp()) {
-        if (!getChapterEventsResp().isInitialized()) {
-          return false;
-        }
-      }
-      if (hasDialogResp()) {
-        if (!getDialogResp().isInitialized()) {
-          return false;
-        }
-      }
-      if (hasGenericCharacterViewActionSync()) {
-        if (!getGenericCharacterViewActionSync().isInitialized()) {
-          return false;
-        }
-      }
-      return true;
-    }
-
-    @java.lang.Override
-    public Builder mergeFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      if (extensionRegistry == null) {
-        throw new java.lang.NullPointerException();
-      }
-      try {
-        boolean done = false;
-        while (!done) {
-          int tag = input.readTag();
-          switch (tag) {
-            case 0:
-              done = true;
-              break;
-            case 18: {
-              input.readMessage(
-                  internalGetHeaderFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              bitField0_ |= 0x00000001;
-              break;
-            } // case 18
-            case 82: {
-              reference_ = input.readStringRequireUtf8();
-              bitField0_ |= 0x00000002;
-              break;
-            } // case 82
-            case 130: {
-              input.readMessage(
-                  internalGetSpawnFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 16;
-              break;
-            } // case 130
-            case 138: {
-              input.readMessage(
-                  internalGetMoveFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 17;
-              break;
-            } // case 138
-            case 242: {
-              input.readMessage(
-                  internalGetDespawnFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 30;
-              break;
-            } // case 242
-            case 402: {
-              input.readMessage(
-                  internalGetEventStoryPointsRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 50;
-              break;
-            } // case 402
-            case 410: {
-              input.readMessage(
-                  internalGetChapterEventsRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 51;
-              break;
-            } // case 410
-            case 418: {
-              input.readMessage(
-                  internalGetCombaterStatusSyncFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 52;
-              break;
-            } // case 418
-            case 802: {
-              input.readMessage(
-                  internalGetEnvelopeFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              bitField1_ |= 0x00000100;
-              break;
-            } // case 802
-            case 810: {
-              input.readMessage(
-                  internalGetScSpawnEventFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 101;
-              break;
-            } // case 810
-            case 8002: {
-              input.readMessage(
-                  internalGetWeaponInstanceFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1000;
-              break;
-            } // case 8002
-            case 8082: {
-              input.readMessage(
-                  internalGetWeaponFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1010;
-              break;
-            } // case 8082
-            case 8162: {
-              input.readMessage(
-                  internalGetCsPerformanceRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1020;
-              break;
-            } // case 8162
-            case 8242: {
-              input.readMessage(
-                  internalGetCsGameStoryRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1030;
-              break;
-            } // case 8242
-            case 8322: {
-              input.readMessage(
-                  internalGetCsActRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1040;
-              break;
-            } // case 8322
-            case 8402: {
-              input.readMessage(
-                  internalGetCsChapterRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1050;
-              break;
-            } // case 8402
-            case 8482: {
-              input.readMessage(
-                  internalGetCsEventRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1060;
-              break;
-            } // case 8482
-            case 8562: {
-              input.readMessage(
-                  internalGetPropFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1070;
-              break;
-            } // case 8562
-            case 8642: {
-              input.readMessage(
-                  internalGetCsPickableItemFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1080;
-              break;
-            } // case 8642
-            case 8650: {
-              input.readMessage(
-                  internalGetQuestListFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1081;
-              break;
-            } // case 8650
-            case 8658: {
-              input.readMessage(
-                  internalGetPlayerQuestStateListFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1082;
-              break;
-            } // case 8658
-            case 8666: {
-              input.readMessage(
-                  internalGetPlayerStoryContextFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1083;
-              break;
-            } // case 8666
-            case 8674: {
-              input.readMessage(
-                  internalGetQuestFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1084;
-              break;
-            } // case 8674
-            case 8682: {
-              input.readMessage(
-                  internalGetCombatDataSnapshotFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1085;
-              break;
-            } // case 8682
-            case 8690: {
-              input.readMessage(
-                  internalGetPlayerCharacterFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1086;
-              break;
-            } // case 8690
-            case 8698: {
-              input.readMessage(
-                  internalGetAgentCharacterFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1087;
-              break;
-            } // case 8698
-            case 8706: {
-              input.readMessage(
-                  internalGetArmorInstanceFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1088;
-              break;
-            } // case 8706
-            case 8714: {
-              input.readMessage(
-                  internalGetDamageResultFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 1089;
-              break;
-            } // case 8714
-            case 16002: {
-              input.readMessage(
-                  internalGetScGenericCharacterViewActionFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 2000;
-              break;
-            } // case 16002
-            case 16082: {
-              input.readMessage(
-                  internalGetScGenericCharacterActionFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 2010;
-              break;
-            } // case 16082
-            case 16090: {
-              input.readMessage(
-                  internalGetScPlayerQuestActionResultFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 2011;
-              break;
-            } // case 16090
-            case 24002: {
-              input.readMessage(
-                  internalGetScCombaterSyncFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 3000;
-              break;
-            } // case 24002
-            case 24082: {
-              input.readMessage(
-                  internalGetScTransformSyncFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 3010;
-              break;
-            } // case 24082
-            case 32002: {
-              input.readMessage(
-                  internalGetPlayerInventoryFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 4000;
-              break;
-            } // case 32002
-            case 400162: {
-              input.readMessage(
-                  internalGetGenericCharacterActionResultFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 50020;
-              break;
-            } // case 400162
-            case 400242: {
-              input.readMessage(
-                  internalGetDialogRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 50030;
-              break;
-            } // case 400242
-            case 400322: {
-              input.readMessage(
-                  internalGetInteractableNpcRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 50040;
-              break;
-            } // case 400322
-            case 400402: {
-              input.readMessage(
-                  internalGetGenericCharacterRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 50050;
-              break;
-            } // case 400402
-            case 400482: {
-              input.readMessage(
-                  internalGetGenericCharacterViewActionSyncFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 50060;
-              break;
-            } // case 400482
-            case 800082: {
-              input.readMessage(
-                  internalGetLoginRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 100010;
-              break;
-            } // case 800082
-            case 800162: {
-              input.readMessage(
-                  internalGetLoadWorldProgressRespFieldBuilder().getBuilder(),
-                  extensionRegistry);
-              payloadCase_ = 100020;
-              break;
-            } // case 800162
-            default: {
-              if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                done = true; // was an endgroup tag
-              }
-              break;
-            } // default:
-          } // switch (tag)
-        } // while (!done)
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.unwrapIOException();
-      } finally {
-        onChanged();
-      } // finally
-      return this;
-    }
-    private int payloadCase_ = 0;
-    private java.lang.Object payload_;
     public PayloadCase
-        getPayloadCase() {
-      return PayloadCase.forNumber(
-          payloadCase_);
+    getPayloadCase() {
+        return PayloadCase.forNumber(
+                payloadCase_);
     }
 
-    public Builder clearPayload() {
-      payloadCase_ = 0;
-      payload_ = null;
-      onChanged();
-      return this;
-    }
-
-    private int bitField0_;
-    private int bitField1_;
-
-    private icu.lyt0628.qs.proto.GameResp.RespHeader header_;
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.GameResp.RespHeader, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder, icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder> headerBuilder_;
     /**
      * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+     *
      * @return Whether the header field is set.
      */
+    @java.lang.Override
     public boolean hasHeader() {
-      return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
     }
+
     /**
      * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+     *
      * @return The header.
      */
+    @java.lang.Override
     public icu.lyt0628.qs.proto.GameResp.RespHeader getHeader() {
-      if (headerBuilder_ == null) {
         return header_ == null ? icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance() : header_;
-      } else {
-        return headerBuilder_.getMessage();
-      }
-    }
-    /**
-     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-     */
-    public Builder setHeader(icu.lyt0628.qs.proto.GameResp.RespHeader value) {
-      if (headerBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        header_ = value;
-      } else {
-        headerBuilder_.setMessage(value);
-      }
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-     */
-    public Builder setHeader(
-        icu.lyt0628.qs.proto.GameResp.RespHeader.Builder builderForValue) {
-      if (headerBuilder_ == null) {
-        header_ = builderForValue.build();
-      } else {
-        headerBuilder_.setMessage(builderForValue.build());
-      }
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-     */
-    public Builder mergeHeader(icu.lyt0628.qs.proto.GameResp.RespHeader value) {
-      if (headerBuilder_ == null) {
-        if (((bitField0_ & 0x00000001) != 0) &&
-          header_ != null &&
-          header_ != icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance()) {
-          getHeaderBuilder().mergeFrom(value);
-        } else {
-          header_ = value;
-        }
-      } else {
-        headerBuilder_.mergeFrom(value);
-      }
-      if (header_ != null) {
-        bitField0_ |= 0x00000001;
-        onChanged();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-     */
-    public Builder clearHeader() {
-      bitField0_ = (bitField0_ & ~0x00000001);
-      header_ = null;
-      if (headerBuilder_ != null) {
-        headerBuilder_.dispose();
-        headerBuilder_ = null;
-      }
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-     */
-    public icu.lyt0628.qs.proto.GameResp.RespHeader.Builder getHeaderBuilder() {
-      bitField0_ |= 0x00000001;
-      onChanged();
-      return internalGetHeaderFieldBuilder().getBuilder();
-    }
-    /**
-     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-     */
-    public icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder getHeaderOrBuilder() {
-      if (headerBuilder_ != null) {
-        return headerBuilder_.getMessageOrBuilder();
-      } else {
-        return header_ == null ?
-            icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance() : header_;
-      }
-    }
-    /**
-     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.GameResp.RespHeader, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder, icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder> 
-        internalGetHeaderFieldBuilder() {
-      if (headerBuilder_ == null) {
-        headerBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.GameResp.RespHeader, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder, icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder>(
-                getHeader(),
-                getParentForChildren(),
-                isClean());
-        header_ = null;
-      }
-      return headerBuilder_;
     }
 
-    private java.lang.Object reference_ = "";
+    /**
+     * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder getHeaderOrBuilder() {
+        return header_ == null ? icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance() : header_;
+    }
+
     /**
      * <code>string reference = 10 [json_name = "reference"];</code>
+     *
      * @return The reference.
      */
+    @java.lang.Override
     public java.lang.String getReference() {
-      java.lang.Object ref = reference_;
-      if (!(ref instanceof java.lang.String)) {
-        com.google.protobuf.ByteString bs =
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        reference_ = s;
-        return s;
-      } else {
-        return (java.lang.String) ref;
-      }
-    }
-    /**
-     * <code>string reference = 10 [json_name = "reference"];</code>
-     * @return The bytes for reference.
-     */
-    public com.google.protobuf.ByteString
-        getReferenceBytes() {
-      java.lang.Object ref = reference_;
-      if (ref instanceof String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        reference_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-    /**
-     * <code>string reference = 10 [json_name = "reference"];</code>
-     * @param value The reference to set.
-     * @return This builder for chaining.
-     */
-    public Builder setReference(
-        java.lang.String value) {
-      if (value == null) { throw new NullPointerException(); }
-      reference_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>string reference = 10 [json_name = "reference"];</code>
-     * @return This builder for chaining.
-     */
-    public Builder clearReference() {
-      reference_ = getDefaultInstance().getReference();
-      bitField0_ = (bitField0_ & ~0x00000002);
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>string reference = 10 [json_name = "reference"];</code>
-     * @param value The bytes for reference to set.
-     * @return This builder for chaining.
-     */
-    public Builder setReferenceBytes(
-        com.google.protobuf.ByteString value) {
-      if (value == null) { throw new NullPointerException(); }
-      checkByteStringIsUtf8(value);
-      reference_ = value;
-      bitField0_ |= 0x00000002;
-      onChanged();
-      return this;
+        java.lang.Object ref = reference_;
+        if (ref instanceof java.lang.String) {
+            return (java.lang.String) ref;
+        } else {
+            com.google.protobuf.ByteString bs =
+                    (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            reference_ = s;
+            return s;
+        }
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SpawnSync, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder> spawnBuilder_;
+    /**
+     * <code>string reference = 10 [json_name = "reference"];</code>
+     *
+     * @return The bytes for reference.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+    getReferenceBytes() {
+        java.lang.Object ref = reference_;
+        if (ref instanceof java.lang.String) {
+            com.google.protobuf.ByteString b =
+                    com.google.protobuf.ByteString.copyFromUtf8(
+                            (java.lang.String) ref);
+            reference_ = b;
+            return b;
+        } else {
+            return (com.google.protobuf.ByteString) ref;
+        }
+    }
+
     /**
      * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+     *
      * @return Whether the spawn field is set.
      */
     @java.lang.Override
     public boolean hasSpawn() {
-      return payloadCase_ == 16;
+        return payloadCase_ == 16;
     }
+
     /**
      * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+     *
      * @return The spawn.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SpawnSync getSpawn() {
-      if (spawnBuilder_ == null) {
         if (payloadCase_ == 16) {
-          return (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 16) {
-          return spawnBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-     */
-    public Builder setSpawn(icu.lyt0628.qs.proto.msg.v1.SpawnSync value) {
-      if (spawnBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        spawnBuilder_.setMessage(value);
-      }
-      payloadCase_ = 16;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-     */
-    public Builder setSpawn(
-        icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder builderForValue) {
-      if (spawnBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        spawnBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 16;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-     */
-    public Builder mergeSpawn(icu.lyt0628.qs.proto.msg.v1.SpawnSync value) {
-      if (spawnBuilder_ == null) {
-        if (payloadCase_ == 16 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SpawnSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 16) {
-          spawnBuilder_.mergeFrom(value);
-        } else {
-          spawnBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 16;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-     */
-    public Builder clearSpawn() {
-      if (spawnBuilder_ == null) {
-        if (payloadCase_ == 16) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 16) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        spawnBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder getSpawnBuilder() {
-      return internalGetSpawnFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder getSpawnOrBuilder() {
-      if ((payloadCase_ == 16) && (spawnBuilder_ != null)) {
-        return spawnBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 16) {
-          return (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SpawnSync, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder> 
-        internalGetSpawnFieldBuilder() {
-      if (spawnBuilder_ == null) {
-        if (!(payloadCase_ == 16)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
-        }
-        spawnBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.SpawnSync, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 16;
-      onChanged();
-      return spawnBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.MoveSync, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder, icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder> moveBuilder_;
     /**
      * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+     *
      * @return Whether the move field is set.
      */
     @java.lang.Override
     public boolean hasMove() {
-      return payloadCase_ == 17;
+        return payloadCase_ == 17;
     }
+
     /**
      * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+     *
      * @return The move.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.MoveSync getMove() {
-      if (moveBuilder_ == null) {
         if (payloadCase_ == 17) {
-          return (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 17) {
-          return moveBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-     */
-    public Builder setMove(icu.lyt0628.qs.proto.msg.v1.MoveSync value) {
-      if (moveBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        moveBuilder_.setMessage(value);
-      }
-      payloadCase_ = 17;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-     */
-    public Builder setMove(
-        icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder builderForValue) {
-      if (moveBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        moveBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 17;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-     */
-    public Builder mergeMove(icu.lyt0628.qs.proto.msg.v1.MoveSync value) {
-      if (moveBuilder_ == null) {
-        if (payloadCase_ == 17 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.MoveSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 17) {
-          moveBuilder_.mergeFrom(value);
-        } else {
-          moveBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 17;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-     */
-    public Builder clearMove() {
-      if (moveBuilder_ == null) {
-        if (payloadCase_ == 17) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 17) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        moveBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder getMoveBuilder() {
-      return internalGetMoveFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder getMoveOrBuilder() {
-      if ((payloadCase_ == 17) && (moveBuilder_ != null)) {
-        return moveBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 17) {
-          return (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.MoveSync, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder, icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder> 
-        internalGetMoveFieldBuilder() {
-      if (moveBuilder_ == null) {
-        if (!(payloadCase_ == 17)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
-        }
-        moveBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.MoveSync, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder, icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 17;
-      onChanged();
-      return moveBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.DespawnSync, icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder> despawnBuilder_;
     /**
      * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+     *
      * @return Whether the despawn field is set.
      */
     @java.lang.Override
     public boolean hasDespawn() {
-      return payloadCase_ == 30;
+        return payloadCase_ == 30;
     }
+
     /**
      * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+     *
      * @return The despawn.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.DespawnSync getDespawn() {
-      if (despawnBuilder_ == null) {
         if (payloadCase_ == 30) {
-          return (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 30) {
-          return despawnBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-     */
-    public Builder setDespawn(icu.lyt0628.qs.proto.msg.v1.DespawnSync value) {
-      if (despawnBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        despawnBuilder_.setMessage(value);
-      }
-      payloadCase_ = 30;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-     */
-    public Builder setDespawn(
-        icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder builderForValue) {
-      if (despawnBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        despawnBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 30;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-     */
-    public Builder mergeDespawn(icu.lyt0628.qs.proto.msg.v1.DespawnSync value) {
-      if (despawnBuilder_ == null) {
-        if (payloadCase_ == 30 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.DespawnSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 30) {
-          despawnBuilder_.mergeFrom(value);
-        } else {
-          despawnBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 30;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-     */
-    public Builder clearDespawn() {
-      if (despawnBuilder_ == null) {
-        if (payloadCase_ == 30) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 30) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        despawnBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder getDespawnBuilder() {
-      return internalGetDespawnFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder getDespawnOrBuilder() {
-      if ((payloadCase_ == 30) && (despawnBuilder_ != null)) {
-        return despawnBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 30) {
-          return (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.DespawnSync, icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder> 
-        internalGetDespawnFieldBuilder() {
-      if (despawnBuilder_ == null) {
-        if (!(payloadCase_ == 30)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
-        }
-        despawnBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.DespawnSync, icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 30;
-      onChanged();
-      return despawnBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder> scSpawnEventBuilder_;
     /**
      * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+     *
      * @return Whether the scSpawnEvent field is set.
      */
     @java.lang.Override
     public boolean hasScSpawnEvent() {
-      return payloadCase_ == 101;
+        return payloadCase_ == 101;
     }
+
     /**
      * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+     *
      * @return The scSpawnEvent.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent getScSpawnEvent() {
-      if (scSpawnEventBuilder_ == null) {
         if (payloadCase_ == 101) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 101) {
-          return scSpawnEventBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-     */
-    public Builder setScSpawnEvent(icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent value) {
-      if (scSpawnEventBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        scSpawnEventBuilder_.setMessage(value);
-      }
-      payloadCase_ = 101;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-     */
-    public Builder setScSpawnEvent(
-        icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder builderForValue) {
-      if (scSpawnEventBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        scSpawnEventBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 101;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-     */
-    public Builder mergeScSpawnEvent(icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent value) {
-      if (scSpawnEventBuilder_ == null) {
-        if (payloadCase_ == 101 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 101) {
-          scSpawnEventBuilder_.mergeFrom(value);
-        } else {
-          scSpawnEventBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 101;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-     */
-    public Builder clearScSpawnEvent() {
-      if (scSpawnEventBuilder_ == null) {
-        if (payloadCase_ == 101) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 101) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        scSpawnEventBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder getScSpawnEventBuilder() {
-      return internalGetScSpawnEventFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder getScSpawnEventOrBuilder() {
-      if ((payloadCase_ == 101) && (scSpawnEventBuilder_ != null)) {
-        return scSpawnEventBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 101) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder> 
-        internalGetScSpawnEventFieldBuilder() {
-      if (scSpawnEventBuilder_ == null) {
-        if (!(payloadCase_ == 101)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
-        }
-        scSpawnEventBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 101;
-      onChanged();
-      return scSpawnEventBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.item.v1.WeaponInstance, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder> weaponInstanceBuilder_;
     /**
      * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+     *
      * @return Whether the weaponInstance field is set.
      */
     @java.lang.Override
     public boolean hasWeaponInstance() {
-      return payloadCase_ == 1000;
+        return payloadCase_ == 1000;
     }
+
     /**
      * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+     *
      * @return The weaponInstance.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getWeaponInstance() {
-      if (weaponInstanceBuilder_ == null) {
         if (payloadCase_ == 1000) {
-          return (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_;
+            return (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_;
         }
         return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1000) {
-          return weaponInstanceBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-     */
-    public Builder setWeaponInstance(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance value) {
-      if (weaponInstanceBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        weaponInstanceBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1000;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-     */
-    public Builder setWeaponInstance(
-        icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder builderForValue) {
-      if (weaponInstanceBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        weaponInstanceBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1000;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-     */
-    public Builder mergeWeaponInstance(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance value) {
-      if (weaponInstanceBuilder_ == null) {
-        if (payloadCase_ == 1000 &&
-            payload_ != icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.newBuilder((icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1000) {
-          weaponInstanceBuilder_.mergeFrom(value);
-        } else {
-          weaponInstanceBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1000;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-     */
-    public Builder clearWeaponInstance() {
-      if (weaponInstanceBuilder_ == null) {
-        if (payloadCase_ == 1000) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1000) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        weaponInstanceBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder getWeaponInstanceBuilder() {
-      return internalGetWeaponInstanceFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder getWeaponInstanceOrBuilder() {
-      if ((payloadCase_ == 1000) && (weaponInstanceBuilder_ != null)) {
-        return weaponInstanceBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1000) {
-          return (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_;
+            return (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_;
         }
         return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.item.v1.WeaponInstance, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder> 
-        internalGetWeaponInstanceFieldBuilder() {
-      if (weaponInstanceBuilder_ == null) {
-        if (!(payloadCase_ == 1000)) {
-          payload_ = icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
-        }
-        weaponInstanceBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.item.v1.WeaponInstance, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder>(
-                (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1000;
-      onChanged();
-      return weaponInstanceBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.item.v1.Weapon, icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder> weaponBuilder_;
     /**
      * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+     *
      * @return Whether the weapon field is set.
      */
     @java.lang.Override
     public boolean hasWeapon() {
-      return payloadCase_ == 1010;
+        return payloadCase_ == 1010;
     }
+
     /**
      * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+     *
      * @return The weapon.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.Weapon getWeapon() {
-      if (weaponBuilder_ == null) {
         if (payloadCase_ == 1010) {
-          return (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_;
+            return (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_;
         }
         return icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1010) {
-          return weaponBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-     */
-    public Builder setWeapon(icu.lyt0628.qs.proto.model.item.v1.Weapon value) {
-      if (weaponBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        weaponBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1010;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-     */
-    public Builder setWeapon(
-        icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder builderForValue) {
-      if (weaponBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        weaponBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1010;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-     */
-    public Builder mergeWeapon(icu.lyt0628.qs.proto.model.item.v1.Weapon value) {
-      if (weaponBuilder_ == null) {
-        if (payloadCase_ == 1010 &&
-            payload_ != icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.item.v1.Weapon.newBuilder((icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1010) {
-          weaponBuilder_.mergeFrom(value);
-        } else {
-          weaponBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1010;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-     */
-    public Builder clearWeapon() {
-      if (weaponBuilder_ == null) {
-        if (payloadCase_ == 1010) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1010) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        weaponBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder getWeaponBuilder() {
-      return internalGetWeaponFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder getWeaponOrBuilder() {
-      if ((payloadCase_ == 1010) && (weaponBuilder_ != null)) {
-        return weaponBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1010) {
-          return (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_;
+            return (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_;
         }
         return icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.item.v1.Weapon, icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder> 
-        internalGetWeaponFieldBuilder() {
-      if (weaponBuilder_ == null) {
-        if (!(payloadCase_ == 1010)) {
-          payload_ = icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
-        }
-        weaponBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.item.v1.Weapon, icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder>(
-                (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1010;
-      onChanged();
-      return weaponBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder> csPerformanceRespBuilder_;
     /**
      * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+     *
      * @return Whether the csPerformanceResp field is set.
      */
     @java.lang.Override
     public boolean hasCsPerformanceResp() {
-      return payloadCase_ == 1020;
+        return payloadCase_ == 1020;
     }
+
     /**
      * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+     *
      * @return The csPerformanceResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getCsPerformanceResp() {
-      if (csPerformanceRespBuilder_ == null) {
         if (payloadCase_ == 1020) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1020) {
-          return csPerformanceRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-     */
-    public Builder setCsPerformanceResp(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp value) {
-      if (csPerformanceRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        csPerformanceRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1020;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-     */
-    public Builder setCsPerformanceResp(
-        icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder builderForValue) {
-      if (csPerformanceRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        csPerformanceRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1020;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-     */
-    public Builder mergeCsPerformanceResp(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp value) {
-      if (csPerformanceRespBuilder_ == null) {
-        if (payloadCase_ == 1020 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1020) {
-          csPerformanceRespBuilder_.mergeFrom(value);
-        } else {
-          csPerformanceRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1020;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-     */
-    public Builder clearCsPerformanceResp() {
-      if (csPerformanceRespBuilder_ == null) {
-        if (payloadCase_ == 1020) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1020) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        csPerformanceRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder getCsPerformanceRespBuilder() {
-      return internalGetCsPerformanceRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder getCsPerformanceRespOrBuilder() {
-      if ((payloadCase_ == 1020) && (csPerformanceRespBuilder_ != null)) {
-        return csPerformanceRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1020) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder> 
-        internalGetCsPerformanceRespFieldBuilder() {
-      if (csPerformanceRespBuilder_ == null) {
-        if (!(payloadCase_ == 1020)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
-        }
-        csPerformanceRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1020;
-      onChanged();
-      return csPerformanceRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder> csGameStoryRespBuilder_;
     /**
      * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+     *
      * @return Whether the csGameStoryResp field is set.
      */
     @java.lang.Override
     public boolean hasCsGameStoryResp() {
-      return payloadCase_ == 1030;
+        return payloadCase_ == 1030;
     }
+
     /**
      * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+     *
      * @return The csGameStoryResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getCsGameStoryResp() {
-      if (csGameStoryRespBuilder_ == null) {
         if (payloadCase_ == 1030) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1030) {
-          return csGameStoryRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-     */
-    public Builder setCsGameStoryResp(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp value) {
-      if (csGameStoryRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        csGameStoryRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1030;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-     */
-    public Builder setCsGameStoryResp(
-        icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder builderForValue) {
-      if (csGameStoryRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        csGameStoryRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1030;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-     */
-    public Builder mergeCsGameStoryResp(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp value) {
-      if (csGameStoryRespBuilder_ == null) {
-        if (payloadCase_ == 1030 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1030) {
-          csGameStoryRespBuilder_.mergeFrom(value);
-        } else {
-          csGameStoryRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1030;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-     */
-    public Builder clearCsGameStoryResp() {
-      if (csGameStoryRespBuilder_ == null) {
-        if (payloadCase_ == 1030) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1030) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        csGameStoryRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder getCsGameStoryRespBuilder() {
-      return internalGetCsGameStoryRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder getCsGameStoryRespOrBuilder() {
-      if ((payloadCase_ == 1030) && (csGameStoryRespBuilder_ != null)) {
-        return csGameStoryRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1030) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder> 
-        internalGetCsGameStoryRespFieldBuilder() {
-      if (csGameStoryRespBuilder_ == null) {
-        if (!(payloadCase_ == 1030)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
-        }
-        csGameStoryRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1030;
-      onChanged();
-      return csGameStoryRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_ActResp, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder> csActRespBuilder_;
     /**
      * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+     *
      * @return Whether the csActResp field is set.
      */
     @java.lang.Override
     public boolean hasCsActResp() {
-      return payloadCase_ == 1040;
+        return payloadCase_ == 1040;
     }
+
     /**
      * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+     *
      * @return The csActResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_ActResp getCsActResp() {
-      if (csActRespBuilder_ == null) {
         if (payloadCase_ == 1040) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1040) {
-          return csActRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-     */
-    public Builder setCsActResp(icu.lyt0628.qs.proto.msg.v1.CS_ActResp value) {
-      if (csActRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        csActRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1040;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-     */
-    public Builder setCsActResp(
-        icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder builderForValue) {
-      if (csActRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        csActRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1040;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-     */
-    public Builder mergeCsActResp(icu.lyt0628.qs.proto.msg.v1.CS_ActResp value) {
-      if (csActRespBuilder_ == null) {
-        if (payloadCase_ == 1040 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_ActResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1040) {
-          csActRespBuilder_.mergeFrom(value);
-        } else {
-          csActRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1040;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-     */
-    public Builder clearCsActResp() {
-      if (csActRespBuilder_ == null) {
-        if (payloadCase_ == 1040) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1040) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        csActRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder getCsActRespBuilder() {
-      return internalGetCsActRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder getCsActRespOrBuilder() {
-      if ((payloadCase_ == 1040) && (csActRespBuilder_ != null)) {
-        return csActRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1040) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_ActResp, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder> 
-        internalGetCsActRespFieldBuilder() {
-      if (csActRespBuilder_ == null) {
-        if (!(payloadCase_ == 1040)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
-        }
-        csActRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.CS_ActResp, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1040;
-      onChanged();
-      return csActRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder> csChapterRespBuilder_;
     /**
      * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+     *
      * @return Whether the csChapterResp field is set.
      */
     @java.lang.Override
     public boolean hasCsChapterResp() {
-      return payloadCase_ == 1050;
+        return payloadCase_ == 1050;
     }
+
     /**
      * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+     *
      * @return The csChapterResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getCsChapterResp() {
-      if (csChapterRespBuilder_ == null) {
         if (payloadCase_ == 1050) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1050) {
-          return csChapterRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-     */
-    public Builder setCsChapterResp(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp value) {
-      if (csChapterRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        csChapterRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1050;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-     */
-    public Builder setCsChapterResp(
-        icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder builderForValue) {
-      if (csChapterRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        csChapterRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1050;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-     */
-    public Builder mergeCsChapterResp(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp value) {
-      if (csChapterRespBuilder_ == null) {
-        if (payloadCase_ == 1050 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1050) {
-          csChapterRespBuilder_.mergeFrom(value);
-        } else {
-          csChapterRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1050;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-     */
-    public Builder clearCsChapterResp() {
-      if (csChapterRespBuilder_ == null) {
-        if (payloadCase_ == 1050) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1050) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        csChapterRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder getCsChapterRespBuilder() {
-      return internalGetCsChapterRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder getCsChapterRespOrBuilder() {
-      if ((payloadCase_ == 1050) && (csChapterRespBuilder_ != null)) {
-        return csChapterRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1050) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder> 
-        internalGetCsChapterRespFieldBuilder() {
-      if (csChapterRespBuilder_ == null) {
-        if (!(payloadCase_ == 1050)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
-        }
-        csChapterRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1050;
-      onChanged();
-      return csChapterRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_EventResp, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder> csEventRespBuilder_;
     /**
      * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+     *
      * @return Whether the csEventResp field is set.
      */
     @java.lang.Override
     public boolean hasCsEventResp() {
-      return payloadCase_ == 1060;
+        return payloadCase_ == 1060;
     }
+
     /**
      * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+     *
      * @return The csEventResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_EventResp getCsEventResp() {
-      if (csEventRespBuilder_ == null) {
         if (payloadCase_ == 1060) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1060) {
-          return csEventRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-     */
-    public Builder setCsEventResp(icu.lyt0628.qs.proto.msg.v1.CS_EventResp value) {
-      if (csEventRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        csEventRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1060;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-     */
-    public Builder setCsEventResp(
-        icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder builderForValue) {
-      if (csEventRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        csEventRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1060;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-     */
-    public Builder mergeCsEventResp(icu.lyt0628.qs.proto.msg.v1.CS_EventResp value) {
-      if (csEventRespBuilder_ == null) {
-        if (payloadCase_ == 1060 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_EventResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1060) {
-          csEventRespBuilder_.mergeFrom(value);
-        } else {
-          csEventRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1060;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-     */
-    public Builder clearCsEventResp() {
-      if (csEventRespBuilder_ == null) {
-        if (payloadCase_ == 1060) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1060) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        csEventRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder getCsEventRespBuilder() {
-      return internalGetCsEventRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder getCsEventRespOrBuilder() {
-      if ((payloadCase_ == 1060) && (csEventRespBuilder_ != null)) {
-        return csEventRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1060) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_EventResp, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder> 
-        internalGetCsEventRespFieldBuilder() {
-      if (csEventRespBuilder_ == null) {
-        if (!(payloadCase_ == 1060)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
-        }
-        csEventRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.CS_EventResp, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1060;
-      onChanged();
-      return csEventRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.item.v1.Prop, icu.lyt0628.qs.proto.model.item.v1.Prop.Builder, icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder> propBuilder_;
     /**
      * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+     *
      * @return Whether the prop field is set.
      */
     @java.lang.Override
     public boolean hasProp() {
-      return payloadCase_ == 1070;
+        return payloadCase_ == 1070;
     }
+
     /**
      * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+     *
      * @return The prop.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.Prop getProp() {
-      if (propBuilder_ == null) {
         if (payloadCase_ == 1070) {
-          return (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_;
+            return (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_;
         }
         return icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1070) {
-          return propBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-     */
-    public Builder setProp(icu.lyt0628.qs.proto.model.item.v1.Prop value) {
-      if (propBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        propBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1070;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-     */
-    public Builder setProp(
-        icu.lyt0628.qs.proto.model.item.v1.Prop.Builder builderForValue) {
-      if (propBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        propBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1070;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-     */
-    public Builder mergeProp(icu.lyt0628.qs.proto.model.item.v1.Prop value) {
-      if (propBuilder_ == null) {
-        if (payloadCase_ == 1070 &&
-            payload_ != icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.item.v1.Prop.newBuilder((icu.lyt0628.qs.proto.model.item.v1.Prop) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1070) {
-          propBuilder_.mergeFrom(value);
-        } else {
-          propBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1070;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-     */
-    public Builder clearProp() {
-      if (propBuilder_ == null) {
-        if (payloadCase_ == 1070) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1070) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        propBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.item.v1.Prop.Builder getPropBuilder() {
-      return internalGetPropFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder getPropOrBuilder() {
-      if ((payloadCase_ == 1070) && (propBuilder_ != null)) {
-        return propBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1070) {
-          return (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_;
+            return (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_;
         }
         return icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.item.v1.Prop, icu.lyt0628.qs.proto.model.item.v1.Prop.Builder, icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder> 
-        internalGetPropFieldBuilder() {
-      if (propBuilder_ == null) {
-        if (!(payloadCase_ == 1070)) {
-          payload_ = icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
-        }
-        propBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.item.v1.Prop, icu.lyt0628.qs.proto.model.item.v1.Prop.Builder, icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder>(
-                (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1070;
-      onChanged();
-      return propBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_PickableItem, icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder> csPickableItemBuilder_;
     /**
      * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+     *
      * @return Whether the csPickableItem field is set.
      */
     @java.lang.Override
     public boolean hasCsPickableItem() {
-      return payloadCase_ == 1080;
+        return payloadCase_ == 1080;
     }
+
     /**
      * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+     *
      * @return The csPickableItem.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_PickableItem getCsPickableItem() {
-      if (csPickableItemBuilder_ == null) {
         if (payloadCase_ == 1080) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1080) {
-          return csPickableItemBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-     */
-    public Builder setCsPickableItem(icu.lyt0628.qs.proto.msg.v1.CS_PickableItem value) {
-      if (csPickableItemBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        csPickableItemBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1080;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-     */
-    public Builder setCsPickableItem(
-        icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder builderForValue) {
-      if (csPickableItemBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        csPickableItemBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1080;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-     */
-    public Builder mergeCsPickableItem(icu.lyt0628.qs.proto.msg.v1.CS_PickableItem value) {
-      if (csPickableItemBuilder_ == null) {
-        if (payloadCase_ == 1080 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1080) {
-          csPickableItemBuilder_.mergeFrom(value);
-        } else {
-          csPickableItemBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1080;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-     */
-    public Builder clearCsPickableItem() {
-      if (csPickableItemBuilder_ == null) {
-        if (payloadCase_ == 1080) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1080) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        csPickableItemBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder getCsPickableItemBuilder() {
-      return internalGetCsPickableItemFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder getCsPickableItemOrBuilder() {
-      if ((payloadCase_ == 1080) && (csPickableItemBuilder_ != null)) {
-        return csPickableItemBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1080) {
-          return (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CS_PickableItem, icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder> 
-        internalGetCsPickableItemFieldBuilder() {
-      if (csPickableItemBuilder_ == null) {
-        if (!(payloadCase_ == 1080)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
-        }
-        csPickableItemBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.CS_PickableItem, icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1080;
-      onChanged();
-      return csPickableItemBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.quest.v1.QuestList, icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder> questListBuilder_;
     /**
      * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+     *
      * @return Whether the questList field is set.
      */
     @java.lang.Override
     public boolean hasQuestList() {
-      return payloadCase_ == 1081;
+        return payloadCase_ == 1081;
     }
+
     /**
      * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+     *
      * @return The questList.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.quest.v1.QuestList getQuestList() {
-      if (questListBuilder_ == null) {
         if (payloadCase_ == 1081) {
-          return (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_;
+            return (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_;
         }
         return icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1081) {
-          return questListBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-     */
-    public Builder setQuestList(icu.lyt0628.qs.proto.model.quest.v1.QuestList value) {
-      if (questListBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        questListBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1081;
-      return this;
-    }
-    /**
-     * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-     */
-    public Builder setQuestList(
-        icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder builderForValue) {
-      if (questListBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        questListBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1081;
-      return this;
-    }
-    /**
-     * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-     */
-    public Builder mergeQuestList(icu.lyt0628.qs.proto.model.quest.v1.QuestList value) {
-      if (questListBuilder_ == null) {
-        if (payloadCase_ == 1081 &&
-            payload_ != icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.quest.v1.QuestList.newBuilder((icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1081) {
-          questListBuilder_.mergeFrom(value);
-        } else {
-          questListBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1081;
-      return this;
-    }
-    /**
-     * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-     */
-    public Builder clearQuestList() {
-      if (questListBuilder_ == null) {
-        if (payloadCase_ == 1081) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1081) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        questListBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder getQuestListBuilder() {
-      return internalGetQuestListFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder getQuestListOrBuilder() {
-      if ((payloadCase_ == 1081) && (questListBuilder_ != null)) {
-        return questListBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1081) {
-          return (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_;
+            return (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_;
         }
         return icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.quest.v1.QuestList, icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder> 
-        internalGetQuestListFieldBuilder() {
-      if (questListBuilder_ == null) {
-        if (!(payloadCase_ == 1081)) {
-          payload_ = icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
-        }
-        questListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.quest.v1.QuestList, icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder>(
-                (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1081;
-      onChanged();
-      return questListBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder> playerQuestStateListBuilder_;
     /**
      * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+     *
      * @return Whether the playerQuestStateList field is set.
      */
     @java.lang.Override
     public boolean hasPlayerQuestStateList() {
-      return payloadCase_ == 1082;
+        return payloadCase_ == 1082;
     }
+
     /**
      * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+     *
      * @return The playerQuestStateList.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList getPlayerQuestStateList() {
-      if (playerQuestStateListBuilder_ == null) {
         if (payloadCase_ == 1082) {
-          return (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_;
+            return (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_;
         }
         return icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1082) {
-          return playerQuestStateListBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-     */
-    public Builder setPlayerQuestStateList(icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList value) {
-      if (playerQuestStateListBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        playerQuestStateListBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1082;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-     */
-    public Builder setPlayerQuestStateList(
-        icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder builderForValue) {
-      if (playerQuestStateListBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        playerQuestStateListBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1082;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-     */
-    public Builder mergePlayerQuestStateList(icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList value) {
-      if (playerQuestStateListBuilder_ == null) {
-        if (payloadCase_ == 1082 &&
-            payload_ != icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.newBuilder((icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1082) {
-          playerQuestStateListBuilder_.mergeFrom(value);
-        } else {
-          playerQuestStateListBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1082;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-     */
-    public Builder clearPlayerQuestStateList() {
-      if (playerQuestStateListBuilder_ == null) {
-        if (payloadCase_ == 1082) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1082) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        playerQuestStateListBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder getPlayerQuestStateListBuilder() {
-      return internalGetPlayerQuestStateListFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder getPlayerQuestStateListOrBuilder() {
-      if ((payloadCase_ == 1082) && (playerQuestStateListBuilder_ != null)) {
-        return playerQuestStateListBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1082) {
-          return (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_;
+            return (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_;
         }
         return icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder> 
-        internalGetPlayerQuestStateListFieldBuilder() {
-      if (playerQuestStateListBuilder_ == null) {
-        if (!(payloadCase_ == 1082)) {
-          payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
-        }
-        playerQuestStateListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder>(
-                (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1082;
-      onChanged();
-      return playerQuestStateListBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder> playerStoryContextBuilder_;
     /**
      * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+     *
      * @return Whether the playerStoryContext field is set.
      */
     @java.lang.Override
     public boolean hasPlayerStoryContext() {
-      return payloadCase_ == 1083;
+        return payloadCase_ == 1083;
     }
+
     /**
      * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+     *
      * @return The playerStoryContext.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext getPlayerStoryContext() {
-      if (playerStoryContextBuilder_ == null) {
         if (payloadCase_ == 1083) {
-          return (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_;
+            return (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_;
         }
         return icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1083) {
-          return playerStoryContextBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-     */
-    public Builder setPlayerStoryContext(icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext value) {
-      if (playerStoryContextBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        playerStoryContextBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1083;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-     */
-    public Builder setPlayerStoryContext(
-        icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder builderForValue) {
-      if (playerStoryContextBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        playerStoryContextBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1083;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-     */
-    public Builder mergePlayerStoryContext(icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext value) {
-      if (playerStoryContextBuilder_ == null) {
-        if (payloadCase_ == 1083 &&
-            payload_ != icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.newBuilder((icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1083) {
-          playerStoryContextBuilder_.mergeFrom(value);
-        } else {
-          playerStoryContextBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1083;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-     */
-    public Builder clearPlayerStoryContext() {
-      if (playerStoryContextBuilder_ == null) {
-        if (payloadCase_ == 1083) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1083) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        playerStoryContextBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder getPlayerStoryContextBuilder() {
-      return internalGetPlayerStoryContextFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder getPlayerStoryContextOrBuilder() {
-      if ((payloadCase_ == 1083) && (playerStoryContextBuilder_ != null)) {
-        return playerStoryContextBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1083) {
-          return (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_;
+            return (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_;
         }
         return icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder> 
-        internalGetPlayerStoryContextFieldBuilder() {
-      if (playerStoryContextBuilder_ == null) {
-        if (!(payloadCase_ == 1083)) {
-          payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
-        }
-        playerStoryContextBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder>(
-                (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1083;
-      onChanged();
-      return playerStoryContextBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.quest.v1.Quest, icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder> questBuilder_;
     /**
      * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+     *
      * @return Whether the quest field is set.
      */
     @java.lang.Override
     public boolean hasQuest() {
-      return payloadCase_ == 1084;
+        return payloadCase_ == 1084;
     }
+
     /**
      * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+     *
      * @return The quest.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.quest.v1.Quest getQuest() {
-      if (questBuilder_ == null) {
         if (payloadCase_ == 1084) {
-          return (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_;
+            return (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_;
         }
         return icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1084) {
-          return questBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-     */
-    public Builder setQuest(icu.lyt0628.qs.proto.model.quest.v1.Quest value) {
-      if (questBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        questBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1084;
-      return this;
-    }
-    /**
-     * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-     */
-    public Builder setQuest(
-        icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder builderForValue) {
-      if (questBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        questBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1084;
-      return this;
-    }
-    /**
-     * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-     */
-    public Builder mergeQuest(icu.lyt0628.qs.proto.model.quest.v1.Quest value) {
-      if (questBuilder_ == null) {
-        if (payloadCase_ == 1084 &&
-            payload_ != icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.quest.v1.Quest.newBuilder((icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1084) {
-          questBuilder_.mergeFrom(value);
-        } else {
-          questBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1084;
-      return this;
-    }
-    /**
-     * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-     */
-    public Builder clearQuest() {
-      if (questBuilder_ == null) {
-        if (payloadCase_ == 1084) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1084) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        questBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder getQuestBuilder() {
-      return internalGetQuestFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder getQuestOrBuilder() {
-      if ((payloadCase_ == 1084) && (questBuilder_ != null)) {
-        return questBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1084) {
-          return (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_;
+            return (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_;
         }
         return icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.quest.v1.Quest, icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder> 
-        internalGetQuestFieldBuilder() {
-      if (questBuilder_ == null) {
-        if (!(payloadCase_ == 1084)) {
-          payload_ = icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
-        }
-        questBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.quest.v1.Quest, icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder>(
-                (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1084;
-      onChanged();
-      return questBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder> combatDataSnapshotBuilder_;
     /**
      * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+     *
      * @return Whether the combatDataSnapshot field is set.
      */
     @java.lang.Override
     public boolean hasCombatDataSnapshot() {
-      return payloadCase_ == 1085;
+        return payloadCase_ == 1085;
     }
+
     /**
      * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+     *
      * @return The combatDataSnapshot.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot getCombatDataSnapshot() {
-      if (combatDataSnapshotBuilder_ == null) {
         if (payloadCase_ == 1085) {
-          return (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_;
+            return (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_;
         }
         return icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1085) {
-          return combatDataSnapshotBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-     */
-    public Builder setCombatDataSnapshot(icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot value) {
-      if (combatDataSnapshotBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        combatDataSnapshotBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1085;
-      return this;
-    }
-    /**
-     * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-     */
-    public Builder setCombatDataSnapshot(
-        icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder builderForValue) {
-      if (combatDataSnapshotBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        combatDataSnapshotBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1085;
-      return this;
-    }
-    /**
-     * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-     */
-    public Builder mergeCombatDataSnapshot(icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot value) {
-      if (combatDataSnapshotBuilder_ == null) {
-        if (payloadCase_ == 1085 &&
-            payload_ != icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.newBuilder((icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1085) {
-          combatDataSnapshotBuilder_.mergeFrom(value);
-        } else {
-          combatDataSnapshotBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1085;
-      return this;
-    }
-    /**
-     * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-     */
-    public Builder clearCombatDataSnapshot() {
-      if (combatDataSnapshotBuilder_ == null) {
-        if (payloadCase_ == 1085) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1085) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        combatDataSnapshotBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder getCombatDataSnapshotBuilder() {
-      return internalGetCombatDataSnapshotFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder getCombatDataSnapshotOrBuilder() {
-      if ((payloadCase_ == 1085) && (combatDataSnapshotBuilder_ != null)) {
-        return combatDataSnapshotBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1085) {
-          return (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_;
+            return (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_;
         }
         return icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder> 
-        internalGetCombatDataSnapshotFieldBuilder() {
-      if (combatDataSnapshotBuilder_ == null) {
-        if (!(payloadCase_ == 1085)) {
-          payload_ = icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
-        }
-        combatDataSnapshotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder>(
-                (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1085;
-      onChanged();
-      return combatDataSnapshotBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder> playerCharacterBuilder_;
     /**
      * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+     *
      * @return Whether the playerCharacter field is set.
      */
     @java.lang.Override
     public boolean hasPlayerCharacter() {
-      return payloadCase_ == 1086;
+        return payloadCase_ == 1086;
     }
+
     /**
      * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+     *
      * @return The playerCharacter.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter getPlayerCharacter() {
-      if (playerCharacterBuilder_ == null) {
         if (payloadCase_ == 1086) {
-          return (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_;
+            return (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_;
         }
         return icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1086) {
-          return playerCharacterBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-     */
-    public Builder setPlayerCharacter(icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter value) {
-      if (playerCharacterBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        playerCharacterBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1086;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-     */
-    public Builder setPlayerCharacter(
-        icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder builderForValue) {
-      if (playerCharacterBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        playerCharacterBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1086;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-     */
-    public Builder mergePlayerCharacter(icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter value) {
-      if (playerCharacterBuilder_ == null) {
-        if (payloadCase_ == 1086 &&
-            payload_ != icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.newBuilder((icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1086) {
-          playerCharacterBuilder_.mergeFrom(value);
-        } else {
-          playerCharacterBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1086;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-     */
-    public Builder clearPlayerCharacter() {
-      if (playerCharacterBuilder_ == null) {
-        if (payloadCase_ == 1086) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1086) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        playerCharacterBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder getPlayerCharacterBuilder() {
-      return internalGetPlayerCharacterFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder getPlayerCharacterOrBuilder() {
-      if ((payloadCase_ == 1086) && (playerCharacterBuilder_ != null)) {
-        return playerCharacterBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1086) {
-          return (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_;
+            return (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_;
         }
         return icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder> 
-        internalGetPlayerCharacterFieldBuilder() {
-      if (playerCharacterBuilder_ == null) {
-        if (!(payloadCase_ == 1086)) {
-          payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
-        }
-        playerCharacterBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder>(
-                (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1086;
-      onChanged();
-      return playerCharacterBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.character.v1.AgentCharacter, icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder, icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder> agentCharacterBuilder_;
     /**
      * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+     *
      * @return Whether the agentCharacter field is set.
      */
     @java.lang.Override
     public boolean hasAgentCharacter() {
-      return payloadCase_ == 1087;
+        return payloadCase_ == 1087;
     }
+
     /**
      * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+     *
      * @return The agentCharacter.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.character.v1.AgentCharacter getAgentCharacter() {
-      if (agentCharacterBuilder_ == null) {
         if (payloadCase_ == 1087) {
-          return (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_;
+            return (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_;
         }
         return icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1087) {
-          return agentCharacterBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-     */
-    public Builder setAgentCharacter(icu.lyt0628.qs.proto.model.character.v1.AgentCharacter value) {
-      if (agentCharacterBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        agentCharacterBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1087;
-      return this;
-    }
-    /**
-     * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-     */
-    public Builder setAgentCharacter(
-        icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder builderForValue) {
-      if (agentCharacterBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        agentCharacterBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1087;
-      return this;
-    }
-    /**
-     * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-     */
-    public Builder mergeAgentCharacter(icu.lyt0628.qs.proto.model.character.v1.AgentCharacter value) {
-      if (agentCharacterBuilder_ == null) {
-        if (payloadCase_ == 1087 &&
-            payload_ != icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.newBuilder((icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1087) {
-          agentCharacterBuilder_.mergeFrom(value);
-        } else {
-          agentCharacterBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1087;
-      return this;
-    }
-    /**
-     * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-     */
-    public Builder clearAgentCharacter() {
-      if (agentCharacterBuilder_ == null) {
-        if (payloadCase_ == 1087) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1087) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        agentCharacterBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder getAgentCharacterBuilder() {
-      return internalGetAgentCharacterFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder getAgentCharacterOrBuilder() {
-      if ((payloadCase_ == 1087) && (agentCharacterBuilder_ != null)) {
-        return agentCharacterBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1087) {
-          return (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_;
+            return (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_;
         }
         return icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.character.v1.AgentCharacter, icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder, icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder> 
-        internalGetAgentCharacterFieldBuilder() {
-      if (agentCharacterBuilder_ == null) {
-        if (!(payloadCase_ == 1087)) {
-          payload_ = icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
-        }
-        agentCharacterBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.character.v1.AgentCharacter, icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder, icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder>(
-                (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1087;
-      onChanged();
-      return agentCharacterBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.item.v1.ArmorInstance, icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder> armorInstanceBuilder_;
     /**
      * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+     *
      * @return Whether the armorInstance field is set.
      */
     @java.lang.Override
     public boolean hasArmorInstance() {
-      return payloadCase_ == 1088;
+        return payloadCase_ == 1088;
     }
+
     /**
      * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+     *
      * @return The armorInstance.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.ArmorInstance getArmorInstance() {
-      if (armorInstanceBuilder_ == null) {
         if (payloadCase_ == 1088) {
-          return (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_;
+            return (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_;
         }
         return icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1088) {
-          return armorInstanceBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-     */
-    public Builder setArmorInstance(icu.lyt0628.qs.proto.model.item.v1.ArmorInstance value) {
-      if (armorInstanceBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        armorInstanceBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1088;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-     */
-    public Builder setArmorInstance(
-        icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder builderForValue) {
-      if (armorInstanceBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        armorInstanceBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1088;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-     */
-    public Builder mergeArmorInstance(icu.lyt0628.qs.proto.model.item.v1.ArmorInstance value) {
-      if (armorInstanceBuilder_ == null) {
-        if (payloadCase_ == 1088 &&
-            payload_ != icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.newBuilder((icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1088) {
-          armorInstanceBuilder_.mergeFrom(value);
-        } else {
-          armorInstanceBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1088;
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-     */
-    public Builder clearArmorInstance() {
-      if (armorInstanceBuilder_ == null) {
-        if (payloadCase_ == 1088) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1088) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        armorInstanceBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder getArmorInstanceBuilder() {
-      return internalGetArmorInstanceFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder getArmorInstanceOrBuilder() {
-      if ((payloadCase_ == 1088) && (armorInstanceBuilder_ != null)) {
-        return armorInstanceBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1088) {
-          return (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_;
+            return (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_;
         }
         return icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.item.v1.ArmorInstance, icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder> 
-        internalGetArmorInstanceFieldBuilder() {
-      if (armorInstanceBuilder_ == null) {
-        if (!(payloadCase_ == 1088)) {
-          payload_ = icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
-        }
-        armorInstanceBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.item.v1.ArmorInstance, icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder>(
-                (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1088;
-      onChanged();
-      return armorInstanceBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.combat.v1.DamageResult, icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder, icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder> damageResultBuilder_;
     /**
      * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+     *
      * @return Whether the damageResult field is set.
      */
     @java.lang.Override
     public boolean hasDamageResult() {
-      return payloadCase_ == 1089;
+        return payloadCase_ == 1089;
     }
+
     /**
      * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+     *
      * @return The damageResult.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.combat.v1.DamageResult getDamageResult() {
-      if (damageResultBuilder_ == null) {
         if (payloadCase_ == 1089) {
-          return (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_;
+            return (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_;
         }
         return icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 1089) {
-          return damageResultBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-     */
-    public Builder setDamageResult(icu.lyt0628.qs.proto.model.combat.v1.DamageResult value) {
-      if (damageResultBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        damageResultBuilder_.setMessage(value);
-      }
-      payloadCase_ = 1089;
-      return this;
-    }
-    /**
-     * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-     */
-    public Builder setDamageResult(
-        icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder builderForValue) {
-      if (damageResultBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        damageResultBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 1089;
-      return this;
-    }
-    /**
-     * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-     */
-    public Builder mergeDamageResult(icu.lyt0628.qs.proto.model.combat.v1.DamageResult value) {
-      if (damageResultBuilder_ == null) {
-        if (payloadCase_ == 1089 &&
-            payload_ != icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.combat.v1.DamageResult.newBuilder((icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 1089) {
-          damageResultBuilder_.mergeFrom(value);
-        } else {
-          damageResultBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 1089;
-      return this;
-    }
-    /**
-     * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-     */
-    public Builder clearDamageResult() {
-      if (damageResultBuilder_ == null) {
-        if (payloadCase_ == 1089) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 1089) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        damageResultBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder getDamageResultBuilder() {
-      return internalGetDamageResultFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder getDamageResultOrBuilder() {
-      if ((payloadCase_ == 1089) && (damageResultBuilder_ != null)) {
-        return damageResultBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 1089) {
-          return (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_;
+            return (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_;
         }
         return icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.combat.v1.DamageResult, icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder, icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder> 
-        internalGetDamageResultFieldBuilder() {
-      if (damageResultBuilder_ == null) {
-        if (!(payloadCase_ == 1089)) {
-          payload_ = icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
-        }
-        damageResultBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.combat.v1.DamageResult, icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder, icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder>(
-                (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 1089;
-      onChanged();
-      return damageResultBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder> scGenericCharacterViewActionBuilder_;
     /**
      * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+     *
      * @return Whether the scGenericCharacterViewAction field is set.
      */
     @java.lang.Override
     public boolean hasScGenericCharacterViewAction() {
-      return payloadCase_ == 2000;
+        return payloadCase_ == 2000;
     }
+
     /**
      * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+     *
      * @return The scGenericCharacterViewAction.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction getScGenericCharacterViewAction() {
-      if (scGenericCharacterViewActionBuilder_ == null) {
         if (payloadCase_ == 2000) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 2000) {
-          return scGenericCharacterViewActionBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-     */
-    public Builder setScGenericCharacterViewAction(icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction value) {
-      if (scGenericCharacterViewActionBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        scGenericCharacterViewActionBuilder_.setMessage(value);
-      }
-      payloadCase_ = 2000;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-     */
-    public Builder setScGenericCharacterViewAction(
-        icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder builderForValue) {
-      if (scGenericCharacterViewActionBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        scGenericCharacterViewActionBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 2000;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-     */
-    public Builder mergeScGenericCharacterViewAction(icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction value) {
-      if (scGenericCharacterViewActionBuilder_ == null) {
-        if (payloadCase_ == 2000 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 2000) {
-          scGenericCharacterViewActionBuilder_.mergeFrom(value);
-        } else {
-          scGenericCharacterViewActionBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 2000;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-     */
-    public Builder clearScGenericCharacterViewAction() {
-      if (scGenericCharacterViewActionBuilder_ == null) {
-        if (payloadCase_ == 2000) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 2000) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        scGenericCharacterViewActionBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder getScGenericCharacterViewActionBuilder() {
-      return internalGetScGenericCharacterViewActionFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder getScGenericCharacterViewActionOrBuilder() {
-      if ((payloadCase_ == 2000) && (scGenericCharacterViewActionBuilder_ != null)) {
-        return scGenericCharacterViewActionBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 2000) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder> 
-        internalGetScGenericCharacterViewActionFieldBuilder() {
-      if (scGenericCharacterViewActionBuilder_ == null) {
-        if (!(payloadCase_ == 2000)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
-        }
-        scGenericCharacterViewActionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 2000;
-      onChanged();
-      return scGenericCharacterViewActionBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder> scGenericCharacterActionBuilder_;
     /**
      * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+     *
      * @return Whether the scGenericCharacterAction field is set.
      */
     @java.lang.Override
     public boolean hasScGenericCharacterAction() {
-      return payloadCase_ == 2010;
+        return payloadCase_ == 2010;
     }
+
     /**
      * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+     *
      * @return The scGenericCharacterAction.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction getScGenericCharacterAction() {
-      if (scGenericCharacterActionBuilder_ == null) {
         if (payloadCase_ == 2010) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 2010) {
-          return scGenericCharacterActionBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-     */
-    public Builder setScGenericCharacterAction(icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction value) {
-      if (scGenericCharacterActionBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        scGenericCharacterActionBuilder_.setMessage(value);
-      }
-      payloadCase_ = 2010;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-     */
-    public Builder setScGenericCharacterAction(
-        icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder builderForValue) {
-      if (scGenericCharacterActionBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        scGenericCharacterActionBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 2010;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-     */
-    public Builder mergeScGenericCharacterAction(icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction value) {
-      if (scGenericCharacterActionBuilder_ == null) {
-        if (payloadCase_ == 2010 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 2010) {
-          scGenericCharacterActionBuilder_.mergeFrom(value);
-        } else {
-          scGenericCharacterActionBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 2010;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-     */
-    public Builder clearScGenericCharacterAction() {
-      if (scGenericCharacterActionBuilder_ == null) {
-        if (payloadCase_ == 2010) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 2010) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        scGenericCharacterActionBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder getScGenericCharacterActionBuilder() {
-      return internalGetScGenericCharacterActionFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder getScGenericCharacterActionOrBuilder() {
-      if ((payloadCase_ == 2010) && (scGenericCharacterActionBuilder_ != null)) {
-        return scGenericCharacterActionBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 2010) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder> 
-        internalGetScGenericCharacterActionFieldBuilder() {
-      if (scGenericCharacterActionBuilder_ == null) {
-        if (!(payloadCase_ == 2010)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
-        }
-        scGenericCharacterActionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 2010;
-      onChanged();
-      return scGenericCharacterActionBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder> scPlayerQuestActionResultBuilder_;
     /**
      * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+     *
      * @return Whether the scPlayerQuestActionResult field is set.
      */
     @java.lang.Override
     public boolean hasScPlayerQuestActionResult() {
-      return payloadCase_ == 2011;
+        return payloadCase_ == 2011;
     }
+
     /**
      * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+     *
      * @return The scPlayerQuestActionResult.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult getScPlayerQuestActionResult() {
-      if (scPlayerQuestActionResultBuilder_ == null) {
         if (payloadCase_ == 2011) {
-          return (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 2011) {
-          return scPlayerQuestActionResultBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-     */
-    public Builder setScPlayerQuestActionResult(icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult value) {
-      if (scPlayerQuestActionResultBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        scPlayerQuestActionResultBuilder_.setMessage(value);
-      }
-      payloadCase_ = 2011;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-     */
-    public Builder setScPlayerQuestActionResult(
-        icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder builderForValue) {
-      if (scPlayerQuestActionResultBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        scPlayerQuestActionResultBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 2011;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-     */
-    public Builder mergeScPlayerQuestActionResult(icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult value) {
-      if (scPlayerQuestActionResultBuilder_ == null) {
-        if (payloadCase_ == 2011 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.newBuilder((icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 2011) {
-          scPlayerQuestActionResultBuilder_.mergeFrom(value);
-        } else {
-          scPlayerQuestActionResultBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 2011;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-     */
-    public Builder clearScPlayerQuestActionResult() {
-      if (scPlayerQuestActionResultBuilder_ == null) {
-        if (payloadCase_ == 2011) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 2011) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        scPlayerQuestActionResultBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder getScPlayerQuestActionResultBuilder() {
-      return internalGetScPlayerQuestActionResultFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder getScPlayerQuestActionResultOrBuilder() {
-      if ((payloadCase_ == 2011) && (scPlayerQuestActionResultBuilder_ != null)) {
-        return scPlayerQuestActionResultBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 2011) {
-          return (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder> 
-        internalGetScPlayerQuestActionResultFieldBuilder() {
-      if (scPlayerQuestActionResultBuilder_ == null) {
-        if (!(payloadCase_ == 2011)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
-        }
-        scPlayerQuestActionResultBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 2011;
-      onChanged();
-      return scPlayerQuestActionResultBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder> scCombaterSyncBuilder_;
     /**
      * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+     *
      * @return Whether the scCombaterSync field is set.
      */
     @java.lang.Override
     public boolean hasScCombaterSync() {
-      return payloadCase_ == 3000;
+        return payloadCase_ == 3000;
     }
+
     /**
      * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+     *
      * @return The scCombaterSync.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync getScCombaterSync() {
-      if (scCombaterSyncBuilder_ == null) {
         if (payloadCase_ == 3000) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 3000) {
-          return scCombaterSyncBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-     */
-    public Builder setScCombaterSync(icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync value) {
-      if (scCombaterSyncBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        scCombaterSyncBuilder_.setMessage(value);
-      }
-      payloadCase_ = 3000;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-     */
-    public Builder setScCombaterSync(
-        icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder builderForValue) {
-      if (scCombaterSyncBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        scCombaterSyncBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 3000;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-     */
-    public Builder mergeScCombaterSync(icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync value) {
-      if (scCombaterSyncBuilder_ == null) {
-        if (payloadCase_ == 3000 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 3000) {
-          scCombaterSyncBuilder_.mergeFrom(value);
-        } else {
-          scCombaterSyncBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 3000;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-     */
-    public Builder clearScCombaterSync() {
-      if (scCombaterSyncBuilder_ == null) {
-        if (payloadCase_ == 3000) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 3000) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        scCombaterSyncBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder getScCombaterSyncBuilder() {
-      return internalGetScCombaterSyncFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder getScCombaterSyncOrBuilder() {
-      if ((payloadCase_ == 3000) && (scCombaterSyncBuilder_ != null)) {
-        return scCombaterSyncBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 3000) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder> 
-        internalGetScCombaterSyncFieldBuilder() {
-      if (scCombaterSyncBuilder_ == null) {
-        if (!(payloadCase_ == 3000)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
-        }
-        scCombaterSyncBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 3000;
-      onChanged();
-      return scCombaterSyncBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_TransformSync, icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder> scTransformSyncBuilder_;
     /**
      * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+     *
      * @return Whether the scTransformSync field is set.
      */
     @java.lang.Override
     public boolean hasScTransformSync() {
-      return payloadCase_ == 3010;
+        return payloadCase_ == 3010;
     }
+
     /**
      * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+     *
      * @return The scTransformSync.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_TransformSync getScTransformSync() {
-      if (scTransformSyncBuilder_ == null) {
         if (payloadCase_ == 3010) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 3010) {
-          return scTransformSyncBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-     */
-    public Builder setScTransformSync(icu.lyt0628.qs.proto.msg.v1.SC_TransformSync value) {
-      if (scTransformSyncBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        scTransformSyncBuilder_.setMessage(value);
-      }
-      payloadCase_ = 3010;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-     */
-    public Builder setScTransformSync(
-        icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder builderForValue) {
-      if (scTransformSyncBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        scTransformSyncBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 3010;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-     */
-    public Builder mergeScTransformSync(icu.lyt0628.qs.proto.msg.v1.SC_TransformSync value) {
-      if (scTransformSyncBuilder_ == null) {
-        if (payloadCase_ == 3010 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 3010) {
-          scTransformSyncBuilder_.mergeFrom(value);
-        } else {
-          scTransformSyncBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 3010;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-     */
-    public Builder clearScTransformSync() {
-      if (scTransformSyncBuilder_ == null) {
-        if (payloadCase_ == 3010) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 3010) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        scTransformSyncBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder getScTransformSyncBuilder() {
-      return internalGetScTransformSyncFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder getScTransformSyncOrBuilder() {
-      if ((payloadCase_ == 3010) && (scTransformSyncBuilder_ != null)) {
-        return scTransformSyncBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 3010) {
-          return (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.SC_TransformSync, icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder> 
-        internalGetScTransformSyncFieldBuilder() {
-      if (scTransformSyncBuilder_ == null) {
-        if (!(payloadCase_ == 3010)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
-        }
-        scTransformSyncBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.SC_TransformSync, icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 3010;
-      onChanged();
-      return scTransformSyncBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerInventory, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder> playerInventoryBuilder_;
     /**
      * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+     *
      * @return Whether the playerInventory field is set.
      */
     @java.lang.Override
     public boolean hasPlayerInventory() {
-      return payloadCase_ == 4000;
+        return payloadCase_ == 4000;
     }
+
     /**
      * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+     *
      * @return The playerInventory.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getPlayerInventory() {
-      if (playerInventoryBuilder_ == null) {
         if (payloadCase_ == 4000) {
-          return (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_;
+            return (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_;
         }
         return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 4000) {
-          return playerInventoryBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-     */
-    public Builder setPlayerInventory(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory value) {
-      if (playerInventoryBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        playerInventoryBuilder_.setMessage(value);
-      }
-      payloadCase_ = 4000;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-     */
-    public Builder setPlayerInventory(
-        icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder builderForValue) {
-      if (playerInventoryBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        playerInventoryBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 4000;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-     */
-    public Builder mergePlayerInventory(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory value) {
-      if (playerInventoryBuilder_ == null) {
-        if (payloadCase_ == 4000 &&
-            payload_ != icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.newBuilder((icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 4000) {
-          playerInventoryBuilder_.mergeFrom(value);
-        } else {
-          playerInventoryBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 4000;
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-     */
-    public Builder clearPlayerInventory() {
-      if (playerInventoryBuilder_ == null) {
-        if (payloadCase_ == 4000) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 4000) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        playerInventoryBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-     */
-    public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder getPlayerInventoryBuilder() {
-      return internalGetPlayerInventoryFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder getPlayerInventoryOrBuilder() {
-      if ((payloadCase_ == 4000) && (playerInventoryBuilder_ != null)) {
-        return playerInventoryBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 4000) {
-          return (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_;
+            return (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_;
         }
         return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.model.player.v1.PlayerInventory, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder> 
-        internalGetPlayerInventoryFieldBuilder() {
-      if (playerInventoryBuilder_ == null) {
-        if (!(payloadCase_ == 4000)) {
-          payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
-        }
-        playerInventoryBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.model.player.v1.PlayerInventory, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder>(
-                (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 4000;
-      onChanged();
-      return playerInventoryBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder> eventStoryPointsRespBuilder_;
     /**
      * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+     *
      * @return Whether the eventStoryPointsResp field is set.
      */
     @java.lang.Override
     public boolean hasEventStoryPointsResp() {
-      return payloadCase_ == 50;
+        return payloadCase_ == 50;
     }
+
     /**
      * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+     *
      * @return The eventStoryPointsResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp getEventStoryPointsResp() {
-      if (eventStoryPointsRespBuilder_ == null) {
         if (payloadCase_ == 50) {
-          return (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 50) {
-          return eventStoryPointsRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-     */
-    public Builder setEventStoryPointsResp(icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp value) {
-      if (eventStoryPointsRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        eventStoryPointsRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 50;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-     */
-    public Builder setEventStoryPointsResp(
-        icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder builderForValue) {
-      if (eventStoryPointsRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        eventStoryPointsRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 50;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-     */
-    public Builder mergeEventStoryPointsResp(icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp value) {
-      if (eventStoryPointsRespBuilder_ == null) {
-        if (payloadCase_ == 50 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 50) {
-          eventStoryPointsRespBuilder_.mergeFrom(value);
-        } else {
-          eventStoryPointsRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 50;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-     */
-    public Builder clearEventStoryPointsResp() {
-      if (eventStoryPointsRespBuilder_ == null) {
-        if (payloadCase_ == 50) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 50) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        eventStoryPointsRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder getEventStoryPointsRespBuilder() {
-      return internalGetEventStoryPointsRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder getEventStoryPointsRespOrBuilder() {
-      if ((payloadCase_ == 50) && (eventStoryPointsRespBuilder_ != null)) {
-        return eventStoryPointsRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 50) {
-          return (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder> 
-        internalGetEventStoryPointsRespFieldBuilder() {
-      if (eventStoryPointsRespBuilder_ == null) {
-        if (!(payloadCase_ == 50)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
-        }
-        eventStoryPointsRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 50;
-      onChanged();
-      return eventStoryPointsRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp, icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder> chapterEventsRespBuilder_;
     /**
      * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+     *
      * @return Whether the chapterEventsResp field is set.
      */
     @java.lang.Override
     public boolean hasChapterEventsResp() {
-      return payloadCase_ == 51;
+        return payloadCase_ == 51;
     }
+
     /**
      * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+     *
      * @return The chapterEventsResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp getChapterEventsResp() {
-      if (chapterEventsRespBuilder_ == null) {
         if (payloadCase_ == 51) {
-          return (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 51) {
-          return chapterEventsRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-     */
-    public Builder setChapterEventsResp(icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp value) {
-      if (chapterEventsRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        chapterEventsRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 51;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-     */
-    public Builder setChapterEventsResp(
-        icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder builderForValue) {
-      if (chapterEventsRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        chapterEventsRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 51;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-     */
-    public Builder mergeChapterEventsResp(icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp value) {
-      if (chapterEventsRespBuilder_ == null) {
-        if (payloadCase_ == 51 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 51) {
-          chapterEventsRespBuilder_.mergeFrom(value);
-        } else {
-          chapterEventsRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 51;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-     */
-    public Builder clearChapterEventsResp() {
-      if (chapterEventsRespBuilder_ == null) {
-        if (payloadCase_ == 51) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 51) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        chapterEventsRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder getChapterEventsRespBuilder() {
-      return internalGetChapterEventsRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder getChapterEventsRespOrBuilder() {
-      if ((payloadCase_ == 51) && (chapterEventsRespBuilder_ != null)) {
-        return chapterEventsRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 51) {
-          return (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp, icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder> 
-        internalGetChapterEventsRespFieldBuilder() {
-      if (chapterEventsRespBuilder_ == null) {
-        if (!(payloadCase_ == 51)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
-        }
-        chapterEventsRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp, icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 51;
-      onChanged();
-      return chapterEventsRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder> combaterStatusSyncBuilder_;
     /**
      * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+     *
      * @return Whether the combaterStatusSync field is set.
      */
     @java.lang.Override
     public boolean hasCombaterStatusSync() {
-      return payloadCase_ == 52;
+        return payloadCase_ == 52;
     }
+
     /**
      * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+     *
      * @return The combaterStatusSync.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync getCombaterStatusSync() {
-      if (combaterStatusSyncBuilder_ == null) {
         if (payloadCase_ == 52) {
-          return (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 52) {
-          return combaterStatusSyncBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-     */
-    public Builder setCombaterStatusSync(icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync value) {
-      if (combaterStatusSyncBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        combaterStatusSyncBuilder_.setMessage(value);
-      }
-      payloadCase_ = 52;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-     */
-    public Builder setCombaterStatusSync(
-        icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder builderForValue) {
-      if (combaterStatusSyncBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        combaterStatusSyncBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 52;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-     */
-    public Builder mergeCombaterStatusSync(icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync value) {
-      if (combaterStatusSyncBuilder_ == null) {
-        if (payloadCase_ == 52 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 52) {
-          combaterStatusSyncBuilder_.mergeFrom(value);
-        } else {
-          combaterStatusSyncBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 52;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-     */
-    public Builder clearCombaterStatusSync() {
-      if (combaterStatusSyncBuilder_ == null) {
-        if (payloadCase_ == 52) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 52) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        combaterStatusSyncBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder getCombaterStatusSyncBuilder() {
-      return internalGetCombaterStatusSyncFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder getCombaterStatusSyncOrBuilder() {
-      if ((payloadCase_ == 52) && (combaterStatusSyncBuilder_ != null)) {
-        return combaterStatusSyncBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 52) {
-          return (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder> 
-        internalGetCombaterStatusSyncFieldBuilder() {
-      if (combaterStatusSyncBuilder_ == null) {
-        if (!(payloadCase_ == 52)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
-        }
-        combaterStatusSyncBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 52;
-      onChanged();
-      return combaterStatusSyncBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder> genericCharacterActionResultBuilder_;
     /**
      * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+     *
      * @return Whether the genericCharacterActionResult field is set.
      */
     @java.lang.Override
     public boolean hasGenericCharacterActionResult() {
-      return payloadCase_ == 50020;
+        return payloadCase_ == 50020;
     }
+
     /**
      * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+     *
      * @return The genericCharacterActionResult.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult getGenericCharacterActionResult() {
-      if (genericCharacterActionResultBuilder_ == null) {
         if (payloadCase_ == 50020) {
-          return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 50020) {
-          return genericCharacterActionResultBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-     */
-    public Builder setGenericCharacterActionResult(icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult value) {
-      if (genericCharacterActionResultBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        genericCharacterActionResultBuilder_.setMessage(value);
-      }
-      payloadCase_ = 50020;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-     */
-    public Builder setGenericCharacterActionResult(
-        icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder builderForValue) {
-      if (genericCharacterActionResultBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        genericCharacterActionResultBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 50020;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-     */
-    public Builder mergeGenericCharacterActionResult(icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult value) {
-      if (genericCharacterActionResultBuilder_ == null) {
-        if (payloadCase_ == 50020 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.newBuilder((icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 50020) {
-          genericCharacterActionResultBuilder_.mergeFrom(value);
-        } else {
-          genericCharacterActionResultBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 50020;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-     */
-    public Builder clearGenericCharacterActionResult() {
-      if (genericCharacterActionResultBuilder_ == null) {
-        if (payloadCase_ == 50020) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 50020) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        genericCharacterActionResultBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder getGenericCharacterActionResultBuilder() {
-      return internalGetGenericCharacterActionResultFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder getGenericCharacterActionResultOrBuilder() {
-      if ((payloadCase_ == 50020) && (genericCharacterActionResultBuilder_ != null)) {
-        return genericCharacterActionResultBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 50020) {
-          return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder> 
-        internalGetGenericCharacterActionResultFieldBuilder() {
-      if (genericCharacterActionResultBuilder_ == null) {
-        if (!(payloadCase_ == 50020)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
-        }
-        genericCharacterActionResultBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 50020;
-      onChanged();
-      return genericCharacterActionResultBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.DialogResp, icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder, icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder> dialogRespBuilder_;
     /**
      * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+     *
      * @return Whether the dialogResp field is set.
      */
     @java.lang.Override
     public boolean hasDialogResp() {
-      return payloadCase_ == 50030;
+        return payloadCase_ == 50030;
     }
+
     /**
      * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+     *
      * @return The dialogResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.DialogResp getDialogResp() {
-      if (dialogRespBuilder_ == null) {
         if (payloadCase_ == 50030) {
-          return (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 50030) {
-          return dialogRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-     */
-    public Builder setDialogResp(icu.lyt0628.qs.proto.msg.v1.DialogResp value) {
-      if (dialogRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        dialogRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 50030;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-     */
-    public Builder setDialogResp(
-        icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder builderForValue) {
-      if (dialogRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        dialogRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 50030;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-     */
-    public Builder mergeDialogResp(icu.lyt0628.qs.proto.msg.v1.DialogResp value) {
-      if (dialogRespBuilder_ == null) {
-        if (payloadCase_ == 50030 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.DialogResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 50030) {
-          dialogRespBuilder_.mergeFrom(value);
-        } else {
-          dialogRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 50030;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-     */
-    public Builder clearDialogResp() {
-      if (dialogRespBuilder_ == null) {
-        if (payloadCase_ == 50030) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 50030) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        dialogRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder getDialogRespBuilder() {
-      return internalGetDialogRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder getDialogRespOrBuilder() {
-      if ((payloadCase_ == 50030) && (dialogRespBuilder_ != null)) {
-        return dialogRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 50030) {
-          return (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.DialogResp, icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder, icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder> 
-        internalGetDialogRespFieldBuilder() {
-      if (dialogRespBuilder_ == null) {
-        if (!(payloadCase_ == 50030)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
-        }
-        dialogRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.DialogResp, icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder, icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 50030;
-      onChanged();
-      return dialogRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder, icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder> interactableNpcRespBuilder_;
     /**
      * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+     *
      * @return Whether the interactableNpcResp field is set.
      */
     @java.lang.Override
     public boolean hasInteractableNpcResp() {
-      return payloadCase_ == 50040;
+        return payloadCase_ == 50040;
     }
+
     /**
      * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+     *
      * @return The interactableNpcResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getInteractableNpcResp() {
-      if (interactableNpcRespBuilder_ == null) {
         if (payloadCase_ == 50040) {
-          return (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 50040) {
-          return interactableNpcRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-     */
-    public Builder setInteractableNpcResp(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp value) {
-      if (interactableNpcRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        interactableNpcRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 50040;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-     */
-    public Builder setInteractableNpcResp(
-        icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder builderForValue) {
-      if (interactableNpcRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        interactableNpcRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 50040;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-     */
-    public Builder mergeInteractableNpcResp(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp value) {
-      if (interactableNpcRespBuilder_ == null) {
-        if (payloadCase_ == 50040 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 50040) {
-          interactableNpcRespBuilder_.mergeFrom(value);
-        } else {
-          interactableNpcRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 50040;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-     */
-    public Builder clearInteractableNpcResp() {
-      if (interactableNpcRespBuilder_ == null) {
-        if (payloadCase_ == 50040) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 50040) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        interactableNpcRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder getInteractableNpcRespBuilder() {
-      return internalGetInteractableNpcRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder getInteractableNpcRespOrBuilder() {
-      if ((payloadCase_ == 50040) && (interactableNpcRespBuilder_ != null)) {
-        return interactableNpcRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 50040) {
-          return (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder, icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder> 
-        internalGetInteractableNpcRespFieldBuilder() {
-      if (interactableNpcRespBuilder_ == null) {
-        if (!(payloadCase_ == 50040)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
-        }
-        interactableNpcRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder, icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 50040;
-      onChanged();
-      return interactableNpcRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp, icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder> genericCharacterRespBuilder_;
     /**
      * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+     *
      * @return Whether the genericCharacterResp field is set.
      */
     @java.lang.Override
     public boolean hasGenericCharacterResp() {
-      return payloadCase_ == 50050;
+        return payloadCase_ == 50050;
     }
+
     /**
      * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+     *
      * @return The genericCharacterResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp getGenericCharacterResp() {
-      if (genericCharacterRespBuilder_ == null) {
         if (payloadCase_ == 50050) {
-          return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 50050) {
-          return genericCharacterRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-     */
-    public Builder setGenericCharacterResp(icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp value) {
-      if (genericCharacterRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        genericCharacterRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 50050;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-     */
-    public Builder setGenericCharacterResp(
-        icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder builderForValue) {
-      if (genericCharacterRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        genericCharacterRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 50050;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-     */
-    public Builder mergeGenericCharacterResp(icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp value) {
-      if (genericCharacterRespBuilder_ == null) {
-        if (payloadCase_ == 50050 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 50050) {
-          genericCharacterRespBuilder_.mergeFrom(value);
-        } else {
-          genericCharacterRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 50050;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-     */
-    public Builder clearGenericCharacterResp() {
-      if (genericCharacterRespBuilder_ == null) {
-        if (payloadCase_ == 50050) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 50050) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        genericCharacterRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder getGenericCharacterRespBuilder() {
-      return internalGetGenericCharacterRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder getGenericCharacterRespOrBuilder() {
-      if ((payloadCase_ == 50050) && (genericCharacterRespBuilder_ != null)) {
-        return genericCharacterRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 50050) {
-          return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp, icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder> 
-        internalGetGenericCharacterRespFieldBuilder() {
-      if (genericCharacterRespBuilder_ == null) {
-        if (!(payloadCase_ == 50050)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
-        }
-        genericCharacterRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp, icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 50050;
-      onChanged();
-      return genericCharacterRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder> genericCharacterViewActionSyncBuilder_;
     /**
      * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+     *
      * @return Whether the genericCharacterViewActionSync field is set.
      */
     @java.lang.Override
     public boolean hasGenericCharacterViewActionSync() {
-      return payloadCase_ == 50060;
+        return payloadCase_ == 50060;
     }
+
     /**
      * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+     *
      * @return The genericCharacterViewActionSync.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getGenericCharacterViewActionSync() {
-      if (genericCharacterViewActionSyncBuilder_ == null) {
         if (payloadCase_ == 50060) {
-          return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 50060) {
-          return genericCharacterViewActionSyncBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-     */
-    public Builder setGenericCharacterViewActionSync(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync value) {
-      if (genericCharacterViewActionSyncBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        genericCharacterViewActionSyncBuilder_.setMessage(value);
-      }
-      payloadCase_ = 50060;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-     */
-    public Builder setGenericCharacterViewActionSync(
-        icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder builderForValue) {
-      if (genericCharacterViewActionSyncBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        genericCharacterViewActionSyncBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 50060;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-     */
-    public Builder mergeGenericCharacterViewActionSync(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync value) {
-      if (genericCharacterViewActionSyncBuilder_ == null) {
-        if (payloadCase_ == 50060 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 50060) {
-          genericCharacterViewActionSyncBuilder_.mergeFrom(value);
-        } else {
-          genericCharacterViewActionSyncBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 50060;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-     */
-    public Builder clearGenericCharacterViewActionSync() {
-      if (genericCharacterViewActionSyncBuilder_ == null) {
-        if (payloadCase_ == 50060) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 50060) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        genericCharacterViewActionSyncBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder getGenericCharacterViewActionSyncBuilder() {
-      return internalGetGenericCharacterViewActionSyncFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder getGenericCharacterViewActionSyncOrBuilder() {
-      if ((payloadCase_ == 50060) && (genericCharacterViewActionSyncBuilder_ != null)) {
-        return genericCharacterViewActionSyncBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 50060) {
-          return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder> 
-        internalGetGenericCharacterViewActionSyncFieldBuilder() {
-      if (genericCharacterViewActionSyncBuilder_ == null) {
-        if (!(payloadCase_ == 50060)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
-        }
-        genericCharacterViewActionSyncBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 50060;
-      onChanged();
-      return genericCharacterViewActionSyncBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.LoginResp, icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder> loginRespBuilder_;
     /**
      * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+     *
      * @return Whether the loginResp field is set.
      */
     @java.lang.Override
     public boolean hasLoginResp() {
-      return payloadCase_ == 100010;
+        return payloadCase_ == 100010;
     }
+
     /**
      * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+     *
      * @return The loginResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.LoginResp getLoginResp() {
-      if (loginRespBuilder_ == null) {
         if (payloadCase_ == 100010) {
-          return (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 100010) {
-          return loginRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-     */
-    public Builder setLoginResp(icu.lyt0628.qs.proto.msg.v1.LoginResp value) {
-      if (loginRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        loginRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 100010;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-     */
-    public Builder setLoginResp(
-        icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder builderForValue) {
-      if (loginRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        loginRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 100010;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-     */
-    public Builder mergeLoginResp(icu.lyt0628.qs.proto.msg.v1.LoginResp value) {
-      if (loginRespBuilder_ == null) {
-        if (payloadCase_ == 100010 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.LoginResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 100010) {
-          loginRespBuilder_.mergeFrom(value);
-        } else {
-          loginRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 100010;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-     */
-    public Builder clearLoginResp() {
-      if (loginRespBuilder_ == null) {
-        if (payloadCase_ == 100010) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 100010) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        loginRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder getLoginRespBuilder() {
-      return internalGetLoginRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder getLoginRespOrBuilder() {
-      if ((payloadCase_ == 100010) && (loginRespBuilder_ != null)) {
-        return loginRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 100010) {
-          return (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.LoginResp, icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder> 
-        internalGetLoginRespFieldBuilder() {
-      if (loginRespBuilder_ == null) {
-        if (!(payloadCase_ == 100010)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
-        }
-        loginRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.LoginResp, icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 100010;
-      onChanged();
-      return loginRespBuilder_;
     }
 
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder> loadWorldProgressRespBuilder_;
     /**
      * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+     *
      * @return Whether the loadWorldProgressResp field is set.
      */
     @java.lang.Override
     public boolean hasLoadWorldProgressResp() {
-      return payloadCase_ == 100020;
+        return payloadCase_ == 100020;
     }
+
     /**
      * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+     *
      * @return The loadWorldProgressResp.
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp getLoadWorldProgressResp() {
-      if (loadWorldProgressRespBuilder_ == null) {
         if (payloadCase_ == 100020) {
-          return (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
-      } else {
-        if (payloadCase_ == 100020) {
-          return loadWorldProgressRespBuilder_.getMessage();
-        }
-        return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
-      }
     }
-    /**
-     * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-     */
-    public Builder setLoadWorldProgressResp(icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp value) {
-      if (loadWorldProgressRespBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        payload_ = value;
-        onChanged();
-      } else {
-        loadWorldProgressRespBuilder_.setMessage(value);
-      }
-      payloadCase_ = 100020;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-     */
-    public Builder setLoadWorldProgressResp(
-        icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder builderForValue) {
-      if (loadWorldProgressRespBuilder_ == null) {
-        payload_ = builderForValue.build();
-        onChanged();
-      } else {
-        loadWorldProgressRespBuilder_.setMessage(builderForValue.build());
-      }
-      payloadCase_ = 100020;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-     */
-    public Builder mergeLoadWorldProgressResp(icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp value) {
-      if (loadWorldProgressRespBuilder_ == null) {
-        if (payloadCase_ == 100020 &&
-            payload_ != icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance()) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_)
-              .mergeFrom(value).buildPartial();
-        } else {
-          payload_ = value;
-        }
-        onChanged();
-      } else {
-        if (payloadCase_ == 100020) {
-          loadWorldProgressRespBuilder_.mergeFrom(value);
-        } else {
-          loadWorldProgressRespBuilder_.setMessage(value);
-        }
-      }
-      payloadCase_ = 100020;
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-     */
-    public Builder clearLoadWorldProgressResp() {
-      if (loadWorldProgressRespBuilder_ == null) {
-        if (payloadCase_ == 100020) {
-          payloadCase_ = 0;
-          payload_ = null;
-          onChanged();
-        }
-      } else {
-        if (payloadCase_ == 100020) {
-          payloadCase_ = 0;
-          payload_ = null;
-        }
-        loadWorldProgressRespBuilder_.clear();
-      }
-      return this;
-    }
-    /**
-     * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder getLoadWorldProgressRespBuilder() {
-      return internalGetLoadWorldProgressRespFieldBuilder().getBuilder();
-    }
+
     /**
      * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
      */
     @java.lang.Override
     public icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder getLoadWorldProgressRespOrBuilder() {
-      if ((payloadCase_ == 100020) && (loadWorldProgressRespBuilder_ != null)) {
-        return loadWorldProgressRespBuilder_.getMessageOrBuilder();
-      } else {
         if (payloadCase_ == 100020) {
-          return (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_;
+            return (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_;
         }
         return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
-      }
-    }
-    /**
-     * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder> 
-        internalGetLoadWorldProgressRespFieldBuilder() {
-      if (loadWorldProgressRespBuilder_ == null) {
-        if (!(payloadCase_ == 100020)) {
-          payload_ = icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
-        }
-        loadWorldProgressRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder>(
-                (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_,
-                getParentForChildren(),
-                isClean());
-        payload_ = null;
-      }
-      payloadCase_ = 100020;
-      onChanged();
-      return loadWorldProgressRespBuilder_;
     }
 
-    private icu.lyt0628.qs.proto.msg.v1.Envelope envelope_;
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.Envelope, icu.lyt0628.qs.proto.msg.v1.Envelope.Builder, icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder> envelopeBuilder_;
     /**
      * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+     *
      * @return Whether the envelope field is set.
      */
+    @java.lang.Override
     public boolean hasEnvelope() {
-      return ((bitField1_ & 0x00000100) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
     }
+
     /**
      * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+     *
      * @return The envelope.
      */
-    public icu.lyt0628.qs.proto.msg.v1.Envelope getEnvelope() {
-      if (envelopeBuilder_ == null) {
-        return envelope_ == null ? icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance() : envelope_;
-      } else {
-        return envelopeBuilder_.getMessage();
-      }
-    }
-    /**
-     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-     */
-    public Builder setEnvelope(icu.lyt0628.qs.proto.msg.v1.Envelope value) {
-      if (envelopeBuilder_ == null) {
-        if (value == null) {
-          throw new NullPointerException();
-        }
-        envelope_ = value;
-      } else {
-        envelopeBuilder_.setMessage(value);
-      }
-      bitField1_ |= 0x00000100;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-     */
-    public Builder setEnvelope(
-        icu.lyt0628.qs.proto.msg.v1.Envelope.Builder builderForValue) {
-      if (envelopeBuilder_ == null) {
-        envelope_ = builderForValue.build();
-      } else {
-        envelopeBuilder_.setMessage(builderForValue.build());
-      }
-      bitField1_ |= 0x00000100;
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-     */
-    public Builder mergeEnvelope(icu.lyt0628.qs.proto.msg.v1.Envelope value) {
-      if (envelopeBuilder_ == null) {
-        if (((bitField1_ & 0x00000100) != 0) &&
-          envelope_ != null &&
-          envelope_ != icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance()) {
-          getEnvelopeBuilder().mergeFrom(value);
-        } else {
-          envelope_ = value;
-        }
-      } else {
-        envelopeBuilder_.mergeFrom(value);
-      }
-      if (envelope_ != null) {
-        bitField1_ |= 0x00000100;
-        onChanged();
-      }
-      return this;
-    }
-    /**
-     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-     */
-    public Builder clearEnvelope() {
-      bitField1_ = (bitField1_ & ~0x00000100);
-      envelope_ = null;
-      if (envelopeBuilder_ != null) {
-        envelopeBuilder_.dispose();
-        envelopeBuilder_ = null;
-      }
-      onChanged();
-      return this;
-    }
-    /**
-     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.Envelope.Builder getEnvelopeBuilder() {
-      bitField1_ |= 0x00000100;
-      onChanged();
-      return internalGetEnvelopeFieldBuilder().getBuilder();
-    }
-    /**
-     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-     */
-    public icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder getEnvelopeOrBuilder() {
-      if (envelopeBuilder_ != null) {
-        return envelopeBuilder_.getMessageOrBuilder();
-      } else {
-        return envelope_ == null ?
-            icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance() : envelope_;
-      }
-    }
-    /**
-     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
-     */
-    private com.google.protobuf.SingleFieldBuilder<
-        icu.lyt0628.qs.proto.msg.v1.Envelope, icu.lyt0628.qs.proto.msg.v1.Envelope.Builder, icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder> 
-        internalGetEnvelopeFieldBuilder() {
-      if (envelopeBuilder_ == null) {
-        envelopeBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-            icu.lyt0628.qs.proto.msg.v1.Envelope, icu.lyt0628.qs.proto.msg.v1.Envelope.Builder, icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder>(
-                getEnvelope(),
-                getParentForChildren(),
-                isClean());
-        envelope_ = null;
-      }
-      return envelopeBuilder_;
-    }
-
-    // @@protoc_insertion_point(builder_scope:proto.GameResp)
-  }
-
-  // @@protoc_insertion_point(class_scope:proto.GameResp)
-  private static final icu.lyt0628.qs.proto.GameResp DEFAULT_INSTANCE;
-  static {
-    DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.GameResp();
-  }
-
-  public static icu.lyt0628.qs.proto.GameResp getDefaultInstance() {
-    return DEFAULT_INSTANCE;
-  }
-
-  private static final com.google.protobuf.Parser<GameResp>
-      PARSER = new com.google.protobuf.AbstractParser<GameResp>() {
     @java.lang.Override
-    public GameResp parsePartialFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      Builder builder = newBuilder();
-      try {
-        builder.mergeFrom(input, extensionRegistry);
-      } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-        throw e.setUnfinishedMessage(builder.buildPartial());
-      } catch (com.google.protobuf.UninitializedMessageException e) {
-        throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-      } catch (java.io.IOException e) {
-        throw new com.google.protobuf.InvalidProtocolBufferException(e)
-            .setUnfinishedMessage(builder.buildPartial());
-      }
-      return builder.buildPartial();
+    public icu.lyt0628.qs.proto.msg.v1.Envelope getEnvelope() {
+        return envelope_ == null ? icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance() : envelope_;
     }
-  };
 
-  public static com.google.protobuf.Parser<GameResp> parser() {
-    return PARSER;
-  }
+    /**
+     * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+     */
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder getEnvelopeOrBuilder() {
+        return envelope_ == null ? icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance() : envelope_;
+    }
 
-  @java.lang.Override
-  public com.google.protobuf.Parser<GameResp> getParserForType() {
-    return PARSER;
-  }
+    @java.lang.Override
+    public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
 
-  @java.lang.Override
-  public icu.lyt0628.qs.proto.GameResp getDefaultInstanceForType() {
-    return DEFAULT_INSTANCE;
-  }
+        if (hasSpawn()) {
+            if (!getSpawn().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        if (hasMove()) {
+            if (!getMove().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        if (hasScSpawnEvent()) {
+            if (!getScSpawnEvent().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        if (hasCsPerformanceResp()) {
+            if (!getCsPerformanceResp().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        if (hasCsEventResp()) {
+            if (!getCsEventResp().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        if (hasScGenericCharacterViewAction()) {
+            if (!getScGenericCharacterViewAction().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        if (hasEventStoryPointsResp()) {
+            if (!getEventStoryPointsResp().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        if (hasChapterEventsResp()) {
+            if (!getChapterEventsResp().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        if (hasDialogResp()) {
+            if (!getDialogResp().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        if (hasGenericCharacterViewActionSync()) {
+            if (!getGenericCharacterViewActionSync().isInitialized()) {
+                memoizedIsInitialized = 0;
+                return false;
+            }
+        }
+        memoizedIsInitialized = 1;
+        return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+            throws java.io.IOException {
+        if (((bitField0_ & 0x00000001) != 0)) {
+            output.writeMessage(2, getHeader());
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(reference_)) {
+            com.google.protobuf.GeneratedMessage.writeString(output, 10, reference_);
+        }
+        if (payloadCase_ == 16) {
+            output.writeMessage(16, (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_);
+        }
+        if (payloadCase_ == 17) {
+            output.writeMessage(17, (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_);
+        }
+        if (payloadCase_ == 30) {
+            output.writeMessage(30, (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_);
+        }
+        if (payloadCase_ == 50) {
+            output.writeMessage(50, (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_);
+        }
+        if (payloadCase_ == 51) {
+            output.writeMessage(51, (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_);
+        }
+        if (payloadCase_ == 52) {
+            output.writeMessage(52, (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            output.writeMessage(100, getEnvelope());
+        }
+        if (payloadCase_ == 101) {
+            output.writeMessage(101, (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_);
+        }
+        if (payloadCase_ == 1000) {
+            output.writeMessage(1000, (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_);
+        }
+        if (payloadCase_ == 1010) {
+            output.writeMessage(1010, (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_);
+        }
+        if (payloadCase_ == 1020) {
+            output.writeMessage(1020, (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_);
+        }
+        if (payloadCase_ == 1030) {
+            output.writeMessage(1030, (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_);
+        }
+        if (payloadCase_ == 1040) {
+            output.writeMessage(1040, (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_);
+        }
+        if (payloadCase_ == 1050) {
+            output.writeMessage(1050, (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_);
+        }
+        if (payloadCase_ == 1060) {
+            output.writeMessage(1060, (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_);
+        }
+        if (payloadCase_ == 1070) {
+            output.writeMessage(1070, (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_);
+        }
+        if (payloadCase_ == 1080) {
+            output.writeMessage(1080, (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_);
+        }
+        if (payloadCase_ == 1081) {
+            output.writeMessage(1081, (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_);
+        }
+        if (payloadCase_ == 1082) {
+            output.writeMessage(1082, (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_);
+        }
+        if (payloadCase_ == 1083) {
+            output.writeMessage(1083, (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_);
+        }
+        if (payloadCase_ == 1084) {
+            output.writeMessage(1084, (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_);
+        }
+        if (payloadCase_ == 1085) {
+            output.writeMessage(1085, (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_);
+        }
+        if (payloadCase_ == 1086) {
+            output.writeMessage(1086, (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_);
+        }
+        if (payloadCase_ == 1087) {
+            output.writeMessage(1087, (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_);
+        }
+        if (payloadCase_ == 1088) {
+            output.writeMessage(1088, (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_);
+        }
+        if (payloadCase_ == 1089) {
+            output.writeMessage(1089, (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_);
+        }
+        if (payloadCase_ == 2000) {
+            output.writeMessage(2000, (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_);
+        }
+        if (payloadCase_ == 2010) {
+            output.writeMessage(2010, (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_);
+        }
+        if (payloadCase_ == 2011) {
+            output.writeMessage(2011, (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_);
+        }
+        if (payloadCase_ == 3000) {
+            output.writeMessage(3000, (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_);
+        }
+        if (payloadCase_ == 3010) {
+            output.writeMessage(3010, (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_);
+        }
+        if (payloadCase_ == 4000) {
+            output.writeMessage(4000, (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_);
+        }
+        if (payloadCase_ == 50020) {
+            output.writeMessage(50020, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_);
+        }
+        if (payloadCase_ == 50030) {
+            output.writeMessage(50030, (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_);
+        }
+        if (payloadCase_ == 50040) {
+            output.writeMessage(50040, (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_);
+        }
+        if (payloadCase_ == 50050) {
+            output.writeMessage(50050, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_);
+        }
+        if (payloadCase_ == 50060) {
+            output.writeMessage(50060, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_);
+        }
+        if (payloadCase_ == 100010) {
+            output.writeMessage(100010, (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_);
+        }
+        if (payloadCase_ == 100020) {
+            output.writeMessage(100020, (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_);
+        }
+        getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (((bitField0_ & 0x00000001) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(2, getHeader());
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(reference_)) {
+            size += com.google.protobuf.GeneratedMessage.computeStringSize(10, reference_);
+        }
+        if (payloadCase_ == 16) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(16, (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_);
+        }
+        if (payloadCase_ == 17) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(17, (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_);
+        }
+        if (payloadCase_ == 30) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(30, (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_);
+        }
+        if (payloadCase_ == 50) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(50, (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_);
+        }
+        if (payloadCase_ == 51) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(51, (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_);
+        }
+        if (payloadCase_ == 52) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(52, (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_);
+        }
+        if (((bitField0_ & 0x00000002) != 0)) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(100, getEnvelope());
+        }
+        if (payloadCase_ == 101) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(101, (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_);
+        }
+        if (payloadCase_ == 1000) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1000, (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_);
+        }
+        if (payloadCase_ == 1010) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1010, (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_);
+        }
+        if (payloadCase_ == 1020) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1020, (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_);
+        }
+        if (payloadCase_ == 1030) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1030, (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_);
+        }
+        if (payloadCase_ == 1040) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1040, (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_);
+        }
+        if (payloadCase_ == 1050) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1050, (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_);
+        }
+        if (payloadCase_ == 1060) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1060, (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_);
+        }
+        if (payloadCase_ == 1070) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1070, (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_);
+        }
+        if (payloadCase_ == 1080) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1080, (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_);
+        }
+        if (payloadCase_ == 1081) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1081, (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_);
+        }
+        if (payloadCase_ == 1082) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1082, (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_);
+        }
+        if (payloadCase_ == 1083) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1083, (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_);
+        }
+        if (payloadCase_ == 1084) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1084, (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_);
+        }
+        if (payloadCase_ == 1085) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1085, (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_);
+        }
+        if (payloadCase_ == 1086) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1086, (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_);
+        }
+        if (payloadCase_ == 1087) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1087, (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_);
+        }
+        if (payloadCase_ == 1088) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1088, (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_);
+        }
+        if (payloadCase_ == 1089) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(1089, (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_);
+        }
+        if (payloadCase_ == 2000) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(2000, (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_);
+        }
+        if (payloadCase_ == 2010) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(2010, (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_);
+        }
+        if (payloadCase_ == 2011) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(2011, (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_);
+        }
+        if (payloadCase_ == 3000) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(3000, (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_);
+        }
+        if (payloadCase_ == 3010) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(3010, (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_);
+        }
+        if (payloadCase_ == 4000) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(4000, (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_);
+        }
+        if (payloadCase_ == 50020) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(50020, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_);
+        }
+        if (payloadCase_ == 50030) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(50030, (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_);
+        }
+        if (payloadCase_ == 50040) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(50040, (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_);
+        }
+        if (payloadCase_ == 50050) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(50050, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_);
+        }
+        if (payloadCase_ == 50060) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(50060, (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_);
+        }
+        if (payloadCase_ == 100010) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(100010, (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_);
+        }
+        if (payloadCase_ == 100020) {
+            size += com.google.protobuf.CodedOutputStream
+                    .computeMessageSize(100020, (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof icu.lyt0628.qs.proto.GameResp)) {
+            return super.equals(obj);
+        }
+        icu.lyt0628.qs.proto.GameResp other = (icu.lyt0628.qs.proto.GameResp) obj;
+
+        if (hasHeader() != other.hasHeader()) return false;
+        if (hasHeader()) {
+            if (!getHeader()
+                    .equals(other.getHeader())) return false;
+        }
+        if (!getReference()
+                .equals(other.getReference())) return false;
+        if (hasEnvelope() != other.hasEnvelope()) return false;
+        if (hasEnvelope()) {
+            if (!getEnvelope()
+                    .equals(other.getEnvelope())) return false;
+        }
+        if (!getPayloadCase().equals(other.getPayloadCase())) return false;
+        switch (payloadCase_) {
+            case 16:
+                if (!getSpawn()
+                        .equals(other.getSpawn())) return false;
+                break;
+            case 17:
+                if (!getMove()
+                        .equals(other.getMove())) return false;
+                break;
+            case 30:
+                if (!getDespawn()
+                        .equals(other.getDespawn())) return false;
+                break;
+            case 101:
+                if (!getScSpawnEvent()
+                        .equals(other.getScSpawnEvent())) return false;
+                break;
+            case 1000:
+                if (!getWeaponInstance()
+                        .equals(other.getWeaponInstance())) return false;
+                break;
+            case 1010:
+                if (!getWeapon()
+                        .equals(other.getWeapon())) return false;
+                break;
+            case 1020:
+                if (!getCsPerformanceResp()
+                        .equals(other.getCsPerformanceResp())) return false;
+                break;
+            case 1030:
+                if (!getCsGameStoryResp()
+                        .equals(other.getCsGameStoryResp())) return false;
+                break;
+            case 1040:
+                if (!getCsActResp()
+                        .equals(other.getCsActResp())) return false;
+                break;
+            case 1050:
+                if (!getCsChapterResp()
+                        .equals(other.getCsChapterResp())) return false;
+                break;
+            case 1060:
+                if (!getCsEventResp()
+                        .equals(other.getCsEventResp())) return false;
+                break;
+            case 1070:
+                if (!getProp()
+                        .equals(other.getProp())) return false;
+                break;
+            case 1080:
+                if (!getCsPickableItem()
+                        .equals(other.getCsPickableItem())) return false;
+                break;
+            case 1081:
+                if (!getQuestList()
+                        .equals(other.getQuestList())) return false;
+                break;
+            case 1082:
+                if (!getPlayerQuestStateList()
+                        .equals(other.getPlayerQuestStateList())) return false;
+                break;
+            case 1083:
+                if (!getPlayerStoryContext()
+                        .equals(other.getPlayerStoryContext())) return false;
+                break;
+            case 1084:
+                if (!getQuest()
+                        .equals(other.getQuest())) return false;
+                break;
+            case 1085:
+                if (!getCombatDataSnapshot()
+                        .equals(other.getCombatDataSnapshot())) return false;
+                break;
+            case 1086:
+                if (!getPlayerCharacter()
+                        .equals(other.getPlayerCharacter())) return false;
+                break;
+            case 1087:
+                if (!getAgentCharacter()
+                        .equals(other.getAgentCharacter())) return false;
+                break;
+            case 1088:
+                if (!getArmorInstance()
+                        .equals(other.getArmorInstance())) return false;
+                break;
+            case 1089:
+                if (!getDamageResult()
+                        .equals(other.getDamageResult())) return false;
+                break;
+            case 2000:
+                if (!getScGenericCharacterViewAction()
+                        .equals(other.getScGenericCharacterViewAction())) return false;
+                break;
+            case 2010:
+                if (!getScGenericCharacterAction()
+                        .equals(other.getScGenericCharacterAction())) return false;
+                break;
+            case 2011:
+                if (!getScPlayerQuestActionResult()
+                        .equals(other.getScPlayerQuestActionResult())) return false;
+                break;
+            case 3000:
+                if (!getScCombaterSync()
+                        .equals(other.getScCombaterSync())) return false;
+                break;
+            case 3010:
+                if (!getScTransformSync()
+                        .equals(other.getScTransformSync())) return false;
+                break;
+            case 4000:
+                if (!getPlayerInventory()
+                        .equals(other.getPlayerInventory())) return false;
+                break;
+            case 50:
+                if (!getEventStoryPointsResp()
+                        .equals(other.getEventStoryPointsResp())) return false;
+                break;
+            case 51:
+                if (!getChapterEventsResp()
+                        .equals(other.getChapterEventsResp())) return false;
+                break;
+            case 52:
+                if (!getCombaterStatusSync()
+                        .equals(other.getCombaterStatusSync())) return false;
+                break;
+            case 50020:
+                if (!getGenericCharacterActionResult()
+                        .equals(other.getGenericCharacterActionResult())) return false;
+                break;
+            case 50030:
+                if (!getDialogResp()
+                        .equals(other.getDialogResp())) return false;
+                break;
+            case 50040:
+                if (!getInteractableNpcResp()
+                        .equals(other.getInteractableNpcResp())) return false;
+                break;
+            case 50050:
+                if (!getGenericCharacterResp()
+                        .equals(other.getGenericCharacterResp())) return false;
+                break;
+            case 50060:
+                if (!getGenericCharacterViewActionSync()
+                        .equals(other.getGenericCharacterViewActionSync())) return false;
+                break;
+            case 100010:
+                if (!getLoginResp()
+                        .equals(other.getLoginResp())) return false;
+                break;
+            case 100020:
+                if (!getLoadWorldProgressResp()
+                        .equals(other.getLoadWorldProgressResp())) return false;
+                break;
+            case 0:
+            default:
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+        if (memoizedHashCode != 0) {
+            return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (hasHeader()) {
+            hash = (37 * hash) + HEADER_FIELD_NUMBER;
+            hash = (53 * hash) + getHeader().hashCode();
+        }
+        hash = (37 * hash) + REFERENCE_FIELD_NUMBER;
+        hash = (53 * hash) + getReference().hashCode();
+        if (hasEnvelope()) {
+            hash = (37 * hash) + ENVELOPE_FIELD_NUMBER;
+            hash = (53 * hash) + getEnvelope().hashCode();
+        }
+        switch (payloadCase_) {
+            case 16:
+                hash = (37 * hash) + SPAWN_FIELD_NUMBER;
+                hash = (53 * hash) + getSpawn().hashCode();
+                break;
+            case 17:
+                hash = (37 * hash) + MOVE_FIELD_NUMBER;
+                hash = (53 * hash) + getMove().hashCode();
+                break;
+            case 30:
+                hash = (37 * hash) + DESPAWN_FIELD_NUMBER;
+                hash = (53 * hash) + getDespawn().hashCode();
+                break;
+            case 101:
+                hash = (37 * hash) + SC_SPAWN_EVENT_FIELD_NUMBER;
+                hash = (53 * hash) + getScSpawnEvent().hashCode();
+                break;
+            case 1000:
+                hash = (37 * hash) + WEAPON_INSTANCE_FIELD_NUMBER;
+                hash = (53 * hash) + getWeaponInstance().hashCode();
+                break;
+            case 1010:
+                hash = (37 * hash) + WEAPON_FIELD_NUMBER;
+                hash = (53 * hash) + getWeapon().hashCode();
+                break;
+            case 1020:
+                hash = (37 * hash) + CS_PERFORMANCE_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getCsPerformanceResp().hashCode();
+                break;
+            case 1030:
+                hash = (37 * hash) + CS_GAME_STORY_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getCsGameStoryResp().hashCode();
+                break;
+            case 1040:
+                hash = (37 * hash) + CS_ACT_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getCsActResp().hashCode();
+                break;
+            case 1050:
+                hash = (37 * hash) + CS_CHAPTER_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getCsChapterResp().hashCode();
+                break;
+            case 1060:
+                hash = (37 * hash) + CS_EVENT_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getCsEventResp().hashCode();
+                break;
+            case 1070:
+                hash = (37 * hash) + PROP_FIELD_NUMBER;
+                hash = (53 * hash) + getProp().hashCode();
+                break;
+            case 1080:
+                hash = (37 * hash) + CS_PICKABLE_ITEM_FIELD_NUMBER;
+                hash = (53 * hash) + getCsPickableItem().hashCode();
+                break;
+            case 1081:
+                hash = (37 * hash) + QUEST_LIST_FIELD_NUMBER;
+                hash = (53 * hash) + getQuestList().hashCode();
+                break;
+            case 1082:
+                hash = (37 * hash) + PLAYER_QUEST_STATE_LIST_FIELD_NUMBER;
+                hash = (53 * hash) + getPlayerQuestStateList().hashCode();
+                break;
+            case 1083:
+                hash = (37 * hash) + PLAYER_STORY_CONTEXT_FIELD_NUMBER;
+                hash = (53 * hash) + getPlayerStoryContext().hashCode();
+                break;
+            case 1084:
+                hash = (37 * hash) + QUEST_FIELD_NUMBER;
+                hash = (53 * hash) + getQuest().hashCode();
+                break;
+            case 1085:
+                hash = (37 * hash) + COMBAT_DATA_SNAPSHOT_FIELD_NUMBER;
+                hash = (53 * hash) + getCombatDataSnapshot().hashCode();
+                break;
+            case 1086:
+                hash = (37 * hash) + PLAYER_CHARACTER_FIELD_NUMBER;
+                hash = (53 * hash) + getPlayerCharacter().hashCode();
+                break;
+            case 1087:
+                hash = (37 * hash) + AGENT_CHARACTER_FIELD_NUMBER;
+                hash = (53 * hash) + getAgentCharacter().hashCode();
+                break;
+            case 1088:
+                hash = (37 * hash) + ARMOR_INSTANCE_FIELD_NUMBER;
+                hash = (53 * hash) + getArmorInstance().hashCode();
+                break;
+            case 1089:
+                hash = (37 * hash) + DAMAGE_RESULT_FIELD_NUMBER;
+                hash = (53 * hash) + getDamageResult().hashCode();
+                break;
+            case 2000:
+                hash = (37 * hash) + SC_GENERIC_CHARACTER_VIEW_ACTION_FIELD_NUMBER;
+                hash = (53 * hash) + getScGenericCharacterViewAction().hashCode();
+                break;
+            case 2010:
+                hash = (37 * hash) + SC_GENERIC_CHARACTER_ACTION_FIELD_NUMBER;
+                hash = (53 * hash) + getScGenericCharacterAction().hashCode();
+                break;
+            case 2011:
+                hash = (37 * hash) + SC_PLAYER_QUEST_ACTION_RESULT_FIELD_NUMBER;
+                hash = (53 * hash) + getScPlayerQuestActionResult().hashCode();
+                break;
+            case 3000:
+                hash = (37 * hash) + SC_COMBATER_SYNC_FIELD_NUMBER;
+                hash = (53 * hash) + getScCombaterSync().hashCode();
+                break;
+            case 3010:
+                hash = (37 * hash) + SC_TRANSFORM_SYNC_FIELD_NUMBER;
+                hash = (53 * hash) + getScTransformSync().hashCode();
+                break;
+            case 4000:
+                hash = (37 * hash) + PLAYER_INVENTORY_FIELD_NUMBER;
+                hash = (53 * hash) + getPlayerInventory().hashCode();
+                break;
+            case 50:
+                hash = (37 * hash) + EVENT_STORY_POINTS_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getEventStoryPointsResp().hashCode();
+                break;
+            case 51:
+                hash = (37 * hash) + CHAPTER_EVENTS_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getChapterEventsResp().hashCode();
+                break;
+            case 52:
+                hash = (37 * hash) + COMBATER_STATUS_SYNC_FIELD_NUMBER;
+                hash = (53 * hash) + getCombaterStatusSync().hashCode();
+                break;
+            case 50020:
+                hash = (37 * hash) + GENERIC_CHARACTER_ACTION_RESULT_FIELD_NUMBER;
+                hash = (53 * hash) + getGenericCharacterActionResult().hashCode();
+                break;
+            case 50030:
+                hash = (37 * hash) + DIALOG_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getDialogResp().hashCode();
+                break;
+            case 50040:
+                hash = (37 * hash) + INTERACTABLE_NPC_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getInteractableNpcResp().hashCode();
+                break;
+            case 50050:
+                hash = (37 * hash) + GENERIC_CHARACTER_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getGenericCharacterResp().hashCode();
+                break;
+            case 50060:
+                hash = (37 * hash) + GENERIC_CHARACTER_VIEW_ACTION_SYNC_FIELD_NUMBER;
+                hash = (53 * hash) + getGenericCharacterViewActionSync().hashCode();
+                break;
+            case 100010:
+                hash = (37 * hash) + LOGIN_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getLoginResp().hashCode();
+                break;
+            case 100020:
+                hash = (37 * hash) + LOAD_WORLD_PROGRESS_RESP_FIELD_NUMBER;
+                hash = (53 * hash) + getLoadWorldProgressResp().hashCode();
+                break;
+            case 0:
+            default:
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() {
+        return newBuilder();
+    }
+
+    @java.lang.Override
+    public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+                ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GameResp> getParserForType() {
+        return PARSER;
+    }
+
+    @java.lang.Override
+    public icu.lyt0628.qs.proto.GameResp getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+    }
+
+    public enum PayloadCase
+            implements com.google.protobuf.Internal.EnumLite,
+            com.google.protobuf.AbstractMessage.InternalOneOfEnum {
+        SPAWN(16),
+        MOVE(17),
+        DESPAWN(30),
+        SC_SPAWN_EVENT(101),
+        WEAPON_INSTANCE(1000),
+        WEAPON(1010),
+        CS_PERFORMANCE_RESP(1020),
+        CS_GAME_STORY_RESP(1030),
+        CS_ACT_RESP(1040),
+        CS_CHAPTER_RESP(1050),
+        CS_EVENT_RESP(1060),
+        PROP(1070),
+        CS_PICKABLE_ITEM(1080),
+        QUEST_LIST(1081),
+        PLAYER_QUEST_STATE_LIST(1082),
+        PLAYER_STORY_CONTEXT(1083),
+        QUEST(1084),
+        COMBAT_DATA_SNAPSHOT(1085),
+        PLAYER_CHARACTER(1086),
+        AGENT_CHARACTER(1087),
+        ARMOR_INSTANCE(1088),
+        DAMAGE_RESULT(1089),
+        SC_GENERIC_CHARACTER_VIEW_ACTION(2000),
+        SC_GENERIC_CHARACTER_ACTION(2010),
+        SC_PLAYER_QUEST_ACTION_RESULT(2011),
+        SC_COMBATER_SYNC(3000),
+        SC_TRANSFORM_SYNC(3010),
+        PLAYER_INVENTORY(4000),
+        EVENT_STORY_POINTS_RESP(50),
+        CHAPTER_EVENTS_RESP(51),
+        COMBATER_STATUS_SYNC(52),
+        GENERIC_CHARACTER_ACTION_RESULT(50020),
+        DIALOG_RESP(50030),
+        INTERACTABLE_NPC_RESP(50040),
+        GENERIC_CHARACTER_RESP(50050),
+        GENERIC_CHARACTER_VIEW_ACTION_SYNC(50060),
+        LOGIN_RESP(100010),
+        LOAD_WORLD_PROGRESS_RESP(100020),
+        PAYLOAD_NOT_SET(0);
+        private final int value;
+
+        private PayloadCase(int value) {
+            this.value = value;
+        }
+
+        /**
+         * @param value The number of the enum to look for.
+         * @return The enum associated with the given number.
+         * @deprecated Use {@link #forNumber(int)} instead.
+         */
+        @java.lang.Deprecated
+        public static PayloadCase valueOf(int value) {
+            return forNumber(value);
+        }
+
+        public static PayloadCase forNumber(int value) {
+            switch (value) {
+                case 16:
+                    return SPAWN;
+                case 17:
+                    return MOVE;
+                case 30:
+                    return DESPAWN;
+                case 101:
+                    return SC_SPAWN_EVENT;
+                case 1000:
+                    return WEAPON_INSTANCE;
+                case 1010:
+                    return WEAPON;
+                case 1020:
+                    return CS_PERFORMANCE_RESP;
+                case 1030:
+                    return CS_GAME_STORY_RESP;
+                case 1040:
+                    return CS_ACT_RESP;
+                case 1050:
+                    return CS_CHAPTER_RESP;
+                case 1060:
+                    return CS_EVENT_RESP;
+                case 1070:
+                    return PROP;
+                case 1080:
+                    return CS_PICKABLE_ITEM;
+                case 1081:
+                    return QUEST_LIST;
+                case 1082:
+                    return PLAYER_QUEST_STATE_LIST;
+                case 1083:
+                    return PLAYER_STORY_CONTEXT;
+                case 1084:
+                    return QUEST;
+                case 1085:
+                    return COMBAT_DATA_SNAPSHOT;
+                case 1086:
+                    return PLAYER_CHARACTER;
+                case 1087:
+                    return AGENT_CHARACTER;
+                case 1088:
+                    return ARMOR_INSTANCE;
+                case 1089:
+                    return DAMAGE_RESULT;
+                case 2000:
+                    return SC_GENERIC_CHARACTER_VIEW_ACTION;
+                case 2010:
+                    return SC_GENERIC_CHARACTER_ACTION;
+                case 2011:
+                    return SC_PLAYER_QUEST_ACTION_RESULT;
+                case 3000:
+                    return SC_COMBATER_SYNC;
+                case 3010:
+                    return SC_TRANSFORM_SYNC;
+                case 4000:
+                    return PLAYER_INVENTORY;
+                case 50:
+                    return EVENT_STORY_POINTS_RESP;
+                case 51:
+                    return CHAPTER_EVENTS_RESP;
+                case 52:
+                    return COMBATER_STATUS_SYNC;
+                case 50020:
+                    return GENERIC_CHARACTER_ACTION_RESULT;
+                case 50030:
+                    return DIALOG_RESP;
+                case 50040:
+                    return INTERACTABLE_NPC_RESP;
+                case 50050:
+                    return GENERIC_CHARACTER_RESP;
+                case 50060:
+                    return GENERIC_CHARACTER_VIEW_ACTION_SYNC;
+                case 100010:
+                    return LOGIN_RESP;
+                case 100020:
+                    return LOAD_WORLD_PROGRESS_RESP;
+                case 0:
+                    return PAYLOAD_NOT_SET;
+                default:
+                    return null;
+            }
+        }
+
+        public int getNumber() {
+            return this.value;
+        }
+    }
+
+    public interface RespHeaderOrBuilder extends
+            // @@protoc_insertion_point(interface_extends:proto.GameResp.RespHeader)
+            com.google.protobuf.MessageOrBuilder {
+
+        /**
+         * <code>string path = 1 [json_name = "path"];</code>
+         *
+         * @return The path.
+         */
+        java.lang.String getPath();
+
+        /**
+         * <code>string path = 1 [json_name = "path"];</code>
+         *
+         * @return The bytes for path.
+         */
+        com.google.protobuf.ByteString
+        getPathBytes();
+
+        /**
+         * <code>string tag = 2 [json_name = "tag"];</code>
+         *
+         * @return The tag.
+         */
+        java.lang.String getTag();
+
+        /**
+         * <code>string tag = 2 [json_name = "tag"];</code>
+         *
+         * @return The bytes for tag.
+         */
+        com.google.protobuf.ByteString
+        getTagBytes();
+
+        /**
+         * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
+         *
+         * @return The timestamp.
+         */
+        long getTimestamp();
+
+        /**
+         * <code>.proto.RespType type = 4 [json_name = "type"];</code>
+         *
+         * @return The enum numeric value on the wire for type.
+         */
+        int getTypeValue();
+
+        /**
+         * <code>.proto.RespType type = 4 [json_name = "type"];</code>
+         *
+         * @return The type.
+         */
+        icu.lyt0628.qs.proto.RespType getType();
+
+        /**
+         * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
+         *
+         * @return The endOfStream.
+         */
+        boolean getEndOfStream();
+    }
+
+    /**
+     * Protobuf type {@code proto.GameResp.RespHeader}
+     */
+    public static final class RespHeader extends
+            com.google.protobuf.GeneratedMessage implements
+            // @@protoc_insertion_point(message_implements:proto.GameResp.RespHeader)
+            RespHeaderOrBuilder {
+        public static final int PATH_FIELD_NUMBER = 1;
+        public static final int TAG_FIELD_NUMBER = 2;
+        public static final int TIMESTAMP_FIELD_NUMBER = 3;
+        public static final int TYPE_FIELD_NUMBER = 4;
+        public static final int END_OF_STREAM_FIELD_NUMBER = 5;
+        private static final long serialVersionUID = 0L;
+        // @@protoc_insertion_point(class_scope:proto.GameResp.RespHeader)
+        private static final icu.lyt0628.qs.proto.GameResp.RespHeader DEFAULT_INSTANCE;
+        private static final com.google.protobuf.Parser<RespHeader>
+                PARSER = new com.google.protobuf.AbstractParser<RespHeader>() {
+            @java.lang.Override
+            public RespHeader parsePartialFrom(
+                    com.google.protobuf.CodedInputStream input,
+                    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                    throws com.google.protobuf.InvalidProtocolBufferException {
+                Builder builder = newBuilder();
+                try {
+                    builder.mergeFrom(input, extensionRegistry);
+                } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                    throw e.setUnfinishedMessage(builder.buildPartial());
+                } catch (com.google.protobuf.UninitializedMessageException e) {
+                    throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+                } catch (java.io.IOException e) {
+                    throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                            .setUnfinishedMessage(builder.buildPartial());
+                }
+                return builder.buildPartial();
+            }
+        };
+
+        static {
+            com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                    com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                    /* major= */ 4,
+                    /* minor= */ 34,
+                    /* patch= */ 1,
+                    /* suffix= */ "",
+                    "RespHeader");
+        }
+
+        static {
+            DEFAULT_INSTANCE = new icu.lyt0628.qs.proto.GameResp.RespHeader();
+        }
+
+        @SuppressWarnings("serial")
+        private volatile java.lang.Object path_ = "";
+        @SuppressWarnings("serial")
+        private volatile java.lang.Object tag_ = "";
+        private long timestamp_ = 0L;
+        private int type_ = 0;
+        private boolean endOfStream_ = false;
+        private byte memoizedIsInitialized = -1;
+        // Use RespHeader.newBuilder() to construct.
+        private RespHeader(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+            super(builder);
+        }
+
+        private RespHeader() {
+            path_ = "";
+            tag_ = "";
+            type_ = 0;
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_descriptor;
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
+                java.nio.ByteBuffer data)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            return PARSER.parseFrom(data);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
+                java.nio.ByteBuffer data,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            return PARSER.parseFrom(data, extensionRegistry);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
+                com.google.protobuf.ByteString data)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            return PARSER.parseFrom(data);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
+                com.google.protobuf.ByteString data,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            return PARSER.parseFrom(data, extensionRegistry);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(byte[] data)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            return PARSER.parseFrom(data);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
+                byte[] data,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws com.google.protobuf.InvalidProtocolBufferException {
+            return PARSER.parseFrom(data, extensionRegistry);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(java.io.InputStream input)
+                throws java.io.IOException {
+            return com.google.protobuf.GeneratedMessage
+                    .parseWithIOException(PARSER, input);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
+                java.io.InputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            return com.google.protobuf.GeneratedMessage
+                    .parseWithIOException(PARSER, input, extensionRegistry);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseDelimitedFrom(java.io.InputStream input)
+                throws java.io.IOException {
+            return com.google.protobuf.GeneratedMessage
+                    .parseDelimitedWithIOException(PARSER, input);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseDelimitedFrom(
+                java.io.InputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            return com.google.protobuf.GeneratedMessage
+                    .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
+                com.google.protobuf.CodedInputStream input)
+                throws java.io.IOException {
+            return com.google.protobuf.GeneratedMessage
+                    .parseWithIOException(PARSER, input);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader parseFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            return com.google.protobuf.GeneratedMessage
+                    .parseWithIOException(PARSER, input, extensionRegistry);
+        }
+
+        public static Builder newBuilder() {
+            return DEFAULT_INSTANCE.toBuilder();
+        }
+
+        public static Builder newBuilder(icu.lyt0628.qs.proto.GameResp.RespHeader prototype) {
+            return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+        }
+
+        public static icu.lyt0628.qs.proto.GameResp.RespHeader getDefaultInstance() {
+            return DEFAULT_INSTANCE;
+        }
+
+        public static com.google.protobuf.Parser<RespHeader> parser() {
+            return PARSER;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+            return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.GameResp.RespHeader.class, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder.class);
+        }
+
+        /**
+         * <code>string path = 1 [json_name = "path"];</code>
+         *
+         * @return The path.
+         */
+        @java.lang.Override
+        public java.lang.String getPath() {
+            java.lang.Object ref = path_;
+            if (ref instanceof java.lang.String) {
+                return (java.lang.String) ref;
+            } else {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                path_ = s;
+                return s;
+            }
+        }
+
+        /**
+         * <code>string path = 1 [json_name = "path"];</code>
+         *
+         * @return The bytes for path.
+         */
+        @java.lang.Override
+        public com.google.protobuf.ByteString
+        getPathBytes() {
+            java.lang.Object ref = path_;
+            if (ref instanceof java.lang.String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                path_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <code>string tag = 2 [json_name = "tag"];</code>
+         *
+         * @return The tag.
+         */
+        @java.lang.Override
+        public java.lang.String getTag() {
+            java.lang.Object ref = tag_;
+            if (ref instanceof java.lang.String) {
+                return (java.lang.String) ref;
+            } else {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                tag_ = s;
+                return s;
+            }
+        }
+
+        /**
+         * <code>string tag = 2 [json_name = "tag"];</code>
+         *
+         * @return The bytes for tag.
+         */
+        @java.lang.Override
+        public com.google.protobuf.ByteString
+        getTagBytes() {
+            java.lang.Object ref = tag_;
+            if (ref instanceof java.lang.String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                tag_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
+         *
+         * @return The timestamp.
+         */
+        @java.lang.Override
+        public long getTimestamp() {
+            return timestamp_;
+        }
+
+        /**
+         * <code>.proto.RespType type = 4 [json_name = "type"];</code>
+         *
+         * @return The enum numeric value on the wire for type.
+         */
+        @java.lang.Override
+        public int getTypeValue() {
+            return type_;
+        }
+
+        /**
+         * <code>.proto.RespType type = 4 [json_name = "type"];</code>
+         *
+         * @return The type.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.RespType getType() {
+            icu.lyt0628.qs.proto.RespType result = icu.lyt0628.qs.proto.RespType.forNumber(type_);
+            return result == null ? icu.lyt0628.qs.proto.RespType.UNRECOGNIZED : result;
+        }
+
+        /**
+         * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
+         *
+         * @return The endOfStream.
+         */
+        @java.lang.Override
+        public boolean getEndOfStream() {
+            return endOfStream_;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            byte isInitialized = memoizedIsInitialized;
+            if (isInitialized == 1) return true;
+            if (isInitialized == 0) return false;
+
+            memoizedIsInitialized = 1;
+            return true;
+        }
+
+        @java.lang.Override
+        public void writeTo(com.google.protobuf.CodedOutputStream output)
+                throws java.io.IOException {
+            if (!com.google.protobuf.GeneratedMessage.isStringEmpty(path_)) {
+                com.google.protobuf.GeneratedMessage.writeString(output, 1, path_);
+            }
+            if (!com.google.protobuf.GeneratedMessage.isStringEmpty(tag_)) {
+                com.google.protobuf.GeneratedMessage.writeString(output, 2, tag_);
+            }
+            if (timestamp_ != 0L) {
+                output.writeInt64(3, timestamp_);
+            }
+            if (type_ != icu.lyt0628.qs.proto.RespType.RESP_TYPE_UNSPECIFIED.getNumber()) {
+                output.writeEnum(4, type_);
+            }
+            if (endOfStream_ != false) {
+                output.writeBool(5, endOfStream_);
+            }
+            getUnknownFields().writeTo(output);
+        }
+
+        @java.lang.Override
+        public int getSerializedSize() {
+            int size = memoizedSize;
+            if (size != -1) return size;
+
+            size = 0;
+            if (!com.google.protobuf.GeneratedMessage.isStringEmpty(path_)) {
+                size += com.google.protobuf.GeneratedMessage.computeStringSize(1, path_);
+            }
+            if (!com.google.protobuf.GeneratedMessage.isStringEmpty(tag_)) {
+                size += com.google.protobuf.GeneratedMessage.computeStringSize(2, tag_);
+            }
+            if (timestamp_ != 0L) {
+                size += com.google.protobuf.CodedOutputStream
+                        .computeInt64Size(3, timestamp_);
+            }
+            if (type_ != icu.lyt0628.qs.proto.RespType.RESP_TYPE_UNSPECIFIED.getNumber()) {
+                size += com.google.protobuf.CodedOutputStream
+                        .computeEnumSize(4, type_);
+            }
+            if (endOfStream_ != false) {
+                size += com.google.protobuf.CodedOutputStream
+                        .computeBoolSize(5, endOfStream_);
+            }
+            size += getUnknownFields().getSerializedSize();
+            memoizedSize = size;
+            return size;
+        }
+
+        @java.lang.Override
+        public boolean equals(final java.lang.Object obj) {
+            if (obj == this) {
+                return true;
+            }
+            if (!(obj instanceof icu.lyt0628.qs.proto.GameResp.RespHeader)) {
+                return super.equals(obj);
+            }
+            icu.lyt0628.qs.proto.GameResp.RespHeader other = (icu.lyt0628.qs.proto.GameResp.RespHeader) obj;
+
+            if (!getPath()
+                    .equals(other.getPath())) return false;
+            if (!getTag()
+                    .equals(other.getTag())) return false;
+            if (getTimestamp()
+                    != other.getTimestamp()) return false;
+            if (type_ != other.type_) return false;
+            if (getEndOfStream()
+                    != other.getEndOfStream()) return false;
+            if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+            return true;
+        }
+
+        @java.lang.Override
+        public int hashCode() {
+            if (memoizedHashCode != 0) {
+                return memoizedHashCode;
+            }
+            int hash = 41;
+            hash = (19 * hash) + getDescriptor().hashCode();
+            hash = (37 * hash) + PATH_FIELD_NUMBER;
+            hash = (53 * hash) + getPath().hashCode();
+            hash = (37 * hash) + TAG_FIELD_NUMBER;
+            hash = (53 * hash) + getTag().hashCode();
+            hash = (37 * hash) + TIMESTAMP_FIELD_NUMBER;
+            hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+                    getTimestamp());
+            hash = (37 * hash) + TYPE_FIELD_NUMBER;
+            hash = (53 * hash) + type_;
+            hash = (37 * hash) + END_OF_STREAM_FIELD_NUMBER;
+            hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+                    getEndOfStream());
+            hash = (29 * hash) + getUnknownFields().hashCode();
+            memoizedHashCode = hash;
+            return hash;
+        }
+
+        @java.lang.Override
+        public Builder newBuilderForType() {
+            return newBuilder();
+        }
+
+        @java.lang.Override
+        public Builder toBuilder() {
+            return this == DEFAULT_INSTANCE
+                    ? new Builder() : new Builder().mergeFrom(this);
+        }
+
+        @java.lang.Override
+        protected Builder newBuilderForType(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            Builder builder = new Builder(parent);
+            return builder;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Parser<RespHeader> getParserForType() {
+            return PARSER;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.GameResp.RespHeader getDefaultInstanceForType() {
+            return DEFAULT_INSTANCE;
+        }
+
+        /**
+         * Protobuf type {@code proto.GameResp.RespHeader}
+         */
+        public static final class Builder extends
+                com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+                // @@protoc_insertion_point(builder_implements:proto.GameResp.RespHeader)
+                icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder {
+            private int bitField0_;
+            private java.lang.Object path_ = "";
+            private java.lang.Object tag_ = "";
+            private long timestamp_;
+            private int type_ = 0;
+            private boolean endOfStream_;
+
+            // Construct using icu.lyt0628.qs.proto.GameResp.RespHeader.newBuilder()
+            private Builder() {
+
+            }
+
+            private Builder(
+                    com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+                super(parent);
+
+            }
+
+            public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+                return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_descriptor;
+            }
+
+            @java.lang.Override
+            protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+                return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_fieldAccessorTable
+                        .ensureFieldAccessorsInitialized(
+                                icu.lyt0628.qs.proto.GameResp.RespHeader.class, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder.class);
+            }
+
+            @java.lang.Override
+            public Builder clear() {
+                super.clear();
+                bitField0_ = 0;
+                path_ = "";
+                tag_ = "";
+                timestamp_ = 0L;
+                type_ = 0;
+                endOfStream_ = false;
+                return this;
+            }
+
+            @java.lang.Override
+            public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+                return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_RespHeader_descriptor;
+            }
+
+            @java.lang.Override
+            public icu.lyt0628.qs.proto.GameResp.RespHeader getDefaultInstanceForType() {
+                return icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance();
+            }
+
+            @java.lang.Override
+            public icu.lyt0628.qs.proto.GameResp.RespHeader build() {
+                icu.lyt0628.qs.proto.GameResp.RespHeader result = buildPartial();
+                if (!result.isInitialized()) {
+                    throw newUninitializedMessageException(result);
+                }
+                return result;
+            }
+
+            @java.lang.Override
+            public icu.lyt0628.qs.proto.GameResp.RespHeader buildPartial() {
+                icu.lyt0628.qs.proto.GameResp.RespHeader result = new icu.lyt0628.qs.proto.GameResp.RespHeader(this);
+                if (bitField0_ != 0) {
+                    buildPartial0(result);
+                }
+                onBuilt();
+                return result;
+            }
+
+            private void buildPartial0(icu.lyt0628.qs.proto.GameResp.RespHeader result) {
+                int from_bitField0_ = bitField0_;
+                if (((from_bitField0_ & 0x00000001) != 0)) {
+                    result.path_ = path_;
+                }
+                if (((from_bitField0_ & 0x00000002) != 0)) {
+                    result.tag_ = tag_;
+                }
+                if (((from_bitField0_ & 0x00000004) != 0)) {
+                    result.timestamp_ = timestamp_;
+                }
+                if (((from_bitField0_ & 0x00000008) != 0)) {
+                    result.type_ = type_;
+                }
+                if (((from_bitField0_ & 0x00000010) != 0)) {
+                    result.endOfStream_ = endOfStream_;
+                }
+            }
+
+            @java.lang.Override
+            public Builder mergeFrom(com.google.protobuf.Message other) {
+                if (other instanceof icu.lyt0628.qs.proto.GameResp.RespHeader) {
+                    return mergeFrom((icu.lyt0628.qs.proto.GameResp.RespHeader) other);
+                } else {
+                    super.mergeFrom(other);
+                    return this;
+                }
+            }
+
+            public Builder mergeFrom(icu.lyt0628.qs.proto.GameResp.RespHeader other) {
+                if (other == icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance()) return this;
+                if (!other.getPath().isEmpty()) {
+                    path_ = other.path_;
+                    bitField0_ |= 0x00000001;
+                    onChanged();
+                }
+                if (!other.getTag().isEmpty()) {
+                    tag_ = other.tag_;
+                    bitField0_ |= 0x00000002;
+                    onChanged();
+                }
+                if (other.getTimestamp() != 0L) {
+                    setTimestamp(other.getTimestamp());
+                }
+                if (other.type_ != 0) {
+                    setTypeValue(other.getTypeValue());
+                }
+                if (other.getEndOfStream() != false) {
+                    setEndOfStream(other.getEndOfStream());
+                }
+                this.mergeUnknownFields(other.getUnknownFields());
+                onChanged();
+                return this;
+            }
+
+            @java.lang.Override
+            public final boolean isInitialized() {
+                return true;
+            }
+
+            @java.lang.Override
+            public Builder mergeFrom(
+                    com.google.protobuf.CodedInputStream input,
+                    com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                    throws java.io.IOException {
+                if (extensionRegistry == null) {
+                    throw new java.lang.NullPointerException();
+                }
+                try {
+                    boolean done = false;
+                    while (!done) {
+                        int tag = input.readTag();
+                        switch (tag) {
+                            case 0:
+                                done = true;
+                                break;
+                            case 10: {
+                                path_ = input.readStringRequireUtf8();
+                                bitField0_ |= 0x00000001;
+                                break;
+                            } // case 10
+                            case 18: {
+                                tag_ = input.readStringRequireUtf8();
+                                bitField0_ |= 0x00000002;
+                                break;
+                            } // case 18
+                            case 24: {
+                                timestamp_ = input.readInt64();
+                                bitField0_ |= 0x00000004;
+                                break;
+                            } // case 24
+                            case 32: {
+                                type_ = input.readEnum();
+                                bitField0_ |= 0x00000008;
+                                break;
+                            } // case 32
+                            case 40: {
+                                endOfStream_ = input.readBool();
+                                bitField0_ |= 0x00000010;
+                                break;
+                            } // case 40
+                            default: {
+                                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                    done = true; // was an endgroup tag
+                                }
+                                break;
+                            } // default:
+                        } // switch (tag)
+                    } // while (!done)
+                } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                    throw e.unwrapIOException();
+                } finally {
+                    onChanged();
+                } // finally
+                return this;
+            }
+
+            /**
+             * <code>string path = 1 [json_name = "path"];</code>
+             *
+             * @return The path.
+             */
+            public java.lang.String getPath() {
+                java.lang.Object ref = path_;
+                if (!(ref instanceof java.lang.String)) {
+                    com.google.protobuf.ByteString bs =
+                            (com.google.protobuf.ByteString) ref;
+                    java.lang.String s = bs.toStringUtf8();
+                    path_ = s;
+                    return s;
+                } else {
+                    return (java.lang.String) ref;
+                }
+            }
+
+            /**
+             * <code>string path = 1 [json_name = "path"];</code>
+             *
+             * @param value The path to set.
+             * @return This builder for chaining.
+             */
+            public Builder setPath(
+                    java.lang.String value) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                path_ = value;
+                bitField0_ |= 0x00000001;
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>string path = 1 [json_name = "path"];</code>
+             *
+             * @return The bytes for path.
+             */
+            public com.google.protobuf.ByteString
+            getPathBytes() {
+                java.lang.Object ref = path_;
+                if (ref instanceof String) {
+                    com.google.protobuf.ByteString b =
+                            com.google.protobuf.ByteString.copyFromUtf8(
+                                    (java.lang.String) ref);
+                    path_ = b;
+                    return b;
+                } else {
+                    return (com.google.protobuf.ByteString) ref;
+                }
+            }
+
+            /**
+             * <code>string path = 1 [json_name = "path"];</code>
+             *
+             * @param value The bytes for path to set.
+             * @return This builder for chaining.
+             */
+            public Builder setPathBytes(
+                    com.google.protobuf.ByteString value) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                checkByteStringIsUtf8(value);
+                path_ = value;
+                bitField0_ |= 0x00000001;
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>string path = 1 [json_name = "path"];</code>
+             *
+             * @return This builder for chaining.
+             */
+            public Builder clearPath() {
+                path_ = getDefaultInstance().getPath();
+                bitField0_ = (bitField0_ & ~0x00000001);
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>string tag = 2 [json_name = "tag"];</code>
+             *
+             * @return The tag.
+             */
+            public java.lang.String getTag() {
+                java.lang.Object ref = tag_;
+                if (!(ref instanceof java.lang.String)) {
+                    com.google.protobuf.ByteString bs =
+                            (com.google.protobuf.ByteString) ref;
+                    java.lang.String s = bs.toStringUtf8();
+                    tag_ = s;
+                    return s;
+                } else {
+                    return (java.lang.String) ref;
+                }
+            }
+
+            /**
+             * <code>string tag = 2 [json_name = "tag"];</code>
+             *
+             * @param value The tag to set.
+             * @return This builder for chaining.
+             */
+            public Builder setTag(
+                    java.lang.String value) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                tag_ = value;
+                bitField0_ |= 0x00000002;
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>string tag = 2 [json_name = "tag"];</code>
+             *
+             * @return The bytes for tag.
+             */
+            public com.google.protobuf.ByteString
+            getTagBytes() {
+                java.lang.Object ref = tag_;
+                if (ref instanceof String) {
+                    com.google.protobuf.ByteString b =
+                            com.google.protobuf.ByteString.copyFromUtf8(
+                                    (java.lang.String) ref);
+                    tag_ = b;
+                    return b;
+                } else {
+                    return (com.google.protobuf.ByteString) ref;
+                }
+            }
+
+            /**
+             * <code>string tag = 2 [json_name = "tag"];</code>
+             *
+             * @param value The bytes for tag to set.
+             * @return This builder for chaining.
+             */
+            public Builder setTagBytes(
+                    com.google.protobuf.ByteString value) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                checkByteStringIsUtf8(value);
+                tag_ = value;
+                bitField0_ |= 0x00000002;
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>string tag = 2 [json_name = "tag"];</code>
+             *
+             * @return This builder for chaining.
+             */
+            public Builder clearTag() {
+                tag_ = getDefaultInstance().getTag();
+                bitField0_ = (bitField0_ & ~0x00000002);
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
+             *
+             * @return The timestamp.
+             */
+            @java.lang.Override
+            public long getTimestamp() {
+                return timestamp_;
+            }
+
+            /**
+             * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
+             *
+             * @param value The timestamp to set.
+             * @return This builder for chaining.
+             */
+            public Builder setTimestamp(long value) {
+
+                timestamp_ = value;
+                bitField0_ |= 0x00000004;
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>int64 timestamp = 3 [json_name = "timestamp"];</code>
+             *
+             * @return This builder for chaining.
+             */
+            public Builder clearTimestamp() {
+                bitField0_ = (bitField0_ & ~0x00000004);
+                timestamp_ = 0L;
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>.proto.RespType type = 4 [json_name = "type"];</code>
+             *
+             * @return The enum numeric value on the wire for type.
+             */
+            @java.lang.Override
+            public int getTypeValue() {
+                return type_;
+            }
+
+            /**
+             * <code>.proto.RespType type = 4 [json_name = "type"];</code>
+             *
+             * @param value The enum numeric value on the wire for type to set.
+             * @return This builder for chaining.
+             * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+             */
+            public Builder setTypeValue(int value) {
+                type_ = value;
+                bitField0_ |= 0x00000008;
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>.proto.RespType type = 4 [json_name = "type"];</code>
+             *
+             * @return The type.
+             */
+            @java.lang.Override
+            public icu.lyt0628.qs.proto.RespType getType() {
+                icu.lyt0628.qs.proto.RespType result = icu.lyt0628.qs.proto.RespType.forNumber(type_);
+                return result == null ? icu.lyt0628.qs.proto.RespType.UNRECOGNIZED : result;
+            }
+
+            /**
+             * <code>.proto.RespType type = 4 [json_name = "type"];</code>
+             *
+             * @param value The type to set.
+             * @return This builder for chaining.
+             */
+            public Builder setType(icu.lyt0628.qs.proto.RespType value) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                bitField0_ |= 0x00000008;
+                type_ = value.getNumber();
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>.proto.RespType type = 4 [json_name = "type"];</code>
+             *
+             * @return This builder for chaining.
+             */
+            public Builder clearType() {
+                bitField0_ = (bitField0_ & ~0x00000008);
+                type_ = 0;
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
+             *
+             * @return The endOfStream.
+             */
+            @java.lang.Override
+            public boolean getEndOfStream() {
+                return endOfStream_;
+            }
+
+            /**
+             * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
+             *
+             * @param value The endOfStream to set.
+             * @return This builder for chaining.
+             */
+            public Builder setEndOfStream(boolean value) {
+
+                endOfStream_ = value;
+                bitField0_ |= 0x00000010;
+                onChanged();
+                return this;
+            }
+
+            /**
+             * <code>bool end_of_stream = 5 [json_name = "endOfStream"];</code>
+             *
+             * @return This builder for chaining.
+             */
+            public Builder clearEndOfStream() {
+                bitField0_ = (bitField0_ & ~0x00000010);
+                endOfStream_ = false;
+                onChanged();
+                return this;
+            }
+
+            // @@protoc_insertion_point(builder_scope:proto.GameResp.RespHeader)
+        }
+
+    }
+
+    /**
+     * Protobuf type {@code proto.GameResp}
+     */
+    public static final class Builder extends
+            com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+            // @@protoc_insertion_point(builder_implements:proto.GameResp)
+            icu.lyt0628.qs.proto.GameRespOrBuilder {
+        private int payloadCase_ = 0;
+        private java.lang.Object payload_;
+        private int bitField0_;
+        private int bitField1_;
+        private icu.lyt0628.qs.proto.GameResp.RespHeader header_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.GameResp.RespHeader, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder, icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder> headerBuilder_;
+        private java.lang.Object reference_ = "";
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SpawnSync, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder> spawnBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.MoveSync, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder, icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder> moveBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.DespawnSync, icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder> despawnBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder> scSpawnEventBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.item.v1.WeaponInstance, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder> weaponInstanceBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.item.v1.Weapon, icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder> weaponBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder> csPerformanceRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder> csGameStoryRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_ActResp, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder> csActRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder> csChapterRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_EventResp, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder> csEventRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.item.v1.Prop, icu.lyt0628.qs.proto.model.item.v1.Prop.Builder, icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder> propBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_PickableItem, icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder> csPickableItemBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.quest.v1.QuestList, icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder> questListBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder> playerQuestStateListBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder> playerStoryContextBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.quest.v1.Quest, icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder> questBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder> combatDataSnapshotBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder> playerCharacterBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.character.v1.AgentCharacter, icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder, icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder> agentCharacterBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.item.v1.ArmorInstance, icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder> armorInstanceBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.combat.v1.DamageResult, icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder, icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder> damageResultBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder> scGenericCharacterViewActionBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder> scGenericCharacterActionBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder> scPlayerQuestActionResultBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder> scCombaterSyncBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_TransformSync, icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder> scTransformSyncBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerInventory, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder> playerInventoryBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder> eventStoryPointsRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp, icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder> chapterEventsRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder> combaterStatusSyncBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder> genericCharacterActionResultBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.DialogResp, icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder, icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder> dialogRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder, icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder> interactableNpcRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp, icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder> genericCharacterRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder> genericCharacterViewActionSyncBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.LoginResp, icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder> loginRespBuilder_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder> loadWorldProgressRespBuilder_;
+        private icu.lyt0628.qs.proto.msg.v1.Envelope envelope_;
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.Envelope, icu.lyt0628.qs.proto.msg.v1.Envelope.Builder, icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder> envelopeBuilder_;
+
+        // Construct using icu.lyt0628.qs.proto.GameResp.newBuilder()
+        private Builder() {
+            maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+                com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+            super(parent);
+            maybeForceBuilderInitialization();
+        }
+
+        public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+            return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+            return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_fieldAccessorTable
+                    .ensureFieldAccessorsInitialized(
+                            icu.lyt0628.qs.proto.GameResp.class, icu.lyt0628.qs.proto.GameResp.Builder.class);
+        }
+
+        private void maybeForceBuilderInitialization() {
+            if (com.google.protobuf.GeneratedMessage
+                    .alwaysUseFieldBuilders) {
+                internalGetHeaderFieldBuilder();
+                internalGetEnvelopeFieldBuilder();
+            }
+        }
+
+        @java.lang.Override
+        public Builder clear() {
+            super.clear();
+            bitField0_ = 0;
+            bitField1_ = 0;
+            header_ = null;
+            if (headerBuilder_ != null) {
+                headerBuilder_.dispose();
+                headerBuilder_ = null;
+            }
+            reference_ = "";
+            if (spawnBuilder_ != null) {
+                spawnBuilder_.clear();
+            }
+            if (moveBuilder_ != null) {
+                moveBuilder_.clear();
+            }
+            if (despawnBuilder_ != null) {
+                despawnBuilder_.clear();
+            }
+            if (scSpawnEventBuilder_ != null) {
+                scSpawnEventBuilder_.clear();
+            }
+            if (weaponInstanceBuilder_ != null) {
+                weaponInstanceBuilder_.clear();
+            }
+            if (weaponBuilder_ != null) {
+                weaponBuilder_.clear();
+            }
+            if (csPerformanceRespBuilder_ != null) {
+                csPerformanceRespBuilder_.clear();
+            }
+            if (csGameStoryRespBuilder_ != null) {
+                csGameStoryRespBuilder_.clear();
+            }
+            if (csActRespBuilder_ != null) {
+                csActRespBuilder_.clear();
+            }
+            if (csChapterRespBuilder_ != null) {
+                csChapterRespBuilder_.clear();
+            }
+            if (csEventRespBuilder_ != null) {
+                csEventRespBuilder_.clear();
+            }
+            if (propBuilder_ != null) {
+                propBuilder_.clear();
+            }
+            if (csPickableItemBuilder_ != null) {
+                csPickableItemBuilder_.clear();
+            }
+            if (questListBuilder_ != null) {
+                questListBuilder_.clear();
+            }
+            if (playerQuestStateListBuilder_ != null) {
+                playerQuestStateListBuilder_.clear();
+            }
+            if (playerStoryContextBuilder_ != null) {
+                playerStoryContextBuilder_.clear();
+            }
+            if (questBuilder_ != null) {
+                questBuilder_.clear();
+            }
+            if (combatDataSnapshotBuilder_ != null) {
+                combatDataSnapshotBuilder_.clear();
+            }
+            if (playerCharacterBuilder_ != null) {
+                playerCharacterBuilder_.clear();
+            }
+            if (agentCharacterBuilder_ != null) {
+                agentCharacterBuilder_.clear();
+            }
+            if (armorInstanceBuilder_ != null) {
+                armorInstanceBuilder_.clear();
+            }
+            if (damageResultBuilder_ != null) {
+                damageResultBuilder_.clear();
+            }
+            if (scGenericCharacterViewActionBuilder_ != null) {
+                scGenericCharacterViewActionBuilder_.clear();
+            }
+            if (scGenericCharacterActionBuilder_ != null) {
+                scGenericCharacterActionBuilder_.clear();
+            }
+            if (scPlayerQuestActionResultBuilder_ != null) {
+                scPlayerQuestActionResultBuilder_.clear();
+            }
+            if (scCombaterSyncBuilder_ != null) {
+                scCombaterSyncBuilder_.clear();
+            }
+            if (scTransformSyncBuilder_ != null) {
+                scTransformSyncBuilder_.clear();
+            }
+            if (playerInventoryBuilder_ != null) {
+                playerInventoryBuilder_.clear();
+            }
+            if (eventStoryPointsRespBuilder_ != null) {
+                eventStoryPointsRespBuilder_.clear();
+            }
+            if (chapterEventsRespBuilder_ != null) {
+                chapterEventsRespBuilder_.clear();
+            }
+            if (combaterStatusSyncBuilder_ != null) {
+                combaterStatusSyncBuilder_.clear();
+            }
+            if (genericCharacterActionResultBuilder_ != null) {
+                genericCharacterActionResultBuilder_.clear();
+            }
+            if (dialogRespBuilder_ != null) {
+                dialogRespBuilder_.clear();
+            }
+            if (interactableNpcRespBuilder_ != null) {
+                interactableNpcRespBuilder_.clear();
+            }
+            if (genericCharacterRespBuilder_ != null) {
+                genericCharacterRespBuilder_.clear();
+            }
+            if (genericCharacterViewActionSyncBuilder_ != null) {
+                genericCharacterViewActionSyncBuilder_.clear();
+            }
+            if (loginRespBuilder_ != null) {
+                loginRespBuilder_.clear();
+            }
+            if (loadWorldProgressRespBuilder_ != null) {
+                loadWorldProgressRespBuilder_.clear();
+            }
+            envelope_ = null;
+            if (envelopeBuilder_ != null) {
+                envelopeBuilder_.dispose();
+                envelopeBuilder_ = null;
+            }
+            payloadCase_ = 0;
+            payload_ = null;
+            return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+        getDescriptorForType() {
+            return icu.lyt0628.qs.proto.GameRespProto.internal_static_proto_GameResp_descriptor;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.GameResp getDefaultInstanceForType() {
+            return icu.lyt0628.qs.proto.GameResp.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.GameResp build() {
+            icu.lyt0628.qs.proto.GameResp result = buildPartial();
+            if (!result.isInitialized()) {
+                throw newUninitializedMessageException(result);
+            }
+            return result;
+        }
+
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.GameResp buildPartial() {
+            icu.lyt0628.qs.proto.GameResp result = new icu.lyt0628.qs.proto.GameResp(this);
+            if (bitField0_ != 0) {
+                buildPartial0(result);
+            }
+            if (bitField1_ != 0) {
+                buildPartial1(result);
+            }
+            buildPartialOneofs(result);
+            onBuilt();
+            return result;
+        }
+
+        private void buildPartial0(icu.lyt0628.qs.proto.GameResp result) {
+            int from_bitField0_ = bitField0_;
+            int to_bitField0_ = 0;
+            if (((from_bitField0_ & 0x00000001) != 0)) {
+                result.header_ = headerBuilder_ == null
+                        ? header_
+                        : headerBuilder_.build();
+                to_bitField0_ |= 0x00000001;
+            }
+            if (((from_bitField0_ & 0x00000002) != 0)) {
+                result.reference_ = reference_;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        private void buildPartial1(icu.lyt0628.qs.proto.GameResp result) {
+            int from_bitField1_ = bitField1_;
+            int to_bitField0_ = 0;
+            if (((from_bitField1_ & 0x00000100) != 0)) {
+                result.envelope_ = envelopeBuilder_ == null
+                        ? envelope_
+                        : envelopeBuilder_.build();
+                to_bitField0_ |= 0x00000002;
+            }
+            result.bitField0_ |= to_bitField0_;
+        }
+
+        private void buildPartialOneofs(icu.lyt0628.qs.proto.GameResp result) {
+            result.payloadCase_ = payloadCase_;
+            result.payload_ = this.payload_;
+            if (payloadCase_ == 16 &&
+                    spawnBuilder_ != null) {
+                result.payload_ = spawnBuilder_.build();
+            }
+            if (payloadCase_ == 17 &&
+                    moveBuilder_ != null) {
+                result.payload_ = moveBuilder_.build();
+            }
+            if (payloadCase_ == 30 &&
+                    despawnBuilder_ != null) {
+                result.payload_ = despawnBuilder_.build();
+            }
+            if (payloadCase_ == 101 &&
+                    scSpawnEventBuilder_ != null) {
+                result.payload_ = scSpawnEventBuilder_.build();
+            }
+            if (payloadCase_ == 1000 &&
+                    weaponInstanceBuilder_ != null) {
+                result.payload_ = weaponInstanceBuilder_.build();
+            }
+            if (payloadCase_ == 1010 &&
+                    weaponBuilder_ != null) {
+                result.payload_ = weaponBuilder_.build();
+            }
+            if (payloadCase_ == 1020 &&
+                    csPerformanceRespBuilder_ != null) {
+                result.payload_ = csPerformanceRespBuilder_.build();
+            }
+            if (payloadCase_ == 1030 &&
+                    csGameStoryRespBuilder_ != null) {
+                result.payload_ = csGameStoryRespBuilder_.build();
+            }
+            if (payloadCase_ == 1040 &&
+                    csActRespBuilder_ != null) {
+                result.payload_ = csActRespBuilder_.build();
+            }
+            if (payloadCase_ == 1050 &&
+                    csChapterRespBuilder_ != null) {
+                result.payload_ = csChapterRespBuilder_.build();
+            }
+            if (payloadCase_ == 1060 &&
+                    csEventRespBuilder_ != null) {
+                result.payload_ = csEventRespBuilder_.build();
+            }
+            if (payloadCase_ == 1070 &&
+                    propBuilder_ != null) {
+                result.payload_ = propBuilder_.build();
+            }
+            if (payloadCase_ == 1080 &&
+                    csPickableItemBuilder_ != null) {
+                result.payload_ = csPickableItemBuilder_.build();
+            }
+            if (payloadCase_ == 1081 &&
+                    questListBuilder_ != null) {
+                result.payload_ = questListBuilder_.build();
+            }
+            if (payloadCase_ == 1082 &&
+                    playerQuestStateListBuilder_ != null) {
+                result.payload_ = playerQuestStateListBuilder_.build();
+            }
+            if (payloadCase_ == 1083 &&
+                    playerStoryContextBuilder_ != null) {
+                result.payload_ = playerStoryContextBuilder_.build();
+            }
+            if (payloadCase_ == 1084 &&
+                    questBuilder_ != null) {
+                result.payload_ = questBuilder_.build();
+            }
+            if (payloadCase_ == 1085 &&
+                    combatDataSnapshotBuilder_ != null) {
+                result.payload_ = combatDataSnapshotBuilder_.build();
+            }
+            if (payloadCase_ == 1086 &&
+                    playerCharacterBuilder_ != null) {
+                result.payload_ = playerCharacterBuilder_.build();
+            }
+            if (payloadCase_ == 1087 &&
+                    agentCharacterBuilder_ != null) {
+                result.payload_ = agentCharacterBuilder_.build();
+            }
+            if (payloadCase_ == 1088 &&
+                    armorInstanceBuilder_ != null) {
+                result.payload_ = armorInstanceBuilder_.build();
+            }
+            if (payloadCase_ == 1089 &&
+                    damageResultBuilder_ != null) {
+                result.payload_ = damageResultBuilder_.build();
+            }
+            if (payloadCase_ == 2000 &&
+                    scGenericCharacterViewActionBuilder_ != null) {
+                result.payload_ = scGenericCharacterViewActionBuilder_.build();
+            }
+            if (payloadCase_ == 2010 &&
+                    scGenericCharacterActionBuilder_ != null) {
+                result.payload_ = scGenericCharacterActionBuilder_.build();
+            }
+            if (payloadCase_ == 2011 &&
+                    scPlayerQuestActionResultBuilder_ != null) {
+                result.payload_ = scPlayerQuestActionResultBuilder_.build();
+            }
+            if (payloadCase_ == 3000 &&
+                    scCombaterSyncBuilder_ != null) {
+                result.payload_ = scCombaterSyncBuilder_.build();
+            }
+            if (payloadCase_ == 3010 &&
+                    scTransformSyncBuilder_ != null) {
+                result.payload_ = scTransformSyncBuilder_.build();
+            }
+            if (payloadCase_ == 4000 &&
+                    playerInventoryBuilder_ != null) {
+                result.payload_ = playerInventoryBuilder_.build();
+            }
+            if (payloadCase_ == 50 &&
+                    eventStoryPointsRespBuilder_ != null) {
+                result.payload_ = eventStoryPointsRespBuilder_.build();
+            }
+            if (payloadCase_ == 51 &&
+                    chapterEventsRespBuilder_ != null) {
+                result.payload_ = chapterEventsRespBuilder_.build();
+            }
+            if (payloadCase_ == 52 &&
+                    combaterStatusSyncBuilder_ != null) {
+                result.payload_ = combaterStatusSyncBuilder_.build();
+            }
+            if (payloadCase_ == 50020 &&
+                    genericCharacterActionResultBuilder_ != null) {
+                result.payload_ = genericCharacterActionResultBuilder_.build();
+            }
+            if (payloadCase_ == 50030 &&
+                    dialogRespBuilder_ != null) {
+                result.payload_ = dialogRespBuilder_.build();
+            }
+            if (payloadCase_ == 50040 &&
+                    interactableNpcRespBuilder_ != null) {
+                result.payload_ = interactableNpcRespBuilder_.build();
+            }
+            if (payloadCase_ == 50050 &&
+                    genericCharacterRespBuilder_ != null) {
+                result.payload_ = genericCharacterRespBuilder_.build();
+            }
+            if (payloadCase_ == 50060 &&
+                    genericCharacterViewActionSyncBuilder_ != null) {
+                result.payload_ = genericCharacterViewActionSyncBuilder_.build();
+            }
+            if (payloadCase_ == 100010 &&
+                    loginRespBuilder_ != null) {
+                result.payload_ = loginRespBuilder_.build();
+            }
+            if (payloadCase_ == 100020 &&
+                    loadWorldProgressRespBuilder_ != null) {
+                result.payload_ = loadWorldProgressRespBuilder_.build();
+            }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+            if (other instanceof icu.lyt0628.qs.proto.GameResp) {
+                return mergeFrom((icu.lyt0628.qs.proto.GameResp) other);
+            } else {
+                super.mergeFrom(other);
+                return this;
+            }
+        }
+
+        public Builder mergeFrom(icu.lyt0628.qs.proto.GameResp other) {
+            if (other == icu.lyt0628.qs.proto.GameResp.getDefaultInstance()) return this;
+            if (other.hasHeader()) {
+                mergeHeader(other.getHeader());
+            }
+            if (!other.getReference().isEmpty()) {
+                reference_ = other.reference_;
+                bitField0_ |= 0x00000002;
+                onChanged();
+            }
+            if (other.hasEnvelope()) {
+                mergeEnvelope(other.getEnvelope());
+            }
+            switch (other.getPayloadCase()) {
+                case SPAWN: {
+                    mergeSpawn(other.getSpawn());
+                    break;
+                }
+                case MOVE: {
+                    mergeMove(other.getMove());
+                    break;
+                }
+                case DESPAWN: {
+                    mergeDespawn(other.getDespawn());
+                    break;
+                }
+                case SC_SPAWN_EVENT: {
+                    mergeScSpawnEvent(other.getScSpawnEvent());
+                    break;
+                }
+                case WEAPON_INSTANCE: {
+                    mergeWeaponInstance(other.getWeaponInstance());
+                    break;
+                }
+                case WEAPON: {
+                    mergeWeapon(other.getWeapon());
+                    break;
+                }
+                case CS_PERFORMANCE_RESP: {
+                    mergeCsPerformanceResp(other.getCsPerformanceResp());
+                    break;
+                }
+                case CS_GAME_STORY_RESP: {
+                    mergeCsGameStoryResp(other.getCsGameStoryResp());
+                    break;
+                }
+                case CS_ACT_RESP: {
+                    mergeCsActResp(other.getCsActResp());
+                    break;
+                }
+                case CS_CHAPTER_RESP: {
+                    mergeCsChapterResp(other.getCsChapterResp());
+                    break;
+                }
+                case CS_EVENT_RESP: {
+                    mergeCsEventResp(other.getCsEventResp());
+                    break;
+                }
+                case PROP: {
+                    mergeProp(other.getProp());
+                    break;
+                }
+                case CS_PICKABLE_ITEM: {
+                    mergeCsPickableItem(other.getCsPickableItem());
+                    break;
+                }
+                case QUEST_LIST: {
+                    mergeQuestList(other.getQuestList());
+                    break;
+                }
+                case PLAYER_QUEST_STATE_LIST: {
+                    mergePlayerQuestStateList(other.getPlayerQuestStateList());
+                    break;
+                }
+                case PLAYER_STORY_CONTEXT: {
+                    mergePlayerStoryContext(other.getPlayerStoryContext());
+                    break;
+                }
+                case QUEST: {
+                    mergeQuest(other.getQuest());
+                    break;
+                }
+                case COMBAT_DATA_SNAPSHOT: {
+                    mergeCombatDataSnapshot(other.getCombatDataSnapshot());
+                    break;
+                }
+                case PLAYER_CHARACTER: {
+                    mergePlayerCharacter(other.getPlayerCharacter());
+                    break;
+                }
+                case AGENT_CHARACTER: {
+                    mergeAgentCharacter(other.getAgentCharacter());
+                    break;
+                }
+                case ARMOR_INSTANCE: {
+                    mergeArmorInstance(other.getArmorInstance());
+                    break;
+                }
+                case DAMAGE_RESULT: {
+                    mergeDamageResult(other.getDamageResult());
+                    break;
+                }
+                case SC_GENERIC_CHARACTER_VIEW_ACTION: {
+                    mergeScGenericCharacterViewAction(other.getScGenericCharacterViewAction());
+                    break;
+                }
+                case SC_GENERIC_CHARACTER_ACTION: {
+                    mergeScGenericCharacterAction(other.getScGenericCharacterAction());
+                    break;
+                }
+                case SC_PLAYER_QUEST_ACTION_RESULT: {
+                    mergeScPlayerQuestActionResult(other.getScPlayerQuestActionResult());
+                    break;
+                }
+                case SC_COMBATER_SYNC: {
+                    mergeScCombaterSync(other.getScCombaterSync());
+                    break;
+                }
+                case SC_TRANSFORM_SYNC: {
+                    mergeScTransformSync(other.getScTransformSync());
+                    break;
+                }
+                case PLAYER_INVENTORY: {
+                    mergePlayerInventory(other.getPlayerInventory());
+                    break;
+                }
+                case EVENT_STORY_POINTS_RESP: {
+                    mergeEventStoryPointsResp(other.getEventStoryPointsResp());
+                    break;
+                }
+                case CHAPTER_EVENTS_RESP: {
+                    mergeChapterEventsResp(other.getChapterEventsResp());
+                    break;
+                }
+                case COMBATER_STATUS_SYNC: {
+                    mergeCombaterStatusSync(other.getCombaterStatusSync());
+                    break;
+                }
+                case GENERIC_CHARACTER_ACTION_RESULT: {
+                    mergeGenericCharacterActionResult(other.getGenericCharacterActionResult());
+                    break;
+                }
+                case DIALOG_RESP: {
+                    mergeDialogResp(other.getDialogResp());
+                    break;
+                }
+                case INTERACTABLE_NPC_RESP: {
+                    mergeInteractableNpcResp(other.getInteractableNpcResp());
+                    break;
+                }
+                case GENERIC_CHARACTER_RESP: {
+                    mergeGenericCharacterResp(other.getGenericCharacterResp());
+                    break;
+                }
+                case GENERIC_CHARACTER_VIEW_ACTION_SYNC: {
+                    mergeGenericCharacterViewActionSync(other.getGenericCharacterViewActionSync());
+                    break;
+                }
+                case LOGIN_RESP: {
+                    mergeLoginResp(other.getLoginResp());
+                    break;
+                }
+                case LOAD_WORLD_PROGRESS_RESP: {
+                    mergeLoadWorldProgressResp(other.getLoadWorldProgressResp());
+                    break;
+                }
+                case PAYLOAD_NOT_SET: {
+                    break;
+                }
+            }
+            this.mergeUnknownFields(other.getUnknownFields());
+            onChanged();
+            return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+            if (hasSpawn()) {
+                if (!getSpawn().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasMove()) {
+                if (!getMove().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasScSpawnEvent()) {
+                if (!getScSpawnEvent().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasCsPerformanceResp()) {
+                if (!getCsPerformanceResp().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasCsEventResp()) {
+                if (!getCsEventResp().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasScGenericCharacterViewAction()) {
+                if (!getScGenericCharacterViewAction().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasEventStoryPointsResp()) {
+                if (!getEventStoryPointsResp().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasChapterEventsResp()) {
+                if (!getChapterEventsResp().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasDialogResp()) {
+                if (!getDialogResp().isInitialized()) {
+                    return false;
+                }
+            }
+            if (hasGenericCharacterViewActionSync()) {
+                if (!getGenericCharacterViewActionSync().isInitialized()) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+                com.google.protobuf.CodedInputStream input,
+                com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+                throws java.io.IOException {
+            if (extensionRegistry == null) {
+                throw new java.lang.NullPointerException();
+            }
+            try {
+                boolean done = false;
+                while (!done) {
+                    int tag = input.readTag();
+                    switch (tag) {
+                        case 0:
+                            done = true;
+                            break;
+                        case 18: {
+                            input.readMessage(
+                                    internalGetHeaderFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            bitField0_ |= 0x00000001;
+                            break;
+                        } // case 18
+                        case 82: {
+                            reference_ = input.readStringRequireUtf8();
+                            bitField0_ |= 0x00000002;
+                            break;
+                        } // case 82
+                        case 130: {
+                            input.readMessage(
+                                    internalGetSpawnFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 16;
+                            break;
+                        } // case 130
+                        case 138: {
+                            input.readMessage(
+                                    internalGetMoveFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 17;
+                            break;
+                        } // case 138
+                        case 242: {
+                            input.readMessage(
+                                    internalGetDespawnFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 30;
+                            break;
+                        } // case 242
+                        case 402: {
+                            input.readMessage(
+                                    internalGetEventStoryPointsRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 50;
+                            break;
+                        } // case 402
+                        case 410: {
+                            input.readMessage(
+                                    internalGetChapterEventsRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 51;
+                            break;
+                        } // case 410
+                        case 418: {
+                            input.readMessage(
+                                    internalGetCombaterStatusSyncFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 52;
+                            break;
+                        } // case 418
+                        case 802: {
+                            input.readMessage(
+                                    internalGetEnvelopeFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            bitField1_ |= 0x00000100;
+                            break;
+                        } // case 802
+                        case 810: {
+                            input.readMessage(
+                                    internalGetScSpawnEventFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 101;
+                            break;
+                        } // case 810
+                        case 8002: {
+                            input.readMessage(
+                                    internalGetWeaponInstanceFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1000;
+                            break;
+                        } // case 8002
+                        case 8082: {
+                            input.readMessage(
+                                    internalGetWeaponFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1010;
+                            break;
+                        } // case 8082
+                        case 8162: {
+                            input.readMessage(
+                                    internalGetCsPerformanceRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1020;
+                            break;
+                        } // case 8162
+                        case 8242: {
+                            input.readMessage(
+                                    internalGetCsGameStoryRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1030;
+                            break;
+                        } // case 8242
+                        case 8322: {
+                            input.readMessage(
+                                    internalGetCsActRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1040;
+                            break;
+                        } // case 8322
+                        case 8402: {
+                            input.readMessage(
+                                    internalGetCsChapterRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1050;
+                            break;
+                        } // case 8402
+                        case 8482: {
+                            input.readMessage(
+                                    internalGetCsEventRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1060;
+                            break;
+                        } // case 8482
+                        case 8562: {
+                            input.readMessage(
+                                    internalGetPropFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1070;
+                            break;
+                        } // case 8562
+                        case 8642: {
+                            input.readMessage(
+                                    internalGetCsPickableItemFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1080;
+                            break;
+                        } // case 8642
+                        case 8650: {
+                            input.readMessage(
+                                    internalGetQuestListFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1081;
+                            break;
+                        } // case 8650
+                        case 8658: {
+                            input.readMessage(
+                                    internalGetPlayerQuestStateListFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1082;
+                            break;
+                        } // case 8658
+                        case 8666: {
+                            input.readMessage(
+                                    internalGetPlayerStoryContextFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1083;
+                            break;
+                        } // case 8666
+                        case 8674: {
+                            input.readMessage(
+                                    internalGetQuestFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1084;
+                            break;
+                        } // case 8674
+                        case 8682: {
+                            input.readMessage(
+                                    internalGetCombatDataSnapshotFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1085;
+                            break;
+                        } // case 8682
+                        case 8690: {
+                            input.readMessage(
+                                    internalGetPlayerCharacterFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1086;
+                            break;
+                        } // case 8690
+                        case 8698: {
+                            input.readMessage(
+                                    internalGetAgentCharacterFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1087;
+                            break;
+                        } // case 8698
+                        case 8706: {
+                            input.readMessage(
+                                    internalGetArmorInstanceFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1088;
+                            break;
+                        } // case 8706
+                        case 8714: {
+                            input.readMessage(
+                                    internalGetDamageResultFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 1089;
+                            break;
+                        } // case 8714
+                        case 16002: {
+                            input.readMessage(
+                                    internalGetScGenericCharacterViewActionFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 2000;
+                            break;
+                        } // case 16002
+                        case 16082: {
+                            input.readMessage(
+                                    internalGetScGenericCharacterActionFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 2010;
+                            break;
+                        } // case 16082
+                        case 16090: {
+                            input.readMessage(
+                                    internalGetScPlayerQuestActionResultFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 2011;
+                            break;
+                        } // case 16090
+                        case 24002: {
+                            input.readMessage(
+                                    internalGetScCombaterSyncFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 3000;
+                            break;
+                        } // case 24002
+                        case 24082: {
+                            input.readMessage(
+                                    internalGetScTransformSyncFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 3010;
+                            break;
+                        } // case 24082
+                        case 32002: {
+                            input.readMessage(
+                                    internalGetPlayerInventoryFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 4000;
+                            break;
+                        } // case 32002
+                        case 400162: {
+                            input.readMessage(
+                                    internalGetGenericCharacterActionResultFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 50020;
+                            break;
+                        } // case 400162
+                        case 400242: {
+                            input.readMessage(
+                                    internalGetDialogRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 50030;
+                            break;
+                        } // case 400242
+                        case 400322: {
+                            input.readMessage(
+                                    internalGetInteractableNpcRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 50040;
+                            break;
+                        } // case 400322
+                        case 400402: {
+                            input.readMessage(
+                                    internalGetGenericCharacterRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 50050;
+                            break;
+                        } // case 400402
+                        case 400482: {
+                            input.readMessage(
+                                    internalGetGenericCharacterViewActionSyncFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 50060;
+                            break;
+                        } // case 400482
+                        case 800082: {
+                            input.readMessage(
+                                    internalGetLoginRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 100010;
+                            break;
+                        } // case 800082
+                        case 800162: {
+                            input.readMessage(
+                                    internalGetLoadWorldProgressRespFieldBuilder().getBuilder(),
+                                    extensionRegistry);
+                            payloadCase_ = 100020;
+                            break;
+                        } // case 800162
+                        default: {
+                            if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                                done = true; // was an endgroup tag
+                            }
+                            break;
+                        } // default:
+                    } // switch (tag)
+                } // while (!done)
+            } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+                throw e.unwrapIOException();
+            } finally {
+                onChanged();
+            } // finally
+            return this;
+        }
+
+        public PayloadCase
+        getPayloadCase() {
+            return PayloadCase.forNumber(
+                    payloadCase_);
+        }
+
+        public Builder clearPayload() {
+            payloadCase_ = 0;
+            payload_ = null;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+         *
+         * @return Whether the header field is set.
+         */
+        public boolean hasHeader() {
+            return ((bitField0_ & 0x00000001) != 0);
+        }
+
+        /**
+         * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+         *
+         * @return The header.
+         */
+        public icu.lyt0628.qs.proto.GameResp.RespHeader getHeader() {
+            if (headerBuilder_ == null) {
+                return header_ == null ? icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance() : header_;
+            } else {
+                return headerBuilder_.getMessage();
+            }
+        }
+
+        /**
+         * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+         */
+        public Builder setHeader(icu.lyt0628.qs.proto.GameResp.RespHeader value) {
+            if (headerBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                header_ = value;
+            } else {
+                headerBuilder_.setMessage(value);
+            }
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+         */
+        public Builder setHeader(
+                icu.lyt0628.qs.proto.GameResp.RespHeader.Builder builderForValue) {
+            if (headerBuilder_ == null) {
+                header_ = builderForValue.build();
+            } else {
+                headerBuilder_.setMessage(builderForValue.build());
+            }
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+         */
+        public Builder mergeHeader(icu.lyt0628.qs.proto.GameResp.RespHeader value) {
+            if (headerBuilder_ == null) {
+                if (((bitField0_ & 0x00000001) != 0) &&
+                        header_ != null &&
+                        header_ != icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance()) {
+                    getHeaderBuilder().mergeFrom(value);
+                } else {
+                    header_ = value;
+                }
+            } else {
+                headerBuilder_.mergeFrom(value);
+            }
+            if (header_ != null) {
+                bitField0_ |= 0x00000001;
+                onChanged();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+         */
+        public Builder clearHeader() {
+            bitField0_ = (bitField0_ & ~0x00000001);
+            header_ = null;
+            if (headerBuilder_ != null) {
+                headerBuilder_.dispose();
+                headerBuilder_ = null;
+            }
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+         */
+        public icu.lyt0628.qs.proto.GameResp.RespHeader.Builder getHeaderBuilder() {
+            bitField0_ |= 0x00000001;
+            onChanged();
+            return internalGetHeaderFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+         */
+        public icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder getHeaderOrBuilder() {
+            if (headerBuilder_ != null) {
+                return headerBuilder_.getMessageOrBuilder();
+            } else {
+                return header_ == null ?
+                        icu.lyt0628.qs.proto.GameResp.RespHeader.getDefaultInstance() : header_;
+            }
+        }
+
+        /**
+         * <code>.proto.GameResp.RespHeader header = 2 [json_name = "header"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.GameResp.RespHeader, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder, icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder>
+        internalGetHeaderFieldBuilder() {
+            if (headerBuilder_ == null) {
+                headerBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.GameResp.RespHeader, icu.lyt0628.qs.proto.GameResp.RespHeader.Builder, icu.lyt0628.qs.proto.GameResp.RespHeaderOrBuilder>(
+                        getHeader(),
+                        getParentForChildren(),
+                        isClean());
+                header_ = null;
+            }
+            return headerBuilder_;
+        }
+
+        /**
+         * <code>string reference = 10 [json_name = "reference"];</code>
+         *
+         * @return The reference.
+         */
+        public java.lang.String getReference() {
+            java.lang.Object ref = reference_;
+            if (!(ref instanceof java.lang.String)) {
+                com.google.protobuf.ByteString bs =
+                        (com.google.protobuf.ByteString) ref;
+                java.lang.String s = bs.toStringUtf8();
+                reference_ = s;
+                return s;
+            } else {
+                return (java.lang.String) ref;
+            }
+        }
+
+        /**
+         * <code>string reference = 10 [json_name = "reference"];</code>
+         *
+         * @param value The reference to set.
+         * @return This builder for chaining.
+         */
+        public Builder setReference(
+                java.lang.String value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            reference_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>string reference = 10 [json_name = "reference"];</code>
+         *
+         * @return The bytes for reference.
+         */
+        public com.google.protobuf.ByteString
+        getReferenceBytes() {
+            java.lang.Object ref = reference_;
+            if (ref instanceof String) {
+                com.google.protobuf.ByteString b =
+                        com.google.protobuf.ByteString.copyFromUtf8(
+                                (java.lang.String) ref);
+                reference_ = b;
+                return b;
+            } else {
+                return (com.google.protobuf.ByteString) ref;
+            }
+        }
+
+        /**
+         * <code>string reference = 10 [json_name = "reference"];</code>
+         *
+         * @param value The bytes for reference to set.
+         * @return This builder for chaining.
+         */
+        public Builder setReferenceBytes(
+                com.google.protobuf.ByteString value) {
+            if (value == null) {
+                throw new NullPointerException();
+            }
+            checkByteStringIsUtf8(value);
+            reference_ = value;
+            bitField0_ |= 0x00000002;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>string reference = 10 [json_name = "reference"];</code>
+         *
+         * @return This builder for chaining.
+         */
+        public Builder clearReference() {
+            reference_ = getDefaultInstance().getReference();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+         *
+         * @return Whether the spawn field is set.
+         */
+        @java.lang.Override
+        public boolean hasSpawn() {
+            return payloadCase_ == 16;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+         *
+         * @return The spawn.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SpawnSync getSpawn() {
+            if (spawnBuilder_ == null) {
+                if (payloadCase_ == 16) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 16) {
+                    return spawnBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+         */
+        public Builder setSpawn(icu.lyt0628.qs.proto.msg.v1.SpawnSync value) {
+            if (spawnBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                spawnBuilder_.setMessage(value);
+            }
+            payloadCase_ = 16;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+         */
+        public Builder setSpawn(
+                icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder builderForValue) {
+            if (spawnBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                spawnBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 16;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+         */
+        public Builder mergeSpawn(icu.lyt0628.qs.proto.msg.v1.SpawnSync value) {
+            if (spawnBuilder_ == null) {
+                if (payloadCase_ == 16 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SpawnSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 16) {
+                    spawnBuilder_.mergeFrom(value);
+                } else {
+                    spawnBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 16;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+         */
+        public Builder clearSpawn() {
+            if (spawnBuilder_ == null) {
+                if (payloadCase_ == 16) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 16) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                spawnBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder getSpawnBuilder() {
+            return internalGetSpawnFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder getSpawnOrBuilder() {
+            if ((payloadCase_ == 16) && (spawnBuilder_ != null)) {
+                return spawnBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 16) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SpawnSync spawn = 16 [json_name = "spawn"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SpawnSync, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder>
+        internalGetSpawnFieldBuilder() {
+            if (spawnBuilder_ == null) {
+                if (!(payloadCase_ == 16)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SpawnSync.getDefaultInstance();
+                }
+                spawnBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.SpawnSync, icu.lyt0628.qs.proto.msg.v1.SpawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.SpawnSyncOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.SpawnSync) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 16;
+            onChanged();
+            return spawnBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+         *
+         * @return Whether the move field is set.
+         */
+        @java.lang.Override
+        public boolean hasMove() {
+            return payloadCase_ == 17;
+        }
+
+        /**
+         * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+         *
+         * @return The move.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.MoveSync getMove() {
+            if (moveBuilder_ == null) {
+                if (payloadCase_ == 17) {
+                    return (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 17) {
+                    return moveBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+         */
+        public Builder setMove(icu.lyt0628.qs.proto.msg.v1.MoveSync value) {
+            if (moveBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                moveBuilder_.setMessage(value);
+            }
+            payloadCase_ = 17;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+         */
+        public Builder setMove(
+                icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder builderForValue) {
+            if (moveBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                moveBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 17;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+         */
+        public Builder mergeMove(icu.lyt0628.qs.proto.msg.v1.MoveSync value) {
+            if (moveBuilder_ == null) {
+                if (payloadCase_ == 17 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.MoveSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 17) {
+                    moveBuilder_.mergeFrom(value);
+                } else {
+                    moveBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 17;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+         */
+        public Builder clearMove() {
+            if (moveBuilder_ == null) {
+                if (payloadCase_ == 17) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 17) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                moveBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder getMoveBuilder() {
+            return internalGetMoveFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder getMoveOrBuilder() {
+            if ((payloadCase_ == 17) && (moveBuilder_ != null)) {
+                return moveBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 17) {
+                    return (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.MoveSync move = 17 [json_name = "move"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.MoveSync, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder, icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder>
+        internalGetMoveFieldBuilder() {
+            if (moveBuilder_ == null) {
+                if (!(payloadCase_ == 17)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.MoveSync.getDefaultInstance();
+                }
+                moveBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.MoveSync, icu.lyt0628.qs.proto.msg.v1.MoveSync.Builder, icu.lyt0628.qs.proto.msg.v1.MoveSyncOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.MoveSync) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 17;
+            onChanged();
+            return moveBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+         *
+         * @return Whether the despawn field is set.
+         */
+        @java.lang.Override
+        public boolean hasDespawn() {
+            return payloadCase_ == 30;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+         *
+         * @return The despawn.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.DespawnSync getDespawn() {
+            if (despawnBuilder_ == null) {
+                if (payloadCase_ == 30) {
+                    return (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 30) {
+                    return despawnBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+         */
+        public Builder setDespawn(icu.lyt0628.qs.proto.msg.v1.DespawnSync value) {
+            if (despawnBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                despawnBuilder_.setMessage(value);
+            }
+            payloadCase_ = 30;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+         */
+        public Builder setDespawn(
+                icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder builderForValue) {
+            if (despawnBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                despawnBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 30;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+         */
+        public Builder mergeDespawn(icu.lyt0628.qs.proto.msg.v1.DespawnSync value) {
+            if (despawnBuilder_ == null) {
+                if (payloadCase_ == 30 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.DespawnSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 30) {
+                    despawnBuilder_.mergeFrom(value);
+                } else {
+                    despawnBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 30;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+         */
+        public Builder clearDespawn() {
+            if (despawnBuilder_ == null) {
+                if (payloadCase_ == 30) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 30) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                despawnBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder getDespawnBuilder() {
+            return internalGetDespawnFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder getDespawnOrBuilder() {
+            if ((payloadCase_ == 30) && (despawnBuilder_ != null)) {
+                return despawnBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 30) {
+                    return (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.DespawnSync despawn = 30 [json_name = "despawn"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.DespawnSync, icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder>
+        internalGetDespawnFieldBuilder() {
+            if (despawnBuilder_ == null) {
+                if (!(payloadCase_ == 30)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.DespawnSync.getDefaultInstance();
+                }
+                despawnBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.DespawnSync, icu.lyt0628.qs.proto.msg.v1.DespawnSync.Builder, icu.lyt0628.qs.proto.msg.v1.DespawnSyncOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.DespawnSync) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 30;
+            onChanged();
+            return despawnBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+         *
+         * @return Whether the scSpawnEvent field is set.
+         */
+        @java.lang.Override
+        public boolean hasScSpawnEvent() {
+            return payloadCase_ == 101;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+         *
+         * @return The scSpawnEvent.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent getScSpawnEvent() {
+            if (scSpawnEventBuilder_ == null) {
+                if (payloadCase_ == 101) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 101) {
+                    return scSpawnEventBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+         */
+        public Builder setScSpawnEvent(icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent value) {
+            if (scSpawnEventBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                scSpawnEventBuilder_.setMessage(value);
+            }
+            payloadCase_ = 101;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+         */
+        public Builder setScSpawnEvent(
+                icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder builderForValue) {
+            if (scSpawnEventBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                scSpawnEventBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 101;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+         */
+        public Builder mergeScSpawnEvent(icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent value) {
+            if (scSpawnEventBuilder_ == null) {
+                if (payloadCase_ == 101 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 101) {
+                    scSpawnEventBuilder_.mergeFrom(value);
+                } else {
+                    scSpawnEventBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 101;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+         */
+        public Builder clearScSpawnEvent() {
+            if (scSpawnEventBuilder_ == null) {
+                if (payloadCase_ == 101) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 101) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                scSpawnEventBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder getScSpawnEventBuilder() {
+            return internalGetScSpawnEventFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder getScSpawnEventOrBuilder() {
+            if ((payloadCase_ == 101) && (scSpawnEventBuilder_ != null)) {
+                return scSpawnEventBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 101) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_SpawnEvent sc_spawn_event = 101 [json_name = "scSpawnEvent"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder>
+        internalGetScSpawnEventFieldBuilder() {
+            if (scSpawnEventBuilder_ == null) {
+                if (!(payloadCase_ == 101)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.getDefaultInstance();
+                }
+                scSpawnEventBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent.Builder, icu.lyt0628.qs.proto.msg.v1.SC_SpawnEventOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.SC_SpawnEvent) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 101;
+            onChanged();
+            return scSpawnEventBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+         *
+         * @return Whether the weaponInstance field is set.
+         */
+        @java.lang.Override
+        public boolean hasWeaponInstance() {
+            return payloadCase_ == 1000;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+         *
+         * @return The weaponInstance.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance getWeaponInstance() {
+            if (weaponInstanceBuilder_ == null) {
+                if (payloadCase_ == 1000) {
+                    return (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1000) {
+                    return weaponInstanceBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+         */
+        public Builder setWeaponInstance(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance value) {
+            if (weaponInstanceBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                weaponInstanceBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+         */
+        public Builder setWeaponInstance(
+                icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder builderForValue) {
+            if (weaponInstanceBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                weaponInstanceBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+         */
+        public Builder mergeWeaponInstance(icu.lyt0628.qs.proto.model.item.v1.WeaponInstance value) {
+            if (weaponInstanceBuilder_ == null) {
+                if (payloadCase_ == 1000 &&
+                        payload_ != icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.newBuilder((icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1000) {
+                    weaponInstanceBuilder_.mergeFrom(value);
+                } else {
+                    weaponInstanceBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+         */
+        public Builder clearWeaponInstance() {
+            if (weaponInstanceBuilder_ == null) {
+                if (payloadCase_ == 1000) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1000) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                weaponInstanceBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder getWeaponInstanceBuilder() {
+            return internalGetWeaponInstanceFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder getWeaponInstanceOrBuilder() {
+            if ((payloadCase_ == 1000) && (weaponInstanceBuilder_ != null)) {
+                return weaponInstanceBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1000) {
+                    return (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.item.v1.WeaponInstance weapon_instance = 1000 [json_name = "weaponInstance"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.item.v1.WeaponInstance, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder>
+        internalGetWeaponInstanceFieldBuilder() {
+            if (weaponInstanceBuilder_ == null) {
+                if (!(payloadCase_ == 1000)) {
+                    payload_ = icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.getDefaultInstance();
+                }
+                weaponInstanceBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.item.v1.WeaponInstance, icu.lyt0628.qs.proto.model.item.v1.WeaponInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponInstanceOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.item.v1.WeaponInstance) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1000;
+            onChanged();
+            return weaponInstanceBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+         *
+         * @return Whether the weapon field is set.
+         */
+        @java.lang.Override
+        public boolean hasWeapon() {
+            return payloadCase_ == 1010;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+         *
+         * @return The weapon.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.Weapon getWeapon() {
+            if (weaponBuilder_ == null) {
+                if (payloadCase_ == 1010) {
+                    return (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1010) {
+                    return weaponBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+         */
+        public Builder setWeapon(icu.lyt0628.qs.proto.model.item.v1.Weapon value) {
+            if (weaponBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                weaponBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+         */
+        public Builder setWeapon(
+                icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder builderForValue) {
+            if (weaponBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                weaponBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+         */
+        public Builder mergeWeapon(icu.lyt0628.qs.proto.model.item.v1.Weapon value) {
+            if (weaponBuilder_ == null) {
+                if (payloadCase_ == 1010 &&
+                        payload_ != icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.item.v1.Weapon.newBuilder((icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1010) {
+                    weaponBuilder_.mergeFrom(value);
+                } else {
+                    weaponBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+         */
+        public Builder clearWeapon() {
+            if (weaponBuilder_ == null) {
+                if (payloadCase_ == 1010) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1010) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                weaponBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder getWeaponBuilder() {
+            return internalGetWeaponFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder getWeaponOrBuilder() {
+            if ((payloadCase_ == 1010) && (weaponBuilder_ != null)) {
+                return weaponBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1010) {
+                    return (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Weapon weapon = 1010 [json_name = "weapon"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.item.v1.Weapon, icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder>
+        internalGetWeaponFieldBuilder() {
+            if (weaponBuilder_ == null) {
+                if (!(payloadCase_ == 1010)) {
+                    payload_ = icu.lyt0628.qs.proto.model.item.v1.Weapon.getDefaultInstance();
+                }
+                weaponBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.item.v1.Weapon, icu.lyt0628.qs.proto.model.item.v1.Weapon.Builder, icu.lyt0628.qs.proto.model.item.v1.WeaponOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.item.v1.Weapon) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1010;
+            onChanged();
+            return weaponBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+         *
+         * @return Whether the csPerformanceResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasCsPerformanceResp() {
+            return payloadCase_ == 1020;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+         *
+         * @return The csPerformanceResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp getCsPerformanceResp() {
+            if (csPerformanceRespBuilder_ == null) {
+                if (payloadCase_ == 1020) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1020) {
+                    return csPerformanceRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+         */
+        public Builder setCsPerformanceResp(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp value) {
+            if (csPerformanceRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                csPerformanceRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1020;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+         */
+        public Builder setCsPerformanceResp(
+                icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder builderForValue) {
+            if (csPerformanceRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                csPerformanceRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1020;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+         */
+        public Builder mergeCsPerformanceResp(icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp value) {
+            if (csPerformanceRespBuilder_ == null) {
+                if (payloadCase_ == 1020 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1020) {
+                    csPerformanceRespBuilder_.mergeFrom(value);
+                } else {
+                    csPerformanceRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1020;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+         */
+        public Builder clearCsPerformanceResp() {
+            if (csPerformanceRespBuilder_ == null) {
+                if (payloadCase_ == 1020) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1020) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                csPerformanceRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder getCsPerformanceRespBuilder() {
+            return internalGetCsPerformanceRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder getCsPerformanceRespOrBuilder() {
+            if ((payloadCase_ == 1020) && (csPerformanceRespBuilder_ != null)) {
+                return csPerformanceRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1020) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PerformanceResp cs_performance_resp = 1020 [json_name = "csPerformanceResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder>
+        internalGetCsPerformanceRespFieldBuilder() {
+            if (csPerformanceRespBuilder_ == null) {
+                if (!(payloadCase_ == 1020)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.getDefaultInstance();
+                }
+                csPerformanceRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PerformanceRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.CS_PerformanceResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1020;
+            onChanged();
+            return csPerformanceRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+         *
+         * @return Whether the csGameStoryResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasCsGameStoryResp() {
+            return payloadCase_ == 1030;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+         *
+         * @return The csGameStoryResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp getCsGameStoryResp() {
+            if (csGameStoryRespBuilder_ == null) {
+                if (payloadCase_ == 1030) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1030) {
+                    return csGameStoryRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+         */
+        public Builder setCsGameStoryResp(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp value) {
+            if (csGameStoryRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                csGameStoryRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1030;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+         */
+        public Builder setCsGameStoryResp(
+                icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder builderForValue) {
+            if (csGameStoryRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                csGameStoryRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1030;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+         */
+        public Builder mergeCsGameStoryResp(icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp value) {
+            if (csGameStoryRespBuilder_ == null) {
+                if (payloadCase_ == 1030 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1030) {
+                    csGameStoryRespBuilder_.mergeFrom(value);
+                } else {
+                    csGameStoryRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1030;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+         */
+        public Builder clearCsGameStoryResp() {
+            if (csGameStoryRespBuilder_ == null) {
+                if (payloadCase_ == 1030) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1030) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                csGameStoryRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder getCsGameStoryRespBuilder() {
+            return internalGetCsGameStoryRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder getCsGameStoryRespOrBuilder() {
+            if ((payloadCase_ == 1030) && (csGameStoryRespBuilder_ != null)) {
+                return csGameStoryRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1030) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_GameStoryResp cs_game_story_resp = 1030 [json_name = "csGameStoryResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder>
+        internalGetCsGameStoryRespFieldBuilder() {
+            if (csGameStoryRespBuilder_ == null) {
+                if (!(payloadCase_ == 1030)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.getDefaultInstance();
+                }
+                csGameStoryRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_GameStoryRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.CS_GameStoryResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1030;
+            onChanged();
+            return csGameStoryRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+         *
+         * @return Whether the csActResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasCsActResp() {
+            return payloadCase_ == 1040;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+         *
+         * @return The csActResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ActResp getCsActResp() {
+            if (csActRespBuilder_ == null) {
+                if (payloadCase_ == 1040) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1040) {
+                    return csActRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+         */
+        public Builder setCsActResp(icu.lyt0628.qs.proto.msg.v1.CS_ActResp value) {
+            if (csActRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                csActRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1040;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+         */
+        public Builder setCsActResp(
+                icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder builderForValue) {
+            if (csActRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                csActRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1040;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+         */
+        public Builder mergeCsActResp(icu.lyt0628.qs.proto.msg.v1.CS_ActResp value) {
+            if (csActRespBuilder_ == null) {
+                if (payloadCase_ == 1040 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_ActResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1040) {
+                    csActRespBuilder_.mergeFrom(value);
+                } else {
+                    csActRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1040;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+         */
+        public Builder clearCsActResp() {
+            if (csActRespBuilder_ == null) {
+                if (payloadCase_ == 1040) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1040) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                csActRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder getCsActRespBuilder() {
+            return internalGetCsActRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder getCsActRespOrBuilder() {
+            if ((payloadCase_ == 1040) && (csActRespBuilder_ != null)) {
+                return csActRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1040) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ActResp cs_act_resp = 1040 [json_name = "csActResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_ActResp, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder>
+        internalGetCsActRespFieldBuilder() {
+            if (csActRespBuilder_ == null) {
+                if (!(payloadCase_ == 1040)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_ActResp.getDefaultInstance();
+                }
+                csActRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.CS_ActResp, icu.lyt0628.qs.proto.msg.v1.CS_ActResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ActRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.CS_ActResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1040;
+            onChanged();
+            return csActRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+         *
+         * @return Whether the csChapterResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasCsChapterResp() {
+            return payloadCase_ == 1050;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+         *
+         * @return The csChapterResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp getCsChapterResp() {
+            if (csChapterRespBuilder_ == null) {
+                if (payloadCase_ == 1050) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1050) {
+                    return csChapterRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+         */
+        public Builder setCsChapterResp(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp value) {
+            if (csChapterRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                csChapterRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1050;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+         */
+        public Builder setCsChapterResp(
+                icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder builderForValue) {
+            if (csChapterRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                csChapterRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1050;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+         */
+        public Builder mergeCsChapterResp(icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp value) {
+            if (csChapterRespBuilder_ == null) {
+                if (payloadCase_ == 1050 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1050) {
+                    csChapterRespBuilder_.mergeFrom(value);
+                } else {
+                    csChapterRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1050;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+         */
+        public Builder clearCsChapterResp() {
+            if (csChapterRespBuilder_ == null) {
+                if (payloadCase_ == 1050) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1050) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                csChapterRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder getCsChapterRespBuilder() {
+            return internalGetCsChapterRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder getCsChapterRespOrBuilder() {
+            if ((payloadCase_ == 1050) && (csChapterRespBuilder_ != null)) {
+                return csChapterRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1050) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_ChapterResp cs_chapter_resp = 1050 [json_name = "csChapterResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder>
+        internalGetCsChapterRespFieldBuilder() {
+            if (csChapterRespBuilder_ == null) {
+                if (!(payloadCase_ == 1050)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.getDefaultInstance();
+                }
+                csChapterRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp, icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_ChapterRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.CS_ChapterResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1050;
+            onChanged();
+            return csChapterRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+         *
+         * @return Whether the csEventResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasCsEventResp() {
+            return payloadCase_ == 1060;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+         *
+         * @return The csEventResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_EventResp getCsEventResp() {
+            if (csEventRespBuilder_ == null) {
+                if (payloadCase_ == 1060) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1060) {
+                    return csEventRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+         */
+        public Builder setCsEventResp(icu.lyt0628.qs.proto.msg.v1.CS_EventResp value) {
+            if (csEventRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                csEventRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1060;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+         */
+        public Builder setCsEventResp(
+                icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder builderForValue) {
+            if (csEventRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                csEventRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1060;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+         */
+        public Builder mergeCsEventResp(icu.lyt0628.qs.proto.msg.v1.CS_EventResp value) {
+            if (csEventRespBuilder_ == null) {
+                if (payloadCase_ == 1060 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_EventResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1060) {
+                    csEventRespBuilder_.mergeFrom(value);
+                } else {
+                    csEventRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1060;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+         */
+        public Builder clearCsEventResp() {
+            if (csEventRespBuilder_ == null) {
+                if (payloadCase_ == 1060) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1060) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                csEventRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder getCsEventRespBuilder() {
+            return internalGetCsEventRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder getCsEventRespOrBuilder() {
+            if ((payloadCase_ == 1060) && (csEventRespBuilder_ != null)) {
+                return csEventRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1060) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_EventResp cs_event_resp = 1060 [json_name = "csEventResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_EventResp, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder>
+        internalGetCsEventRespFieldBuilder() {
+            if (csEventRespBuilder_ == null) {
+                if (!(payloadCase_ == 1060)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_EventResp.getDefaultInstance();
+                }
+                csEventRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.CS_EventResp, icu.lyt0628.qs.proto.msg.v1.CS_EventResp.Builder, icu.lyt0628.qs.proto.msg.v1.CS_EventRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.CS_EventResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1060;
+            onChanged();
+            return csEventRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+         *
+         * @return Whether the prop field is set.
+         */
+        @java.lang.Override
+        public boolean hasProp() {
+            return payloadCase_ == 1070;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+         *
+         * @return The prop.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.Prop getProp() {
+            if (propBuilder_ == null) {
+                if (payloadCase_ == 1070) {
+                    return (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1070) {
+                    return propBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+         */
+        public Builder setProp(icu.lyt0628.qs.proto.model.item.v1.Prop value) {
+            if (propBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                propBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1070;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+         */
+        public Builder setProp(
+                icu.lyt0628.qs.proto.model.item.v1.Prop.Builder builderForValue) {
+            if (propBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                propBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1070;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+         */
+        public Builder mergeProp(icu.lyt0628.qs.proto.model.item.v1.Prop value) {
+            if (propBuilder_ == null) {
+                if (payloadCase_ == 1070 &&
+                        payload_ != icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.item.v1.Prop.newBuilder((icu.lyt0628.qs.proto.model.item.v1.Prop) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1070) {
+                    propBuilder_.mergeFrom(value);
+                } else {
+                    propBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1070;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+         */
+        public Builder clearProp() {
+            if (propBuilder_ == null) {
+                if (payloadCase_ == 1070) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1070) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                propBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.item.v1.Prop.Builder getPropBuilder() {
+            return internalGetPropFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder getPropOrBuilder() {
+            if ((payloadCase_ == 1070) && (propBuilder_ != null)) {
+                return propBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1070) {
+                    return (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.item.v1.Prop prop = 1070 [json_name = "prop"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.item.v1.Prop, icu.lyt0628.qs.proto.model.item.v1.Prop.Builder, icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder>
+        internalGetPropFieldBuilder() {
+            if (propBuilder_ == null) {
+                if (!(payloadCase_ == 1070)) {
+                    payload_ = icu.lyt0628.qs.proto.model.item.v1.Prop.getDefaultInstance();
+                }
+                propBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.item.v1.Prop, icu.lyt0628.qs.proto.model.item.v1.Prop.Builder, icu.lyt0628.qs.proto.model.item.v1.PropOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.item.v1.Prop) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1070;
+            onChanged();
+            return propBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+         *
+         * @return Whether the csPickableItem field is set.
+         */
+        @java.lang.Override
+        public boolean hasCsPickableItem() {
+            return payloadCase_ == 1080;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+         *
+         * @return The csPickableItem.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_PickableItem getCsPickableItem() {
+            if (csPickableItemBuilder_ == null) {
+                if (payloadCase_ == 1080) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1080) {
+                    return csPickableItemBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+         */
+        public Builder setCsPickableItem(icu.lyt0628.qs.proto.msg.v1.CS_PickableItem value) {
+            if (csPickableItemBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                csPickableItemBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1080;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+         */
+        public Builder setCsPickableItem(
+                icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder builderForValue) {
+            if (csPickableItemBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                csPickableItemBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1080;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+         */
+        public Builder mergeCsPickableItem(icu.lyt0628.qs.proto.msg.v1.CS_PickableItem value) {
+            if (csPickableItemBuilder_ == null) {
+                if (payloadCase_ == 1080 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.newBuilder((icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1080) {
+                    csPickableItemBuilder_.mergeFrom(value);
+                } else {
+                    csPickableItemBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1080;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+         */
+        public Builder clearCsPickableItem() {
+            if (csPickableItemBuilder_ == null) {
+                if (payloadCase_ == 1080) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1080) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                csPickableItemBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder getCsPickableItemBuilder() {
+            return internalGetCsPickableItemFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder getCsPickableItemOrBuilder() {
+            if ((payloadCase_ == 1080) && (csPickableItemBuilder_ != null)) {
+                return csPickableItemBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1080) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CS_PickableItem cs_pickable_item = 1080 [json_name = "csPickableItem"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CS_PickableItem, icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder>
+        internalGetCsPickableItemFieldBuilder() {
+            if (csPickableItemBuilder_ == null) {
+                if (!(payloadCase_ == 1080)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.getDefaultInstance();
+                }
+                csPickableItemBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.CS_PickableItem, icu.lyt0628.qs.proto.msg.v1.CS_PickableItem.Builder, icu.lyt0628.qs.proto.msg.v1.CS_PickableItemOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.CS_PickableItem) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1080;
+            onChanged();
+            return csPickableItemBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+         *
+         * @return Whether the questList field is set.
+         */
+        @java.lang.Override
+        public boolean hasQuestList() {
+            return payloadCase_ == 1081;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+         *
+         * @return The questList.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.quest.v1.QuestList getQuestList() {
+            if (questListBuilder_ == null) {
+                if (payloadCase_ == 1081) {
+                    return (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1081) {
+                    return questListBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+         */
+        public Builder setQuestList(icu.lyt0628.qs.proto.model.quest.v1.QuestList value) {
+            if (questListBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                questListBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1081;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+         */
+        public Builder setQuestList(
+                icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder builderForValue) {
+            if (questListBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                questListBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1081;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+         */
+        public Builder mergeQuestList(icu.lyt0628.qs.proto.model.quest.v1.QuestList value) {
+            if (questListBuilder_ == null) {
+                if (payloadCase_ == 1081 &&
+                        payload_ != icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.quest.v1.QuestList.newBuilder((icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1081) {
+                    questListBuilder_.mergeFrom(value);
+                } else {
+                    questListBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1081;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+         */
+        public Builder clearQuestList() {
+            if (questListBuilder_ == null) {
+                if (payloadCase_ == 1081) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1081) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                questListBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder getQuestListBuilder() {
+            return internalGetQuestListFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder getQuestListOrBuilder() {
+            if ((payloadCase_ == 1081) && (questListBuilder_ != null)) {
+                return questListBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1081) {
+                    return (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.QuestList quest_list = 1081 [json_name = "questList"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.quest.v1.QuestList, icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder>
+        internalGetQuestListFieldBuilder() {
+            if (questListBuilder_ == null) {
+                if (!(payloadCase_ == 1081)) {
+                    payload_ = icu.lyt0628.qs.proto.model.quest.v1.QuestList.getDefaultInstance();
+                }
+                questListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.quest.v1.QuestList, icu.lyt0628.qs.proto.model.quest.v1.QuestList.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestListOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.quest.v1.QuestList) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1081;
+            onChanged();
+            return questListBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+         *
+         * @return Whether the playerQuestStateList field is set.
+         */
+        @java.lang.Override
+        public boolean hasPlayerQuestStateList() {
+            return payloadCase_ == 1082;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+         *
+         * @return The playerQuestStateList.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList getPlayerQuestStateList() {
+            if (playerQuestStateListBuilder_ == null) {
+                if (payloadCase_ == 1082) {
+                    return (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1082) {
+                    return playerQuestStateListBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+         */
+        public Builder setPlayerQuestStateList(icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList value) {
+            if (playerQuestStateListBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                playerQuestStateListBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1082;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+         */
+        public Builder setPlayerQuestStateList(
+                icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder builderForValue) {
+            if (playerQuestStateListBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                playerQuestStateListBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1082;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+         */
+        public Builder mergePlayerQuestStateList(icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList value) {
+            if (playerQuestStateListBuilder_ == null) {
+                if (payloadCase_ == 1082 &&
+                        payload_ != icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.newBuilder((icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1082) {
+                    playerQuestStateListBuilder_.mergeFrom(value);
+                } else {
+                    playerQuestStateListBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1082;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+         */
+        public Builder clearPlayerQuestStateList() {
+            if (playerQuestStateListBuilder_ == null) {
+                if (payloadCase_ == 1082) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1082) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                playerQuestStateListBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder getPlayerQuestStateListBuilder() {
+            return internalGetPlayerQuestStateListFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder getPlayerQuestStateListOrBuilder() {
+            if ((payloadCase_ == 1082) && (playerQuestStateListBuilder_ != null)) {
+                return playerQuestStateListBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1082) {
+                    return (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerQuestStateList player_quest_state_list = 1082 [json_name = "playerQuestStateList"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder>
+        internalGetPlayerQuestStateListFieldBuilder() {
+            if (playerQuestStateListBuilder_ == null) {
+                if (!(payloadCase_ == 1082)) {
+                    payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.getDefaultInstance();
+                }
+                playerQuestStateListBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateListOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.player.v1.PlayerQuestStateList) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1082;
+            onChanged();
+            return playerQuestStateListBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+         *
+         * @return Whether the playerStoryContext field is set.
+         */
+        @java.lang.Override
+        public boolean hasPlayerStoryContext() {
+            return payloadCase_ == 1083;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+         *
+         * @return The playerStoryContext.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext getPlayerStoryContext() {
+            if (playerStoryContextBuilder_ == null) {
+                if (payloadCase_ == 1083) {
+                    return (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1083) {
+                    return playerStoryContextBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+         */
+        public Builder setPlayerStoryContext(icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext value) {
+            if (playerStoryContextBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                playerStoryContextBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1083;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+         */
+        public Builder setPlayerStoryContext(
+                icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder builderForValue) {
+            if (playerStoryContextBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                playerStoryContextBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1083;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+         */
+        public Builder mergePlayerStoryContext(icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext value) {
+            if (playerStoryContextBuilder_ == null) {
+                if (payloadCase_ == 1083 &&
+                        payload_ != icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.newBuilder((icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1083) {
+                    playerStoryContextBuilder_.mergeFrom(value);
+                } else {
+                    playerStoryContextBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1083;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+         */
+        public Builder clearPlayerStoryContext() {
+            if (playerStoryContextBuilder_ == null) {
+                if (payloadCase_ == 1083) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1083) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                playerStoryContextBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder getPlayerStoryContextBuilder() {
+            return internalGetPlayerStoryContextFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder getPlayerStoryContextOrBuilder() {
+            if ((payloadCase_ == 1083) && (playerStoryContextBuilder_ != null)) {
+                return playerStoryContextBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1083) {
+                    return (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerStoryContext player_story_context = 1083 [json_name = "playerStoryContext"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder>
+        internalGetPlayerStoryContextFieldBuilder() {
+            if (playerStoryContextBuilder_ == null) {
+                if (!(payloadCase_ == 1083)) {
+                    payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.getDefaultInstance();
+                }
+                playerStoryContextBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContextOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.player.v1.PlayerStoryContext) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1083;
+            onChanged();
+            return playerStoryContextBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+         *
+         * @return Whether the quest field is set.
+         */
+        @java.lang.Override
+        public boolean hasQuest() {
+            return payloadCase_ == 1084;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+         *
+         * @return The quest.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.quest.v1.Quest getQuest() {
+            if (questBuilder_ == null) {
+                if (payloadCase_ == 1084) {
+                    return (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1084) {
+                    return questBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+         */
+        public Builder setQuest(icu.lyt0628.qs.proto.model.quest.v1.Quest value) {
+            if (questBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                questBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1084;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+         */
+        public Builder setQuest(
+                icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder builderForValue) {
+            if (questBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                questBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1084;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+         */
+        public Builder mergeQuest(icu.lyt0628.qs.proto.model.quest.v1.Quest value) {
+            if (questBuilder_ == null) {
+                if (payloadCase_ == 1084 &&
+                        payload_ != icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.quest.v1.Quest.newBuilder((icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1084) {
+                    questBuilder_.mergeFrom(value);
+                } else {
+                    questBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1084;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+         */
+        public Builder clearQuest() {
+            if (questBuilder_ == null) {
+                if (payloadCase_ == 1084) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1084) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                questBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder getQuestBuilder() {
+            return internalGetQuestFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder getQuestOrBuilder() {
+            if ((payloadCase_ == 1084) && (questBuilder_ != null)) {
+                return questBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1084) {
+                    return (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.quest.v1.Quest quest = 1084 [json_name = "quest"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.quest.v1.Quest, icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder>
+        internalGetQuestFieldBuilder() {
+            if (questBuilder_ == null) {
+                if (!(payloadCase_ == 1084)) {
+                    payload_ = icu.lyt0628.qs.proto.model.quest.v1.Quest.getDefaultInstance();
+                }
+                questBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.quest.v1.Quest, icu.lyt0628.qs.proto.model.quest.v1.Quest.Builder, icu.lyt0628.qs.proto.model.quest.v1.QuestOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.quest.v1.Quest) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1084;
+            onChanged();
+            return questBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+         *
+         * @return Whether the combatDataSnapshot field is set.
+         */
+        @java.lang.Override
+        public boolean hasCombatDataSnapshot() {
+            return payloadCase_ == 1085;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+         *
+         * @return The combatDataSnapshot.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot getCombatDataSnapshot() {
+            if (combatDataSnapshotBuilder_ == null) {
+                if (payloadCase_ == 1085) {
+                    return (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1085) {
+                    return combatDataSnapshotBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+         */
+        public Builder setCombatDataSnapshot(icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot value) {
+            if (combatDataSnapshotBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                combatDataSnapshotBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1085;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+         */
+        public Builder setCombatDataSnapshot(
+                icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder builderForValue) {
+            if (combatDataSnapshotBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                combatDataSnapshotBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1085;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+         */
+        public Builder mergeCombatDataSnapshot(icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot value) {
+            if (combatDataSnapshotBuilder_ == null) {
+                if (payloadCase_ == 1085 &&
+                        payload_ != icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.newBuilder((icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1085) {
+                    combatDataSnapshotBuilder_.mergeFrom(value);
+                } else {
+                    combatDataSnapshotBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1085;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+         */
+        public Builder clearCombatDataSnapshot() {
+            if (combatDataSnapshotBuilder_ == null) {
+                if (payloadCase_ == 1085) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1085) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                combatDataSnapshotBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder getCombatDataSnapshotBuilder() {
+            return internalGetCombatDataSnapshotFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder getCombatDataSnapshotOrBuilder() {
+            if ((payloadCase_ == 1085) && (combatDataSnapshotBuilder_ != null)) {
+                return combatDataSnapshotBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1085) {
+                    return (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.CombatDataSnapshot combat_data_snapshot = 1085 [json_name = "combatDataSnapshot"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder>
+        internalGetCombatDataSnapshotFieldBuilder() {
+            if (combatDataSnapshotBuilder_ == null) {
+                if (!(payloadCase_ == 1085)) {
+                    payload_ = icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.getDefaultInstance();
+                }
+                combatDataSnapshotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot.Builder, icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshotOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.combat.v1.CombatDataSnapshot) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1085;
+            onChanged();
+            return combatDataSnapshotBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+         *
+         * @return Whether the playerCharacter field is set.
+         */
+        @java.lang.Override
+        public boolean hasPlayerCharacter() {
+            return payloadCase_ == 1086;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+         *
+         * @return The playerCharacter.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter getPlayerCharacter() {
+            if (playerCharacterBuilder_ == null) {
+                if (payloadCase_ == 1086) {
+                    return (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1086) {
+                    return playerCharacterBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+         */
+        public Builder setPlayerCharacter(icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter value) {
+            if (playerCharacterBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                playerCharacterBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1086;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+         */
+        public Builder setPlayerCharacter(
+                icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder builderForValue) {
+            if (playerCharacterBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                playerCharacterBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1086;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+         */
+        public Builder mergePlayerCharacter(icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter value) {
+            if (playerCharacterBuilder_ == null) {
+                if (payloadCase_ == 1086 &&
+                        payload_ != icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.newBuilder((icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1086) {
+                    playerCharacterBuilder_.mergeFrom(value);
+                } else {
+                    playerCharacterBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1086;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+         */
+        public Builder clearPlayerCharacter() {
+            if (playerCharacterBuilder_ == null) {
+                if (payloadCase_ == 1086) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1086) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                playerCharacterBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder getPlayerCharacterBuilder() {
+            return internalGetPlayerCharacterFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder getPlayerCharacterOrBuilder() {
+            if ((payloadCase_ == 1086) && (playerCharacterBuilder_ != null)) {
+                return playerCharacterBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1086) {
+                    return (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerCharacter player_character = 1086 [json_name = "playerCharacter"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder>
+        internalGetPlayerCharacterFieldBuilder() {
+            if (playerCharacterBuilder_ == null) {
+                if (!(payloadCase_ == 1086)) {
+                    payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.getDefaultInstance();
+                }
+                playerCharacterBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerCharacterOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.player.v1.PlayerCharacter) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1086;
+            onChanged();
+            return playerCharacterBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+         *
+         * @return Whether the agentCharacter field is set.
+         */
+        @java.lang.Override
+        public boolean hasAgentCharacter() {
+            return payloadCase_ == 1087;
+        }
+
+        /**
+         * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+         *
+         * @return The agentCharacter.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.AgentCharacter getAgentCharacter() {
+            if (agentCharacterBuilder_ == null) {
+                if (payloadCase_ == 1087) {
+                    return (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1087) {
+                    return agentCharacterBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+         */
+        public Builder setAgentCharacter(icu.lyt0628.qs.proto.model.character.v1.AgentCharacter value) {
+            if (agentCharacterBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                agentCharacterBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1087;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+         */
+        public Builder setAgentCharacter(
+                icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder builderForValue) {
+            if (agentCharacterBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                agentCharacterBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1087;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+         */
+        public Builder mergeAgentCharacter(icu.lyt0628.qs.proto.model.character.v1.AgentCharacter value) {
+            if (agentCharacterBuilder_ == null) {
+                if (payloadCase_ == 1087 &&
+                        payload_ != icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.newBuilder((icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1087) {
+                    agentCharacterBuilder_.mergeFrom(value);
+                } else {
+                    agentCharacterBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1087;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+         */
+        public Builder clearAgentCharacter() {
+            if (agentCharacterBuilder_ == null) {
+                if (payloadCase_ == 1087) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1087) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                agentCharacterBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder getAgentCharacterBuilder() {
+            return internalGetAgentCharacterFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder getAgentCharacterOrBuilder() {
+            if ((payloadCase_ == 1087) && (agentCharacterBuilder_ != null)) {
+                return agentCharacterBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1087) {
+                    return (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.character.v1.AgentCharacter agent_character = 1087 [json_name = "agentCharacter"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.character.v1.AgentCharacter, icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder, icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder>
+        internalGetAgentCharacterFieldBuilder() {
+            if (agentCharacterBuilder_ == null) {
+                if (!(payloadCase_ == 1087)) {
+                    payload_ = icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.getDefaultInstance();
+                }
+                agentCharacterBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.character.v1.AgentCharacter, icu.lyt0628.qs.proto.model.character.v1.AgentCharacter.Builder, icu.lyt0628.qs.proto.model.character.v1.AgentCharacterOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.character.v1.AgentCharacter) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1087;
+            onChanged();
+            return agentCharacterBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+         *
+         * @return Whether the armorInstance field is set.
+         */
+        @java.lang.Override
+        public boolean hasArmorInstance() {
+            return payloadCase_ == 1088;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+         *
+         * @return The armorInstance.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.ArmorInstance getArmorInstance() {
+            if (armorInstanceBuilder_ == null) {
+                if (payloadCase_ == 1088) {
+                    return (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1088) {
+                    return armorInstanceBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+         */
+        public Builder setArmorInstance(icu.lyt0628.qs.proto.model.item.v1.ArmorInstance value) {
+            if (armorInstanceBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                armorInstanceBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1088;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+         */
+        public Builder setArmorInstance(
+                icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder builderForValue) {
+            if (armorInstanceBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                armorInstanceBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1088;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+         */
+        public Builder mergeArmorInstance(icu.lyt0628.qs.proto.model.item.v1.ArmorInstance value) {
+            if (armorInstanceBuilder_ == null) {
+                if (payloadCase_ == 1088 &&
+                        payload_ != icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.newBuilder((icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1088) {
+                    armorInstanceBuilder_.mergeFrom(value);
+                } else {
+                    armorInstanceBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1088;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+         */
+        public Builder clearArmorInstance() {
+            if (armorInstanceBuilder_ == null) {
+                if (payloadCase_ == 1088) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1088) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                armorInstanceBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder getArmorInstanceBuilder() {
+            return internalGetArmorInstanceFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder getArmorInstanceOrBuilder() {
+            if ((payloadCase_ == 1088) && (armorInstanceBuilder_ != null)) {
+                return armorInstanceBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1088) {
+                    return (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.item.v1.ArmorInstance armor_instance = 1088 [json_name = "armorInstance"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.item.v1.ArmorInstance, icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder>
+        internalGetArmorInstanceFieldBuilder() {
+            if (armorInstanceBuilder_ == null) {
+                if (!(payloadCase_ == 1088)) {
+                    payload_ = icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.getDefaultInstance();
+                }
+                armorInstanceBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.item.v1.ArmorInstance, icu.lyt0628.qs.proto.model.item.v1.ArmorInstance.Builder, icu.lyt0628.qs.proto.model.item.v1.ArmorInstanceOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.item.v1.ArmorInstance) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1088;
+            onChanged();
+            return armorInstanceBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+         *
+         * @return Whether the damageResult field is set.
+         */
+        @java.lang.Override
+        public boolean hasDamageResult() {
+            return payloadCase_ == 1089;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+         *
+         * @return The damageResult.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.combat.v1.DamageResult getDamageResult() {
+            if (damageResultBuilder_ == null) {
+                if (payloadCase_ == 1089) {
+                    return (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 1089) {
+                    return damageResultBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+         */
+        public Builder setDamageResult(icu.lyt0628.qs.proto.model.combat.v1.DamageResult value) {
+            if (damageResultBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                damageResultBuilder_.setMessage(value);
+            }
+            payloadCase_ = 1089;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+         */
+        public Builder setDamageResult(
+                icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder builderForValue) {
+            if (damageResultBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                damageResultBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 1089;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+         */
+        public Builder mergeDamageResult(icu.lyt0628.qs.proto.model.combat.v1.DamageResult value) {
+            if (damageResultBuilder_ == null) {
+                if (payloadCase_ == 1089 &&
+                        payload_ != icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.combat.v1.DamageResult.newBuilder((icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 1089) {
+                    damageResultBuilder_.mergeFrom(value);
+                } else {
+                    damageResultBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 1089;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+         */
+        public Builder clearDamageResult() {
+            if (damageResultBuilder_ == null) {
+                if (payloadCase_ == 1089) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 1089) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                damageResultBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder getDamageResultBuilder() {
+            return internalGetDamageResultFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder getDamageResultOrBuilder() {
+            if ((payloadCase_ == 1089) && (damageResultBuilder_ != null)) {
+                return damageResultBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 1089) {
+                    return (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.combat.v1.DamageResult damage_result = 1089 [json_name = "damageResult"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.combat.v1.DamageResult, icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder, icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder>
+        internalGetDamageResultFieldBuilder() {
+            if (damageResultBuilder_ == null) {
+                if (!(payloadCase_ == 1089)) {
+                    payload_ = icu.lyt0628.qs.proto.model.combat.v1.DamageResult.getDefaultInstance();
+                }
+                damageResultBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.combat.v1.DamageResult, icu.lyt0628.qs.proto.model.combat.v1.DamageResult.Builder, icu.lyt0628.qs.proto.model.combat.v1.DamageResultOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.combat.v1.DamageResult) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 1089;
+            onChanged();
+            return damageResultBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+         *
+         * @return Whether the scGenericCharacterViewAction field is set.
+         */
+        @java.lang.Override
+        public boolean hasScGenericCharacterViewAction() {
+            return payloadCase_ == 2000;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+         *
+         * @return The scGenericCharacterViewAction.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction getScGenericCharacterViewAction() {
+            if (scGenericCharacterViewActionBuilder_ == null) {
+                if (payloadCase_ == 2000) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 2000) {
+                    return scGenericCharacterViewActionBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+         */
+        public Builder setScGenericCharacterViewAction(icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction value) {
+            if (scGenericCharacterViewActionBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                scGenericCharacterViewActionBuilder_.setMessage(value);
+            }
+            payloadCase_ = 2000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+         */
+        public Builder setScGenericCharacterViewAction(
+                icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder builderForValue) {
+            if (scGenericCharacterViewActionBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                scGenericCharacterViewActionBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 2000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+         */
+        public Builder mergeScGenericCharacterViewAction(icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction value) {
+            if (scGenericCharacterViewActionBuilder_ == null) {
+                if (payloadCase_ == 2000 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 2000) {
+                    scGenericCharacterViewActionBuilder_.mergeFrom(value);
+                } else {
+                    scGenericCharacterViewActionBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 2000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+         */
+        public Builder clearScGenericCharacterViewAction() {
+            if (scGenericCharacterViewActionBuilder_ == null) {
+                if (payloadCase_ == 2000) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 2000) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                scGenericCharacterViewActionBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder getScGenericCharacterViewActionBuilder() {
+            return internalGetScGenericCharacterViewActionFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder getScGenericCharacterViewActionOrBuilder() {
+            if ((payloadCase_ == 2000) && (scGenericCharacterViewActionBuilder_ != null)) {
+                return scGenericCharacterViewActionBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 2000) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterViewAction sc_generic_character_view_action = 2000 [json_name = "scGenericCharacterViewAction"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder>
+        internalGetScGenericCharacterViewActionFieldBuilder() {
+            if (scGenericCharacterViewActionBuilder_ == null) {
+                if (!(payloadCase_ == 2000)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.getDefaultInstance();
+                }
+                scGenericCharacterViewActionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewActionOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterViewAction) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 2000;
+            onChanged();
+            return scGenericCharacterViewActionBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+         *
+         * @return Whether the scGenericCharacterAction field is set.
+         */
+        @java.lang.Override
+        public boolean hasScGenericCharacterAction() {
+            return payloadCase_ == 2010;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+         *
+         * @return The scGenericCharacterAction.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction getScGenericCharacterAction() {
+            if (scGenericCharacterActionBuilder_ == null) {
+                if (payloadCase_ == 2010) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 2010) {
+                    return scGenericCharacterActionBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+         */
+        public Builder setScGenericCharacterAction(icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction value) {
+            if (scGenericCharacterActionBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                scGenericCharacterActionBuilder_.setMessage(value);
+            }
+            payloadCase_ = 2010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+         */
+        public Builder setScGenericCharacterAction(
+                icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder builderForValue) {
+            if (scGenericCharacterActionBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                scGenericCharacterActionBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 2010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+         */
+        public Builder mergeScGenericCharacterAction(icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction value) {
+            if (scGenericCharacterActionBuilder_ == null) {
+                if (payloadCase_ == 2010 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 2010) {
+                    scGenericCharacterActionBuilder_.mergeFrom(value);
+                } else {
+                    scGenericCharacterActionBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 2010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+         */
+        public Builder clearScGenericCharacterAction() {
+            if (scGenericCharacterActionBuilder_ == null) {
+                if (payloadCase_ == 2010) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 2010) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                scGenericCharacterActionBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder getScGenericCharacterActionBuilder() {
+            return internalGetScGenericCharacterActionFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder getScGenericCharacterActionOrBuilder() {
+            if ((payloadCase_ == 2010) && (scGenericCharacterActionBuilder_ != null)) {
+                return scGenericCharacterActionBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 2010) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_GenericCharacterAction sc_generic_character_action = 2010 [json_name = "scGenericCharacterAction"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder>
+        internalGetScGenericCharacterActionFieldBuilder() {
+            if (scGenericCharacterActionBuilder_ == null) {
+                if (!(payloadCase_ == 2010)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.getDefaultInstance();
+                }
+                scGenericCharacterActionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction.Builder, icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterActionOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.SC_GenericCharacterAction) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 2010;
+            onChanged();
+            return scGenericCharacterActionBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+         *
+         * @return Whether the scPlayerQuestActionResult field is set.
+         */
+        @java.lang.Override
+        public boolean hasScPlayerQuestActionResult() {
+            return payloadCase_ == 2011;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+         *
+         * @return The scPlayerQuestActionResult.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult getScPlayerQuestActionResult() {
+            if (scPlayerQuestActionResultBuilder_ == null) {
+                if (payloadCase_ == 2011) {
+                    return (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 2011) {
+                    return scPlayerQuestActionResultBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+         */
+        public Builder setScPlayerQuestActionResult(icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult value) {
+            if (scPlayerQuestActionResultBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                scPlayerQuestActionResultBuilder_.setMessage(value);
+            }
+            payloadCase_ = 2011;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+         */
+        public Builder setScPlayerQuestActionResult(
+                icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder builderForValue) {
+            if (scPlayerQuestActionResultBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                scPlayerQuestActionResultBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 2011;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+         */
+        public Builder mergeScPlayerQuestActionResult(icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult value) {
+            if (scPlayerQuestActionResultBuilder_ == null) {
+                if (payloadCase_ == 2011 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.newBuilder((icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 2011) {
+                    scPlayerQuestActionResultBuilder_.mergeFrom(value);
+                } else {
+                    scPlayerQuestActionResultBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 2011;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+         */
+        public Builder clearScPlayerQuestActionResult() {
+            if (scPlayerQuestActionResultBuilder_ == null) {
+                if (payloadCase_ == 2011) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 2011) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                scPlayerQuestActionResultBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder getScPlayerQuestActionResultBuilder() {
+            return internalGetScPlayerQuestActionResultFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder getScPlayerQuestActionResultOrBuilder() {
+            if ((payloadCase_ == 2011) && (scPlayerQuestActionResultBuilder_ != null)) {
+                return scPlayerQuestActionResultBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 2011) {
+                    return (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.ScPlayerQuestActionResult sc_player_quest_action_result = 2011 [json_name = "scPlayerQuestActionResult"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder>
+        internalGetScPlayerQuestActionResultFieldBuilder() {
+            if (scPlayerQuestActionResultBuilder_ == null) {
+                if (!(payloadCase_ == 2011)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.getDefaultInstance();
+                }
+                scPlayerQuestActionResultBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult.Builder, icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResultOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.ScPlayerQuestActionResult) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 2011;
+            onChanged();
+            return scPlayerQuestActionResultBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+         *
+         * @return Whether the scCombaterSync field is set.
+         */
+        @java.lang.Override
+        public boolean hasScCombaterSync() {
+            return payloadCase_ == 3000;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+         *
+         * @return The scCombaterSync.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync getScCombaterSync() {
+            if (scCombaterSyncBuilder_ == null) {
+                if (payloadCase_ == 3000) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 3000) {
+                    return scCombaterSyncBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+         */
+        public Builder setScCombaterSync(icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync value) {
+            if (scCombaterSyncBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                scCombaterSyncBuilder_.setMessage(value);
+            }
+            payloadCase_ = 3000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+         */
+        public Builder setScCombaterSync(
+                icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder builderForValue) {
+            if (scCombaterSyncBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                scCombaterSyncBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 3000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+         */
+        public Builder mergeScCombaterSync(icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync value) {
+            if (scCombaterSyncBuilder_ == null) {
+                if (payloadCase_ == 3000 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 3000) {
+                    scCombaterSyncBuilder_.mergeFrom(value);
+                } else {
+                    scCombaterSyncBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 3000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+         */
+        public Builder clearScCombaterSync() {
+            if (scCombaterSyncBuilder_ == null) {
+                if (payloadCase_ == 3000) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 3000) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                scCombaterSyncBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder getScCombaterSyncBuilder() {
+            return internalGetScCombaterSyncFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder getScCombaterSyncOrBuilder() {
+            if ((payloadCase_ == 3000) && (scCombaterSyncBuilder_ != null)) {
+                return scCombaterSyncBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 3000) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_CombaterSync sc_combater_sync = 3000 [json_name = "scCombaterSync"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder>
+        internalGetScCombaterSyncFieldBuilder() {
+            if (scCombaterSyncBuilder_ == null) {
+                if (!(payloadCase_ == 3000)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.getDefaultInstance();
+                }
+                scCombaterSyncBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_CombaterSyncOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.SC_CombaterSync) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 3000;
+            onChanged();
+            return scCombaterSyncBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+         *
+         * @return Whether the scTransformSync field is set.
+         */
+        @java.lang.Override
+        public boolean hasScTransformSync() {
+            return payloadCase_ == 3010;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+         *
+         * @return The scTransformSync.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_TransformSync getScTransformSync() {
+            if (scTransformSyncBuilder_ == null) {
+                if (payloadCase_ == 3010) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 3010) {
+                    return scTransformSyncBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+         */
+        public Builder setScTransformSync(icu.lyt0628.qs.proto.msg.v1.SC_TransformSync value) {
+            if (scTransformSyncBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                scTransformSyncBuilder_.setMessage(value);
+            }
+            payloadCase_ = 3010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+         */
+        public Builder setScTransformSync(
+                icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder builderForValue) {
+            if (scTransformSyncBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                scTransformSyncBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 3010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+         */
+        public Builder mergeScTransformSync(icu.lyt0628.qs.proto.msg.v1.SC_TransformSync value) {
+            if (scTransformSyncBuilder_ == null) {
+                if (payloadCase_ == 3010 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 3010) {
+                    scTransformSyncBuilder_.mergeFrom(value);
+                } else {
+                    scTransformSyncBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 3010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+         */
+        public Builder clearScTransformSync() {
+            if (scTransformSyncBuilder_ == null) {
+                if (payloadCase_ == 3010) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 3010) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                scTransformSyncBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder getScTransformSyncBuilder() {
+            return internalGetScTransformSyncFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder getScTransformSyncOrBuilder() {
+            if ((payloadCase_ == 3010) && (scTransformSyncBuilder_ != null)) {
+                return scTransformSyncBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 3010) {
+                    return (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.SC_TransformSync sc_transform_sync = 3010 [json_name = "scTransformSync"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.SC_TransformSync, icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder>
+        internalGetScTransformSyncFieldBuilder() {
+            if (scTransformSyncBuilder_ == null) {
+                if (!(payloadCase_ == 3010)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.getDefaultInstance();
+                }
+                scTransformSyncBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.SC_TransformSync, icu.lyt0628.qs.proto.msg.v1.SC_TransformSync.Builder, icu.lyt0628.qs.proto.msg.v1.SC_TransformSyncOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.SC_TransformSync) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 3010;
+            onChanged();
+            return scTransformSyncBuilder_;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+         *
+         * @return Whether the playerInventory field is set.
+         */
+        @java.lang.Override
+        public boolean hasPlayerInventory() {
+            return payloadCase_ == 4000;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+         *
+         * @return The playerInventory.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory getPlayerInventory() {
+            if (playerInventoryBuilder_ == null) {
+                if (payloadCase_ == 4000) {
+                    return (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 4000) {
+                    return playerInventoryBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+         */
+        public Builder setPlayerInventory(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory value) {
+            if (playerInventoryBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                playerInventoryBuilder_.setMessage(value);
+            }
+            payloadCase_ = 4000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+         */
+        public Builder setPlayerInventory(
+                icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder builderForValue) {
+            if (playerInventoryBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                playerInventoryBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 4000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+         */
+        public Builder mergePlayerInventory(icu.lyt0628.qs.proto.model.player.v1.PlayerInventory value) {
+            if (playerInventoryBuilder_ == null) {
+                if (payloadCase_ == 4000 &&
+                        payload_ != icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.newBuilder((icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 4000) {
+                    playerInventoryBuilder_.mergeFrom(value);
+                } else {
+                    playerInventoryBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 4000;
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+         */
+        public Builder clearPlayerInventory() {
+            if (playerInventoryBuilder_ == null) {
+                if (payloadCase_ == 4000) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 4000) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                playerInventoryBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+         */
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder getPlayerInventoryBuilder() {
+            return internalGetPlayerInventoryFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder getPlayerInventoryOrBuilder() {
+            if ((payloadCase_ == 4000) && (playerInventoryBuilder_ != null)) {
+                return playerInventoryBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 4000) {
+                    return (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_;
+                }
+                return icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.model.player.v1.PlayerInventory player_inventory = 4000 [json_name = "playerInventory"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.model.player.v1.PlayerInventory, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder>
+        internalGetPlayerInventoryFieldBuilder() {
+            if (playerInventoryBuilder_ == null) {
+                if (!(payloadCase_ == 4000)) {
+                    payload_ = icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.getDefaultInstance();
+                }
+                playerInventoryBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.model.player.v1.PlayerInventory, icu.lyt0628.qs.proto.model.player.v1.PlayerInventory.Builder, icu.lyt0628.qs.proto.model.player.v1.PlayerInventoryOrBuilder>(
+                        (icu.lyt0628.qs.proto.model.player.v1.PlayerInventory) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 4000;
+            onChanged();
+            return playerInventoryBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+         *
+         * @return Whether the eventStoryPointsResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasEventStoryPointsResp() {
+            return payloadCase_ == 50;
+        }
+
+        /**
+         * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+         *
+         * @return The eventStoryPointsResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp getEventStoryPointsResp() {
+            if (eventStoryPointsRespBuilder_ == null) {
+                if (payloadCase_ == 50) {
+                    return (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 50) {
+                    return eventStoryPointsRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+         */
+        public Builder setEventStoryPointsResp(icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp value) {
+            if (eventStoryPointsRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                eventStoryPointsRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 50;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+         */
+        public Builder setEventStoryPointsResp(
+                icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder builderForValue) {
+            if (eventStoryPointsRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                eventStoryPointsRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 50;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+         */
+        public Builder mergeEventStoryPointsResp(icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp value) {
+            if (eventStoryPointsRespBuilder_ == null) {
+                if (payloadCase_ == 50 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 50) {
+                    eventStoryPointsRespBuilder_.mergeFrom(value);
+                } else {
+                    eventStoryPointsRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 50;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+         */
+        public Builder clearEventStoryPointsResp() {
+            if (eventStoryPointsRespBuilder_ == null) {
+                if (payloadCase_ == 50) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 50) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                eventStoryPointsRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder getEventStoryPointsRespBuilder() {
+            return internalGetEventStoryPointsRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder getEventStoryPointsRespOrBuilder() {
+            if ((payloadCase_ == 50) && (eventStoryPointsRespBuilder_ != null)) {
+                return eventStoryPointsRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 50) {
+                    return (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.EventStoryPointsResp event_story_points_resp = 50 [json_name = "eventStoryPointsResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder>
+        internalGetEventStoryPointsRespFieldBuilder() {
+            if (eventStoryPointsRespBuilder_ == null) {
+                if (!(payloadCase_ == 50)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.getDefaultInstance();
+                }
+                eventStoryPointsRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp.Builder, icu.lyt0628.qs.proto.msg.v1.EventStoryPointsRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.EventStoryPointsResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 50;
+            onChanged();
+            return eventStoryPointsRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+         *
+         * @return Whether the chapterEventsResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasChapterEventsResp() {
+            return payloadCase_ == 51;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+         *
+         * @return The chapterEventsResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp getChapterEventsResp() {
+            if (chapterEventsRespBuilder_ == null) {
+                if (payloadCase_ == 51) {
+                    return (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 51) {
+                    return chapterEventsRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+         */
+        public Builder setChapterEventsResp(icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp value) {
+            if (chapterEventsRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                chapterEventsRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 51;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+         */
+        public Builder setChapterEventsResp(
+                icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder builderForValue) {
+            if (chapterEventsRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                chapterEventsRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 51;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+         */
+        public Builder mergeChapterEventsResp(icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp value) {
+            if (chapterEventsRespBuilder_ == null) {
+                if (payloadCase_ == 51 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 51) {
+                    chapterEventsRespBuilder_.mergeFrom(value);
+                } else {
+                    chapterEventsRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 51;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+         */
+        public Builder clearChapterEventsResp() {
+            if (chapterEventsRespBuilder_ == null) {
+                if (payloadCase_ == 51) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 51) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                chapterEventsRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder getChapterEventsRespBuilder() {
+            return internalGetChapterEventsRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder getChapterEventsRespOrBuilder() {
+            if ((payloadCase_ == 51) && (chapterEventsRespBuilder_ != null)) {
+                return chapterEventsRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 51) {
+                    return (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.ChapterEventsResp chapter_events_resp = 51 [json_name = "chapterEventsResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp, icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder>
+        internalGetChapterEventsRespFieldBuilder() {
+            if (chapterEventsRespBuilder_ == null) {
+                if (!(payloadCase_ == 51)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.getDefaultInstance();
+                }
+                chapterEventsRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp, icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp.Builder, icu.lyt0628.qs.proto.msg.v1.ChapterEventsRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.ChapterEventsResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 51;
+            onChanged();
+            return chapterEventsRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+         *
+         * @return Whether the combaterStatusSync field is set.
+         */
+        @java.lang.Override
+        public boolean hasCombaterStatusSync() {
+            return payloadCase_ == 52;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+         *
+         * @return The combaterStatusSync.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync getCombaterStatusSync() {
+            if (combaterStatusSyncBuilder_ == null) {
+                if (payloadCase_ == 52) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 52) {
+                    return combaterStatusSyncBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+         */
+        public Builder setCombaterStatusSync(icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync value) {
+            if (combaterStatusSyncBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                combaterStatusSyncBuilder_.setMessage(value);
+            }
+            payloadCase_ = 52;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+         */
+        public Builder setCombaterStatusSync(
+                icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder builderForValue) {
+            if (combaterStatusSyncBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                combaterStatusSyncBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 52;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+         */
+        public Builder mergeCombaterStatusSync(icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync value) {
+            if (combaterStatusSyncBuilder_ == null) {
+                if (payloadCase_ == 52 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 52) {
+                    combaterStatusSyncBuilder_.mergeFrom(value);
+                } else {
+                    combaterStatusSyncBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 52;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+         */
+        public Builder clearCombaterStatusSync() {
+            if (combaterStatusSyncBuilder_ == null) {
+                if (payloadCase_ == 52) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 52) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                combaterStatusSyncBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder getCombaterStatusSyncBuilder() {
+            return internalGetCombaterStatusSyncFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder getCombaterStatusSyncOrBuilder() {
+            if ((payloadCase_ == 52) && (combaterStatusSyncBuilder_ != null)) {
+                return combaterStatusSyncBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 52) {
+                    return (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.CombaterStatusSync combater_status_sync = 52 [json_name = "combaterStatusSync"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder>
+        internalGetCombaterStatusSyncFieldBuilder() {
+            if (combaterStatusSyncBuilder_ == null) {
+                if (!(payloadCase_ == 52)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.getDefaultInstance();
+                }
+                combaterStatusSyncBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync.Builder, icu.lyt0628.qs.proto.msg.v1.CombaterStatusSyncOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.CombaterStatusSync) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 52;
+            onChanged();
+            return combaterStatusSyncBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+         *
+         * @return Whether the genericCharacterActionResult field is set.
+         */
+        @java.lang.Override
+        public boolean hasGenericCharacterActionResult() {
+            return payloadCase_ == 50020;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+         *
+         * @return The genericCharacterActionResult.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult getGenericCharacterActionResult() {
+            if (genericCharacterActionResultBuilder_ == null) {
+                if (payloadCase_ == 50020) {
+                    return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 50020) {
+                    return genericCharacterActionResultBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+         */
+        public Builder setGenericCharacterActionResult(icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult value) {
+            if (genericCharacterActionResultBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                genericCharacterActionResultBuilder_.setMessage(value);
+            }
+            payloadCase_ = 50020;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+         */
+        public Builder setGenericCharacterActionResult(
+                icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder builderForValue) {
+            if (genericCharacterActionResultBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                genericCharacterActionResultBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 50020;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+         */
+        public Builder mergeGenericCharacterActionResult(icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult value) {
+            if (genericCharacterActionResultBuilder_ == null) {
+                if (payloadCase_ == 50020 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.newBuilder((icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 50020) {
+                    genericCharacterActionResultBuilder_.mergeFrom(value);
+                } else {
+                    genericCharacterActionResultBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 50020;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+         */
+        public Builder clearGenericCharacterActionResult() {
+            if (genericCharacterActionResultBuilder_ == null) {
+                if (payloadCase_ == 50020) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 50020) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                genericCharacterActionResultBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder getGenericCharacterActionResultBuilder() {
+            return internalGetGenericCharacterActionResultFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder getGenericCharacterActionResultOrBuilder() {
+            if ((payloadCase_ == 50020) && (genericCharacterActionResultBuilder_ != null)) {
+                return genericCharacterActionResultBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 50020) {
+                    return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterCommandResult generic_character_action_result = 50020 [json_name = "genericCharacterActionResult"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder>
+        internalGetGenericCharacterActionResultFieldBuilder() {
+            if (genericCharacterActionResultBuilder_ == null) {
+                if (!(payloadCase_ == 50020)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.getDefaultInstance();
+                }
+                genericCharacterActionResultBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResultOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.GenericCharacterCommandResult) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 50020;
+            onChanged();
+            return genericCharacterActionResultBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+         *
+         * @return Whether the dialogResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasDialogResp() {
+            return payloadCase_ == 50030;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+         *
+         * @return The dialogResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.DialogResp getDialogResp() {
+            if (dialogRespBuilder_ == null) {
+                if (payloadCase_ == 50030) {
+                    return (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 50030) {
+                    return dialogRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+         */
+        public Builder setDialogResp(icu.lyt0628.qs.proto.msg.v1.DialogResp value) {
+            if (dialogRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                dialogRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 50030;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+         */
+        public Builder setDialogResp(
+                icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder builderForValue) {
+            if (dialogRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                dialogRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 50030;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+         */
+        public Builder mergeDialogResp(icu.lyt0628.qs.proto.msg.v1.DialogResp value) {
+            if (dialogRespBuilder_ == null) {
+                if (payloadCase_ == 50030 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.DialogResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 50030) {
+                    dialogRespBuilder_.mergeFrom(value);
+                } else {
+                    dialogRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 50030;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+         */
+        public Builder clearDialogResp() {
+            if (dialogRespBuilder_ == null) {
+                if (payloadCase_ == 50030) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 50030) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                dialogRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder getDialogRespBuilder() {
+            return internalGetDialogRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder getDialogRespOrBuilder() {
+            if ((payloadCase_ == 50030) && (dialogRespBuilder_ != null)) {
+                return dialogRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 50030) {
+                    return (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.DialogResp dialog_resp = 50030 [json_name = "dialogResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.DialogResp, icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder, icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder>
+        internalGetDialogRespFieldBuilder() {
+            if (dialogRespBuilder_ == null) {
+                if (!(payloadCase_ == 50030)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.DialogResp.getDefaultInstance();
+                }
+                dialogRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.DialogResp, icu.lyt0628.qs.proto.msg.v1.DialogResp.Builder, icu.lyt0628.qs.proto.msg.v1.DialogRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.DialogResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 50030;
+            onChanged();
+            return dialogRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+         *
+         * @return Whether the interactableNpcResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasInteractableNpcResp() {
+            return payloadCase_ == 50040;
+        }
+
+        /**
+         * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+         *
+         * @return The interactableNpcResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp getInteractableNpcResp() {
+            if (interactableNpcRespBuilder_ == null) {
+                if (payloadCase_ == 50040) {
+                    return (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 50040) {
+                    return interactableNpcRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+         */
+        public Builder setInteractableNpcResp(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp value) {
+            if (interactableNpcRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                interactableNpcRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 50040;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+         */
+        public Builder setInteractableNpcResp(
+                icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder builderForValue) {
+            if (interactableNpcRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                interactableNpcRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 50040;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+         */
+        public Builder mergeInteractableNpcResp(icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp value) {
+            if (interactableNpcRespBuilder_ == null) {
+                if (payloadCase_ == 50040 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 50040) {
+                    interactableNpcRespBuilder_.mergeFrom(value);
+                } else {
+                    interactableNpcRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 50040;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+         */
+        public Builder clearInteractableNpcResp() {
+            if (interactableNpcRespBuilder_ == null) {
+                if (payloadCase_ == 50040) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 50040) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                interactableNpcRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder getInteractableNpcRespBuilder() {
+            return internalGetInteractableNpcRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder getInteractableNpcRespOrBuilder() {
+            if ((payloadCase_ == 50040) && (interactableNpcRespBuilder_ != null)) {
+                return interactableNpcRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 50040) {
+                    return (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.InteractableNpcResp interactable_npc_resp = 50040 [json_name = "interactableNpcResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder, icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder>
+        internalGetInteractableNpcRespFieldBuilder() {
+            if (interactableNpcRespBuilder_ == null) {
+                if (!(payloadCase_ == 50040)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.getDefaultInstance();
+                }
+                interactableNpcRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp, icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp.Builder, icu.lyt0628.qs.proto.msg.v1.InteractableNpcRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.InteractableNpcResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 50040;
+            onChanged();
+            return interactableNpcRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+         *
+         * @return Whether the genericCharacterResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasGenericCharacterResp() {
+            return payloadCase_ == 50050;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+         *
+         * @return The genericCharacterResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp getGenericCharacterResp() {
+            if (genericCharacterRespBuilder_ == null) {
+                if (payloadCase_ == 50050) {
+                    return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 50050) {
+                    return genericCharacterRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+         */
+        public Builder setGenericCharacterResp(icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp value) {
+            if (genericCharacterRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                genericCharacterRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 50050;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+         */
+        public Builder setGenericCharacterResp(
+                icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder builderForValue) {
+            if (genericCharacterRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                genericCharacterRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 50050;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+         */
+        public Builder mergeGenericCharacterResp(icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp value) {
+            if (genericCharacterRespBuilder_ == null) {
+                if (payloadCase_ == 50050 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 50050) {
+                    genericCharacterRespBuilder_.mergeFrom(value);
+                } else {
+                    genericCharacterRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 50050;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+         */
+        public Builder clearGenericCharacterResp() {
+            if (genericCharacterRespBuilder_ == null) {
+                if (payloadCase_ == 50050) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 50050) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                genericCharacterRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder getGenericCharacterRespBuilder() {
+            return internalGetGenericCharacterRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder getGenericCharacterRespOrBuilder() {
+            if ((payloadCase_ == 50050) && (genericCharacterRespBuilder_ != null)) {
+                return genericCharacterRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 50050) {
+                    return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterResp generic_character_resp = 50050 [json_name = "genericCharacterResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp, icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder>
+        internalGetGenericCharacterRespFieldBuilder() {
+            if (genericCharacterRespBuilder_ == null) {
+                if (!(payloadCase_ == 50050)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.getDefaultInstance();
+                }
+                genericCharacterRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp, icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.GenericCharacterResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 50050;
+            onChanged();
+            return genericCharacterRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+         *
+         * @return Whether the genericCharacterViewActionSync field is set.
+         */
+        @java.lang.Override
+        public boolean hasGenericCharacterViewActionSync() {
+            return payloadCase_ == 50060;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+         *
+         * @return The genericCharacterViewActionSync.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync getGenericCharacterViewActionSync() {
+            if (genericCharacterViewActionSyncBuilder_ == null) {
+                if (payloadCase_ == 50060) {
+                    return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 50060) {
+                    return genericCharacterViewActionSyncBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+         */
+        public Builder setGenericCharacterViewActionSync(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync value) {
+            if (genericCharacterViewActionSyncBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                genericCharacterViewActionSyncBuilder_.setMessage(value);
+            }
+            payloadCase_ = 50060;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+         */
+        public Builder setGenericCharacterViewActionSync(
+                icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder builderForValue) {
+            if (genericCharacterViewActionSyncBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                genericCharacterViewActionSyncBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 50060;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+         */
+        public Builder mergeGenericCharacterViewActionSync(icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync value) {
+            if (genericCharacterViewActionSyncBuilder_ == null) {
+                if (payloadCase_ == 50060 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.newBuilder((icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 50060) {
+                    genericCharacterViewActionSyncBuilder_.mergeFrom(value);
+                } else {
+                    genericCharacterViewActionSyncBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 50060;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+         */
+        public Builder clearGenericCharacterViewActionSync() {
+            if (genericCharacterViewActionSyncBuilder_ == null) {
+                if (payloadCase_ == 50060) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 50060) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                genericCharacterViewActionSyncBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder getGenericCharacterViewActionSyncBuilder() {
+            return internalGetGenericCharacterViewActionSyncFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder getGenericCharacterViewActionSyncOrBuilder() {
+            if ((payloadCase_ == 50060) && (genericCharacterViewActionSyncBuilder_ != null)) {
+                return genericCharacterViewActionSyncBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 50060) {
+                    return (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.GenericCharacterViewActionSync generic_character_view_action_sync = 50060 [json_name = "genericCharacterViewActionSync"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder>
+        internalGetGenericCharacterViewActionSyncFieldBuilder() {
+            if (genericCharacterViewActionSyncBuilder_ == null) {
+                if (!(payloadCase_ == 50060)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.getDefaultInstance();
+                }
+                genericCharacterViewActionSyncBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync.Builder, icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSyncOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.GenericCharacterViewActionSync) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 50060;
+            onChanged();
+            return genericCharacterViewActionSyncBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+         *
+         * @return Whether the loginResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasLoginResp() {
+            return payloadCase_ == 100010;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+         *
+         * @return The loginResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.LoginResp getLoginResp() {
+            if (loginRespBuilder_ == null) {
+                if (payloadCase_ == 100010) {
+                    return (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 100010) {
+                    return loginRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+         */
+        public Builder setLoginResp(icu.lyt0628.qs.proto.msg.v1.LoginResp value) {
+            if (loginRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                loginRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 100010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+         */
+        public Builder setLoginResp(
+                icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder builderForValue) {
+            if (loginRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                loginRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 100010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+         */
+        public Builder mergeLoginResp(icu.lyt0628.qs.proto.msg.v1.LoginResp value) {
+            if (loginRespBuilder_ == null) {
+                if (payloadCase_ == 100010 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.LoginResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 100010) {
+                    loginRespBuilder_.mergeFrom(value);
+                } else {
+                    loginRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 100010;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+         */
+        public Builder clearLoginResp() {
+            if (loginRespBuilder_ == null) {
+                if (payloadCase_ == 100010) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 100010) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                loginRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder getLoginRespBuilder() {
+            return internalGetLoginRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder getLoginRespOrBuilder() {
+            if ((payloadCase_ == 100010) && (loginRespBuilder_ != null)) {
+                return loginRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 100010) {
+                    return (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoginResp login_resp = 100010 [json_name = "loginResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.LoginResp, icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder>
+        internalGetLoginRespFieldBuilder() {
+            if (loginRespBuilder_ == null) {
+                if (!(payloadCase_ == 100010)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.LoginResp.getDefaultInstance();
+                }
+                loginRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.LoginResp, icu.lyt0628.qs.proto.msg.v1.LoginResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoginRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.LoginResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 100010;
+            onChanged();
+            return loginRespBuilder_;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+         *
+         * @return Whether the loadWorldProgressResp field is set.
+         */
+        @java.lang.Override
+        public boolean hasLoadWorldProgressResp() {
+            return payloadCase_ == 100020;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+         *
+         * @return The loadWorldProgressResp.
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp getLoadWorldProgressResp() {
+            if (loadWorldProgressRespBuilder_ == null) {
+                if (payloadCase_ == 100020) {
+                    return (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
+            } else {
+                if (payloadCase_ == 100020) {
+                    return loadWorldProgressRespBuilder_.getMessage();
+                }
+                return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+         */
+        public Builder setLoadWorldProgressResp(icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp value) {
+            if (loadWorldProgressRespBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                payload_ = value;
+                onChanged();
+            } else {
+                loadWorldProgressRespBuilder_.setMessage(value);
+            }
+            payloadCase_ = 100020;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+         */
+        public Builder setLoadWorldProgressResp(
+                icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder builderForValue) {
+            if (loadWorldProgressRespBuilder_ == null) {
+                payload_ = builderForValue.build();
+                onChanged();
+            } else {
+                loadWorldProgressRespBuilder_.setMessage(builderForValue.build());
+            }
+            payloadCase_ = 100020;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+         */
+        public Builder mergeLoadWorldProgressResp(icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp value) {
+            if (loadWorldProgressRespBuilder_ == null) {
+                if (payloadCase_ == 100020 &&
+                        payload_ != icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance()) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.newBuilder((icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_)
+                            .mergeFrom(value).buildPartial();
+                } else {
+                    payload_ = value;
+                }
+                onChanged();
+            } else {
+                if (payloadCase_ == 100020) {
+                    loadWorldProgressRespBuilder_.mergeFrom(value);
+                } else {
+                    loadWorldProgressRespBuilder_.setMessage(value);
+                }
+            }
+            payloadCase_ = 100020;
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+         */
+        public Builder clearLoadWorldProgressResp() {
+            if (loadWorldProgressRespBuilder_ == null) {
+                if (payloadCase_ == 100020) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                    onChanged();
+                }
+            } else {
+                if (payloadCase_ == 100020) {
+                    payloadCase_ = 0;
+                    payload_ = null;
+                }
+                loadWorldProgressRespBuilder_.clear();
+            }
+            return this;
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder getLoadWorldProgressRespBuilder() {
+            return internalGetLoadWorldProgressRespFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+         */
+        @java.lang.Override
+        public icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder getLoadWorldProgressRespOrBuilder() {
+            if ((payloadCase_ == 100020) && (loadWorldProgressRespBuilder_ != null)) {
+                return loadWorldProgressRespBuilder_.getMessageOrBuilder();
+            } else {
+                if (payloadCase_ == 100020) {
+                    return (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_;
+                }
+                return icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
+            }
+        }
+
+        /**
+         * <code>.proto.msg.v1.LoadWorldProgressResp load_world_progress_resp = 100020 [json_name = "loadWorldProgressResp"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder>
+        internalGetLoadWorldProgressRespFieldBuilder() {
+            if (loadWorldProgressRespBuilder_ == null) {
+                if (!(payloadCase_ == 100020)) {
+                    payload_ = icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.getDefaultInstance();
+                }
+                loadWorldProgressRespBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp.Builder, icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressRespOrBuilder>(
+                        (icu.lyt0628.qs.proto.msg.v1.LoadWorldProgressResp) payload_,
+                        getParentForChildren(),
+                        isClean());
+                payload_ = null;
+            }
+            payloadCase_ = 100020;
+            onChanged();
+            return loadWorldProgressRespBuilder_;
+        }
+
+        /**
+         * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+         *
+         * @return Whether the envelope field is set.
+         */
+        public boolean hasEnvelope() {
+            return ((bitField1_ & 0x00000100) != 0);
+        }
+
+        /**
+         * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+         *
+         * @return The envelope.
+         */
+        public icu.lyt0628.qs.proto.msg.v1.Envelope getEnvelope() {
+            if (envelopeBuilder_ == null) {
+                return envelope_ == null ? icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance() : envelope_;
+            } else {
+                return envelopeBuilder_.getMessage();
+            }
+        }
+
+        /**
+         * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+         */
+        public Builder setEnvelope(icu.lyt0628.qs.proto.msg.v1.Envelope value) {
+            if (envelopeBuilder_ == null) {
+                if (value == null) {
+                    throw new NullPointerException();
+                }
+                envelope_ = value;
+            } else {
+                envelopeBuilder_.setMessage(value);
+            }
+            bitField1_ |= 0x00000100;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+         */
+        public Builder setEnvelope(
+                icu.lyt0628.qs.proto.msg.v1.Envelope.Builder builderForValue) {
+            if (envelopeBuilder_ == null) {
+                envelope_ = builderForValue.build();
+            } else {
+                envelopeBuilder_.setMessage(builderForValue.build());
+            }
+            bitField1_ |= 0x00000100;
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+         */
+        public Builder mergeEnvelope(icu.lyt0628.qs.proto.msg.v1.Envelope value) {
+            if (envelopeBuilder_ == null) {
+                if (((bitField1_ & 0x00000100) != 0) &&
+                        envelope_ != null &&
+                        envelope_ != icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance()) {
+                    getEnvelopeBuilder().mergeFrom(value);
+                } else {
+                    envelope_ = value;
+                }
+            } else {
+                envelopeBuilder_.mergeFrom(value);
+            }
+            if (envelope_ != null) {
+                bitField1_ |= 0x00000100;
+                onChanged();
+            }
+            return this;
+        }
+
+        /**
+         * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+         */
+        public Builder clearEnvelope() {
+            bitField1_ = (bitField1_ & ~0x00000100);
+            envelope_ = null;
+            if (envelopeBuilder_ != null) {
+                envelopeBuilder_.dispose();
+                envelopeBuilder_ = null;
+            }
+            onChanged();
+            return this;
+        }
+
+        /**
+         * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.Envelope.Builder getEnvelopeBuilder() {
+            bitField1_ |= 0x00000100;
+            onChanged();
+            return internalGetEnvelopeFieldBuilder().getBuilder();
+        }
+
+        /**
+         * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+         */
+        public icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder getEnvelopeOrBuilder() {
+            if (envelopeBuilder_ != null) {
+                return envelopeBuilder_.getMessageOrBuilder();
+            } else {
+                return envelope_ == null ?
+                        icu.lyt0628.qs.proto.msg.v1.Envelope.getDefaultInstance() : envelope_;
+            }
+        }
+
+        /**
+         * <code>optional .proto.msg.v1.Envelope envelope = 100 [json_name = "envelope"];</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+                icu.lyt0628.qs.proto.msg.v1.Envelope, icu.lyt0628.qs.proto.msg.v1.Envelope.Builder, icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder>
+        internalGetEnvelopeFieldBuilder() {
+            if (envelopeBuilder_ == null) {
+                envelopeBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                        icu.lyt0628.qs.proto.msg.v1.Envelope, icu.lyt0628.qs.proto.msg.v1.Envelope.Builder, icu.lyt0628.qs.proto.msg.v1.EnvelopeOrBuilder>(
+                        getEnvelope(),
+                        getParentForChildren(),
+                        isClean());
+                envelope_ = null;
+            }
+            return envelopeBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:proto.GameResp)
+    }
 
 }
 

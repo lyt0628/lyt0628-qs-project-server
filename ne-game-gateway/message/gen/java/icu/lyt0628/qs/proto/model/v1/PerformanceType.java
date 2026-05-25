@@ -10,140 +10,148 @@ package icu.lyt0628.qs.proto.model.v1;
  */
 @com.google.protobuf.Generated
 public enum PerformanceType
-    implements com.google.protobuf.ProtocolMessageEnum {
-  /**
-   * <code>PERFORMANCE_TYPE_DIALOG = 10;</code>
-   */
-  PERFORMANCE_TYPE_DIALOG(10),
-  /**
-   * <code>PERFORMANCE_TYPE_INSTANTIATION = 20;</code>
-   */
-  PERFORMANCE_TYPE_INSTANTIATION(20),
-  /**
-   * <code>PERFORMANCE_TYPE_TIMELINE = 30;</code>
-   */
-  PERFORMANCE_TYPE_TIMELINE(30),
-  /**
-   * <code>PERFORMANCE_TYPE_CINEMACHINE = 40;</code>
-   */
-  PERFORMANCE_TYPE_CINEMACHINE(40),
-  /**
-   * <code>PERFORMANCE_TYPE_TEXT = 50;</code>
-   */
-  PERFORMANCE_TYPE_TEXT(50),
-  /**
-   * <code>PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP = 60;</code>
-   */
-  PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP(60),
-  ;
+        implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <code>PERFORMANCE_TYPE_DIALOG = 10;</code>
+     */
+    PERFORMANCE_TYPE_DIALOG(10),
+    /**
+     * <code>PERFORMANCE_TYPE_INSTANTIATION = 20;</code>
+     */
+    PERFORMANCE_TYPE_INSTANTIATION(20),
+    /**
+     * <code>PERFORMANCE_TYPE_TIMELINE = 30;</code>
+     */
+    PERFORMANCE_TYPE_TIMELINE(30),
+    /**
+     * <code>PERFORMANCE_TYPE_CINEMACHINE = 40;</code>
+     */
+    PERFORMANCE_TYPE_CINEMACHINE(40),
+    /**
+     * <code>PERFORMANCE_TYPE_TEXT = 50;</code>
+     */
+    PERFORMANCE_TYPE_TEXT(50),
+    /**
+     * <code>PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP = 60;</code>
+     */
+    PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP(60),
+    ;
 
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "PerformanceType");
-  }
-  /**
-   * <code>PERFORMANCE_TYPE_DIALOG = 10;</code>
-   */
-  public static final int PERFORMANCE_TYPE_DIALOG_VALUE = 10;
-  /**
-   * <code>PERFORMANCE_TYPE_INSTANTIATION = 20;</code>
-   */
-  public static final int PERFORMANCE_TYPE_INSTANTIATION_VALUE = 20;
-  /**
-   * <code>PERFORMANCE_TYPE_TIMELINE = 30;</code>
-   */
-  public static final int PERFORMANCE_TYPE_TIMELINE_VALUE = 30;
-  /**
-   * <code>PERFORMANCE_TYPE_CINEMACHINE = 40;</code>
-   */
-  public static final int PERFORMANCE_TYPE_CINEMACHINE_VALUE = 40;
-  /**
-   * <code>PERFORMANCE_TYPE_TEXT = 50;</code>
-   */
-  public static final int PERFORMANCE_TYPE_TEXT_VALUE = 50;
-  /**
-   * <code>PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP = 60;</code>
-   */
-  public static final int PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP_VALUE = 60;
+    /**
+     * <code>PERFORMANCE_TYPE_DIALOG = 10;</code>
+     */
+    public static final int PERFORMANCE_TYPE_DIALOG_VALUE = 10;
+    /**
+     * <code>PERFORMANCE_TYPE_INSTANTIATION = 20;</code>
+     */
+    public static final int PERFORMANCE_TYPE_INSTANTIATION_VALUE = 20;
+    /**
+     * <code>PERFORMANCE_TYPE_TIMELINE = 30;</code>
+     */
+    public static final int PERFORMANCE_TYPE_TIMELINE_VALUE = 30;
+    /**
+     * <code>PERFORMANCE_TYPE_CINEMACHINE = 40;</code>
+     */
+    public static final int PERFORMANCE_TYPE_CINEMACHINE_VALUE = 40;
+    /**
+     * <code>PERFORMANCE_TYPE_TEXT = 50;</code>
+     */
+    public static final int PERFORMANCE_TYPE_TEXT_VALUE = 50;
+    /**
+     * <code>PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP = 60;</code>
+     */
+    public static final int PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP_VALUE = 60;
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+            PerformanceType> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<PerformanceType>() {
+                public PerformanceType findValueByNumber(int number) {
+                    return PerformanceType.forNumber(number);
+                }
+            };
+    private static final PerformanceType[] VALUES = values();
 
-
-  public final int getNumber() {
-    return value;
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   * @deprecated Use {@link #forNumber(int)} instead.
-   */
-  @java.lang.Deprecated
-  public static PerformanceType valueOf(int value) {
-    return forNumber(value);
-  }
-
-  /**
-   * @param value The numeric wire value of the corresponding enum entry.
-   * @return The enum associated with the given numeric wire value.
-   */
-  public static PerformanceType forNumber(int value) {
-    switch (value) {
-      case 10: return PERFORMANCE_TYPE_DIALOG;
-      case 20: return PERFORMANCE_TYPE_INSTANTIATION;
-      case 30: return PERFORMANCE_TYPE_TIMELINE;
-      case 40: return PERFORMANCE_TYPE_CINEMACHINE;
-      case 50: return PERFORMANCE_TYPE_TEXT;
-      case 60: return PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP;
-      default: return null;
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "PerformanceType");
     }
-  }
 
-  public static com.google.protobuf.Internal.EnumLiteMap<PerformanceType>
-      internalGetValueMap() {
-    return internalValueMap;
-  }
-  private static final com.google.protobuf.Internal.EnumLiteMap<
-      PerformanceType> internalValueMap =
-        new com.google.protobuf.Internal.EnumLiteMap<PerformanceType>() {
-          public PerformanceType findValueByNumber(int number) {
-            return PerformanceType.forNumber(number);
-          }
-        };
+    private final int value;
 
-  public final com.google.protobuf.Descriptors.EnumValueDescriptor
-      getValueDescriptor() {
-    return getDescriptor().getValue(ordinal());
-  }
-  public final com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptorForType() {
-    return getDescriptor();
-  }
-  public static com.google.protobuf.Descriptors.EnumDescriptor
-      getDescriptor() {
-    return icu.lyt0628.qs.proto.model.v1.PerformanceProto.getDescriptor().getEnumType(0);
-  }
-
-  private static final PerformanceType[] VALUES = values();
-
-  public static PerformanceType valueOf(
-      com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-    if (desc.getType() != getDescriptor()) {
-      throw new java.lang.IllegalArgumentException(
-        "EnumValueDescriptor is not for this type.");
+    private PerformanceType(int value) {
+        this.value = value;
     }
-    return VALUES[desc.getIndex()];
-  }
 
-  private final int value;
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static PerformanceType valueOf(int value) {
+        return forNumber(value);
+    }
 
-  private PerformanceType(int value) {
-    this.value = value;
-  }
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static PerformanceType forNumber(int value) {
+        switch (value) {
+            case 10:
+                return PERFORMANCE_TYPE_DIALOG;
+            case 20:
+                return PERFORMANCE_TYPE_INSTANTIATION;
+            case 30:
+                return PERFORMANCE_TYPE_TIMELINE;
+            case 40:
+                return PERFORMANCE_TYPE_CINEMACHINE;
+            case 50:
+                return PERFORMANCE_TYPE_TEXT;
+            case 60:
+                return PERFORMANCE_TYPE_ENTITY_ANIMATION_CLIP;
+            default:
+                return null;
+        }
+    }
 
-  // @@protoc_insertion_point(enum_scope:proto.model.v1.PerformanceType)
+    public static com.google.protobuf.Internal.EnumLiteMap<PerformanceType>
+    internalGetValueMap() {
+        return internalValueMap;
+    }
+
+    public static com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptor() {
+        return icu.lyt0628.qs.proto.model.v1.PerformanceProto.getDescriptor().getEnumType(0);
+    }
+
+    public static PerformanceType valueOf(
+            com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+            throw new java.lang.IllegalArgumentException(
+                    "EnumValueDescriptor is not for this type.");
+        }
+        return VALUES[desc.getIndex()];
+    }
+
+    public final int getNumber() {
+        return value;
+    }
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+    getValueDescriptor() {
+        return getDescriptor().getValue(ordinal());
+    }
+
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+    getDescriptorForType() {
+        return getDescriptor();
+    }
+
+    // @@protoc_insertion_point(enum_scope:proto.model.v1.PerformanceType)
 }
 

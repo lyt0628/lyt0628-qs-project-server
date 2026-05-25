@@ -6,58 +6,43 @@ import icu.lyt0628.physics.api.math.Vector3;
 
 public class VectorUtils {
 
-    public static Direction findMainDirection(Vector3 v){
+    public static Direction findMainDirection(Vector3 v) {
         return findMainDirection(new Vector2(v.getX(), v.getZ()));
     }
 
-    public static Direction findMainDirection(Vector2Interface v){
+    public static Direction findMainDirection(Vector2Interface v) {
         Direction direction;
         if (v.getX() < 0) // 左边
         {
             if (v.getY() < 0) // 左后
             {
-                if (Math.abs(v.getX()) > Math.abs(v.getY()))
-                {
+                if (Math.abs(v.getX()) > Math.abs(v.getY())) {
                     direction = Direction.LEFT;
-                }
-                else
-                {
+                } else {
                     direction = Direction.BACK;
                 }
-            }
-            else // 左前
+            } else // 左前
             {
-                if (Math.abs(v.getX()) > Math.abs(v.getY()))
-                {
+                if (Math.abs(v.getX()) > Math.abs(v.getY())) {
                     direction = Direction.LEFT;
-                }
-                else
-                {
+                } else {
                     direction = Direction.FORWARD;
                 }
             }
-        }
-        else // 右边
+        } else // 右边
         {
             if (v.getY() < 0) // 右后
             {
-                if (Math.abs(v.getX()) > Math.abs(v.getY()))
-                {
+                if (Math.abs(v.getX()) > Math.abs(v.getY())) {
                     direction = Direction.RIGHT;
-                }
-                else
-                {
+                } else {
                     direction = Direction.BACK;
                 }
-            }
-            else // 右前
+            } else // 右前
             {
-                if (Math.abs(v.getX()) > Math.abs(v.getY()))
-                {
+                if (Math.abs(v.getX()) > Math.abs(v.getY())) {
                     direction = Direction.RIGHT;
-                }
-                else
-                {
+                } else {
                     direction = Direction.FORWARD;
                 }
             }

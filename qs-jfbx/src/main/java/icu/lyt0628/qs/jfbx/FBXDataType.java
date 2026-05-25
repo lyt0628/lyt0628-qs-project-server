@@ -18,10 +18,6 @@ public enum FBXDataType {
     STRING('S', 0, FBXDataCategory.SPECIAL),
     RAW('R', 0, FBXDataCategory.SPECIAL);
 
-    private final char code;
-    private final int size;
-    private final FBXDataCategory category;
-
     private static final Map<Character, FBXDataType> CODE_MAP = new HashMap<>();
 
     static {
@@ -30,10 +26,22 @@ public enum FBXDataType {
         }
     }
 
+    private final char code;
+    private final int size;
+    private final FBXDataCategory category;
+
     private FBXDataType(char code, int size, FBXDataCategory category) {
         this.code = code;
         this.size = size;
         this.category = category;
+    }
+
+    public static FBXDataType fromCode(char code) throws FBXFormatException {
+        FBXDataType type = CODE_MAP.get(code);
+        if (type == null) {
+            throw new FBXFormatException("Unknown FBX data type code: '" + code + "'");
+        }
+        return type;
     }
 
     public char getCode() {
@@ -46,14 +54,6 @@ public enum FBXDataType {
 
     public FBXDataCategory getCategory() {
         return category;
-    }
-
-    public static FBXDataType fromCode(char code) throws FBXFormatException {
-        FBXDataType type = CODE_MAP.get(code);
-        if (type == null) {
-            throw new FBXFormatException("Unknown FBX data type code: '" + code + "'");
-        }
-        return type;
     }
 
     public boolean isArray() {

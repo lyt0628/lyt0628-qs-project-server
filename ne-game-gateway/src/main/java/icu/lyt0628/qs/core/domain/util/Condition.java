@@ -7,5 +7,6 @@ import reactor.core.publisher.Mono;
  */
 public interface Condition {
     Mono<Boolean> isSatisfied(ConditionContext context);
+
     ConditionType getType();
 }

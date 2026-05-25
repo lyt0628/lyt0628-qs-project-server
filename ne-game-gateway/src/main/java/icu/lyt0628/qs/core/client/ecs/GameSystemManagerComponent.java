@@ -42,7 +42,7 @@ public class GameSystemManagerComponent extends ComponentBase implements GameSys
     @Override
     public void onStart() {
         Entity client = getEntity();
-        GameWorldHolder worldHolder = client.getOrAddComponent(GameWorldHolder.class, ()->new GameWorldHolder(applicationContext.getBean(WorldManager.class)));
+        GameWorldHolder worldHolder = client.getOrAddComponent(GameWorldHolder.class, () -> new GameWorldHolder(applicationContext.getBean(WorldManager.class)));
         GameWorld world = worldHolder.getWorld();
         world.addListener(listener);
     }
@@ -204,6 +204,7 @@ public class GameSystemManagerComponent extends ComponentBase implements GameSys
 
     /**
      * 查询同时拥有所有指定组件类型的实体ID列表。
+     *
      * @param requiredTypes 所需的组件类型列表
      * @return 实体外部ID列表
      */

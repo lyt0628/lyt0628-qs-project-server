@@ -1,6 +1,7 @@
 syntax = "proto3";
 
 package world;
+
 import "google/protobuf/empty.proto";
 import "model/combat/v1/combat.v1.proto";
 import "model/common/v1/physics.proto";
@@ -18,7 +19,7 @@ service WorldService {
     rpc EnterWorld (EnterWorldRequest) returns (stream WorldEvent);
     // 玩家离开世界
     rpc LeaveWorld (LeaveWorldRequest) returns (LeaveWorldResponse);
-    rpc PlayerMove(PlayerMoveIntent) returns (google.protobuf.Empty);
+    rpc PlayerMove (PlayerMoveIntent) returns (google.protobuf.Empty);
 }
 
 message CreateWorldRequest {
@@ -102,7 +103,7 @@ message LeaveWorldResponse {
 }
 
 // 玩家输入意图输入
-message PlayerMoveIntent{
+message PlayerMoveIntent {
     string player_id = 1;
     model.common.v1.Vector3 direction = 2; // 移动方向（单位向量）
     bool is_run = 3; // 是否冲刺

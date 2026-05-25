@@ -8,5 +8,6 @@ import reactor.core.publisher.Mono;
  */
 public interface RequestExecutor {
     Mono<Object> execute(RequestSender sender, Object request);
+
     Flux<Object> executeStream(StreamRequestSender streamSender, Object request);
 }

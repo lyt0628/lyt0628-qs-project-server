@@ -7,63 +7,67 @@ package icu.lyt0628.qs.proto.msg.v1;
 
 @com.google.protobuf.Generated
 public final class CsStoryActionProto extends com.google.protobuf.GeneratedFile {
-  private CsStoryActionProto() {}
-  static {
-    com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-      com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-      /* major= */ 4,
-      /* minor= */ 34,
-      /* patch= */ 1,
-      /* suffix= */ "",
-      "CsStoryActionProto");
-  }
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistryLite registry) {
-  }
-
-  public static void registerAllExtensions(
-      com.google.protobuf.ExtensionRegistry registry) {
-    registerAllExtensions(
-        (com.google.protobuf.ExtensionRegistryLite) registry);
-  }
-  static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_proto_msg_v1_CS_StoryAction_descriptor;
-  static final 
+    static final com.google.protobuf.Descriptors.Descriptor
+            internal_static_proto_msg_v1_CS_StoryAction_descriptor;
+    static final
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_proto_msg_v1_CS_StoryAction_fieldAccessorTable;
+            internal_static_proto_msg_v1_CS_StoryAction_fieldAccessorTable;
+    private static final com.google.protobuf.Descriptors.FileDescriptor
+            descriptor;
 
-  public static com.google.protobuf.Descriptors.FileDescriptor
-      getDescriptor() {
-    return descriptor;
-  }
-  private static final com.google.protobuf.Descriptors.FileDescriptor
-      descriptor;
-  static {
-    java.lang.String[] descriptorData = {
-      "\n\034msg/v1/cs_story_action.proto\022\014proto.ms" +
-      "g.v1\032!model/story/v1/story_action.proto\"" +
-      "z\n\016CS_StoryAction\0229\n\006action\030\001 \001(\0162!.prot" +
-      "o.model.story.v1.StoryActionR\006action\022\016\n\002" +
-      "id\030\002 \001(\tR\002id\022\035\n\ncontext_id\030\003 \001(\tR\tcontex" +
-      "tIdB\211\001\n\033icu.lyt0628.qs.proto.msg.v1B\022CsS" +
-      "toryActionProtoP\001\242\002\003PMX\252\002\022QS.IO.Proto.Ms" +
-      "g.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\GPBMe" +
-      "tadata\352\002\016Proto::Msg::V1"
-    };
-    descriptor = com.google.protobuf.Descriptors.FileDescriptor
-      .internalBuildGeneratedFileFrom(descriptorData,
-        new com.google.protobuf.Descriptors.FileDescriptor[] {
-          icu.lyt0628.qs.proto.model.story.v1.StoryActionProto.getDescriptor(),
-        });
-    internal_static_proto_msg_v1_CS_StoryAction_descriptor =
-      getDescriptor().getMessageType(0);
-    internal_static_proto_msg_v1_CS_StoryAction_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_proto_msg_v1_CS_StoryAction_descriptor,
-        new java.lang.String[] { "Action", "Id", "ContextId", });
-    descriptor.resolveAllFeaturesImmutable();
-    icu.lyt0628.qs.proto.model.story.v1.StoryActionProto.getDescriptor();
-  }
+    static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+                com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+                /* major= */ 4,
+                /* minor= */ 34,
+                /* patch= */ 1,
+                /* suffix= */ "",
+                "CsStoryActionProto");
+    }
 
-  // @@protoc_insertion_point(outer_class_scope)
+    static {
+        java.lang.String[] descriptorData = {
+                "\n\034msg/v1/cs_story_action.proto\022\014proto.ms" +
+                        "g.v1\032!model/story/v1/story_action.proto\"" +
+                        "z\n\016CS_StoryAction\0229\n\006action\030\001 \001(\0162!.prot" +
+                        "o.model.story.v1.StoryActionR\006action\022\016\n\002" +
+                        "id\030\002 \001(\tR\002id\022\035\n\ncontext_id\030\003 \001(\tR\tcontex" +
+                        "tIdB\211\001\n\033icu.lyt0628.qs.proto.msg.v1B\022CsS" +
+                        "toryActionProtoP\001\242\002\003PMX\252\002\022QS.IO.Proto.Ms" +
+                        "g.V1\312\002\014Proto\\Msg\\V1\342\002\030Proto\\Msg\\V1\\GPBMe" +
+                        "tadata\352\002\016Proto::Msg::V1"
+        };
+        descriptor = com.google.protobuf.Descriptors.FileDescriptor
+                .internalBuildGeneratedFileFrom(descriptorData,
+                        new com.google.protobuf.Descriptors.FileDescriptor[]{
+                                icu.lyt0628.qs.proto.model.story.v1.StoryActionProto.getDescriptor(),
+                        });
+        internal_static_proto_msg_v1_CS_StoryAction_descriptor =
+                getDescriptor().getMessageType(0);
+        internal_static_proto_msg_v1_CS_StoryAction_fieldAccessorTable = new
+                com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+                internal_static_proto_msg_v1_CS_StoryAction_descriptor,
+                new java.lang.String[]{"Action", "Id", "ContextId",});
+        descriptor.resolveAllFeaturesImmutable();
+        icu.lyt0628.qs.proto.model.story.v1.StoryActionProto.getDescriptor();
+    }
+    private CsStoryActionProto() {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistryLite registry) {
+    }
+
+    public static void registerAllExtensions(
+            com.google.protobuf.ExtensionRegistry registry) {
+        registerAllExtensions(
+                (com.google.protobuf.ExtensionRegistryLite) registry);
+    }
+
+    public static com.google.protobuf.Descriptors.FileDescriptor
+    getDescriptor() {
+        return descriptor;
+    }
+
+    // @@protoc_insertion_point(outer_class_scope)
 }

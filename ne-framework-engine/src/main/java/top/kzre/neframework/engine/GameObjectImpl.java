@@ -22,13 +22,21 @@ import java.util.function.Supplier;
 public class GameObjectImpl implements GameObject {
 
     // ===================== 基础属性 =====================
-    /** 全局唯一标识 */
+    /**
+     * 全局唯一标识
+     */
     private final String id;
-    /** 显示名称（默认等同于 id） */
+    /**
+     * 显示名称（默认等同于 id）
+     */
     private final String name;
-    /** 空间变换组件（必含） */
+    /**
+     * 空间变换组件（必含）
+     */
     private final Transform transform;
-    /** 所属游戏世界 */
+    /**
+     * 所属游戏世界
+     */
     private final GameWorld world;
 
     // ===================== 组件管理 =====================
@@ -39,6 +47,7 @@ public class GameObjectImpl implements GameObject {
 
     /**
      * 构造一个游戏对象。
+     *
      * @param id        全局唯一ID
      * @param transform 空间变换组件
      * @param world     所属世界
@@ -248,7 +257,7 @@ public class GameObjectImpl implements GameObject {
         if (this.destroyed) {
             return obj == null;
         }
-        if(obj.getClass() != getClass()){
+        if (obj.getClass() != getClass()) {
             return false;
         }
         return this == obj;

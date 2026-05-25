@@ -9,18 +9,18 @@ import java.util.List;
 public class CompositeCollisionListener implements CollisionListener {
     private final List<CollisionListener> listeners;
 
-    public CompositeCollisionListener(){
+    public CompositeCollisionListener() {
         listeners = new LinkedList<>();
     }
 
-    public void register(CollisionListener listener){
-        if(listener != null){
+    public void register(CollisionListener listener) {
+        if (listener != null) {
             listeners.add(listener);
         }
     }
 
-    public void  unregister(CollisionListener listener){
-        if(listener != null){
+    public void unregister(CollisionListener listener) {
+        if (listener != null) {
             listeners.remove(listener);
         }
     }

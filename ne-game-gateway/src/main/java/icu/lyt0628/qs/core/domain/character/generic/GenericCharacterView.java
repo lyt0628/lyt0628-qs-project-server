@@ -26,16 +26,16 @@ public final class GenericCharacterView {
     }
 
     public GenericCharacterView(StateMachine<String, String> stateMachine, CharacterLocomotionView locomotionView, CharacterDodgeView dodgeView, CharacterHitView hitView) {
-        if(stateMachine == null){
+        if (stateMachine == null) {
             throw new IllegalArgumentException("Argument stateMachine cannot be null.");
         }
-        if(locomotionView == null){
+        if (locomotionView == null) {
             throw new IllegalArgumentException("Argument locomotionView cannot be null.");
         }
-        if(dodgeView == null){
+        if (dodgeView == null) {
             throw new IllegalArgumentException("Argument dodgeView cannot be null.");
         }
-        if(hitView == null){
+        if (hitView == null) {
             throw new IllegalArgumentException("Argument hitView cannot be null.");
         }
         this.stateMachine = stateMachine;
@@ -45,11 +45,11 @@ public final class GenericCharacterView {
     }
 
     public void setModel(GenericCharacterModel model) {
-        if(this.model != null){
+        if (this.model != null) {
             this.model.removeListener(modelListener);
         }
         this.model = model;
-        if(this.model != null){
+        if (this.model != null) {
             model.addListener(modelListener);
         }
         // 设置基础表现，武器的装配是复杂的，但是防具的装备是瞬时的，固定位置的，所以武器的装配使用mvc模式ok
@@ -57,27 +57,27 @@ public final class GenericCharacterView {
 
     }
 
-    
+
     public Vector2Interface getMoveDirection() {
         return locomotionView.getMoveVelocity();
     }
 
-    
+
     public void setMoveDirection(Vector2Interface moveDir) {
         locomotionView.setMoveVelocity(moveDir);
     }
 
     private void handleCharacterDie() {
-        if(locomotionView.isDead()){
+        if (locomotionView.isDead()) {
             return;
         }
         locomotionView.die();
     }
 
-    
+
     public boolean isDead() {
-        if(locomotionView != null){
-            return  locomotionView.isDead();
+        if (locomotionView != null) {
+            return locomotionView.isDead();
         }
 
         return false;
@@ -87,14 +87,14 @@ public final class GenericCharacterView {
         return dodgeView != null;
     }
 
-    
+
     public boolean isDodging() {
         // 没有组件自然不可能进行翻滚
-        if(dodgeView == null) return false;
+        if (dodgeView == null) return false;
         return dodgeView.isDodging();
     }
 
-    
+
     public float getDodgeTime() {
         // 状态 getter 可以用有意义的默认值
         if (dodgeView != null) {
@@ -103,89 +103,82 @@ public final class GenericCharacterView {
         return 0f;
     }
 
+    public void setDodgeTime(float dodgeTime) {
+        if (dodgeView != null) {
+            dodgeView.dodgeTime = dodgeTime;
+        }
+    }
 
-    
     public void dodge() {
-        if(dodgeView != null){
+        if (dodgeView != null) {
             // 对状态机发送信息的方法 放在 view 中.
             dodgeView.dodge();
         }
     }
 
-    
     public void setDodgeVelocity(Vector2Interface dodgeDirection) {
-        if(dodgeView != null){
+        if (dodgeView != null) {
             dodgeView.velocity = dodgeDirection;
         }
     }
 
-
-    
-    public void setDodgeTime(float dodgeTime) {
-        if (dodgeView != null){
-            dodgeView.dodgeTime = dodgeTime;
-        }
-    }
-
-    
     public void setDodgeStopTime(float stopTime) {
-        if(dodgeView != null){
+        if (dodgeView != null) {
             dodgeView.stopTime = stopTime;
         }
     }
 
-    
+
     public void setHitImpactTime(float impactTime) {
-        if(hitView != null){
+        if (hitView != null) {
             hitView.impactTime = impactTime;
         }
     }
 
 
-    
     public void setHitImpactDirection(Vector2Interface direction) {
-        if(hitView != null){
+        if (hitView != null) {
             hitView.impactDirection = direction;
         }
     }
 
-    
+
     public void setHitImpactSpeed(float speed) {
-        if(hitView != null){
+        if (hitView != null) {
             hitView.impactSpeed = speed;
         }
     }
 
-    
+
     public void setHitStopTime(float stopTime) {
-        if(hitView != null){
+        if (hitView != null) {
             hitView.stopTime = stopTime;
         }
     }
 
-    
+
     public void hit() {
-        if(hitView != null){
+        if (hitView != null) {
             hitView.hit();
         }
         // TODO 否则丢日志
     }
 
-    
+
     public void beginExternalControl() {
 
     }
 
-    
+
     public void endExternalControl() {
 
     }
 
     private class DefaultGenericCharacterModelListener implements GenericCharacterModelListener {
 
-        
+
         public void onEvent(GenericCharacterModelEvent e, GenericCharacterModel model) {
-            if(e == GenericCharacterModelEvent.CHARACTER_DIE){
+            if (e == GenericCharacterModelEvent.CHARACTER_DIE) {
                 GenericCharacterView.this.handleCharacterDie();
             }
         }

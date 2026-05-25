@@ -31,16 +31,14 @@ import java.nio.ByteOrder;
 import java.util.*;
 
 
-
 public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
 
     @Getter
     private final DiscreteDynamicsWorld world;
-    @Getter
-    CollisionDispatcher dispatcher;
-
     private final CompositeCollisionListener listener = new CompositeCollisionListener();
     private final Map<com.bulletphysics.dynamics.RigidBody, RigidBody> bodyWrapperCache = new HashMap<>();
+    @Getter
+    CollisionDispatcher dispatcher;
 
     public JBulletPhysicWorld() {
         BroadphaseInterface broadphase = new DbvtBroadphase();
@@ -51,78 +49,6 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
 
         InternalCollisionCallback collisionCallback = new InternalCollisionCallback();
         world.setInternalTickCallback(collisionCallback, null);
-    }
-
-
-    @Override
-    public SceneQuery getScene() {
-        return this;
-    }
-
-    @Override
-    public void update(float deltaTime) {
-        if(world != null){
-            world.stepSimulation(deltaTime, 5);
-        }
-    }
-
-    @Override
-    public RigidBody createRigidBody(RigidBodyDesc desc) {
-        return createRigidBody( desc, true) ;
-    }
-
-    @Override
-    public RigidBody createRigidBody(RigidBodyDesc desc, boolean autoAdd) {
-
-        CollisionShape shape = convertShape(desc.getShapeDesc());
-
-        DefaultMotionState motionState = new DefaultMotionState(JBulletUtils.convert(desc.getTransform()));
-
-        Vector3f localInertia = new Vector3f(0, 0, 0);
-        if (desc.getShapeDesc().getType() != ShapeType.MESH) {
-            shape.calculateLocalInertia(desc.getMass(), localInertia);
-        }
-
-
-        RigidBodyConstructionInfo rbInfo = new RigidBodyConstructionInfo(
-                desc.getMass(), motionState, shape, localInertia
-        );
-        com.bulletphysics.dynamics.RigidBody rigidBody = new com.bulletphysics.dynamics.RigidBody(rbInfo);
-        rigidBody.setUserPointer(desc.getUserData());
-
-        var wrapper = new JBulletRigidBody(rigidBody);
-        if(autoAdd){
-            addRigidBody(wrapper);
-        }
-
-        return wrapper;
-    }
-
-    private CollisionShape convertShape(CollisionShapeModel desc){
-        if(desc == null){
-            throw new IllegalArgumentException("Collision shape description cannot be null");
-        }
-        switch (desc.getType()){
-            case BOX -> {
-                BoxModel boxDesc = (BoxModel) desc;
-                return convertBox(boxDesc);
-            }
-            case SPHERE -> {
-                SphereModel sphereDesc = (SphereModel) desc;
-                return convertSphere(sphereDesc);
-            }
-            case CAPSULE -> {
-                CapsuleModel capsuleDesc = (CapsuleModel) desc;
-                return convertCapsule(capsuleDesc);
-            }
-            case MESH -> {
-                MeshModel meshDesc = (MeshModel) desc;
-                Vector3[] vertices = meshDesc.getVertices();
-                int[] indices = meshDesc.getIndices();
-                return createMesh(vertices,indices);
-            }
-            default -> throw new IllegalArgumentException("Unsupported collision shape type: " + desc.getType());
-        }
     }
 
     private static CapsuleShape convertCapsule(CapsuleModel capsuleDesc) {
@@ -144,7 +70,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
     public static BvhTriangleMeshShape createMesh(Vector3[] vertices, int[] indices) {
 
         // 创建顶点缓冲区
-        ByteBuffer vertexBuffer = ByteBuffer.allocate(vertices.length * 3 *  Float.BYTES)
+        ByteBuffer vertexBuffer = ByteBuffer.allocate(vertices.length * 3 * Float.BYTES)
                 .order(ByteOrder.nativeOrder());
         for (var v : vertices) {
             vertexBuffer.putFloat(v.getX()).putFloat(v.getY()).putFloat(v.getZ());
@@ -173,12 +99,111 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
         return new BvhTriangleMeshShape(tiva, true);
     }
 
+    /**
+     * 获取两个 物体间的接触流形
+     */
+    private static List<PersistentManifold> getContactManifolds(
+            CollisionWorld world,
+            CollisionObject objA,
+            CollisionObject objB) {
+
+        List<PersistentManifold> result = new ArrayList<>();
+
+        // 从碰撞世界获取所有持久流形
+        int numManifolds = world.getDispatcher().getNumManifolds();
+
+        for (int i = 0; i < numManifolds; i++) {
+            PersistentManifold manifold = world.getDispatcher().getManifoldByIndexInternal(i);
+
+            // 检查是否与目标物体相关
+            CollisionObject body0 = (CollisionObject) manifold.getBody0();
+            CollisionObject body1 = (CollisionObject) manifold.getBody1();
+
+            if ((body0 == objA && body1 == objB) ||
+                    (body0 == objB && body1 == objA)) {
+                result.add(manifold);
+            }
+        }
+        return result;
+    }
+
     @Override
-    public void  addRigidBody(RigidBody body){
-        if(body == null){
+    public SceneQuery getScene() {
+        return this;
+    }
+
+    @Override
+    public void update(float deltaTime) {
+        if (world != null) {
+            world.stepSimulation(deltaTime, 5);
+        }
+    }
+
+    @Override
+    public RigidBody createRigidBody(RigidBodyDesc desc) {
+        return createRigidBody(desc, true);
+    }
+
+    @Override
+    public RigidBody createRigidBody(RigidBodyDesc desc, boolean autoAdd) {
+
+        CollisionShape shape = convertShape(desc.getShapeDesc());
+
+        DefaultMotionState motionState = new DefaultMotionState(JBulletUtils.convert(desc.getTransform()));
+
+        Vector3f localInertia = new Vector3f(0, 0, 0);
+        if (desc.getShapeDesc().getType() != ShapeType.MESH) {
+            shape.calculateLocalInertia(desc.getMass(), localInertia);
+        }
+
+
+        RigidBodyConstructionInfo rbInfo = new RigidBodyConstructionInfo(
+                desc.getMass(), motionState, shape, localInertia
+        );
+        com.bulletphysics.dynamics.RigidBody rigidBody = new com.bulletphysics.dynamics.RigidBody(rbInfo);
+        rigidBody.setUserPointer(desc.getUserData());
+
+        var wrapper = new JBulletRigidBody(rigidBody);
+        if (autoAdd) {
+            addRigidBody(wrapper);
+        }
+
+        return wrapper;
+    }
+
+    private CollisionShape convertShape(CollisionShapeModel desc) {
+        if (desc == null) {
+            throw new IllegalArgumentException("Collision shape description cannot be null");
+        }
+        switch (desc.getType()) {
+            case BOX -> {
+                BoxModel boxDesc = (BoxModel) desc;
+                return convertBox(boxDesc);
+            }
+            case SPHERE -> {
+                SphereModel sphereDesc = (SphereModel) desc;
+                return convertSphere(sphereDesc);
+            }
+            case CAPSULE -> {
+                CapsuleModel capsuleDesc = (CapsuleModel) desc;
+                return convertCapsule(capsuleDesc);
+            }
+            case MESH -> {
+                MeshModel meshDesc = (MeshModel) desc;
+                Vector3[] vertices = meshDesc.getVertices();
+                int[] indices = meshDesc.getIndices();
+                return createMesh(vertices, indices);
+            }
+            default -> throw new IllegalArgumentException("Unsupported collision shape type: " + desc.getType());
+        }
+    }
+
+    @Override
+    public void addRigidBody(RigidBody body) {
+        if (body == null) {
             return;
         }
-        if(bodyWrapperCache.containsValue(body)){
+        if (bodyWrapperCache.containsValue(body)) {
             return;
         }
         if (body instanceof JBulletRigidBody) {
@@ -190,10 +215,10 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
 
     @Override
     public void removeRigidBody(RigidBody body) {
-        if(body == null){
+        if (body == null) {
             return;
         }
-        if(!bodyWrapperCache.containsValue(body)){
+        if (!bodyWrapperCache.containsValue(body)) {
             return;
         }
         if (body instanceof JBulletRigidBody) {
@@ -219,15 +244,12 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
         this.listener.unregister(listener);
     }
 
-
     @Override
     public ComputePenetrationResult computePenetration(RigidBody self, RigidBody other) {
         JBulletRigidBody jbody1 = (JBulletRigidBody) self;
         JBulletRigidBody jbody2 = (JBulletRigidBody) other;
         com.bulletphysics.dynamics.RigidBody rb1 = jbody1.getInternal();
         com.bulletphysics.dynamics.RigidBody rb2 = jbody2.getInternal();
-
-
 
 
         List<PersistentManifold> manifolds = getContactManifolds(
@@ -275,40 +297,10 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
         var direction = JBulletUtils.convert(totalNormal);
 //        JBulletVector3 direction = new JBulletVector3(totalNormal);
         // 输出结果（注意：JBullet中穿透深度为负值）
-       var distance = -totalDepth; // 转换为正数表示穿透深度
+        var distance = -totalDepth; // 转换为正数表示穿透深度
 
         return new ComputePenetrationResultImpl(true, direction, distance);
     }
-
-    /**
-     * 获取两个 物体间的接触流形
-     */
-    private static List<PersistentManifold> getContactManifolds(
-            CollisionWorld world,
-            CollisionObject objA,
-            CollisionObject objB) {
-
-        List<PersistentManifold> result = new ArrayList<>();
-
-        // 从碰撞世界获取所有持久流形
-        int numManifolds = world.getDispatcher().getNumManifolds();
-
-        for (int i = 0; i < numManifolds; i++) {
-            PersistentManifold manifold = world.getDispatcher().getManifoldByIndexInternal(i);
-
-            // 检查是否与目标物体相关
-            CollisionObject body0 = (CollisionObject) manifold.getBody0();
-            CollisionObject body1 = (CollisionObject) manifold.getBody1();
-
-            if ((body0 == objA && body1 == objB) ||
-                    (body0 == objB && body1 == objA)) {
-                result.add(manifold);
-            }
-        }
-        return result;
-    }
-
-
 
     @Override
     public RaycastResult rayTest(Vector3 from, Vector3 to) {
@@ -316,7 +308,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
         var jto = Converter.convert(to);
         var cb = new CollisionWorld.ClosestRayResultCallback(jfrom, jto);
         world.rayTest(jfrom, jto, cb);
-        if(cb.hasHit()){
+        if (cb.hasHit()) {
 
             var hitPoint = new Vector3(
                     cb.hitPointWorld.x,
@@ -330,7 +322,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
 
             float hitFraction = cb.closestHitFraction; // 不知道有什么用
             RigidBody body = null;
-            if(cb.collisionObject != null){
+            if (cb.collisionObject != null) {
                 body = new JBulletRigidBody((com.bulletphysics.dynamics.RigidBody) cb.collisionObject);
             }
             return new RaycastResultImpl(body, hitPoint, hitNormal);
@@ -401,7 +393,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
         var jto = Converter.convert(to);
         var cb = new CollisionWorld.ClosestConvexResultCallback(jfrom.origin, jto.origin);
         world.convexSweepTest(convexShape, jfrom, jto, cb);
-        if(cb.hasHit()){
+        if (cb.hasHit()) {
             var hitPoint = new Vector3(
                     cb.hitPointWorld.x,
                     cb.hitPointWorld.y,
@@ -414,10 +406,10 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
             );
             float hitFraction = cb.closestHitFraction;
             RigidBody body = null;
-            if(cb.hitCollisionObject != null){
+            if (cb.hitCollisionObject != null) {
                 body = new JBulletRigidBody((com.bulletphysics.dynamics.RigidBody) cb.hitCollisionObject);
             }
-            return new RaycastResultImpl( body, hitPoint, hitNormal);
+            return new RaycastResultImpl(body, hitPoint, hitNormal);
         }
         return new RaycastResultImpl();
     }
@@ -478,7 +470,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
                 PersistentManifold manifold = dispatcher.getManifoldByIndexInternal(m);
                 // manifold.getBody0()和getBody1()返回的就是CollisionObject
                 if ((manifold.getBody0() == sphereObj && manifold.getBody1() == obj) ||
-                    (manifold.getBody1() == sphereObj && manifold.getBody0() == obj)) {
+                        (manifold.getBody1() == sphereObj && manifold.getBody0() == obj)) {
                     if (manifold.getNumContacts() > 0) {
                         hasContact = true;
                         break;
@@ -528,10 +520,6 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
                 }
             }
 
-        }
-
-        private enum CollisionType {
-            Enter, Stay, Exit
         }
 
         private void triggerCollisionEvent(CollisionPair pair, Collision collision, CollisionType type) {
@@ -585,16 +573,20 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
             process(collisionInfos);
         }
 
+        private enum CollisionType {
+            Enter, Stay, Exit
+        }
+
 
     }
 
-    private class AllRayResultCallback extends CollisionWorld.RayResultCallback
-    {
+    private class AllRayResultCallback extends CollisionWorld.RayResultCallback {
         public final Vector3f rayFromWorld = new Vector3f();
         public final Vector3f rayToWorld = new Vector3f();
 
         List<RaycastResult> results = new ArrayList<>();
-        public AllRayResultCallback(Vector3f rayFromWorld, Vector3f rayToWorld){
+
+        public AllRayResultCallback(Vector3f rayFromWorld, Vector3f rayToWorld) {
             this.rayFromWorld.set(rayFromWorld);
             this.rayToWorld.set(rayToWorld);
         }
@@ -627,7 +619,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
             }
             var hitNormal = JBulletUtils.convert(hitNormalWorld);
 
-            results.add(new RaycastResultImpl( body, hitPoint, hitNormal));
+            results.add(new RaycastResultImpl(body, hitPoint, hitNormal));
             // 返回convexResult.hitFraction以继续收集所有结果
             return rayResult.hitFraction;
         }
@@ -646,7 +638,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
             }
 
             /// convexResult.hitPointLocal 就是 hitPointWorld
-            var hitPoint =new Vector3(
+            var hitPoint = new Vector3(
                     convexResult.hitPointLocal.x,
                     convexResult.hitPointLocal.y,
                     convexResult.hitPointLocal.z
@@ -667,7 +659,7 @@ public class JBulletPhysicWorld implements PhysicWorld, SceneQuery {
             }
             var hitNormal = JBulletUtils.convert(hitNormalWorld);
 
-            results.add(new RaycastResultImpl( body, hitPoint, hitNormal));
+            results.add(new RaycastResultImpl(body, hitPoint, hitNormal));
             // 返回convexResult.hitFraction以继续收集所有结果
             return convexResult.hitFraction;
         }

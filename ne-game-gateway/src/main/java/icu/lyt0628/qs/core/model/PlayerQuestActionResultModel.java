@@ -1,3 +1,4 @@
 package icu.lyt0628.qs.core.model;
 
-public record PlayerQuestActionResultModel() {}
+public record PlayerQuestActionResultModel() {
+}
