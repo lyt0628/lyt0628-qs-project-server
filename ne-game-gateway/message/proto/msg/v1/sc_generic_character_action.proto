@@ -1,8 +1,0 @@
-package proto.msg.v1;
-
-import "model/character/v1/generic_character_action.proto";
-
-message SC_GenericCharacterAction {
-    optional string entity_id = 1;
-    optional proto.model.character.v1.GenericCharacterAction action = 2;
-}

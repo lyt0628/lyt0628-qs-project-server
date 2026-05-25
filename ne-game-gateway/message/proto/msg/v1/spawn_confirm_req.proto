@@ -1,7 +1,0 @@
-package proto.msg.v1;
-
-/// 客户端Spawn成功
-// TODO 改名叫ACK
-message SpawnConfirmReq {
-    optional string entry_id = 1;
-}

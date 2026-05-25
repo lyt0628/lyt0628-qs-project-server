@@ -1,9 +1,0 @@
-package proto.model.item.v1;
-
-enum ArmorSlot {
-    ARMOR_SLOT_UNSPECIFIED = 0;
-    ARMOR_SLOT_HEAD = 1;
-    ARMOR_SLOT_BODY = 2;
-    ARMOR_SLOT_LEG = 3;
-    ARMOR_SLOT_FOOT = 4;
-}

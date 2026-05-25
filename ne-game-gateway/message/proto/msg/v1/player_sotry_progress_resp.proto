@@ -1,6 +1,0 @@
-package proto.msg.v1;
-
-// 玩家故事进度
-message PlayerStoryProgress {
-
-}

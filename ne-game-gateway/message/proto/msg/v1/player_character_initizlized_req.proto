@@ -1,8 +1,0 @@
-// 玩家角色完成初始化之后，向父物体同构发送ACK，告知可以开始服务器控制了
-// 大部分实体都需要向服务器发送客户端初始化成功的ACK
-
-package proto.msg.v1;
-
-message PlayerCharacterInitializedReq {
-
-}

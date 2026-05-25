@@ -1,7 +1,0 @@
-package proto.model.quest.v1;
-
-
-enum AcceptableQuestImplementType {
-    CHAPTER = 0;
-    EVENT = 1;
-}

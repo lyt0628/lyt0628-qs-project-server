@@ -1,4 +1,0 @@
-package proto.msg.v1;
-
-message LoginResp {
-}

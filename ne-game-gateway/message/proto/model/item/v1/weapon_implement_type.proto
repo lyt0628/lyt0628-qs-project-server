@@ -1,5 +1,0 @@
-package proto.model.item.v1;
-
-enum WeaponImplementType {
-    WEAPON_IMPLEMENT_TYPE_SIMPLE_MODULE_WEAPON = 0; // 无武器实现类型
-}

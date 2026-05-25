@@ -1,9 +1,0 @@
-// 对话数据的返回
-
-package proto.msg.v1;
-
-import "model/dialog/v1/dialog.proto";
-
-message DialogResp {
-    optional proto.model.dialog.v1.Dialog dialog = 1;
-}

@@ -1,9 +1,0 @@
-package proto.model.v1;
-
-import "model/physics/v1/quaternion.proto";
-import "model/physics/v1/vector3.proto";
-
-message Transform {
-    optional proto.model.physics.v1.Vector3 position = 1;
-    optional proto.model.physics.v1.Quaternion rotation = 2;
-}

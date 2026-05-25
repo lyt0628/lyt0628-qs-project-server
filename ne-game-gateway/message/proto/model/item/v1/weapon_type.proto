@@ -1,6 +1,0 @@
-package proto.model.item.v1;
-
-enum WeaponType {
-    WEAPON_TYPE_UNSPECIFIED = 0; // 未指定武器类型
-    WEAPON_TYPE_SWORD = 1; // 刀剑类型武器
-}

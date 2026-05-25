@@ -1,9 +1,0 @@
-package proto.model.quest.v1;
-
-import "model/quest/v1/quest_base.proto";
-
-message EventWatchQuest {
-    optional QuestBase base = 1;
-    optional string start_event_id = 2;
-    optional string end_event_id = 3;
-}

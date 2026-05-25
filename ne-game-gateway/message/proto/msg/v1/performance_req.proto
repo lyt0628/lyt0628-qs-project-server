@@ -1,5 +1,0 @@
-package proto.msg.v1;
-
-message PerformanceReq {
-    required string perf_id = 1;
-}

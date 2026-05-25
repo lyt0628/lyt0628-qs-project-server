@@ -1,9 +1,0 @@
-// 剧情事件
-
-package proto.model.story.v1;
-
-message Event {
-    required string id = 1; // 事件id
-}
-
-// 对于简单且不会复用的实体，直接使用消息表示
