@@ -4,6 +4,7 @@ import icu.lyt0628.physics.api.math.Vector3;
 import io.grpc.stub.StreamObserver;
 import lombok.extern.slf4j.Slf4j;
 import org.luaj.vm2.lib.jse.JsePlatform;
+import reactor.core.scheduler.Scheduler;
 import top.kzre.neframework.engine.GameObject;
 import top.kzre.neframework.engine.GameWorld;
 import top.kzre.neframework.simplemessager.DefaultMessager;
@@ -21,6 +22,8 @@ import top.kzre.negame.world.spawn.SpawnSource;
 import top.kzre.negame.world.world.aoi.AoiStrategy;
 import top.kzre.negame.world.world.aoi.DebugFullAoi;
 import top.kzre.negame.world.world.aoi.SimpleRadiusAoi;
+import top.kzre.negame.world.world.player.PlayerManager;
+import top.kzre.negame.world.world.player.PlayerManagerImpl;
 import top.kzre.negame.worldgrpc.proto.WorldEvent;
 import top.kzre.negame.worldgrpc.proto.WorldInitialSpawnComplete;
 
@@ -78,7 +81,7 @@ public class WorldInstanceImpl implements WorldInstance {
         // 挂载消息总线
         gameWorld.attr(WorldAttributes.MESSAGER).set(new DefaultMessager());
         gameWorld.attr(WorldAttributes.LUA_GLOBAL).set(JsePlatform.standardGlobals());
-
+        gameWorld.attr(WorldAttributes.WORLD_INSTANCE).set(this);
         // 创建生成管道（统一管理所有生成源）
         this.spawnPipeline = new SpawnPipeline(playerSpawnSource, baseSpawnSources);
         // 用管道的顶层源创建生成管理器
@@ -182,20 +185,23 @@ public class WorldInstanceImpl implements WorldInstance {
                         v -> {}, // Mono<Void> 不会触发 onNext，这里留空
                         error -> log.error("Initial spawn failed for player {}", playerId, error),
                         () -> {
-                            log.error("!!! performInitialSpawn onComplete START for playerId={}", playerId);
+                            log.info("!!! performInitialSpawn onComplete START for playerId={}", playerId);
                             // 立即打印当前实体数量
                             List<GameObject> all = em.getAllGameObjects();
-                            log.error("!!! Before pushWorldEvents - entity count: {}", all.size());
+                            log.info("!!! Before pushWorldEvents - entity count: {}", all.size());
                             // 手动广播一次
                             pushWorldEvents(true);
-                            log.error("!!! After pushWorldEvents");
+                            log.info("!!! After pushWorldEvents");
 
+                            // 更新玩家当前操作实体
                             playerManager.updateEntityId(playerId, playerId);
+
+
                             playerManager.getObserver(playerId).ifPresent(obs -> {
                                 obs.onNext(WorldEvent.newBuilder()
                                         .setInitialSpawnComplete(WorldInitialSpawnComplete.getDefaultInstance())
                                         .build());
-                                log.error("!!! Sent WorldInitialSpawnComplete to playerId={}", playerId);
+                                log.info("!!! Sent WorldInitialSpawnComplete to playerId={}", playerId);
                             });
                         }
                 );
@@ -217,6 +223,11 @@ public class WorldInstanceImpl implements WorldInstance {
     @Override
     public WorldSystemManager getSystemManager() {
         return systemManager;
+    }
+
+    @Override
+    public Scheduler getScheduler() {
+        return worldScheduler;
     }
 
     // ==================== 内部辅助 ====================

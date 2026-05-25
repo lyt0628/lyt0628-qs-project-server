@@ -13,6 +13,7 @@ public class TerrainDataImpl implements TerrainData{
      * 高度图数据
      */
     private HeightMap heightMap;
+    private HolesMap holesMap;
     private float terrainWidth;
     private float terrainLength;
     private float terrainHeight;
@@ -20,4 +21,5 @@ public class TerrainDataImpl implements TerrainData{
      * 地形网格的分辨率，决定了生成网格的精细程度
      */
     private int meshResolution;
+
 }

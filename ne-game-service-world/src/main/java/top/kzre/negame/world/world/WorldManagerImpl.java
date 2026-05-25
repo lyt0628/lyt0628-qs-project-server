@@ -83,30 +83,24 @@ public class WorldManagerImpl implements WorldManager {
         final float terrainHeight = 600f;
         final int meshResolution = 1024;
 
-        Image image = ResourceManager.load("terrain.raw", Image.class).block();
-        if (image == null) {
-            log.error("Failed to load terrain heightmap via ResourceManager");
-            return;
-        }
 
-        float[] mapData = new float[image.pixels().length];
-        for (int i = 0; i < mapData.length; i++) {
-            mapData[i] = image.pixels()[i].r();
-        }
+        HeightMap heightMap = ResourceManager.load("terrain.raw", HeightMap.class).block();
+        HolesMap holesMap = ResourceManager.load("holes.raw", HolesMap.class).block();
 
-        HeightMapImpl heightMap = new HeightMapImpl(image.width(), mapData);
         TerrainDataImpl terrainData = new TerrainDataImpl(heightMap,
+                holesMap,
                 terrainWidth, terrainLength, terrainHeight, meshResolution);
 
         GameObject terrain = gameWorld.createGameObject();
         Terrain terrainComp = new Terrain();
         terrainComp.setTerrainData(terrainData);
         terrain.addComponent(terrainComp);
+
         terrain.start();
     }
 
     @Override
-    public WorldInstanceImpl getWorld(String worldId) {
+    public WorldInstance getWorld(String worldId) {
         return worlds.get(worldId);
     }
 

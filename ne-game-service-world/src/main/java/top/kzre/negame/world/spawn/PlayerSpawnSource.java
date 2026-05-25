@@ -19,7 +19,7 @@ public class PlayerSpawnSource implements SpawnSource {
     private volatile boolean dirty;
 
     // 硬编码默认出生点
-    private static final Vector3 DEFAULT_SPAWN_POS = new Vector3(0, 10, 0);
+    private static final Vector3 DEFAULT_SPAWN_POS = new Vector3(5, 10, 5);
     private static final Quaternion DEFAULT_SPAWN_ROT = new Quaternion(0, 0, 0, 1);
     private static final String DEFAULT_PREFAB = "player_default";
 

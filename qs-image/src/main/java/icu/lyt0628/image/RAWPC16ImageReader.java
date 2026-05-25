@@ -22,10 +22,26 @@ public class RAWPC16ImageReader implements ImageReader {
 
     //----------- 核心接口实现 -----------//
 
+    /**
+     * 自动识别正方形图像分辨率（从文件大小推算）。
+     * 适用于 heightmap、holes 等标准正方形 RAW 文件。
+     */
     @Override
     public Image read(String path) {
-        throw new UnsupportedOperationException("必须指定图像宽高");
+        File file = new File(path);
+        long fileSize = file.length();
+        if (fileSize % BYTES_PER_PIXEL != 0) {
+            throw new ImageReadException("文件大小不是每像素" + BYTES_PER_PIXEL + "字节的整数倍");
+        }
+        long pixelCount = fileSize / BYTES_PER_PIXEL;
+        int side = (int) Math.round(Math.sqrt(pixelCount));
+        if ((long) side * side != pixelCount) {
+            throw new ImageReadException(
+                    String.format("无法自动识别方形分辨率：像素总数 %d 不是完全平方数", pixelCount));
+        }
+        return read(path, side, side);
     }
+
     @Override
     public Image read(InputStream is, int width, int height) {
         validateDimensions(width, height);
@@ -37,6 +53,7 @@ public class RAWPC16ImageReader implements ImageReader {
             throw new ImageReadException("读取输入流失败", e);
         }
     }
+
     @Override
     public Image read(String path, int width, int height) {
         validateDimensions(width, height);
@@ -74,16 +91,12 @@ public class RAWPC16ImageReader implements ImageReader {
 
     private Image processBytes(byte[] bytes, int width, int height) {
         ByteBuffer buffer = ByteBuffer.wrap(bytes)
-                            .order(byteOrder);
+                .order(byteOrder);
 
         Color[] pixels = new Color[width * height];
         for (int i = 0; i < pixels.length; i++) {
             // 读取16位无符号整数
             int rawValue = buffer.getShort() & 0xFFFF;
-
-            // 转换为8位灰度 (可选线性映射模式)
-//            int gray8 = convert16to8(rawValue);
-
             pixels[i] = ColorRGB16Bit.fromRGB(rawValue, rawValue, rawValue);
         }
         return new DefaultImage(width, height, pixels);
@@ -105,14 +118,6 @@ public class RAWPC16ImageReader implements ImageReader {
                     expected, bytes.length
             ));
         }
-    }
-
-    /**
-     * 16位转8位策略 (默认取高8位)
-     * 可重写此方法实现线性映射: return (int)(rawValue / 65535.0 * 255 + 0.5);
-     */
-    protected int convert16to8(int raw16bitValue) {
-        return (raw16bitValue >> 8) & 0xFF;
     }
 
     //----------- 自定义异常 -----------//

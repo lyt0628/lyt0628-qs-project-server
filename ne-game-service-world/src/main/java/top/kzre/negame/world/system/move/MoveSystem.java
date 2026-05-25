@@ -27,11 +27,11 @@ public class MoveSystem implements GameSystem {
 
     @Override
     public void update(float deltaTime) {
-        List<String> playerIds = manager.queryEcsEntities(EcsComponentKeys.PLAYER_INPUT);
+        List<String> playerIds = manager.queryEcsEntities(EcsComponentKeys.PLAYER_MOVE_INTENT);
         if (playerIds.isEmpty()) return;
 
         for (String playerId : playerIds) {
-            manager.getEcsComponent(playerId, EcsComponentKeys.PLAYER_INPUT).ifPresent(input -> {
+            manager.getEcsComponent(playerId, EcsComponentKeys.PLAYER_MOVE_INTENT).ifPresent(input -> {
                 GameObject go = entityManager.findByEntityId(playerId).orElse(null);
                 if (go == null) return;
 
@@ -41,11 +41,16 @@ public class MoveSystem implements GameSystem {
                                 KinematicCharacterController::new);
                 if (controller != null) {
                     // 设置移动方向（输入已归一化）
-                    controller.setMoveDirection(new Vector3(
-                            input.getDirectionX(),
-                            input.getDirectionY(),
-                            input.getDirectionZ()
-                    ));
+                    if(input.getDirection() != null){
+                        if(input.isRun()){
+                            controller.setMoveDirection(input.getDirection()
+                                    .scale(deltaTime * 5.7f));
+                        }else {
+                            controller.setMoveDirection(input.getDirection()
+                                    .scale(deltaTime * 2.7f));
+                        }
+
+                    }
 
                     // 处理跳跃（仅当按下跳跃键且当前已在地面）
                     if (input.isJump() && controller.isGrounded()) {

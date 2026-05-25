@@ -130,7 +130,6 @@
         <dependency>
             <groupId>org.springframework.statemachine</groupId>
             <artifactId>spring-statemachine-starter</artifactId>
-
         </dependency>
 
         <dependency>

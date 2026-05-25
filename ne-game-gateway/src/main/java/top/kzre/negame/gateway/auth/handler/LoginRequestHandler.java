@@ -45,6 +45,7 @@ public class LoginRequestHandler implements IServerRequestHandler<LoginRequest, 
 
     @Override
     public Mono<LoginResponse> handle(LoginRequest request, RequestContext context) {
+
         Session session = context.getSession();
         Attribute<Entity> attr = session.attr(SessionAttrKeys.CLIENT);
 

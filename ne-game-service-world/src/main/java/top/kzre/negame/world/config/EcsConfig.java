@@ -17,6 +17,6 @@ public class EcsConfig {
     public void  init(){
         registry.register(EcsComponentKeys.DEBUG_TAG);
         registry.register(EcsComponentKeys.DEBUG_MESSAGE);
-        registry.register(EcsComponentKeys.PLAYER_INPUT);
+        registry.register(EcsComponentKeys.PLAYER_MOVE_INTENT);
     }
 }

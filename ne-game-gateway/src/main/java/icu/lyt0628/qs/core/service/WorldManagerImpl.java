@@ -37,28 +37,28 @@ public class WorldManagerImpl implements WorldManager {
     }
 
     private void initTerrain(GameWorld world) {
-        // 初始化地形
-        ImageReaderFactory imageReaderFactory = context.getBean(ImageReaderFactory.class);
-        ImageReader rawReader = imageReaderFactory.create(ImageFormat.RAW_PC_16);
-        Image image = rawReader.read("D:\\qs-server\\qs-project\\qs-netty\\src\\main\\resources\\terrain.raw", 513, 513);
-        float[] mapData = new float[image.pixels().length];
-        for (int i = 0; i < image.pixels().length; i++) {
-            mapData[i] = image.pixels()[i].r(); // 每个通道都一样，蜕变取一个就好
-        }
-
-        // 完全的单例基础设施，使用单例或是静态类就好，而不是DI
-//        resourceManagerImpl.load("terrain-texture", TerrainDataImpl.class).subscribe();
-
-
-        HeightMapImpl heightMap = new HeightMapImpl(image.width(), mapData);
-        TerrainDataImpl terrainData = new TerrainDataImpl(heightMap, 1000f, 1000f, 600f, 1024);
-
-
-        GameObject terrain = world.createGameObject();
-        Terrain terrainComp = context.getBean(Terrain.class);
-        terrainComp.setTerrainData(terrainData);
-        terrain.addComponent(terrainComp);
-        terrain.start();
+//        // 初始化地形
+//        ImageReaderFactory imageReaderFactory = context.getBean(ImageReaderFactory.class);
+//        ImageReader rawReader = imageReaderFactory.create(ImageFormat.RAW_PC_16);
+//        Image image = rawReader.read("D:\\qs-server\\qs-project\\qs-netty\\src\\main\\resources\\terrain.raw", 513, 513);
+//        float[] mapData = new float[image.pixels().length];
+//        for (int i = 0; i < image.pixels().length; i++) {
+//            mapData[i] = image.pixels()[i].r(); // 每个通道都一样，蜕变取一个就好
+//        }
+//
+//        // 完全的单例基础设施，使用单例或是静态类就好，而不是DI
+////        resourceManagerImpl.load("terrain-texture", TerrainDataImpl.class).subscribe();
+//
+//
+//        HeightMapImpl heightMap = new HeightMapImpl(image.width(), mapData);
+//        TerrainDataImpl terrainData = new TerrainDataImpl(heightMap, 1000f, 1000f, 600f, 1024);
+//
+//
+//        GameObject terrain = world.createGameObject();
+//        Terrain terrainComp = context.getBean(Terrain.class);
+//        terrainComp.setTerrainData(terrainData);
+//        terrain.addComponent(terrainComp);
+//        terrain.start();
 
     }
 

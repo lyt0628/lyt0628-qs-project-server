@@ -13,11 +13,12 @@ public class WeaponInstance implements Weapon {
 
     @Override
     public void lightAttack() {
-        WeaponClassModule strategy = weaponClass.getModule();
+        WeaponStrategy strategy = weaponClass.getStrategy();
         if(strategy == null){
             log.error("weapon strategy is null.");
             return;
         }
+
         strategy.lightAttack();
     }
 }

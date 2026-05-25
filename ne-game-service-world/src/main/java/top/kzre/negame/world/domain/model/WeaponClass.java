@@ -7,7 +7,6 @@ import lombok.Data;
  */
 @Data
 public class WeaponClass {
-
     private String moduleId;
-    private transient WeaponClassModule module;
+    private transient WeaponStrategy strategy;
 }

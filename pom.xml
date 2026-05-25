@@ -39,11 +39,11 @@
         <module>ne-game-service-auth-grpc</module>
         <module>ne-game-service-world-grpc</module>
         <module>ne-game-service-world</module>
-        <module>ne-game-service-inventory</module>
         <module>ne-game-service-inventory-grpc</module>
         <module>ne-game-service-player-grpc</module>
         <module>ne-game-service-player</module>
         <module>ne-framework-simplemessager</module>
+        <module>ne-game-service-world-player-snapshot-persistence</module>
     </modules>
 
     <properties>
@@ -67,6 +67,8 @@
         <r2dbc-postgresql.version>0.8.13.RELEASE</r2dbc-postgresql.version>
         <grpc-spring-starter.version>3.1.0.RELEASE</grpc-spring-starter.version>
         <luaj.vesion>3.0.1</luaj.vesion>
+        <clojure.version>1.11.1</clojure.version>
+        <clojure-maven-plugin.version>1.8.1</clojure-maven-plugin.version>
     </properties>
 
 

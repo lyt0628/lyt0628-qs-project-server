@@ -5,23 +5,14 @@ package top.kzre.neframework.engine;
  * 必须使用自己的地形实现
  */
 public interface TerrainData {
-    /**
-     * 高度图数据
-     */
     HeightMap getHeightMap();
-
-    /**
-     * 地形的高度上限，下限固定为 0
-     */
     float getTerrainHeight();
-
-    /**
-     * 整个地图块的宽度(x轴方向)
-     */
     float getTerrainWidth();
-    /**
-     * 整个地图块的长度(z轴方向，左手坐标系的正方向，指向窗口内部)
-     */
     float getTerrainLength();
     int getMeshResolution();
+
+    /**
+     * 新增：孔洞数据，可为 null，表示无孔洞（全地面）。
+     */
+    HolesMap getHolesMap();
 }

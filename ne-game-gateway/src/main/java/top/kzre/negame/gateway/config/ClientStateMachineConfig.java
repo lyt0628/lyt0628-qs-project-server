@@ -11,6 +11,7 @@ import org.springframework.statemachine.config.builders.StateMachineTransitionCo
 import reactor.core.publisher.Mono;
 import top.kzre.negame.gateway.constant.StateMachineActionQualifiers;
 import top.kzre.negame.gateway.util.ClientStateMachineLogListener;
+import top.kzre.negame.gateway.util.ContinuousActionUtils;
 
 import java.util.EnumSet;
 import java.util.function.Function;
@@ -46,6 +47,8 @@ public class ClientStateMachineConfig
     @Override
     public void configure(StateMachineStateConfigurer<ClientState, ClientEvent> states)
             throws Exception {
+
+
         states
                 .withStates()
                 .initial(ClientState.DISCONNECTED)

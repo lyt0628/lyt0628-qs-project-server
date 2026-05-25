@@ -81,8 +81,30 @@ public class WorldSystemManagerImpl implements WorldSystemManager {
         return ecsManager.getEcsComponent(entityId, key);
     }
 
+
     @Override
     public List<String> queryEcsEntities(ComponentKey<?>... keys) {
         return ecsManager.queryEntities(keys);
+    }
+
+    @Override
+    public void removeEcsComponent(String entityId, Class<? extends EcsComponent> componentClass) {
+        ecsManager.removeEcsComponent(entityId, componentClass);
+    }
+
+    @Override
+    public boolean hasEcsComponent(String entityId, Class<? extends EcsComponent> componentClass) {
+        return ecsManager.hasEcsComponent(entityId, componentClass);
+    }
+
+    @Override
+    public <T extends EcsComponent> Optional<T> getEcsComponent(String entityId, Class<T> componentClass) {
+        return ecsManager.getEcsComponent(entityId, componentClass);
+    }
+
+    @SafeVarargs
+    @Override
+    public final List<String> queryEcsEntities(Class<? extends EcsComponent>... componentClasses) {
+        return ecsManager.queryEntities(componentClasses);
     }
 }

@@ -1,10 +1,13 @@
 package top.kzre.negame.gateway.rpc;
 
-import io.grpc.stub.StreamObserver;
+import com.google.protobuf.Empty;
+import icu.lyt0628.physics.api.math.Vector3;
 import net.devh.boot.grpc.client.inject.GrpcClient;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
+import top.kzre.negame.gateway.util.GrpcReactorUtils;
+import top.kzre.negame.gateway.util.ProtoUtils;
 import top.kzre.negame.worldgrpc.proto.*;
 
 @Component
@@ -13,76 +16,38 @@ public class WorldGrpcClient {
     @GrpcClient("world-service")
     private WorldServiceGrpc.WorldServiceStub asyncStub;
 
-    /**
-     * 创建单人世界，返回 worldId（包装为 Mono）
-     */
     public Mono<CreateWorldResponse> createWorld(String playerId) {
-        return Mono.<CreateWorldResponse>create(sink -> {
-                    CreateWorldRequest request = CreateWorldRequest.newBuilder()
-                            .setPlayerId(playerId)
-
-                            .build();
-                    asyncStub.createWorld(request, new StreamObserver<CreateWorldResponse>() {
-                        @Override
-                        public void onNext(CreateWorldResponse response) {
-                            sink.success(response);
-                        }
-                        @Override
-                        public void onError(Throwable t) {
-                            sink.error(t);
-                        }
-                        @Override
-                        public void onCompleted() {
-                            // 正常情况下 onNext 会先调用，此方法可留空
-                        }
-                    });
-                }).filter(CreateWorldResponse::getSuccess)
+        CreateWorldRequest request = CreateWorldRequest.newBuilder()
+                .setPlayerId(playerId)
+                .build();
+        return GrpcReactorUtils.<CreateWorldResponse>toMono(
+                        observer -> asyncStub.createWorld(request, observer))
+                .filter(CreateWorldResponse::getSuccess)
                 .switchIfEmpty(Mono.error(new RuntimeException("创建世界失败")));
     }
 
-    /**
-     * 玩家进入世界，返回世界事件流
-     */
     public Flux<WorldEvent> enterWorld(String worldId, String playerId) {
         EnterWorldRequest request = EnterWorldRequest.newBuilder()
                 .setWorldId(worldId)
                 .setPlayerId(playerId)
                 .build();
-        return Flux.create(sink -> {
-            asyncStub.enterWorld(request, new StreamObserver<WorldEvent>() {
-                @Override
-                public void onNext(WorldEvent event) {
-                    sink.next(event);
-                }
-                @Override
-                public void onError(Throwable t) {
-                    sink.error(t);
-                }
-                @Override
-                public void onCompleted() {
-                    sink.complete();
-                }
-            });
-        });
+        return GrpcReactorUtils.toFlux(observer -> asyncStub.enterWorld(request, observer));
     }
 
     public Mono<DestroyWorldResponse> destroyWorld(String worldId) {
-        return Mono.create(sink -> {
-            DestroyWorldRequest request = DestroyWorldRequest.newBuilder()
-                    .setWorldId(worldId)
-                    .build();
-            asyncStub.destroyWorld(request, new StreamObserver<DestroyWorldResponse>() {
-                @Override
-                public void onNext(DestroyWorldResponse response) {
-                    sink.success(response);
-                }
-                @Override
-                public void onError(Throwable t) {
-                    sink.error(t);
-                }
-                @Override
-                public void onCompleted() {}
-            });
-        });
+        DestroyWorldRequest request = DestroyWorldRequest.newBuilder()
+                .setWorldId(worldId)
+                .build();
+        return GrpcReactorUtils.toMono(observer -> asyncStub.destroyWorld(request, observer));
+    }
+
+    public Mono<Void> playerMove(String playerId, Vector3 direction, boolean isRun, boolean isJump) {
+        PlayerMoveIntent request = PlayerMoveIntent.newBuilder()
+                .setPlayerId(playerId)
+                .setDirection(ProtoUtils.convert(direction))
+                .setIsRun(isRun)
+                .setIsJumping(isJump)
+                .build();
+        return GrpcReactorUtils.toEmptyMono(observer -> asyncStub.playerMove(request, observer));
     }
 }

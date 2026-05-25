@@ -8,7 +8,8 @@ import top.kzre.neframework.resource.ClassPathResourceProvider;
 import top.kzre.neframework.resource.ResourceImporter;
 import top.kzre.neframework.resource.ResourceManager;
 import top.kzre.negame.world.util.FBXFileResourceImporter;
-import top.kzre.negame.world.util.Raw16ImageImporter;
+import top.kzre.negame.world.util.HeightMapImporter;
+import top.kzre.negame.world.util.HolesMapImporter;
 
 @Configuration
 public class ResourceManagerConfig {
@@ -23,7 +24,8 @@ public class ResourceManagerConfig {
         ResourceManager.addResourceProvider(new ClassPathResourceProvider());
         ResourceManager.addResourceLocator(new ClassPathResourceLocator());
 
-        ResourceImporter.register(new Raw16ImageImporter(factory));
+        ResourceImporter.register(new HeightMapImporter(factory));
+        ResourceImporter.register(new HolesMapImporter(factory));
         ResourceImporter.register(new FBXFileResourceImporter());
     }
 }

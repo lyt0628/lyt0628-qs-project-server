@@ -17,4 +17,9 @@ public interface WorldSystemManager {
 
     // 按组件键组合查询实体 ID
     List<String> queryEcsEntities(ComponentKey<?>... keys);
+
+    void removeEcsComponent(String entityId, Class<? extends EcsComponent> componentClass);
+    boolean hasEcsComponent(String entityId, Class<? extends EcsComponent> componentClass);
+    <T extends EcsComponent> Optional<T> getEcsComponent(String entityId, Class<T> componentClass);
+    List<String> queryEcsEntities(Class<? extends EcsComponent>... componentClasses);
 }

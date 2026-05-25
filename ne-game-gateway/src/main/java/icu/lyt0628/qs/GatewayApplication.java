@@ -6,7 +6,11 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.EnableAspectJAutoProxy;
+import org.springframework.messaging.support.MessageBuilder;
 import org.springframework.scheduling.annotation.EnableScheduling;
+import org.springframework.statemachine.StateContext;
+import org.springframework.statemachine.StateMachine;
+import reactor.core.publisher.Flux;
 import top.kzre.neframework.envelope.spring.EnableEnvelopeServer;
 
 /**
@@ -38,9 +42,5 @@ public class GatewayApplication {
         //启动 Spring 容器
         var context = SpringApplication.run(GatewayApplication.class, args);
 
-
-
     }
-
-
 }

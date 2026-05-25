@@ -14,7 +14,7 @@ public interface WorldManager {
      * @param worldId 世界 ID
      * @return WorldInstance 实例，如果不存在则返回 null
      */
-    WorldInstanceImpl getWorld(String worldId);
+    WorldInstance getWorld(String worldId);
 
     /**
      * 销毁指定世界（停止更新、清理实体）

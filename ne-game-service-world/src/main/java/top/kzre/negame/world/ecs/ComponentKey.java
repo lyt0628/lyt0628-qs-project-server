@@ -1,6 +1,7 @@
 package top.kzre.negame.world.ecs;
 
 import java.util.BitSet;
+import java.util.Collections;
 import java.util.Objects;
 
 /**
@@ -33,16 +34,15 @@ public final class ComponentKey<T extends EcsComponent> {
     // 由 ComponentTypeRegistry 调用，分配位索引并创建 BitSet
     void setMaskBits(BitSet maskBits) { this.maskBits = maskBits; }
 
-    /**
-     * 返回该组件对应的单一位掩码（不可变视图，调用者不应修改）。
-     */
-    public BitSet maskBits() { return maskBits; }
+    public BitSet maskBits() {
+        return (BitSet) maskBits.clone();
+    }
 
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
         if (!(o instanceof ComponentKey<?> that)) return false;
-        return name.equals(that.name);
+        return name.equals(that.name) && componentClass.equals(that.componentClass);
     }
 
     @Override

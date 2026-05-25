@@ -1,6 +1,11 @@
 spring:
   name: ne-game-service-world
   port: 9003
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: local-dev-group
+
 grpc:
   server:
     port: 9004   # 世界服务 gRPC 端口
@@ -19,3 +24,12 @@ world:
     radius: 80
     enabled: false
     intervalMs: 200        # AOI 广播间隔（毫秒
+
+
+
+logging:
+  level:
+    root: INFO                              # 全局保持 INFO，避免过多底层框架日志
+    top.kzre.negame: DEBUG                  # 你项目的主要包设为 DEBUG
+    top.kzre.neframework.engine: DEBUG      # 物理引擎、KCC、Terrain 等核心包
+    org.springframework.statemachine: DEBUG # 若需要跟踪状态机行为，可开启

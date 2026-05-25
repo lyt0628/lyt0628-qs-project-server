@@ -5,4 +5,7 @@ package top.kzre.negame.world.ecs;
  * 与引擎层的 ObjectBehaviour 完全分离。
  */
 public interface EcsComponent {
+    default Class<? extends EcsComponent> getType() {
+        return this.getClass();
+    }
 }

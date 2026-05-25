@@ -8,9 +8,9 @@ import lombok.*;
 @AllArgsConstructor
 @EqualsAndHashCode
 public final class Vector3 {
-    private float x;
-    private float y;
-    private float z;
+    public float x;
+    public float y;
+    public float z;
 
     public static Vector3 up = new Vector3(0, 1, 0);
     public static Vector3 right = new Vector3(1, 0, 0);

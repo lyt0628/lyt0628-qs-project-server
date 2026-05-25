@@ -18,40 +18,32 @@ import java.util.Arrays;
 import java.util.Objects;
 
 /**
- * 动力学的角色控制系统，行为与Unity的KinematicCharacterController一致
- *
- * 角色控制时候，忽略来自自身 go 的碰撞体. 通过判断
+ * 动力学的角色控制器（Java 版，与 Unity C# 版行为对齐）。
+ * <p>
+ * 使用 SceneQuery 的 sweepTestAll 模拟 CapsuleCast，并通过 Margin 膨胀处理。
+ * 重力逻辑与 C# 版完全一致：始终应用重力，不受移动输入影响。
  */
 @Slf4j
+public class KinematicCharacterController extends ObjectBehaviourBase implements CharacterController {
 
-public class KinematicCharacterController extends ObjectBehaviourBase {
-    // 公共参数
+    // ────────── 公开参数 ──────────
     public Vector3 upAxis = Vector3.up;
-    private boolean touchingContact;
-    private boolean useMoveDirection;
-    private Vector3 moveDirection;
-    private Vector3 normalizedMoveDirection;
-    private float velocityTimeInterval;
-    @Getter @Setter
-    public float margin = 0.02f;
-    @Getter @Setter
-    public float gravity = 9.8f;
-    @Getter @Setter
-    public float fallGravity = 20f;
-    @Getter @Setter
-    public float jumpSpeed = 10.0f;
-    @Getter @Setter
-    public float initFallSpeed = 1f;
-    @Getter @Setter
-    public float fallSpeed = 55.0f;
-    @Getter @Setter
-    public float stepHeight = 0.2f;
-    @Getter @Setter
-    public float height = 2f;
-    @Getter @Setter
-    public float radius = 0.5f;
+    @Getter @Setter public float margin = 0.02f;
+    @Getter @Setter public float gravity = 9.8f;
+    @Getter @Setter public float jumpSpeed = 10.0f;
+    @Getter @Setter public float initFallSpeed = 1f;
+    @Getter @Setter public float fallSpeed = 55.0f;
+    @Getter @Setter public float stepHeight = 0.2f;
+    @Getter @Setter public float height = 2f;     // 圆柱部分高度
+    @Getter @Setter public float radius = 0.5f;
 
-    // 状态参数
+    // ────────── 内部状态 ──────────
+    private boolean useMoveDirection = true;
+    private Vector3 moveDirection = Vector3.zero;
+    private Vector3 normalizedMoveDirection = Vector3.zero;
+    private float velocityTimeInterval;
+
+    @Getter
     private float verticalSpeed;
     private float verticalDelta;
     private boolean isGrounded;
@@ -60,7 +52,9 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
     private float currentStepOffset;
 
     private RigidBody rigidBody;
+    // 地面接触信息（可用于后续逻辑）
 
+    private RigidBody groundRigidBody;
 
     public KinematicCharacterController() {
         upAxis = Vector3.up;
@@ -74,20 +68,22 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
         currentStepOffset = 0f;
     }
 
+    // ────────── 公共控制接口 ──────────
     public void setMoveDirection(Vector3 walkDirection) {
         useMoveDirection = true;
         moveDirection = walkDirection;
         normalizedMoveDirection = walkDirection.normalized();
+        log.debug("[KCC] setMoveDirection: {}", walkDirection);
     }
-    public void setVelocityForTimeInterval(Vector3 velocity, float timeInterval)
-    {
+
+    public void setVelocityForTimeInterval(Vector3 velocity, float timeInterval) {
         this.useMoveDirection = false;
         this.moveDirection = velocity;
         this.normalizedMoveDirection = this.moveDirection.normalized();
         this.velocityTimeInterval = timeInterval;
     }
 
-    public void setCurrentPosition(Vector3 position){
+    public void setCurrentPosition(Vector3 position) {
         this.currentPosition = position;
     }
 
@@ -95,14 +91,23 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
         return verticalDelta == 0f && verticalSpeed == 0f;
     }
 
-    public void setJumpSpeed(float jumpSpeed) {
-        this.jumpSpeed = jumpSpeed;
+    @Override
+    public top.kzre.neframework.engine.Transform getGroundTransform() {
+        Object userData = groundRigidBody.getUserData();
+        if(userData instanceof GameObject goundedGameObject){
+            return goundedGameObject.getTransform();
+        }else {
+            log.error("find object excluded from system object.");
+        }
+        return null;
     }
 
     public void jump() {
         verticalSpeed = jumpSpeed;
+        log.debug("[KCC] jump triggered, verticalSpeed={}", verticalSpeed);
     }
 
+    // ────────── 生命周期 ──────────
     @Override
     public void start() {
         GameWorld world = getGameObject().getWorld();
@@ -110,7 +115,7 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
         CapsuleModelImpl capsuleModel = new CapsuleModelImpl(radius, height);
         RigidBodyDescImpl bodyDesc = new RigidBodyDescImpl(
                 capsuleModel,
-                new TransformImpl(transformComp.getPosition().add(upAxis.scale(0.5f*height + radius))),
+                new TransformImpl(transformComp.getPosition().add(upAxis.scale(0.5f * height + radius))),
                 0f, 0f, 0f, getGameObject(),
                 1, -1
         );
@@ -118,52 +123,43 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
         rigidBody.setKinematic(true);
         currentPosition = transformComp.getPosition();
         targetPosition = currentPosition;
+        log.info("[KCC] start: gameObjectId={}, pos={}", getGameObject().getId(), currentPosition);
     }
 
-    /**
-     * TODO 取消自动更新，由外部驱动模拟。方便装饰
-     */
-    @Override
-    public void update() {
-        if(rigidBody == null){
-            return;
-        }
-        GameWorld world = getGameObject().getWorld();
+//    @Override
+//    public void update() {
+//        float dt =  getGameObject().getWorld().getDeltaTime();
+//        simulate(dt);
+//    }
 
-        preStep(world);
-        playerStep(world.getDeltaTime(), world.getWorld().getScene());
+    public void simulate(float dt) {
+        if (rigidBody == null) return;
+        preStep(getGameObject().getWorld());
+        playerStep(dt);
     }
 
     private void preStep(GameWorld world) {
-        currentPosition = getGameObject().getTransform().getPosition(); // 自然应用外部设置的位置
+        currentPosition = getGameObject().getTransform().getPosition();
 
         int nLoop = 0;
-        while (resolvePenetration(world)) {
+        while (resolvePenetration(world) && nLoop < 5) {
             nLoop++;
-            touchingContact = true;
-            if (nLoop > 4) {
-                break;
-            }
         }
         targetPosition = currentPosition;
-
         applyCurrentPosition();
     }
 
     private boolean resolvePenetration(GameWorld gameWorld) {
-        if(rigidBody == null){
-            return true;
-        }
+        if (rigidBody == null) return true;
         currentPosition = getGameObject().getTransform().getPosition();
         boolean penetration = false;
         PhysicWorld world = gameWorld.getWorld();
         SceneQuery scene = world.getScene();
         CapsuleModelImpl capsuleModel = new CapsuleModelImpl(radius + margin, height);
-        RigidBody[] overlaps = scene.overlap(capsuleModel, rigidBody.getTransform()); // 不会触碰到 trigger
-
+        RigidBody[] overlaps = scene.overlap(capsuleModel, rigidBody.getTransform());
 
         GameObject go = getGameObject();
-        if (Arrays.stream(overlaps).anyMatch(r->!Objects.equals(r.getUserData(), go))) {
+        if (Arrays.stream(overlaps).anyMatch(r -> !Objects.equals(r.getUserData(), go))) {
             penetration = true;
         }
 
@@ -171,53 +167,39 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
             if (overlap == rigidBody) continue;
             var penetrationResult = world.computePenetration(rigidBody, overlap);
             if (penetrationResult.isPenetration()) {
-                currentPosition = currentPosition.add(penetrationResult.getDirection().scale(penetrationResult.getDistance() + margin));
+                Vector3 correction = penetrationResult.getDirection().scale(penetrationResult.getDistance() + margin);
+                currentPosition = currentPosition.add(correction);
+                log.debug("[KCC] penetration corrected: {}", correction);
             }
         }
-
         applyCurrentPosition();
-
         return penetration;
     }
 
-    private void playerStep(float dt, SceneQuery scene) {
-        if (!useMoveDirection && velocityTimeInterval <= 0f) {
-            return;
-        }
-
+    private void playerStep(float dt) {
+        // 重力始终生效（与 C# 版本一致）
         isGrounded = isGrounded();
 
-        // 应用重力加速度
-        if (verticalSpeed > 0f) {
-            verticalSpeed -= gravity * dt;
-        } else {
-            verticalSpeed -= fallGravity * dt;
-        }
-
-        if (verticalSpeed > 0f && verticalSpeed > jumpSpeed) {
-            verticalSpeed = jumpSpeed;
-        }
-        if (verticalSpeed < 0.0f && Math.abs(verticalSpeed) > Math.abs(fallSpeed)) {
-            verticalSpeed = -Math.abs(fallSpeed);
-        }
-        if (verticalSpeed < 0f && Math.abs(verticalSpeed) < Math.abs(initFallSpeed)) {
-            verticalSpeed = -Math.abs(initFallSpeed);
-        }
+        if (verticalSpeed > 0f) verticalSpeed -= gravity * dt;
+        else verticalSpeed -= gravity * dt;  // 注意 C# 这里上升和下落都减 gravity * dt
+        if (verticalSpeed > 0f && verticalSpeed > jumpSpeed) verticalSpeed = jumpSpeed;
+        if (verticalSpeed < 0.0f && Math.abs(verticalSpeed) > Math.abs(fallSpeed)) verticalSpeed = -Math.abs(fallSpeed);
+        if (verticalSpeed < 0f && Math.abs(verticalSpeed) < Math.abs(initFallSpeed)) verticalSpeed = -Math.abs(initFallSpeed);
 
         verticalDelta = verticalSpeed * dt;
 
-        stepUp(scene);
+        stepUp();
+
+
         if (useMoveDirection) {
-            stepForwardAndStrafe(moveDirection, scene);
-        } else {
-
-            float dtMoving = (dt < velocityTimeInterval) ? dt : velocityTimeInterval;
-            velocityTimeInterval -= dt;
+            stepForwardAndStrafe(moveDirection);
+        } else if (velocityTimeInterval > 0f) {
+            float dtMoving = Math.min(dt, velocityTimeInterval);
+            velocityTimeInterval -= dtMoving;
             Vector3 movement = moveDirection.scale(dtMoving);
-            stepForwardAndStrafe(movement, scene);
+            stepForwardAndStrafe(movement);
         }
-        stepDown(scene, dt);
-
+        stepDown(dt);
         applyCurrentPosition();
     }
 
@@ -226,36 +208,100 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
         rigidBody.setTransform(rigidBody.getTransform().withPosition(currentPosition.add(upAxis.scale(0.5f * height))));
     }
 
+    // ────────── 三个独立的扫描方法 ──────────
 
-    private void stepUp(SceneQuery scene) {
-        Vector3 start;
-        Vector3 end;
-        targetPosition = currentPosition.add(upAxis.scale(stepHeight + (verticalDelta > 0.0f ? verticalDelta : 0.0f)));
-        start = currentPosition.add(upAxis.scale(margin));
-        end = targetPosition;
+    /**
+     * 向上扫描（StepUp 专用，start 已包含 margin 偏移）。
+     */
+    private SweepResult sweepUp(Vector3 start, Vector3 end) {
+        float r = radius + margin;
+        float h = height;
+        Vector3 bottom = start.add(upAxis.scale(r));      // start = currentPosition + up * Margin
+        Vector3 top = bottom.add(upAxis.scale(h));
+        return sweepCore(bottom, top, r, start, end);
+    }
 
+    /**
+     * 水平扫描（StepForwardAndStrafe 专用）。
+     */
+    private SweepResult sweepHorizontal(Vector3 start, Vector3 end) {
+        float r = radius + margin;
+        float h = height;
+        Vector3 bottom = start.add(upAxis.scale(r));      // start = currentPosition
+        Vector3 top = bottom.add(upAxis.scale(h));
+        return sweepCore(bottom, top, r, start, end);
+    }
 
-        CapsuleModelImpl capsuleModel = new CapsuleModelImpl(radius + margin, height);
-        Transform transformFrom = new TransformImpl(start.add(upAxis.scale(0.5f * height + radius)), Quaternion.identity, Vector3.one);
-        Transform transformTo = new TransformImpl(end.add(upAxis.scale(0.5f * height + radius)), Quaternion.identity, Vector3.one);
-        RaycastResult[] raycastResults = scene.sweepTestAll(capsuleModel, transformFrom, transformTo);
+    /**
+     * 向下扫描（StepDown 专用）。
+     */
+    private SweepResult sweepDown(Vector3 start, Vector3 end) {
+        float r = radius + margin;
+        float h = height;
+        Vector3 bottom = start.add(upAxis.scale(r));      // start = currentPosition
+        Vector3 top = bottom.add(upAxis.scale(h));
+        return sweepCore(bottom, top, r, start, end);
+    }
+
+    /**
+     * 统一扫描核心：模拟 Unity 的 CapsuleCastAll。
+     * 使用 Physics.scene.sweepTestAll，并过滤掉自身碰撞体。
+     */
+    private SweepResult sweepCore(Vector3 bottom, Vector3 top, float radius,
+                                  Vector3 start, Vector3 end) {
+        CapsuleModelImpl capsule = new CapsuleModelImpl(radius, (top.getY() - bottom.getY())); // 高度 = 圆柱部分
+        // 胶囊体的 Transform 应该位于中心
+        Vector3 center = bottom.add(top).scale(0.5f);
+        Transform from = new TransformImpl(center, Quaternion.identity, Vector3.one);
+        Transform to = new TransformImpl(center.add(end.sub(start)), Quaternion.identity, Vector3.one);
+
+        RaycastResult[] hits = getGameObject().getWorld().getWorld().getScene().sweepTestAll(capsule, from, to);
 
         GameObject go = getGameObject();
-        if (Arrays.stream(raycastResults).anyMatch(r->!Objects.equals(r.getRigidBody().getUserData(), go))) {
-            RaycastResult hitInfo = null;
-            float minDist = Float.MAX_VALUE;
-            for (RaycastResult result : raycastResults) {
-                if (result.getRigidBody().getUserData() != getGameObject()) {
-                    float distance = start.distance(result.getPoint());
-                    if (distance < minDist) {
-                        minDist = distance;
-                        hitInfo = result;
-                    }
+        RaycastResult closest = null;
+        float minDist = Float.MAX_VALUE;
+        if (hits != null) {
+            for (RaycastResult hit : hits) {
+                if (Objects.equals(hit.getRigidBody().getUserData(), go)) continue;
+                float dist = start.distance(hit.getPoint());
+                if (dist < minDist) {
+                    minDist = dist;
+                    closest = hit;
                 }
             }
-            var fraction =  Math.min(1, minDist / start.distance(end));
-            currentPosition = currentPosition.add(end.sub(start).scale(fraction));
-            currentStepOffset = stepHeight * fraction;
+        }
+        if (closest != null) {
+            float totalDist = start.distance(end);
+            float fraction = totalDist > 0 ? Math.min(1f, minDist / totalDist) : 0f;
+            return new SweepResult(true, fraction, closest.getNormal(), closest);
+        }
+        return new SweepResult(false, 1f, upAxis, null);
+    }
+
+    // 扫描结果包装类
+    private static class SweepResult {
+        boolean hit;
+        float fraction;
+        Vector3 normal;
+        RaycastResult hitInfo;
+        SweepResult(boolean hit, float fraction, Vector3 normal, RaycastResult hitInfo) {
+            this.hit = hit;
+            this.fraction = fraction;
+            this.normal = normal;
+            this.hitInfo = hitInfo;
+        }
+    }
+
+    // ────────── 移动步骤实现 ──────────
+
+    private void stepUp() {
+        float upDelta = stepHeight + (verticalDelta > 0.0f ? verticalDelta : 0.0f);
+        targetPosition = currentPosition.add(upAxis.scale(upDelta));
+        Vector3 start = currentPosition.add(upAxis.scale(margin));
+        SweepResult result = sweepUp(start, targetPosition);
+        if (result.fraction < 1f) {
+            currentPosition = currentPosition.add(targetPosition.sub(start).scale(result.fraction));
+            currentStepOffset = stepHeight * result.fraction;
             verticalDelta = 0f;
             verticalSpeed = 0f;
         } else {
@@ -264,49 +310,24 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
         }
     }
 
-    private void stepForwardAndStrafe(Vector3 movement, SceneQuery scene) {
+    private void stepForwardAndStrafe(Vector3 movement) {
         targetPosition = currentPosition.add(movement);
-
         float fraction = 1.0f;
         int maxIter = 10;
         while (fraction > 0.01f && maxIter-- > 0) {
-            Vector3 start = currentPosition;
-            Vector3 end = targetPosition;
-
-
-            CapsuleModelImpl capsuleModel = new CapsuleModelImpl(radius + margin, height);
-            Transform transformFrom = new TransformImpl(start.add(upAxis.scale(0.5f * height + radius)));
-            Transform transformTo = new TransformImpl(end.add(upAxis.scale(0.5f * height + radius)));
-            RaycastResult[] raycastResults = scene.sweepTestAll(capsuleModel, transformFrom, transformTo);
-
-            GameObject go = getGameObject();
-            if (Arrays.stream(raycastResults).anyMatch(r->!Objects.equals(r.getRigidBody().getUserData(), go))) {
-                RaycastResult hitInfo = null;
-                float minDist = Float.MAX_VALUE;
-                for (RaycastResult result : raycastResults) {
-                    if (result.getRigidBody().getUserData() != getGameObject()) {
-                        float distance = start.distance(result.getPoint());
-                        if (distance < minDist) {
-                            minDist = distance;
-                            hitInfo = result;
-                        }
-                    }
-                }
-                assert hitInfo != null;
-                fraction = Math.min(1, minDist / start.distance(end));
-                UpdateTargetPositionByCollisionNormal(hitInfo.getNormal(), 1f);
-
+            SweepResult res = sweepHorizontal(currentPosition, targetPosition);
+            if (res.hit) {
+                fraction = res.fraction;
+                UpdateTargetPositionByCollisionNormal(res.normal, 1f);
                 Vector3 currentDir = targetPosition.sub(currentPosition);
                 float currentDist = currentDir.magnitude();
                 if (currentDist > 1.19209290e-07f) {
                     currentDir = currentDir.normalized();
-                    if (currentDir.dot(normalizedMoveDirection) <= 0.0f) {
-                        break;
-                    }
+                    if (currentDir.dot(normalizedMoveDirection) <= 0.0f) break;
                 }
-
             } else {
                 currentPosition = targetPosition;
+                break;
             }
         }
     }
@@ -317,12 +338,39 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
         if (distance > 1.19209290e-07f) {
             movement = movement.normalized();
             Vector3 reflectDir = ComputeReflectionDirection(movement, hitNormal).normalized();
-            Vector3 parallelComponent = parallelComponent(hitNormal, reflectDir);
-            Vector3 perpindicularComponent = perpindicularComponent(reflectDir, hitNormal);
+            Vector3 perpendicular = perpindicularComponent(reflectDir, hitNormal);
             if (normalMag != 0.0f) {
-                targetPosition = currentPosition.add(perpindicularComponent.scale(distance * normalMag));
+                targetPosition = currentPosition.add(perpendicular.scale(distance * normalMag));
             }
         }
+    }
+
+    private void stepDown(float dt) {
+        Vector3 start = currentPosition;
+        float additionalDownStep = isGrounded ? stepHeight : 0f;
+        Vector3 stepDrop = upAxis.scale(currentStepOffset + additionalDownStep);
+        float downVelocity = (additionalDownStep == 0.0f && verticalSpeed < 0.0f ? -verticalSpeed : 0.0f) * dt;
+        Vector3 gravityDrop = upAxis.scale(downVelocity);
+
+        targetPosition = currentPosition.sub(stepDrop).sub(gravityDrop);
+        Vector3 end = targetPosition;
+
+        SweepResult res = sweepDown(start, end);
+        if (res.fraction < 1f) {
+            currentPosition = start.add(end.sub(start).scale(res.fraction));
+            currentPosition = currentPosition.add(res.normal.scale(margin * 0.01f)); // 微移防止穿透
+            verticalSpeed = 0.0f;
+            verticalDelta = 0.0f;
+            groundRigidBody = res.hitInfo != null ? res.hitInfo.getRigidBody() : null;
+        } else {
+            currentPosition = targetPosition;
+            groundRigidBody = null;
+        }
+    }
+
+    // ────────── 向量工具 ──────────
+    private Vector3 ComputeReflectionDirection(Vector3 direction, Vector3 normal) {
+        return direction.sub(normal.scale(2.0f * direction.dot(normal)));
     }
 
     private static Vector3 parallelComponent(Vector3 hitNormal, Vector3 reflectDir) {
@@ -330,64 +378,17 @@ public class KinematicCharacterController extends ObjectBehaviourBase {
     }
 
     private Vector3 perpindicularComponent(Vector3 direction, Vector3 normal) {
-        Vector3 ret = parallelComponent(normal, direction);
-        ret = ret.scale(-1);
-        ret = ret.add(direction);
-        return ret;
-    }
-
-    private Vector3 ComputeReflectionDirection(Vector3 direction, Vector3 normal) {
-        Vector3 ret = normal.scale(-2.0f * direction.dot(normal));
-        ret = ret.add(direction);
-        return ret;
-    }
-
-    private void stepDown(SceneQuery scene, float dt) {
-        Vector3 start = currentPosition;
-        float additionalDownStep = isGrounded ? stepHeight : 0f;
-        Vector3 stepDrop = upAxis.scale(currentStepOffset + additionalDownStep);
-        float downVelocity = (additionalDownStep == 0.0f && verticalSpeed < 0.0f ? -verticalSpeed : 0.0f) * dt;
-        Vector3 gravityDrop = upAxis.scale(downVelocity);
-
-        targetPosition = targetPosition.sub(stepDrop);
-        targetPosition = targetPosition.sub(gravityDrop);
-
-        Vector3 end = targetPosition;
-
-        CapsuleModelImpl capsuleModel = new CapsuleModelImpl(radius + margin, height);
-        Transform transformFrom = new TransformImpl(start.add(upAxis.scale(0.5f * height + radius)));
-        Transform transformTo = new TransformImpl(end.add(upAxis.scale(0.5f * height + radius)));
-        RaycastResult[] raycastResults = scene.sweepTestAll(capsuleModel, transformFrom, transformTo);
-        GameObject go = getGameObject();
-        if (Arrays.stream(raycastResults).anyMatch(r->!Objects.equals(r.getRigidBody().getUserData(), go))) {
-            RaycastResult hitInfo = null;
-            float minDist = Float.MAX_VALUE;
-            for (RaycastResult result : raycastResults) {
-                if (result.getRigidBody().getUserData() != getGameObject()) {
-                    float distance = start.distance(result.getPoint());
-                    if (distance < minDist) {
-                        minDist = distance;
-                        hitInfo = result;
-                    }
-                }
-            }
-            assert hitInfo != null;
-            float fraction = Math.min(1, minDist / start.distance(end));
-            // 这个会导致穿透，暂且取消，虽然靠不紧，但不会穿模 TODO fix
-//            currentPosition = currentPosition.add(end.sub(start).scale(fraction));
-            verticalSpeed = 0.0f;
-            verticalDelta = 0.0f;
-        } else {
-            currentPosition = targetPosition;
-        }
+        Vector3 para = parallelComponent(normal, direction);
+        return direction.sub(para);
     }
 
     @Override
     public void onDestroy() {
         GameWorld world = getGameObject().getWorld();
         PhysicWorld physicWorld = world.getWorld();
-        if (physicWorld != null) {
+        if (physicWorld != null && rigidBody != null) {
             physicWorld.removeRigidBody(rigidBody);
+            log.info("[KCC] destroyed, rigidBody removed");
         }
     }
 }

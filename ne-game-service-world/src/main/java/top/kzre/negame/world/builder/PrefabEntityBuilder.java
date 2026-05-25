@@ -1,5 +1,6 @@
 package top.kzre.negame.world.builder;
 
+import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
 import reactor.core.scheduler.Scheduler;
 import top.kzre.neframework.engine.GameObject;
@@ -8,7 +9,9 @@ import top.kzre.negame.world.entity.Entity;
 import top.kzre.negame.world.entity.WorldAttributes;
 import top.kzre.negame.world.prefab.PrefabInstantiator;
 
-public class PrefabEntityBuilder implements EntityBuilder {
+
+@Component
+public final class PrefabEntityBuilder implements EntityBuilder {
 
     private final PrefabInstantiator instantiator;
 

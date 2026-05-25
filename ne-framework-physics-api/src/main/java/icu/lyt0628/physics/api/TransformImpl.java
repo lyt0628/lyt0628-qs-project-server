@@ -19,10 +19,12 @@ public class TransformImpl implements Transform{
     public TransformImpl(){
         position = Vector3.zero;
         rotation = Quaternion.identity;
+        scale = Vector3.one;
     }
 
     public TransformImpl(Vector3 v){
         position = v;
         rotation = Quaternion.identity;
+        scale = Vector3.one;
     }
 }

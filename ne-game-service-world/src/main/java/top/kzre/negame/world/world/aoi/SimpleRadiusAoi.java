@@ -6,17 +6,14 @@ import lombok.extern.slf4j.Slf4j;
 import top.kzre.neframework.engine.GameObject;
 import top.kzre.negame.world.entity.Entity;
 import top.kzre.negame.world.entity.EntityManager;
-import top.kzre.negame.world.util.ProtoConverter;
-import top.kzre.negame.world.world.PlayerManager;
+import top.kzre.negame.world.util.ProtoUtils;
+import top.kzre.negame.world.world.player.PlayerManager;
 import top.kzre.negame.worldgrpc.proto.EntityDespawn;
 import top.kzre.negame.worldgrpc.proto.EntitySpawn;
 import top.kzre.negame.worldgrpc.proto.EntityUpdate;
 import top.kzre.negame.worldgrpc.proto.WorldEvent;
 
-import java.util.HashSet;
-import java.util.List;
-import java.util.Map;
-import java.util.Set;
+import java.util.*;
 
 @Slf4j
 public class SimpleRadiusAoi implements AoiStrategy {
@@ -31,9 +28,11 @@ public class SimpleRadiusAoi implements AoiStrategy {
     public void broadcast(PlayerManager playerManager,
                           List<GameObject> allEntities,
                           EntityManager entityManager) {
-        if (playerManager.isEmpty() || allEntities.isEmpty()) return;
+        if (playerManager.isEmpty() || allEntities.isEmpty()) {
+            return;
+        }
 
-        // 构建当前实体 ID 集合，用于清理消失实体
+        // 构建当前存在的实体 ID 集合，用于清理消失实体
         Set<String> currentEntityIds = new HashSet<>();
         for (GameObject go : allEntities) {
             Entity entity = go.requireComponent(Entity.class);
@@ -45,20 +44,29 @@ public class SimpleRadiusAoi implements AoiStrategy {
             if (observer == null) continue;
 
             String selfEntityId = playerManager.getPlayerEntityId(playerId).orElse(null);
-            if (selfEntityId == null) continue;
+            if (selfEntityId == null) {
+                log.warn("AOI: Player {} has no associated entity, skipping", playerId);
+                continue;
+            }
 
             Vector3 playerPos = entityManager.findByEntityId(selfEntityId)
                     .map(go -> go.getTransform().getPosition())
                     .orElse(null);
-            if (playerPos == null) continue;
+            if (playerPos == null) {
+                log.warn("AOI: Cannot find position for player {} entity {}", playerId, selfEntityId);
+                continue;
+            }
 
-            // 获取该玩家私有的已知位置缓存
             Map<String, Vector3> lastKnownPositions = playerManager.getOrCreateKnownPositions(playerId);
 
             for (GameObject go : allEntities) {
                 Entity entity = go.requireComponent(Entity.class);
                 String entityId = entity.getEntityId();
-                // 不再跳过自身实体，因为客户端需要接收自身状态同步（用于本地验证/校正）
+
+                // 跳过玩家自身
+                if (Objects.equals(selfEntityId, entityId)) {
+                    continue;
+                }
 
                 Vector3 entityPos = go.getTransform().getPosition();
                 float dx = playerPos.getX() - entityPos.getX();
@@ -69,29 +77,29 @@ public class SimpleRadiusAoi implements AoiStrategy {
                 if (distSqr <= radiusSqr) {
                     Vector3 lastPos = lastKnownPositions.get(entityId);
                     if (lastPos == null) {
-                        // 新进入 AOI
-                        log.info("AOI SPAWN: entityId={}, pos=({}, {}, {})", entityId, entityPos.getX(), entityPos.getY(), entityPos.getZ());
+                        log.debug("AOI SPAWN: playerId={}, entityId={}, pos=({}, {}, {})",
+                                playerId, entityId, entityPos.getX(), entityPos.getY(), entityPos.getZ());
                         observer.onNext(WorldEvent.newBuilder()
                                 .setEntitySpawn(EntitySpawn.newBuilder()
                                         .setEntityId(entityId)
-                                        .setPosition(ProtoConverter.toProto(entityPos))
-                                        .setRotation(ProtoConverter.toProto(go.getTransform().getRotation())))
+                                        .setPosition(ProtoUtils.convert(entityPos))
+                                        .setRotation(ProtoUtils.convert(go.getTransform().getRotation())))
                                 .build());
                     } else if (!lastPos.equals(entityPos)) {
-                        log.info("AOI UPDATE: entityId={}, oldPos=({}, {}, {}), newPos=({}, {}, {})",
-                                entityId, lastPos.getX(), lastPos.getY(), lastPos.getZ(),
-                                entityPos.getX(), entityPos.getY(), entityPos.getZ());
+                        log.debug("AOI UPDATE: playerId={}, entityId={}, pos=({}, {}, {})",
+                                playerId, entityId, entityPos.getX(), entityPos.getY(), entityPos.getZ());
                         observer.onNext(WorldEvent.newBuilder()
                                 .setEntityUpdate(EntityUpdate.newBuilder()
                                         .setEntityId(entityId)
-                                        .setPosition(ProtoConverter.toProto(entityPos))
-                                        .setRotation(ProtoConverter.toProto(go.getTransform().getRotation())))
+                                        .setPosition(ProtoUtils.convert(entityPos))
+                                        .setRotation(ProtoUtils.convert(go.getTransform().getRotation())))
                                 .build());
                     }
                     lastKnownPositions.put(entityId, entityPos);
                 } else {
+                    // 离开 AOI 范围
                     if (lastKnownPositions.containsKey(entityId)) {
-                        log.info("AOI DESPAWN: entityId={}", entityId);
+                        log.debug("AOI DESPAWN: playerId={}, entityId={}", playerId, entityId);
                         observer.onNext(WorldEvent.newBuilder()
                                 .setEntityDespawn(EntityDespawn.newBuilder().setEntityId(entityId))
                                 .build());
@@ -100,7 +108,7 @@ public class SimpleRadiusAoi implements AoiStrategy {
                 }
             }
 
-            // 清理已经消失的实体（在 currentEntityIds 中不存在）
+            // 清理已经消失的实体（不在当前世界中）
             lastKnownPositions.keySet().removeIf(id -> !currentEntityIds.contains(id));
         }
     }

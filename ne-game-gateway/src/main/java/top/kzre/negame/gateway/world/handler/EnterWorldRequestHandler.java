@@ -2,7 +2,6 @@ package top.kzre.negame.gateway.world.handler;
 
 import com.google.protobuf.InvalidProtocolBufferException;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
 import top.kzre.neframework.core.Entity;
 import top.kzre.neframework.envelope.IMessageMapper;
@@ -11,6 +10,7 @@ import top.kzre.neframework.envelope.RequestContext;
 import top.kzre.neframework.envelope.Session;
 import top.kzre.neframework.envelope.spring.annotation.EnvelopeHandler;
 import top.kzre.negame.constant.SessionAttrKeys;
+import top.kzre.negame.gateway.util.SimpleOutBoundProtoMessageMapper;
 import top.kzre.negame.gateway.world.service.WorldService;
 import top.kzre.negame.messages.MessageType;
 import top.kzre.negame.messages.msg.world.v1.EnterWorldRequest;
@@ -47,7 +47,6 @@ public class EnterWorldRequestHandler implements IServerRequestHandler<EnterWorl
                         .build()));
     }
 
-    @Component
     public static class MessageMapper implements IMessageMapper<EnterWorldResponse, EnterWorldRequest>
     {
 

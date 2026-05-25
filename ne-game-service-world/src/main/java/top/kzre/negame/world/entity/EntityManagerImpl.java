@@ -266,6 +266,49 @@ public class EntityManagerImpl implements EntityManager, EcsComponentManager {
         return result;
     }
 
+    @Override
+    public void removeEcsComponent(String entityId, Class<? extends EcsComponent> componentClass) {
+        ComponentKey<?> key = registry.getKey(componentClass);
+        if (key != null) {
+            removeEcsComponent(entityId, key);
+        }
+    }
+
+    @Override
+    public boolean hasEcsComponent(String entityId, Class<? extends EcsComponent> componentClass) {
+        ComponentKey<?> key = registry.getKey(componentClass);
+        if (key == null) {
+            return false;
+        }
+        return hasEcsComponent(entityId, key);
+    }
+
+    @Override
+    public <T extends EcsComponent> Optional<T> getEcsComponent(String entityId, Class<T> componentClass) {
+        ComponentKey<T> key = registry.getKey(componentClass);
+        if (key == null) {
+            return Optional.empty();
+        }
+        return getEcsComponent(entityId, key);
+    }
+
+    @SafeVarargs
+    @Override
+    public final List<String> queryEntities(Class<? extends EcsComponent>... componentClasses) {
+        if (componentClasses.length == 0) {
+            return Collections.emptyList();
+        }
+        ComponentKey<?>[] keys = new ComponentKey<?>[componentClasses.length];
+        for (int i = 0; i < componentClasses.length; i++) {
+            ComponentKey<?> key = registry.getKey(componentClasses[i]);
+            if (key == null) {
+                return Collections.emptyList();
+            }
+            keys[i] = key;
+        }
+        return queryEntities(keys);
+    }
+
     // ===================== ECS 索引同步 =====================
 
     private void syncEcsEntity(String entityId) {

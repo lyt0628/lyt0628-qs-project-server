@@ -1,10 +1,11 @@
 package top.kzre.negame.world.world;
 
-import icu.lyt0628.physics.api.math.Vector3;
 import io.grpc.stub.StreamObserver;
+import reactor.core.scheduler.Scheduler;
 import top.kzre.neframework.engine.GameWorld;
 import top.kzre.negame.world.ecs.WorldSystemManager;
 import top.kzre.negame.world.entity.EntityManager;
+import top.kzre.negame.world.world.player.PlayerManager;
 import top.kzre.negame.worldgrpc.proto.WorldEvent;
 
 public interface WorldInstance {
@@ -26,6 +27,10 @@ public interface WorldInstance {
 
     // 获取系统管理器（用于注册ECS系统）
     WorldSystemManager getSystemManager();
+
+    // 世界线程调度器
+    Scheduler getScheduler();
+
 
     // ==================== 内部辅助 ====================
     EntityManager getEntityManager();

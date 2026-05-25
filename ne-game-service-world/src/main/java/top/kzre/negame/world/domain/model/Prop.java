@@ -4,5 +4,5 @@ import lombok.Data;
 
 @Data
 public class Prop implements PropInterface{
-    private PropModule module;
+    private PropStrategy strategy;
 }

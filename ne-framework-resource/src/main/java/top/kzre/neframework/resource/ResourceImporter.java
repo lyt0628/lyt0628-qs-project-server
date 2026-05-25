@@ -32,8 +32,8 @@ public abstract class ResourceImporter {
 
         return Flux.fromIterable(importers)
                 .filter(i -> Arrays.asList(i.getExtends()).contains(ext))
-                .next()
-                .flatMap(importer -> importer.<T>loadResource(ext, inputStream, typeName))
-                .switchIfEmpty(Mono.error(new Exception("Unknown Exception")));
+                .flatMap(importer -> importer.<T>loadResource(ext, inputStream, typeName), 1) // 不并发,只拿第一个
+                .next() // 获取第一个资源
+                .switchIfEmpty(Mono.error(new Exception("Failed to import resource.")));
     }
 }
